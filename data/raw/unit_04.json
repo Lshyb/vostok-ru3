@@ -6993,7 +6993,8 @@
           "source": "wordlist"
         }
       ],
-      "examples": []
+      "examples": [],
+      "morphology": null
     },
     {
       "id": "u04_kazansky_sobor_phrase",
@@ -7014,7 +7015,8 @@
           "source": "wordlist"
         }
       ],
-      "examples": []
+      "examples": [],
+      "morphology": null
     },
     {
       "id": "u04_kazan_noun",
@@ -7159,7 +7161,8 @@
       "audio_path": null,
       "morphology_verified": false,
       "phrases": [],
-      "examples": []
+      "examples": [],
+      "morphology": null
     }
   ]
 }
