@@ -48,6 +48,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.vostok.ru3.core.model.ExamDrill
+import com.vostok.ru3.core.model.GrammarGuide
 import com.vostok.ru3.ui.ExamDrillType
 import com.vostok.ru3.ui.ExamDrillsUiState
 import com.vostok.ru3.ui.GrammarCategory
@@ -60,13 +61,14 @@ import com.vostok.ru3.ui.theme.VostokColors
 fun GrammarQuizScreen(
     state: GrammarQuizUiState,
     examState: ExamDrillsUiState,
+    grammarGuides: List<GrammarGuide> = emptyList(),
     showStress: Boolean,
     callbacks: VostokUiCallbacks,
     modifier: Modifier = Modifier
 ) {
-    // 0 = 单词精讲, 1 = 连词成句, 2 = 汉译俄, 3 = 词形测验
+    // 0 = 单词精讲, 1 = 连词成句, 2 = 汉译俄, 3 = 词形测验, 4 = 语法精要
     var modeIndex by rememberSaveable { mutableIntStateOf(0) }
-    val modeLabels = listOf("单词精讲", "连词成句", "汉译俄", "词形测验")
+    val modeLabels = listOf("单词精讲", "连词成句", "汉译俄", "词形测验", "语法精要")
 
     Column(
         modifier = modifier
@@ -123,12 +125,205 @@ fun GrammarQuizScreen(
                 showStress = showStress,
                 callbacks = callbacks
             )
-        } else {
+        } else if (modeIndex == 3) {
             InflectionQuizBody(
                 state = state,
                 showStress = showStress,
                 callbacks = callbacks
             )
+        } else {
+            GrammarGuidesList(
+                guides = grammarGuides,
+                showStress = showStress,
+                callbacks = callbacks
+            )
+        }
+    }
+}
+
+@Composable
+private fun GrammarGuidesList(
+    guides: List<GrammarGuide>,
+    showStress: Boolean,
+    callbacks: VostokUiCallbacks
+) {
+    if (guides.isEmpty()) {
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(32.dp),
+            contentAlignment = Alignment.Center
+        ) {
+            Text("当前范围暂无语法精要。", color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+        return
+    }
+
+    LazyColumn(
+        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 4.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)
+    ) {
+        item {
+            Text(
+                text = "共 ${guides.size} 个语法专题（综合《大学俄语3》与黄颖《新编俄语语法》）",
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+        }
+        items(guides, key = { it.id }) { guide ->
+            GrammarGuideCard(
+                guide = guide,
+                showStress = showStress,
+                callbacks = callbacks
+            )
+        }
+        item { Spacer(modifier = Modifier.height(10.dp)) }
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun GrammarGuideCard(
+    guide: GrammarGuide,
+    showStress: Boolean,
+    callbacks: VostokUiCallbacks
+) {
+    var expanded by remember(guide.id) { mutableStateOf(true) }
+
+    Card(
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+        shape = RoundedCornerShape(16.dp)
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Surface(
+                    shape = RoundedCornerShape(8.dp),
+                    color = MaterialTheme.colorScheme.primaryContainer
+                ) {
+                    Text(
+                        text = "第 ${guide.unit} 课 · ${guide.textbookPages}",
+                        style = MaterialTheme.typography.labelMedium,
+                        color = MaterialTheme.colorScheme.primary,
+                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
+                    )
+                }
+                IconButton(onClick = { expanded = !expanded }) {
+                    Icon(
+                        imageVector = if (expanded) Icons.Filled.VisibilityOff else Icons.Filled.Visibility,
+                        contentDescription = if (expanded) "收起详情" else "展开详情",
+                        tint = MaterialTheme.colorScheme.primary
+                    )
+                }
+            }
+
+            Text(
+                text = guide.title,
+                style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.SemiBold
+            )
+            Text(
+                text = "黄颖《新编俄语语法》：${guide.huangYingRef}",
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.secondary
+            )
+
+            AnimatedVisibility(visible = expanded) {
+                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Text(
+                        text = guide.summaryMd,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurface
+                    )
+
+                    if (guide.keyRules.isNotEmpty()) {
+                        Surface(
+                            shape = RoundedCornerShape(12.dp),
+                            color = MaterialTheme.colorScheme.surfaceVariant,
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Column(
+                                modifier = Modifier.padding(12.dp),
+                                verticalArrangement = Arrangement.spacedBy(6.dp)
+                            ) {
+                                Text(
+                                    text = "核心规则要点",
+                                    style = MaterialTheme.typography.labelLarge,
+                                    color = MaterialTheme.colorScheme.primary
+                                )
+                                guide.keyRules.forEachIndexed { idx, rule ->
+                                    Text(
+                                        text = "${idx + 1}. $rule",
+                                        style = MaterialTheme.typography.bodySmall
+                                    )
+                                }
+                            }
+                        }
+                    }
+
+                    if (guide.examples.isNotEmpty()) {
+                        Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                            Text(
+                                text = "典型例句",
+                                style = MaterialTheme.typography.labelLarge,
+                                color = MaterialTheme.colorScheme.primary
+                            )
+                            guide.examples.forEach { ex ->
+                                Surface(
+                                    shape = RoundedCornerShape(10.dp),
+                                    color = VostokColors.SuccessContainer.copy(alpha = 0.45f),
+                                    modifier = Modifier.fillMaxWidth()
+                                ) {
+                                    Column(
+                                        modifier = Modifier.padding(10.dp),
+                                        verticalArrangement = Arrangement.spacedBy(3.dp)
+                                    ) {
+                                        StressedRussianText(
+                                            text = ex.ruStressed,
+                                            style = MaterialTheme.typography.bodyMedium,
+                                            showStress = showStress
+                                        )
+                                        Text(
+                                            text = ex.zh,
+                                            style = MaterialTheme.typography.bodySmall,
+                                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                                        )
+                                        ex.note?.let { n ->
+                                            Text(
+                                                text = "注：$n",
+                                                style = MaterialTheme.typography.labelSmall,
+                                                color = MaterialTheme.colorScheme.primary
+                                            )
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    if (guide.relatedUnits.isNotEmpty()) {
+                        FlowRow(
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            verticalArrangement = Arrangement.spacedBy(4.dp)
+                        ) {
+                            guide.relatedUnits.forEach { relUnit ->
+                                AssistChip(
+                                    onClick = { callbacks.onSelectUnit(relUnit) },
+                                    label = { Text("串联第 $relUnit 课") }
+                                )
+                            }
+                        }
+                    }
+                }
+            }
         }
     }
 }

@@ -10,7 +10,7 @@
 - [x] **Phase 1：本机开发环境补齐**（JDK 17 + Android SDK/CLI + Python 管道依赖）
 - [x] **Phase 2：第 1 课 MVP 闭环**（扫描页提取 → 词形填充 → TTS 音频 → SQLite 打包）
 - [x] **Phase 3：Android 原生 App MVP**（FSRS 算法 + Room 双库 + 类百词斩卡片与变位速查 UI）
-- [ ] **Phase 4：批量扩展第 1–12 课与总生词表**（第 1–8 课已上线打包 APK；第 9–12 课按用户指示暂缓）
+- [x] **Phase 4：全书第 1–12 课完整提取、总词表补漏、跨课串联、语法专题总汇、音频重切校对与全量 APK 打包**（全部完成）
 
 ---
 
@@ -28,6 +28,25 @@
 ---
 
 ## 3. 最近一次交接记录
+
+### 2026-12-12 · Antigravity · 1–12 课全书贯通、录音偏移修复与黄颖语法总汇最终打包
+
+- **完成方**：Antigravity (Pro)
+- **完成内容**：
+  1. **修复官方单词录音错位偏移 Bug**：
+     - 定位 `pipeline/scripts/slice_official_audio.py` 旧逻辑对 `"Новые слова!"` 标题提示段自匹配导致全书第 1–8 课所有单词录音顺延错位 1 位的根因；
+     - 引入 `is_header_announcement()` 标题段过滤、连续词合并切分与 `pymorphy3` 原形归一化匹配，并在 `test_pipeline.py` 增加回归测试；
+     - 清除旧 783 个偏移切片并全量重切 1–12 课官方录音：**1,027 个官方单词切片 + 355 条官方课文/对话切片**，全库核查 **0 条**标题提示词错位（见 [audio_audit.md](../data/processed/audio_audit.md)）；其余词汇、短语及考题训练经 `generate_audio.py` 补齐至 **6,097 份**非空 MP3 并 100% 同步至 Android `assets/audio/`。
+  2. **第 9–12 课扩展与《СЛОВАРЬ》总生词表全量核对补全**：
+     - 提取第 9–12 课词汇、短语、对话/课文例句及单词精讲/连词成句/汉译俄考题，再按全书总生词表（PDF pp. 281–297，共 1,034 条）逐条核对并补录第 4 课漏词专有名词 12 条；
+     - 全书总计 **12 课、1,742 词、2,240 条短语、752 条例句（3,028 条词句关联）、1,363 道考题训练**，通过 `validate_unit.py` 与 `validate_exam_drills.py` 零报错校验。
+  3. **12 课全书知识网串联与语法专题总汇**：
+     - 通过 `link_units.py` 生成 **2,069 条跨课词汇关联**（体配对、同根词、语法链、主题串）与 **890 条跨课例句复现**；
+     - 结合《大学俄语东方（新版）3》与黄颖《新编俄语语法》全部对应章节生成全 12 课 **24 个核心语法专题**（`data/raw/grammar_unit_01..12.json`），入库 SQLite `grammar_guides` 表并导出离线复习手册 [GRAMMAR_SUMMARY_U01_U12.md](GRAMMAR_SUMMARY_U01_U12.md)。
+  4. **Android 端扩展与最终 APK 构建验证**：
+     - 升级 `VocabModels.kt`、`VocabularyReader.kt`、`VostokMainViewModel.kt`、`GrammarQuizScreen.kt`、`MainActivity.kt` 与 `VocabularyReaderTest.kt`，“考题语法”新增第 5 个模式标签 **“语法精要”**（支持查看教材页码、黄颖参考章节、核心规则、重音例句及跨课跳转按钮）；
+     - 编译打包 `vostok_ru3.db`（`4.45 MB`，`PRAGMA integrity_check = ok`，外键检查为空，6,097 个唯一音频路径零缺失）；
+     - Python 管道测试 **20 项全过**；`.\gradlew.bat testDebugUnitTest assembleDebug` 编译通过（`BUILD SUCCESSFUL in 14s`）；输出最终安装包 [app-debug.apk](../android/app/build/outputs/apk/debug/app-debug.apk)（**174.05 MB**，内含 `assets/vostok_ru3.db` 及全部 **6,097 个 MP3**）。
 
 ### 2026-12-12 · Antigravity · 第 1–8 课全量扩展 + 考题中心 + 官方原版录音 APK 打包
 
@@ -118,6 +137,6 @@ val callbacks = vm.callbacks
 
 ## 4. 下一步并行任务（可直接交接）
 
-### 真机验收与后续扩展
-1. 将 `android/app/build/outputs/apk/debug/app-debug.apk` 安装到 Android 手机或模拟器，直接体验第 1–8 课背词、全书串联检索、跨课关联跳转、单词精讲/连词成句/汉译俄及官方录音。
-2. 后续待用户需要或 Codex 额度恢复后，再继续提取第 9–12 课及总生词表（PDF pp. 190–297）并重新打包全书 12 课版本。
+### 真机验收
+1. 将 `android/app/build/outputs/apk/debug/app-debug.apk`（**174.05 MB**）安装到 Android 手机或模拟器（`adb install -r android\app\build\outputs\apk\debug\app-debug.apk`），直接体验全书第 1–12 课背词、全书串联检索、跨课关联跳转、单词精讲/连词成句/汉译俄、语法精要复习及无错位官方原版+TTS 离线配音。
+2. 如需单独复习语法，可直接阅读 [GRAMMAR_SUMMARY_U01_U12.md](GRAMMAR_SUMMARY_U01_U12.md)。

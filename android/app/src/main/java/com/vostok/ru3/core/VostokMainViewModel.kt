@@ -10,6 +10,7 @@ import com.vostok.ru3.core.db.ProgressDatabase
 import com.vostok.ru3.core.db.UnitInfo
 import com.vostok.ru3.core.db.VocabularyReader
 import com.vostok.ru3.core.model.ExamDrill
+import com.vostok.ru3.core.model.GrammarGuide
 import com.vostok.ru3.core.model.ReviewCard
 import com.vostok.ru3.core.model.Word
 import com.vostok.ru3.core.quiz.QuizEngine
@@ -42,6 +43,7 @@ class VostokMainViewModel(application: Application) : AndroidViewModel(applicati
     private val vocab = MutableStateFlow(VocabUiState())
     private val grammar = MutableStateFlow(GrammarQuizUiState())
     private val examDrills = MutableStateFlow(ExamDrillsUiState())
+    private val grammarGuides = MutableStateFlow<List<GrammarGuide>>(emptyList())
     private val progress = MutableStateFlow(ProgressUiState(streakDays = 0))
     private val detailWord = MutableStateFlow<Word?>(null)
     private val error = MutableStateFlow<String?>(null)
@@ -50,6 +52,7 @@ class VostokMainViewModel(application: Application) : AndroidViewModel(applicati
     val vocabUiState = vocab.asStateFlow()
     val grammarQuizUiState = grammar.asStateFlow()
     val examDrillsUiState = examDrills.asStateFlow()
+    val grammarGuidesUiState = grammarGuides.asStateFlow()
     val progressUiState = progress.asStateFlow()
     val activeDetailWord = detailWord.asStateFlow()
     val errorMessage = error.asStateFlow()
@@ -78,6 +81,7 @@ class VostokMainViewModel(application: Application) : AndroidViewModel(applicati
     private var player: OfflineAudioPlayer? = null
     private var allWords = emptyMap<String, Word>()
     private var allDrills = emptyList<ExamDrill>()
+    private var allGrammarGuides = emptyList<GrammarGuide>()
     private var loadedUnitNumbers = listOf(1)
     private var cards = emptyMap<String, ReviewCard>()
     private var searchJob: Job? = null
@@ -104,6 +108,7 @@ class VostokMainViewModel(application: Application) : AndroidViewModel(applicati
             loadedUnitNumbers = info.map { it.number }.ifEmpty { listOf(1) }
             allWords = info.flatMap { source.unit(it.number) }.associateBy { it.id }
             allDrills = source.examDrills(null)
+            allGrammarGuides = source.grammarGuides(null)
             study.update { it.copy(loadedUnits = loadedUnitNumbers) }
             vocab.update { it.copy(loadedUnits = loadedUnitNumbers) }
             examDrills.update { it.copy(loadedUnits = loadedUnitNumbers) }
@@ -194,6 +199,7 @@ class VostokMainViewModel(application: Application) : AndroidViewModel(applicati
                 loadedUnits = loadedUnitNumbers
             )
         }
+        grammarGuides.value = allGrammarGuides.filter { unit == 0 || it.unit == unit }
     }
 
     fun onSelectExamDrillType(type: ExamDrillType) {

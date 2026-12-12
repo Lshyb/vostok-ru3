@@ -169,6 +169,25 @@ data class ExamDrill(
 )
 
 @Serializable
+data class GrammarGuideExample(
+    @SerialName("ru_stressed") val ruStressed: String,
+    val zh: String,
+    val note: String? = null
+)
+
+data class GrammarGuide(
+    val id: String,
+    val unit: Int,
+    val title: String,
+    val textbookPages: String,
+    val huangYingRef: String,
+    val summaryMd: String,
+    val keyRules: List<String> = emptyList(),
+    val examples: List<GrammarGuideExample> = emptyList(),
+    val relatedUnits: List<Int> = emptyList()
+)
+
+@Serializable
 data class Word(
     val id: String,
     val unit: Int,

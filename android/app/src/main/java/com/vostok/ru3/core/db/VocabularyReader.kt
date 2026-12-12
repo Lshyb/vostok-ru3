@@ -7,6 +7,8 @@ import androidx.sqlite.driver.bundled.BundledSQLiteDriver
 import androidx.sqlite.driver.bundled.SQLITE_OPEN_READONLY
 import com.vostok.ru3.core.model.ExamDrill
 import com.vostok.ru3.core.model.ExampleSentence
+import com.vostok.ru3.core.model.GrammarGuide
+import com.vostok.ru3.core.model.GrammarGuideExample
 import com.vostok.ru3.core.model.Phrase
 import com.vostok.ru3.core.model.Word
 import com.vostok.ru3.core.model.WordMorphology
@@ -80,6 +82,39 @@ class VocabularyReader private constructor(private val db: SQLiteConnection) : C
                 grammarNote = stringOrNull(9),
                 linkedWordIds = linked,
                 audioPath = stringOrNull(11)
+            )
+        }
+    }
+
+    suspend fun grammarGuides(unit: Int? = null): List<GrammarGuide> = read {
+        val where = if (unit != null && unit > 0) "WHERE unit = ?" else ""
+        val args = if (unit != null && unit > 0) listOf(unit.toString()) else emptyList()
+        val lenientJson = Json { ignoreUnknownKeys = true }
+        query(
+            """SELECT id,unit,title,textbook_pages,huang_ying_ref,summary_md,
+                key_rules_json,examples_json,related_units_json
+                FROM grammar_guides $where ORDER BY unit, rowid""",
+            args
+        ) {
+            val rules = runCatching {
+                lenientJson.decodeFromString<List<String>>(getText(6))
+            }.getOrDefault(emptyList())
+            val examples = runCatching {
+                lenientJson.decodeFromString<List<GrammarGuideExample>>(getText(7))
+            }.getOrDefault(emptyList())
+            val related = runCatching {
+                lenientJson.decodeFromString<List<Int>>(getText(8))
+            }.getOrDefault(emptyList())
+            GrammarGuide(
+                id = getText(0),
+                unit = getLong(1).toInt(),
+                title = getText(2),
+                textbookPages = getText(3),
+                huangYingRef = getText(4),
+                summaryMd = getText(5),
+                keyRules = rules,
+                examples = examples,
+                relatedUnits = related
             )
         }
     }

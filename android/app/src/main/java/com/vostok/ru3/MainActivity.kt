@@ -70,6 +70,7 @@ fun VostokAppShell(vm: VostokMainViewModel = viewModel()) {
     val vocab by vm.vocabUiState.collectAsState()
     val grammar by vm.grammarQuizUiState.collectAsState()
     val examDrills by vm.examDrillsUiState.collectAsState()
+    val grammarGuides by vm.grammarGuidesUiState.collectAsState()
     val progress by vm.progressUiState.collectAsState()
     val detailWord by vm.activeDetailWord.collectAsState()
     val errorMessage by vm.errorMessage.collectAsState()
@@ -116,6 +117,7 @@ fun VostokAppShell(vm: VostokMainViewModel = viewModel()) {
             2 -> GrammarQuizScreen(
                 state = grammar,
                 examState = examDrills,
+                grammarGuides = grammarGuides,
                 showStress = study.showStress,
                 callbacks = callbacks,
                 modifier = contentModifier

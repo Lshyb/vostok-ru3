@@ -37,6 +37,8 @@ class VocabularyReaderTest {
                 db.execSQL("""INSERT INTO exam_drills VALUES('u01_sb_1',1,'sentence_builder','grammar',21,
                     '连词成句 1','книга, читать','Чита́ю кни́гу.','我在读书。','第四格','["u01_book","u02_read"]',
                     'audio/drills/u01_sb_1.mp3')""")
+                db.execSQL("""INSERT INTO grammar_guides VALUES('u01_g01',1,'动词不定式','pp. 9-12',
+                    '第六章 §2 (pp. 160-163)','不定式概述','["规则一"]','[{"ru_stressed":"Чита́ть интере́сно.","zh":"读书很有趣。"}]','[2]')""")
             }
             VocabularyReader.openFile(file).use { reader ->
                 assertEquals(2, reader.units().size)
@@ -55,6 +57,8 @@ class VocabularyReaderTest {
                 assertTrue(reader.search("\" OR *").isEmpty())
                 assertEquals("u01_sb_1", reader.examDrills(1).single().id)
                 assertEquals(listOf("u01_book", "u02_read"), reader.examDrills(null).single().linkedWordIds)
+                assertEquals("u01_g01", reader.grammarGuides(1).single().id)
+                assertEquals(listOf(2), reader.grammarGuides(null).single().relatedUnits)
                 assertNull(reader.word("unknown"))
             }
         } finally {
@@ -66,9 +70,18 @@ class VocabularyReaderTest {
         val asset = File("src/main/assets/vostok_ru3.db")
         if (!asset.exists()) return@runTest
         VocabularyReader.openFile(asset).use { reader ->
+            val allUnits = reader.units()
+            assertEquals(12, allUnits.size)
+            for (info in allUnits) {
+                val unitWords = reader.unit(info.number)
+                assertEquals(info.wordCount, unitWords.size)
+                assertTrue(unitWords.isNotEmpty())
+            }
+            assertEquals(24, reader.grammarGuides(null).size)
+            assertEquals(1363, reader.examDrills(null).size)
+            assertTrue(allUnits.flatMap { reader.unit(it.number) }.any { it.relations.isNotEmpty() })
+
             val words = reader.unit(1)
-            assertEquals(reader.units().first { it.number == 1 }.wordCount, words.size)
-            assertTrue(words.isNotEmpty())
             val quiz = QuizEngine(Random(42))
             assertEquals(Category.entries.toSet(), words.flatMap { quiz.forms(it) }.map { it.category }.toSet())
             assertTrue(words.all { quiz.audioChoice(it, words) != null })
