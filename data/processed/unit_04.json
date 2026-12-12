@@ -268,13 +268,13 @@
             "dat": "ту́ру",
             "acc": "тур",
             "ins": "ту́ром",
-            "pre": "туре́"
+            "pre": "ту́ре"
           },
           "plural": {
-            "nom": "туры́",
+            "nom": "ту́ры",
             "gen": "ту́ров",
             "dat": "ту́рам",
-            "acc": "туры́",
+            "acc": "ту́ры",
             "ins": "ту́рами",
             "pre": "ту́рах"
           }
@@ -1176,12 +1176,7 @@
               "pre": "междугоро́дных"
             }
           },
-          "short_forms": {
-            "m": "междугоро́ден",
-            "f": "междугоро́дна",
-            "n": "междугоро́дно",
-            "pl": "междугоро́дны"
-          },
+          "short_forms": null,
           "comparative": {
             "simple": null,
             "compound": null
@@ -1883,7 +1878,7 @@
           },
           "imperative": {
             "sg": "переноси́",
-            "pl": "перено́сите"
+            "pl": "переноси́те"
           },
           "participles": {
             "active_present": "перенося́щий",
@@ -2987,19 +2982,14 @@
               "pre": "берёзовых"
             }
           },
-          "short_forms": {
-            "m": "берёзов",
-            "f": "берёзова",
-            "n": "берёзово",
-            "pl": "берёзовы"
-          },
+          "short_forms": null,
           "comparative": {
-            "simple": "берёзовее",
-            "compound": "бо́лее берёзовый"
+            "simple": null,
+            "compound": null
           },
           "superlative": {
             "simple": null,
-            "compound": "са́мый берёзовый"
+            "compound": null
           }
         }
       },
@@ -3096,7 +3086,7 @@
           "singular": {
             "nom": "бе́рег",
             "gen": "бе́рега",
-            "dat": "берегу́",
+            "dat": "бе́регу",
             "acc": "бе́рег",
             "ins": "бе́регом",
             "pre": "бе́реге"
@@ -4751,7 +4741,7 @@
             "gen": "зо́лота",
             "dat": "зо́лоту",
             "acc": "зо́лото",
-            "ins": "золото́м",
+            "ins": "зо́лотом",
             "pre": "зо́лоте"
           },
           "plural": null
@@ -4824,12 +4814,7 @@
               "pre": "при́городных"
             }
           },
-          "short_forms": {
-            "m": "при́городен",
-            "f": "при́городна",
-            "n": "при́городно",
-            "pl": "при́городны"
-          },
+          "short_forms": null,
           "comparative": {
             "simple": null,
             "compound": null
@@ -5257,12 +5242,7 @@
               "pre": "федера́льных"
             }
           },
-          "short_forms": {
-            "m": "федера́лен",
-            "f": "федера́льна",
-            "n": "федера́льно",
-            "pl": "федера́льны"
-          },
+          "short_forms": null,
           "comparative": {
             "simple": null,
             "compound": null
@@ -6246,11 +6226,11 @@
           },
           "plural": {
             "nom": "ро́ли",
-            "gen": "ро́лей",
-            "dat": "ро́лям",
+            "gen": "роле́й",
+            "dat": "роля́м",
             "acc": "ро́ли",
-            "ins": "ро́лями",
-            "pre": "ро́лях"
+            "ins": "роля́ми",
+            "pre": "роля́х"
           }
         }
       },
@@ -6557,12 +6537,7 @@
               "pre": "архитекту́рных"
             }
           },
-          "short_forms": {
-            "m": "архитекту́рен",
-            "f": "архитекту́рна",
-            "n": "архитекту́рно",
-            "pl": "архитекту́рны"
-          },
+          "short_forms": null,
           "comparative": {
             "simple": null,
             "compound": null
@@ -6607,12 +6582,12 @@
       "morphology": {
         "adv": {
           "comparative": {
-            "simple": "ежегоднее",
-            "compound": "бо́лее ежего́дно"
+            "simple": null,
+            "compound": null
           },
           "superlative": {
             "simple": null,
-            "compound": "наибо́лее ежего́дно"
+            "compound": null
           }
         }
       },
@@ -7734,12 +7709,7 @@
               "pre": "произво́дственных"
             }
           },
-          "short_forms": {
-            "m": "произво́дствен",
-            "f": "произво́дственна",
-            "n": "произво́дственно",
-            "pl": "произво́дственны"
-          },
+          "short_forms": null,
           "comparative": {
             "simple": null,
             "compound": null
@@ -8778,7 +8748,7 @@
             "pl": "популя́рны"
           },
           "comparative": {
-            "simple": "популярнее",
+            "simple": "популя́рнее",
             "compound": "бо́лее популя́рный"
           },
           "superlative": {
@@ -9130,7 +9100,7 @@
           },
           "imperative": {
             "sg": "осмотри́",
-            "pl": "осмо́трите"
+            "pl": "осмотри́те"
           },
           "participles": {
             "active_present": null,
@@ -10958,6 +10928,420 @@
           "audio_path": "audio/examples/u04_ex_39.mp3"
         }
       ]
+    },
+    {
+      "id": "u04_astrakhan_noun",
+      "unit": 4,
+      "lemma": "Астрахань",
+      "lemma_stressed": "А́страхань",
+      "pos": "noun",
+      "meaning_zh": "阿斯特拉罕",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": "audio/words/u04_astrakhan_noun.mp3",
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": [
+        {
+          "id": "u04_d2_08",
+          "ru_stressed": "— Ну, хотя́ бы Каза́нский Кремль, ещё великоле́пный па́мятник на ме́сте боёв в Волгогра́де. А в Астраха́ни, где зако́нчилось на́ше путеше́ствие, мы посмотре́ли карти́нную галере́ю. Я да́же не ду́мала, что там сто́лько рабо́т изве́стных мастеро́в!",
+          "zh": "——比如喀山克里姆林宫，还有伏尔加格勒战役遗址上宏伟的纪念碑。在我们的旅程终点阿斯特拉罕，我们参观了美术馆。我甚至没想到那里有那么多著名大师的作品！",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 69,
+          "audio_path": "audio/examples/u04_d2_08.mp3"
+        }
+      ],
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate",
+          "indeclinable": false,
+          "singular": {
+            "nom": "А́страхань",
+            "gen": "А́страхани",
+            "dat": "А́страхани",
+            "acc": "А́страхань",
+            "ins": "А́страханью",
+            "pre": "А́страхани"
+          },
+          "plural": null
+        }
+      }
+    },
+    {
+      "id": "u04_venetsiya_noun",
+      "unit": 4,
+      "lemma": "Венеция",
+      "lemma_stressed": "Вене́ция",
+      "pos": "noun",
+      "meaning_zh": "威尼斯",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": "audio/words/u04_venetsiya_noun.mp3",
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": [],
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate",
+          "indeclinable": false,
+          "singular": {
+            "nom": "Вене́ция",
+            "gen": "Вене́ции",
+            "dat": "Вене́ции",
+            "acc": "Вене́цию",
+            "ins": "Вене́цией",
+            "pre": "Вене́ции"
+          },
+          "plural": null
+        }
+      }
+    },
+    {
+      "id": "u04_vladimir_noun",
+      "unit": 4,
+      "lemma": "Владимир",
+      "lemma_stressed": "Влади́мир",
+      "pos": "noun",
+      "meaning_zh": "弗拉基米尔（市）",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": "audio/words/u04_vladimir_noun.mp3",
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": [],
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate",
+          "indeclinable": false,
+          "singular": {
+            "nom": "Влади́мир",
+            "gen": "Влади́мира",
+            "dat": "Влади́миру",
+            "acc": "Влади́мир",
+            "ins": "Влади́миром",
+            "pre": "Влади́мире"
+          },
+          "plural": {
+            "nom": "Влади́миры",
+            "gen": "Влади́миров",
+            "dat": "Влади́мирам",
+            "acc": "Влади́миры",
+            "ins": "Влади́мирами",
+            "pre": "Влади́мирах"
+          }
+        }
+      }
+    },
+    {
+      "id": "u04_volgograd_noun",
+      "unit": 4,
+      "lemma": "Волгоград",
+      "lemma_stressed": "Волгогра́д",
+      "pos": "noun",
+      "meaning_zh": "伏尔加格勒",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": "audio/words/u04_volgograd_noun.mp3",
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": [
+        {
+          "id": "u04_d2_06",
+          "ru_stressed": "— Всё прекра́сно! Мы побыва́ли в Каза́ни, Улья́новске, Волгогра́де... Ви́дели мно́го истори́ческих мест.",
+          "zh": "——一切都棒极了！我们去了喀山、乌里扬诺夫斯克、伏尔加格勒……看到了许多历史名胜。",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 69,
+          "audio_path": "audio/examples/u04_d2_06.mp3"
+        },
+        {
+          "id": "u04_d2_08",
+          "ru_stressed": "— Ну, хотя́ бы Каза́нский Кремль, ещё великоле́пный па́мятник на ме́сте боёв в Волгогра́де. А в Астраха́ни, где зако́нчилось на́ше путеше́ствие, мы посмотре́ли карти́нную галере́ю. Я да́же не ду́мала, что там сто́лько рабо́т изве́стных мастеро́в!",
+          "zh": "——比如喀山克里姆林宫，还有伏尔加格勒战役遗址上宏伟的纪念碑。在我们的旅程终点阿斯特拉罕，我们参观了美术馆。我甚至没想到那里有那么多著名大师的作品！",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 69,
+          "audio_path": "audio/examples/u04_d2_08.mp3"
+        }
+      ],
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate",
+          "indeclinable": false,
+          "singular": {
+            "nom": "Волгогра́д",
+            "gen": "Волгогра́да",
+            "dat": "Волгогра́ду",
+            "acc": "Волгогра́д",
+            "ins": "Волгогра́дом",
+            "pre": "Волгогра́де"
+          },
+          "plural": {
+            "nom": "Волгогра́ды",
+            "gen": "Волгогра́дов",
+            "dat": "Волгогра́дам",
+            "acc": "Волгогра́ды",
+            "ins": "Волгогра́дами",
+            "pre": "Волгогра́дах"
+          }
+        }
+      }
+    },
+    {
+      "id": "u04_isaakievsky_sobor_phrase",
+      "unit": 4,
+      "lemma": "Исаакиевский собор",
+      "lemma_stressed": "Исаа́киевский собо́р",
+      "pos": "phrase",
+      "meaning_zh": "伊萨基耶夫大教堂",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": "audio/words/u04_isaakievsky_sobor_phrase.mp3",
+      "morphology_verified": false,
+      "phrases": [
+        {
+          "id": "u04_p226",
+          "ru_stressed": "Исаа́киевский собо́р",
+          "zh": "伊萨基耶夫大教堂",
+          "audio_path": "audio/phrases/u04_p226.mp3",
+          "source": "wordlist"
+        }
+      ],
+      "examples": [],
+      "morphology": null
+    },
+    {
+      "id": "u04_kazansky_sobor_phrase",
+      "unit": 4,
+      "lemma": "Казанский собор",
+      "lemma_stressed": "Каза́нский собо́р",
+      "pos": "phrase",
+      "meaning_zh": "喀山大教堂",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": "audio/words/u04_kazansky_sobor_phrase.mp3",
+      "morphology_verified": false,
+      "phrases": [
+        {
+          "id": "u04_p227",
+          "ru_stressed": "Каза́нский собо́р",
+          "zh": "喀山大教堂",
+          "audio_path": "audio/phrases/u04_p227.mp3",
+          "source": "wordlist"
+        }
+      ],
+      "examples": [],
+      "morphology": null
+    },
+    {
+      "id": "u04_kazan_noun",
+      "unit": 4,
+      "lemma": "Казань",
+      "lemma_stressed": "Каза́нь",
+      "pos": "noun",
+      "meaning_zh": "喀山",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": "audio/words/u04_kazan_noun.mp3",
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": [],
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate",
+          "indeclinable": false,
+          "singular": {
+            "nom": "Каза́нь",
+            "gen": "Каза́ни",
+            "dat": "Каза́ни",
+            "acc": "Каза́нь",
+            "ins": "Каза́нью",
+            "pre": "Каза́ни"
+          },
+          "plural": null
+        }
+      }
+    },
+    {
+      "id": "u04_neva_noun",
+      "unit": 4,
+      "lemma": "Нева",
+      "lemma_stressed": "Нева́",
+      "pos": "noun",
+      "meaning_zh": "涅瓦河",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": "audio/words/u04_neva_noun.mp3",
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": [
+        {
+          "id": "u04_d1_01",
+          "ru_stressed": "— До́брый день! Я аге́нт туристи́ческой фи́рмы «Нева́». Что вас интересу́ет?",
+          "zh": "——您好！我是“涅瓦”旅行社的代理。您对什么感兴趣？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 68,
+          "audio_path": "audio/examples/u04_d1_01.mp3"
+        },
+        {
+          "id": "u04_t1_01",
+          "ru_stressed": "Санкт-Петербу́рг — оди́н из са́мых краси́вых городо́в в Евро́пе. Он нахо́дится на се́веро-за́паде Росси́и на реке́ Неве́. Основа́л э́тот го́род ру́сский царь Пётр I в 1703 году́.",
+          "zh": "圣彼得堡是欧洲最美丽的城市之一。它位于俄罗斯西北部的涅瓦河畔。俄国沙皇彼得一世于1703年创建了这座城市。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 74,
+          "audio_path": "audio/examples/u04_t1_01.mp3"
+        },
+        {
+          "id": "u04_t1_11",
+          "ru_stressed": "Туристи́ческий маршру́т, как пра́вило, включа́ет знамени́тые собо́ры Петербу́рга: Исаа́киевский и Каза́нский, па́мятник Петру́ Вели́кому, Ле́тний сад, мосты́ че́рез Неву́, Фонта́нку и мно́гое друго́е.",
+          "zh": "旅游路线通常包括彼得堡著名的大教堂——伊萨基耶夫大教堂和喀山大教堂，彼得大帝纪念碑，夏园，以及横跨涅瓦河、丰坦卡河的桥梁等等。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 74,
+          "audio_path": "audio/examples/u04_t1_11.mp3"
+        },
+        {
+          "id": "u04_ex_10",
+          "ru_stressed": "Вы са́ми себе́ хозя́ева. Невозмо́жно опозда́ть, вы са́ми выбира́ете себе́ маршру́т: уви́дели краси́вый пейза́ж — останови́лись полюбова́ться, понра́вился како́й-то го́род — про́жили с удово́льствием день-друго́й.",
+          "zh": "你们完全自己做主。不会迟到，自己选择路线：看到美丽的风景就停下来欣赏，喜欢某个城市就惬意地住上一两天。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 73,
+          "audio_path": "audio/examples/u04_ex_10.mp3"
+        }
+      ],
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate",
+          "indeclinable": false,
+          "singular": {
+            "nom": "Нева́",
+            "gen": "Невы́",
+            "dat": "Неве́",
+            "acc": "Неву́",
+            "ins": "Нево́й",
+            "pre": "Неве́"
+          },
+          "plural": null
+        }
+      }
+    },
+    {
+      "id": "u04_suzdal_noun",
+      "unit": 4,
+      "lemma": "Суздаль",
+      "lemma_stressed": "Су́здаль",
+      "pos": "noun",
+      "meaning_zh": "苏兹达里",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": "audio/words/u04_suzdal_noun.mp3",
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": [],
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate",
+          "indeclinable": false,
+          "singular": {
+            "nom": "Су́здаль",
+            "gen": "Су́здаля",
+            "dat": "Су́здалю",
+            "acc": "Су́здаль",
+            "ins": "Су́здалем",
+            "pre": "Су́здале"
+          },
+          "plural": null
+        }
+      }
+    },
+    {
+      "id": "u04_ulyanovsk_noun",
+      "unit": 4,
+      "lemma": "Ульяновск",
+      "lemma_stressed": "Улья́новск",
+      "pos": "noun",
+      "meaning_zh": "乌里扬诺夫斯克",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": "audio/words/u04_ulyanovsk_noun.mp3",
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": [],
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate",
+          "indeclinable": false,
+          "singular": {
+            "nom": "Улья́новск",
+            "gen": "Улья́новска",
+            "dat": "Улья́новску",
+            "acc": "Улья́новск",
+            "ins": "Улья́новском",
+            "pre": "Улья́новске"
+          },
+          "plural": {
+            "nom": "Улья́новски",
+            "gen": "Улья́новсков",
+            "dat": "Улья́новскам",
+            "acc": "Улья́новски",
+            "ins": "Улья́новсками",
+            "pre": "Улья́новсках"
+          }
+        }
+      }
+    },
+    {
+      "id": "u04_fontanka_noun",
+      "unit": 4,
+      "lemma": "Фонтанка",
+      "lemma_stressed": "Фонта́нка",
+      "pos": "noun",
+      "meaning_zh": "丰坦卡河",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": "audio/words/u04_fontanka_noun.mp3",
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": [],
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate",
+          "indeclinable": false,
+          "singular": {
+            "nom": "Фонта́нка",
+            "gen": "Фонта́нки",
+            "dat": "Фонта́нке",
+            "acc": "Фонта́нку",
+            "ins": "Фонта́нкой",
+            "pre": "Фонта́нке"
+          },
+          "plural": null
+        }
+      }
+    },
+    {
+      "id": "u04_yunesko_noun",
+      "unit": 4,
+      "lemma": "ЮНЕСКО",
+      "lemma_stressed": "ЮНЕ́СКО",
+      "pos": "noun",
+      "meaning_zh": "联合国教科文组织",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": "audio/words/u04_yunesko_noun.mp3",
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": [],
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate",
+          "indeclinable": true,
+          "singular": null,
+          "plural": null
+        }
+      }
     }
   ]
 }
