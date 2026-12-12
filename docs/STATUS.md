@@ -29,6 +29,19 @@
 
 ## 3. 最近一次交接记录
 
+### 2026-12-12 · Antigravity · 语法精要零符号排版、简约书卷徽章图标与 `Восток 东方3` v2.0.0 发布
+
+- **完成方**：Antigravity (Pro)
+- **完成内容**：
+  1. **语法精要 Markdown 去符号渲染**（[EditorialMarkdown.kt](../android/app/src/main/java/com/vostok/ru3/ui/components/EditorialMarkdown.kt)）：
+     - 新增纯 Kotlin Markdown 块级/行内解析渲染组件（`parseEditorialMarkdown` + `buildEditorialAnnotatedString`），彻底消除全 12 课 24 个语法专题中的原始 `###`、`**`、`*`、`` ` ``、`<br>`、`---`、`| :--- |`、`> ` 等源码符号；
+     - 在 [GrammarQuizScreen.kt](../android/app/src/main/java/com/vostok/ru3/ui/quiz/GrammarQuizScreen.kt) 的“语法精要”中用细线排版表格、左侧 3dp 铁锈红引文框、Serif 俄语重音高亮与衬线数字规则列表呈现全部讲解与例句注释；
+     - 新增 [EditorialMarkdownTest.kt](../android/app/src/test/java/com/vostok/ru3/ui/components/EditorialMarkdownTest.kt) 对全 24 份 `grammar_unit_*.json` 逐条校验零残留 Markdown 符号。
+  2. **简约大气应用图标、新应用名称与 `v2.0.0` 版本信息**：
+     - 依据“Восток ✦”书卷美学设计自适应图标（`ic_launcher_background.xml` 深氧化铁红 `#8C2F27` 径向质感底、`ic_launcher_foreground.xml` 象牙白 `#FAF6EE` 经典 Georgia 衬线 **`В`** + 暖金 `#EBD4AC` 四芒星 **`✦`**、`ic_launcher_monochrome.xml` 单色主题图标及全套 `mipmap-mdpi..xxxhdpi` 常规/圆形图标）；
+     - 在 [strings.xml](../android/app/src/main/res/values/strings.xml) 更新应用名为 **`Восток 东方3`**，在 [build.gradle.kts](../android/app/build.gradle.kts) 升级至 `versionCode = 2` / `versionName = "2.0.0"` 并开启 `buildConfig`，在 [ProgressScreen.kt](../android/app/src/main/java/com/vostok/ru3/ui/progress/ProgressScreen.kt) 页尾展示 `Восток 东方3 · v2.0.0`。
+  3. **构建与 `aapt2` 验证**：`.\gradlew.bat testDebugUnitTest compileDebugAndroidTestKotlin assembleDebug` 通过（**20 项** Android Debug 单元测试全部通过，0 失败 0 跳过），`aapt2 dump badging` 确认包信息为 `Восток 东方3` / `versionCode='2'` / `versionName='2.0.0'`，输出安装包 [app-debug.apk](../android/app/build/outputs/apk/debug/app-debug.apk)（**173.98 MB**）。
+
 ### 2026-12-12 · Antigravity · 接手并完成 Codex “Восток ✦” 俄语书卷风（Editorial）全量 UI 重构 + 核心合入
 
 - **完成方**：Antigravity (Pro)（合并 Codex `feat/pipeline-core` 并接手 Codex 工作树未提交的 Editorial UI 方案完成全页面重设计）

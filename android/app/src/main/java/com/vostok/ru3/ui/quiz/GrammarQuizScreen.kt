@@ -61,6 +61,8 @@ import com.vostok.ru3.ui.GrammarCategory
 import com.vostok.ru3.ui.GrammarQuizUiState
 import com.vostok.ru3.ui.VostokUiCallbacks
 import com.vostok.ru3.ui.components.AnswerRow
+import com.vostok.ru3.ui.components.EditorialInlineText
+import com.vostok.ru3.ui.components.EditorialMarkdownContent
 import com.vostok.ru3.ui.components.EditorialPill
 import com.vostok.ru3.ui.components.PageHeading
 import com.vostok.ru3.ui.components.SectionTabs
@@ -576,10 +578,9 @@ private fun GrammarGuideEntry(
 
         AnimatedVisibility(visible = expanded) {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                Text(
-                    text = guide.summaryMd,
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = colors.onSurface
+                EditorialMarkdownContent(
+                    markdown = guide.summaryMd,
+                    showStress = showStress
                 )
 
                 if (guide.keyRules.isNotEmpty()) {
@@ -594,11 +595,22 @@ private fun GrammarGuideEntry(
                             fontWeight = FontWeight.SemiBold
                         )
                         guide.keyRules.forEachIndexed { idx, rule ->
-                            Text(
-                                text = "${idx + 1}. $rule",
-                                style = MaterialTheme.typography.bodySmall,
-                                color = colors.onSurface
-                            )
+                            Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.Top) {
+                                Text(
+                                    text = "${idx + 1}.",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    fontFamily = FontFamily.Serif,
+                                    color = colors.primary,
+                                    modifier = Modifier.width(20.dp)
+                                )
+                                EditorialInlineText(
+                                    text = rule,
+                                    showStress = showStress,
+                                    style = MaterialTheme.typography.bodySmall.copy(lineHeight = 19.sp),
+                                    color = colors.onSurface,
+                                    modifier = Modifier.weight(1f)
+                                )
+                            }
                         }
                     }
                 }
@@ -620,14 +632,16 @@ private fun GrammarGuideEntry(
                                     style = MaterialTheme.typography.bodyMedium,
                                     showStress = showStress
                                 )
-                                Text(
+                                EditorialInlineText(
                                     text = ex.zh,
+                                    showStress = showStress,
                                     style = MaterialTheme.typography.bodySmall,
                                     color = colors.onSurfaceVariant
                                 )
                                 ex.note?.let { n ->
-                                    Text(
+                                    EditorialInlineText(
                                         text = "注：$n",
+                                        showStress = showStress,
                                         style = MaterialTheme.typography.labelSmall,
                                         color = colors.primary
                                     )

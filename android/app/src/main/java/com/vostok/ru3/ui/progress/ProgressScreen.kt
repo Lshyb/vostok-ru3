@@ -25,8 +25,10 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.vostok.ru3.BuildConfig
 import com.vostok.ru3.ui.ProgressUiState
 import com.vostok.ru3.ui.VostokUiCallbacks
 import com.vostok.ru3.ui.components.EditorialProgressBar
@@ -191,7 +193,19 @@ fun ProgressScreen(
                 }
             }
         }
-        Spacer(modifier = Modifier.height(12.dp))
+        Spacer(modifier = Modifier.height(6.dp))
+        HorizontalDivider(color = colors.outlineVariant)
+        Text(
+            text = "Восток 东方3 · v${BuildConfig.VERSION_NAME}",
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(vertical = 8.dp),
+            textAlign = TextAlign.Center,
+            style = MaterialTheme.typography.labelMedium,
+            fontFamily = FontFamily.Serif,
+            color = colors.onSurfaceVariant
+        )
+        Spacer(modifier = Modifier.height(10.dp))
     }
 }
 
