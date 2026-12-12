@@ -15,8 +15,10 @@ import pymorphy3
 
 if __package__:
     from . import validate_unit as units
+    from .course_forms import limit_generated_forms
 else:
     import validate_unit as units
+    from course_forms import limit_generated_forms
 
 CASES = dict(nom="nomn", gen="gent", dat="datv", acc="accs", ins="ablt", pre="loct")
 GENDERS = {"m": ("sing", "masc"), "f": ("sing", "femn"),
@@ -47,6 +49,7 @@ def form(lexeme, *tags):
     if not matches:
         return None
     best = min(matches, key=lambda p: (
+        "GRND" in p.tag and "Fimp" in p.tag,
         "Supr" in p.tag and p.word.startswith("наи"),
         bool(p.tag.grammemes.intersection({"V-ej", "V-sh", "Litr"})),
     ))
@@ -230,6 +233,7 @@ def populate(word):
     if generated is None:
         print(f"{word['id']}: no matching dictionary paradigm, review required", file=sys.stderr)
     else:
+        limit_generated_forms(word, generated)
         word["morphology"] = {pos: overlay(generated, notes)}
     word["morphology_verified"] = False
 
@@ -273,16 +277,141 @@ SLOT_STRESS = {
 }
 
 
+# Ambiguous surface forms checked against the lemma paradigms at
+# https://ru.wiktionary.org/wiki/<lemma>. Never apply across parts of speech.
+SLOT_STRESS.update({
+    ("полный", "adj", "short_forms", "m"): "по́лон",
+    ("полный", "adj", "short_forms", "n"): "полно́",
+    ("толстый", "adj", "short_forms", "pl"): "то́лсты",
+    ("прямой", "adj", "short_forms", "pl"): "пря́мы",
+    ("готовый", "adj", "short_forms", "m"): "гото́в",
+    ("добрый", "adj", "short_forms", "n"): "до́бро",
+    ("добрый", "adj", "short_forms", "pl"): "до́бры",
+    ("бодрый", "adj", "short_forms", "pl"): "бо́дры",
+    ("глухой", "adj", "short_forms", "pl"): "глу́хи",
+    ("жидкий", "adj", "short_forms", "m"): "жи́док",
+    ("жидкий", "adj", "short_forms", "pl"): "жи́дки",
+    ("забрать", "verb", "past", "f"): "забрала́",
+    ("богатый", "adj", "comparative", "simple"): "бога́че",
+    ("сытный", "adj", "comparative", "simple"): "сытне́е",
+    ("принять", "verb", "present_or_future", "sg1"): "приму́",
+    ("принять", "verb", "present_or_future", "sg3"): "при́мет",
+    ("принять", "verb", "present_or_future", "pl2"): "при́мете",
+    ("постричь", "verb", "past", "m"): "постри́г",
+    ("пойти", "verb", "past", "n"): "пошло́",
+    ("терпеть", "verb", "present_or_future", "pl1"): "те́рпим",
+    ("изменить", "verb", "present_or_future", "pl2"): "изме́ните",
+    ("солить", "verb", "present_or_future", "pl1"): "со́лим",
+    ("солить", "verb", "present_or_future", "pl2"): "со́лите",
+})
+for _lemma, _form in {
+    "спасти": "спасу́", "махать": "машу́", "пустить": "пущу́",
+    "солить": "солю́", "сушить": "сушу́",
+}.items():
+    SLOT_STRESS[_lemma, "verb", "present_or_future", "sg1"] = _form
+for _lemma, _form in {
+    "постричь": "постриги́", "махать": "маши́", "заселить": "засели́",
+    "делить": "дели́", "варить": "вари́", "солить": "соли́", "сушить": "суши́",
+}.items():
+    SLOT_STRESS[_lemma, "verb", "imperative", "sg"] = _form
+
+# Stress depends on the noun's meaning and case, not the surface spelling.
+# Compare бело́к (protein) with бе́лка (squirrel), бе́регу with на берегу́.
+NOUN_READINGS = {
+    "проводы": {"plural.gen": "про́водов", "plural.dat": "про́водам",
+                "plural.ins": "про́водами", "plural.pre": "про́водах"},
+    "статья": {"singular.acc": "статью́"},
+    "тур": {"singular.pre": "ту́ре", "plural.nom": "ту́ры", "plural.acc": "ту́ры"},
+    "бег": {"singular.dat": "бе́гу"},
+    "берег": {"singular.dat": "бе́регу"},
+    "золото": {"singular.ins": "зо́лотом"},
+    "роль": {"plural.gen": "роле́й", "plural.dat": "роля́м",
+             "plural.ins": "роля́ми", "plural.pre": "роля́х"},
+    "гвоздика": {"plural.gen": "гвозди́к"},
+    "яйцо": {"singular.pre": "яйце́"},
+    "пирог": {"singular.pre": "пироге́", "plural.nom": "пироги́", "plural.acc": "пироги́"},
+    "белок": {"singular.gen": "белка́", "singular.dat": "белку́", "singular.pre": "белке́",
+              "plural.nom": "белки́", "plural.acc": "белки́", "plural.dat": "белка́м",
+              "plural.ins": "белка́ми", "plural.pre": "белка́х"},
+}
+for _lemma, _readings in NOUN_READINGS.items():
+    for _slot, _form in _readings.items():
+        SLOT_STRESS[_lemma, "noun", *_slot.split(".")] = _form
+
+
+# Restrict regular -ее to course adjectives with invariant stem stress.
+# See «Словарь ударений русского языка», приложение II, comparative section.
+STEM_COMPARATIVES = frozenset("""
+волнистый молчаливый высокомерный уникальный застенчивый лицемерный скрытный
+небрежный замкнутый требовательный равнодушный популярный стандартный
+виноватый банальный бесконечный мобильный познавательный пушистый профессиональный
+""".split())
+
+
+# Fixed-stress stems. Preserve the book's marking of both components.
+FIXED_NOUN_STEMS = {
+    "рок-группа": "рок-гру́пп", "пинг-понг": "пинг-по́нг",
+    "конференц-зал": "конфере́нц-за́л", "ток-шоу": "ток-шо́у",
+    "кока-кола": "ко́ка-ко́л", "скайп": "Ска́йп", "фонтанка": "фонта́нк",
+}
+
+
+def stem_reading(word, path, value):
+    lemma = word["lemma"].lower()
+    if path[:2] == ("adj", "declension") and lemma.endswith(("ый", "ий")):
+        # Full stem-stressed adjectives keep the stress across cases.
+        # Short forms and degrees have independent accent patterns.
+        stem = word["lemma_stressed"][:-2].lower()
+    elif path == ("adj", "comparative", "simple") and lemma in STEM_COMPARATIVES:
+        stem = word["lemma_stressed"][:-2].lower()
+        if value != lemma[:-2] + "ее":
+            return None
+    elif path[0] == "noun" and lemma in FIXED_NOUN_STEMS:
+        stem = FIXED_NOUN_STEMS[lemma]
+    else:
+        return None
+    plain = stem.replace(units.ACUTE, "")
+    if value.lower().startswith(plain.lower()) and (units.ACUTE in stem or "ё" in stem):
+        return stem + value[len(plain):]
+    return None
+
+
+def stress_plural_imperative(table):
+    """Use the singular command's stress, not that of the indicative plural."""
+    sg, pl = table.get("sg"), table.get("pl")
+    if not sg or not pl or units.stress_error(sg):
+        return
+    candidate = sg + "те"
+    if sg.endswith(("сь", "ся")) and pl.endswith("тесь"):
+        candidate = sg[:-2] + "тесь"
+    if units.ACUTE not in candidate and "ё" not in candidate:
+        if sum(c in units.VOWELS for c in sg) != 1:
+            return
+        candidate = re.sub(f"([{units.VOWELS}])", r"\1" + units.ACUTE, candidate, count=1)
+    if candidate.replace(units.ACUTE, "") == pl.replace(units.ACUTE, ""):
+        table["pl"] = candidate
+
+
 def add_stress(words, directory):
     pending = []
+    commands = []
     for word in words:
         if word["morphology_verified"]:
             continue
+        imperative = ((word["morphology"] or {}).get("verb") or {}).get("imperative")
+        if imperative and imperative.get("pl") and units.ACUTE not in imperative["pl"]:
+            commands.append(imperative)
         for path, parent in units.forms(word["morphology"]):
             value = parent[path[-1]]
-            if path[-1] == "aspect_pair" or not units.TOKEN.fullmatch(value):
+            if path[-1] == "aspect_pair":
                 continue
             if units.ACUTE in value or "ё" in value.lower():
+                continue
+            stem = stem_reading(word, path, value)
+            if stem and not units.stress_error(stem):
+                parent[path[-1]] = stem
+                continue
+            if not units.TOKEN.fullmatch(value):
                 continue
             specific = SLOT_STRESS.get((word["lemma"].lower(), *path))
             if specific and specific.replace(units.ACUTE, "") == value:
@@ -291,9 +420,9 @@ def add_stress(words, directory):
                 parent[path[-1]] = word["lemma_stressed"]
             elif sum(c in units.VOWELS for c in value.lower()) > 1:
                 pending.append((path, parent, value))
-    if not directory or not pending:
-        return
-    positions, ambiguous = stress_tables(directory, {value for _, _, value in pending})
+    positions, ambiguous = {}, {}
+    if directory and pending:
+        positions, ambiguous = stress_tables(directory, {value for _, _, value in pending})
     for path, parent, value in pending:
         offset = positions.get(value)
         if value in ambiguous and path[0] == "noun":
@@ -304,6 +433,16 @@ def add_stress(words, directory):
                 offset = nom
         if offset and 0 < offset <= len(value) and value[offset - 1] in units.VOWELS:
             parent[path[-1]] = value[:offset] + units.ACUTE + value[offset:]
+    for table in commands:
+        stress_plural_imperative(table)
+    # pymorphy3 lowercases proper names. Restore case after dictionary lookup.
+    for word in words:
+        if word["morphology_verified"] or not word["lemma"].istitle():
+            continue
+        for path, parent in units.forms(word["morphology"]):
+            if path[0] == "noun":
+                value = parent[path[-1]]
+                parent[path[-1]] = value[:1].upper() + value[1:]
 
 
 def enrich_units(raw, stress_dir=None):

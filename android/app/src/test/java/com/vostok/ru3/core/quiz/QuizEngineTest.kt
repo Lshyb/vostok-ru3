@@ -40,6 +40,28 @@ class QuizEngineTest {
         assertNull(quiz.cloze(book.copy(morphology = null)))
     }
 
+    @Test fun rejectsBrokenAccentsAndIndeclinableParadigms() {
+        val table = CaseMap("кни́га", "кн́иги", "кни́ге́", "ёлка́", "рок-группа", "кни́ге")
+        val noun = NounMorphology("f", "inanimate", singular = table)
+        val item = book.copy(morphology = WordMorphology(noun = noun))
+        assertEquals(listOf("кни́га", "кни́ге"), quiz.forms(item).map { it.answer })
+        val fixed = item.copy(morphology = WordMorphology(noun = noun.copy(indeclinable = true)))
+        assertTrue(quiz.forms(fixed).isEmpty())
+    }
+
+    @Test fun indicativeAndCommandCannotBothPassAsTheAnswer() {
+        val verb = book.copy(morphology = WordMorphology(verb = VerbMorphology(
+            aspect = "impf", past = ShortFormsMap(), presentOrFuture = ConjugationForms(
+                sg1 = "ношу́", sg2 = "но́сишь", sg3 = "но́сит", pl2 = "но́сите"
+            ), imperative = ImperativeForms(pl = "носи́те"),
+            participles = ParticipleForms(), gerunds = GerundForms()
+        )))
+        val q = quiz.cloze(verb, Category.VERB_CONJUGATION, "imperative.pl")!!
+        assertEquals(4, q.options.size)
+        assertEquals(listOf("носи́те"), q.options.filter { q.accepts(it) })
+        assertFalse("но́сите" in q.options)
+    }
+
     @Test fun keepsVerbAndParticipleSlotsSeparate() {
         val verb = book.copy(morphology = WordMorphology(verb = VerbMorphology(
             aspect = "impf", past = ShortFormsMap(), presentOrFuture = ConjugationForms(sg1 = "чита́ю"),

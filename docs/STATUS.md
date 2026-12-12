@@ -29,6 +29,27 @@
 
 ## 3. 最近一次交接记录
 
+### 2026-12-12 · Codex · 全书词形与出题质量检查（feat/pipeline-core，基于 e61d0e5）
+
+- 同一批 1,742 词对比本轮前后的生成器，223 词涉及 699 处调整。包括补重音或替换缺重音变体 146 处、纠正重音 155 处、专名大小写 91 处、副动词选形 8 处、依课文义停用 299 个不宜教学的自动候选。保留原始注记、词条 ID 和待核标志。没有改 UI、MainActivity、原始教材或主工作树。
+- 重音依据包括教材、pymorphy3、[俄语维基词典](https://ru.wiktionary.org/)逐词范式和[重音词典附录](https://rus-yaz.niv.ru/doc/dictionary-of-accents/articles/2/prilozhenie-ii.htm)。用 [OpenRussian 导出表](https://github.com/Badestrand/russian-dictionary)做抽查，词典分歧不自动覆盖教材。仍有 83 词的 87 个词形缺重音（60 个最高级、23 个比较级、4 个形动词短尾），这些词形不参与出题。另有 25 词的 78 个标重音格位与对照表读法不同，可能含变体和同形异义，仍需按教材逐项复核。
+- 题库过滤不变格名词、错误或缺失的重音，选项按忽略重音后的拼写去重。全书实际数据库逐课检查四类测验的可出题性和选项。12 课共 2,240 短语、752 例句、1,363 道专项练习、24 个语法专题和 2,069 条词汇关联。79 题尚无关联词条，未自动强配。
+- 验证使用项目 venv 和离线重音表。以下 `$work` 是本轮临时输出目录，`$dict` 为包含 ru-stress-dict.gz 与 ru-class-a.tsv 的目录。Python 29 项通过，SQLite 完整性、外键和中俄 FTS5 查询通过。临时将 qc12.db 放到独立工作树的 assets/vostok_ru3.db，Android Debug / Release 各 18 项通过、无跳过，测后恢复原资产。
+
+```powershell
+python -m unittest discover -s pipeline/scripts/tests -q
+python pipeline/scripts/enrich_morphology.py --stress-dir "$dict" --output-dir "$work\qc12"
+python pipeline/scripts/validate_unit.py --input-dir "$work\qc12"
+python pipeline/scripts/validate_exam_drills.py
+python pipeline/scripts/validate_grammar_guides.py
+python pipeline/scripts/link_units.py --processed-dir "$work\qc12" --output "$work\qc-links.json"
+python pipeline/scripts/build_sqlite.py --input-dir "$work\qc12" --links-file "$work\qc-links.json" --output "$work\qc12.db"
+# android/
+.\gradlew.bat :app:testDebugUnitTest --rerun :app:testReleaseUnitTest --rerun --offline
+```
+
+- **交接** 主线完成当前写入后，先整合本分支的播放器修复、词形规则和测验测试。若主线数据已有新版本，保留最新 raw，在主线重新运行 enrich_morphology、validate_unit、link_units、build_sqlite 生成派生文件。核对音频同步、重打 APK，真机检查三类练习音频。
+
 ### 2026-12-12 · Codex · 第 1–8 课词形补全与重音消歧（feat/pipeline-core）
 
 - 形容词兼形动词限定同一时态与语态，数词复合词仅继承长尾，区分可变格缩写和不变格缩写。4 个形容词和 вуз 增加 116 个格位或短尾值。按词条和语法位置区分 узкий、селить 的 8 处重音。未改原始数据和词条 ID，仍保留待核标记。
