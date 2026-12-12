@@ -1,6 +1,7 @@
 # Textbook & large generated media
 docs/textbook/*.pdf
 data/pages/
+data/pages_grammar/
 data/audio/
 data/processed/*.db
 

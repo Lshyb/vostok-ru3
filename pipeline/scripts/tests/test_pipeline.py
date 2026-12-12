@@ -15,7 +15,9 @@ from pipeline.scripts import build_sqlite as database
 from pipeline.scripts import enrich_morphology as morph
 from pipeline.scripts import generate_audio as audio
 from pipeline.scripts import link_units as linker
+from pipeline.scripts import slice_official_audio as slicer
 from pipeline.scripts import validate_exam_drills as drills_mod
+from pipeline.scripts import validate_grammar_guides as grammar_mod
 from pipeline.scripts import validate_unit as units
 
 FIXTURE = Path(__file__).parent / "fixtures/unit_01.json"
@@ -246,6 +248,25 @@ class AudioTests(unittest.TestCase):
             self.assertEqual(official_mp3.read_bytes(), b"OFFICIAL_STUDIO_CLIP")
             self.assertEqual((self.assets / "audio/words/u01_chitat_verb.mp3").read_bytes(), b"OFFICIAL_STUDIO_CLIP")
 
+    def test_vocab_audio_matcher_skips_header_and_aligns_without_shift(self):
+        words = [
+            {"id": "u01_vneshnost_noun", "lemma": "внешность"},
+            {"id": "u01_rost_noun", "lemma": "рост"},
+            {"id": "u01_pravilnyi_adj", "lemma": "правильный"},
+        ]
+        matched = set()
+        self.assertEqual(slicer.match_vocab_segment("Новые слова!", words, matched, is_first_segment=True)[0], None)
+        self.assertEqual(slicer.match_vocab_segment("НОБЫЕ СЛОВА", words, matched, is_first_segment=True)[0], None)
+        w1, s1 = slicer.match_vocab_segment("внешность.", words, matched)
+        self.assertEqual(w1["id"], "u01_vneshnost_noun")
+        self.assertGreaterEqual(s1, 0.99)
+        matched.add(w1["id"])
+        w2, _ = slicer.match_vocab_segment("рост.", words, matched)
+        self.assertEqual(w2["id"], "u01_rost_noun")
+        matched.add(w2["id"])
+        w3, _ = slicer.match_vocab_segment("правильных.", words, matched)
+        self.assertEqual(w3["id"], "u01_pravilnyi_adj")
+
     def test_gender_in_narration_and_unmarked_dialogue(self):
         for word in self.unit["words"]:
             for line in word["examples"]:
@@ -407,11 +428,30 @@ class ExamDrillsAndLinkingTests(unittest.TestCase):
         self.assertIn(("u01_kniga_noun", "u02_ex_read"), links["cross_word_examples"])
         self.assertIn("u01_kniga_noun", links["drill_word_links"]["u01_sb_01"])
 
+        grammar_batch = {
+            "unit_number": 1,
+            "topics": [
+                {
+                    "id": "u01_g01",
+                    "unit": 1,
+                    "title": "时间从句（1）",
+                    "textbook_pages": "pp. 19-22",
+                    "huang_ying_ref": "第14章 p. 380",
+                    "summary_md": "когда + 未完成体表示同时，+ 完成体表示先后。",
+                    "key_rules": ["когда + несов.：正在……时", "когда + сов.：在……之后"],
+                    "examples": [{"ru_stressed": "Когда\u0301 ма\u0301ма гото\u0301вила обе\u0301д, я помога\u0301л.", "zh": "妈妈做饭时我在帮忙。", "note": "同时进行"}],
+                    "related_units": [5, 6],
+                }
+            ],
+        }
+        grammar_mod.validate_grammar_batches([grammar_batch])
+
         with TemporaryDirectory() as tmp:
             db_path = Path(tmp) / "vostok_ru3.db"
-            database.build_database([u1, u2], db_path, drill_batches=[batch], links=links)
+            database.build_database([u1, u2], db_path, drill_batches=[batch], links=links, grammar_batches=[grammar_batch])
             with closing(sqlite3.connect(db_path)) as db:
                 self.assertEqual(db.execute("SELECT COUNT(*) FROM exam_drills").fetchone()[0], 1)
+                self.assertEqual(db.execute("SELECT COUNT(*) FROM grammar_guides").fetchone()[0], 1)
                 self.assertGreaterEqual(db.execute("SELECT COUNT(*) FROM word_relations").fetchone()[0], 2)
 
 
