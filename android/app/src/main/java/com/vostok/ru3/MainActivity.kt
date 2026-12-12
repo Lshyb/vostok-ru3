@@ -1,9 +1,22 @@
 package com.vostok.ru3
 
+import android.graphics.Color
+import android.hardware.display.DisplayManager
 import android.os.Bundle
 import androidx.activity.ComponentActivity
+import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
@@ -14,35 +27,83 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.vostok.ru3.core.VostokMainViewModel
+import com.vostok.ru3.core.display.applyOptimalRefreshRate
+import com.vostok.ru3.core.display.observeDisplayRefreshRate
+import com.vostok.ru3.core.display.unregisterDisplayRefreshRate
+import com.vostok.ru3.ui.components.EditorialMotion
 import com.vostok.ru3.ui.components.EditorialNavigation
+import com.vostok.ru3.ui.components.EditorialNavigationRail
+import com.vostok.ru3.ui.components.VostokLaunchOverlay
 import com.vostok.ru3.ui.components.WordDetailBottomSheet
 import com.vostok.ru3.ui.progress.ProgressScreen
 import com.vostok.ru3.ui.quiz.GrammarQuizScreen
 import com.vostok.ru3.ui.study.StudyScreen
 import com.vostok.ru3.ui.theme.VostokRu3Theme
 import com.vostok.ru3.ui.vocab.UnitVocabScreen
+import kotlin.math.roundToInt
+
+private var splashPlayedInProcess = false
 
 class MainActivity : ComponentActivity() {
+    private val refreshRateHz = mutableIntStateOf(60)
+    private var displayListener: DisplayManager.DisplayListener? = null
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
+        enableEdgeToEdge(
+            statusBarStyle = SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT),
+            navigationBarStyle = SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT)
+        )
+        refreshRateHz.intValue = applyOptimalRefreshRate().roundToInt()
+        displayListener = observeDisplayRefreshRate { hz ->
+            refreshRateHz.intValue = hz
+        }
+
         setContent {
             VostokRu3Theme {
-                VostokAppShell()
+                val activeHz by refreshRateHz
+                Box(Modifier.fillMaxSize()) {
+                    VostokAppShell(refreshRateHz = activeHz)
+                    var showSplash by remember { mutableStateOf(!splashPlayedInProcess) }
+                    if (showSplash) {
+                        VostokLaunchOverlay(
+                            onFinished = {
+                                splashPlayedInProcess = true
+                                showSplash = false
+                            }
+                        )
+                    }
+                }
             }
         }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        refreshRateHz.intValue = applyOptimalRefreshRate().roundToInt()
+    }
+
+    override fun onDestroy() {
+        unregisterDisplayRefreshRate(displayListener)
+        displayListener = null
+        super.onDestroy()
     }
 }
 
 @Composable
-fun VostokAppShell(vm: VostokMainViewModel = viewModel()) {
+fun VostokAppShell(
+    refreshRateHz: Int = 60,
+    vm: VostokMainViewModel = viewModel()
+) {
     var selectedTab by rememberSaveable { mutableIntStateOf(0) }
     val tabState = rememberSaveableStateHolder()
     val snackbarHostState = remember { SnackbarHostState() }
@@ -63,45 +124,78 @@ fun VostokAppShell(vm: VostokMainViewModel = viewModel()) {
         vm.clearError()
     }
 
-    Scaffold(
-        modifier = Modifier.fillMaxSize(),
-        snackbarHost = { SnackbarHost(snackbarHostState) },
-        bottomBar = { EditorialNavigation(selectedTab) { selectedTab = it } }
-    ) { innerPadding ->
-        val contentModifier = Modifier
-            .fillMaxSize()
-            .padding(innerPadding)
+    BoxWithConstraints(Modifier.fillMaxSize()) {
+        val isTablet = maxWidth >= 600.dp
 
-        tabState.SaveableStateProvider(selectedTab) {
-            when (selectedTab) {
-                0 -> StudyScreen(
-                    state = study,
-                    unitTitle = progress.unitMasteries.firstOrNull {
-                        it.unitNumber == study.currentCard?.word?.unit
-                    }?.titleZh.orEmpty(),
-                    callbacks = callbacks,
-                    modifier = contentModifier
-                )
-                1 -> UnitVocabScreen(
-                    state = vocab,
-                    showStress = study.showStress,
-                    callbacks = callbacks,
-                    modifier = contentModifier
-                )
-                2 -> GrammarQuizScreen(
-                    state = grammar,
-                    examState = examDrills,
-                    grammarGuides = grammarGuides,
-                    showStress = study.showStress,
-                    callbacks = callbacks,
-                    modifier = contentModifier
-                )
-                else -> ProgressScreen(
-                    state = progress,
-                    showStress = study.showStress,
-                    callbacks = callbacks,
-                    modifier = contentModifier
-                )
+        Row(Modifier.fillMaxSize()) {
+            if (isTablet) {
+                EditorialNavigationRail(selectedTab) { selectedTab = it }
+            }
+
+            Scaffold(
+                modifier = Modifier.weight(1f).fillMaxSize(),
+                snackbarHost = { SnackbarHost(snackbarHostState) },
+                bottomBar = {
+                    if (!isTablet) {
+                        EditorialNavigation(selectedTab) { selectedTab = it }
+                    }
+                }
+            ) { innerPadding ->
+                val contentModifier = Modifier
+                    .fillMaxSize()
+                    .padding(innerPadding)
+
+                AnimatedContent(
+                    targetState = selectedTab,
+                    transitionSpec = {
+                        val dir = if (targetState > initialState) 1 else -1
+                        (fadeIn(tween(EditorialMotion.TAB_DURATION_MS, easing = EditorialMotion.EditorialEasing)) +
+                            slideInHorizontally(
+                                animationSpec = tween(EditorialMotion.TAB_DURATION_MS, easing = EditorialMotion.EditorialEasing),
+                                initialOffsetX = { (it * 0.04f * dir).roundToInt() }
+                            )) togetherWith
+                            (fadeOut(tween(150)) +
+                                slideOutHorizontally(
+                                    animationSpec = tween(150),
+                                    targetOffsetX = { -(it * 0.04f * dir).roundToInt() }
+                                ))
+                    },
+                    label = "appTabTransition"
+                ) { activeTab ->
+                    tabState.SaveableStateProvider(activeTab) {
+                        when (activeTab) {
+                            0 -> StudyScreen(
+                                state = study,
+                                unitTitle = progress.unitMasteries.firstOrNull {
+                                    it.unitNumber == study.currentCard?.word?.unit
+                                }?.titleZh.orEmpty(),
+                                callbacks = callbacks,
+                                modifier = contentModifier
+                            )
+                            1 -> UnitVocabScreen(
+                                state = vocab,
+                                showStress = study.showStress,
+                                callbacks = callbacks,
+                                modifier = contentModifier
+                            )
+                            2 -> GrammarQuizScreen(
+                                state = grammar,
+                                examState = examDrills,
+                                grammarGuides = grammarGuides,
+                                showStress = study.showStress,
+                                callbacks = callbacks,
+                                modifier = contentModifier
+                            )
+                            else -> ProgressScreen(
+                                state = progress,
+                                showStress = study.showStress,
+                                refreshRateHz = refreshRateHz,
+                                callbacks = callbacks,
+                                modifier = contentModifier
+                            )
+                        }
+                    }
+                }
             }
         }
     }

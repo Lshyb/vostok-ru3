@@ -29,6 +29,22 @@
 
 ## 3. 最近一次交接记录
 
+### 2026-12-12 · Antigravity · 高刷新率适配（一加 13T 120Hz / 小米 7S Pro 144Hz）、冷启动及全界面动效与平板布局
+
+- **完成方**：Antigravity (Pro)
+- **完成内容**：
+  1. **高刷新率引擎与异形屏全屏适配**（[RefreshRateHelper.kt](../android/app/src/main/java/com/vostok/ru3/core/display/RefreshRateHelper.kt)）：
+     - 自动读取设备 `Display.supportedModes`，在**不降原生分辨率**前提下优先锁定最高刷新率（覆盖 **一加 13T 120Hz LTPO** 与 **小米平板 7S Pro 144Hz**），同时设置 `preferredDisplayModeId` 与 `preferredRefreshRate`，并注册 `DisplayListener` 与异形屏刘海/挖孔全贴合模式（`LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS` / `SHORT_EDGES`）；
+     - 新增 [RefreshRateHelperTest.kt](../android/app/src/test/java/com/vostok/ru3/core/display/RefreshRateHelperTest.kt) 校验 120Hz / 144Hz 与防降分辨率回退逻辑。
+  2. **冷启动动效、Android 12+ 原生开屏过渡与高刷 GPU 动效系统**（[EditorialMotion.kt](../android/app/src/main/java/com/vostok/ru3/ui/components/EditorialMotion.kt)）：
+     - 配置 [values/themes.xml](../android/app/src/main/res/values/themes.xml) 与 [values-v31/themes.xml](../android/app/src/main/res/values-v31/themes.xml)（氧化铁红 `#8C2F27` 系统启动底色与 `ic_launcher_foreground` 启动图标，消除冷启动白屏闪烁），并在 [AndroidManifest.xml](../android/app/src/main/AndroidManifest.xml) 开启 `hardwareAccelerated` 与 `resizeableActivity`；
+     - 在 [MainActivity.kt](../android/app/src/main/java/com/vostok/ru3/MainActivity.kt) 首帧同步挂载 `VostokLaunchOverlay`（氧化铁红衬底 + 衬线 **Восток** + 暖金 **`✦`** 旋转缩放入场与细线拉开，后台并行加载 SQLite 后丝滑淡出进入书纸主页）；
+     - 为 120Hz/144Hz 定制 `EditorialMotion` 弹簧与指数减速曲线（`graphicsLayer` 纯 GPU 变换）：实现方向性主导航 `AnimatedContent` 切换、卡片切换与揭晓过渡、`AnswerRow` 色彩平滑渐变、平头进度条弹簧追踪、FSRS 评分微缩放触控反馈（`editorialPressScale`），以及考题/语法/词形折叠块弹簧展开与箭头旋转动效。
+  3. **手机 / 平板双形态自适应排版**（一加 13T 手机端 + 小米 7S Pro 平板端）：
+     - `maxWidth >= 600dp` 自动切换为左侧 `EditorialNavigationRail`（含星标与动态垂直指示条）+ 全屏内容区；
+     - [UnitVocabScreen.kt](../android/app/src/main/java/com/vostok/ru3/ui/vocab/UnitVocabScreen.kt)、[GrammarQuizScreen.kt](../android/app/src/main/java/com/vostok/ru3/ui/quiz/GrammarQuizScreen.kt)、[ProgressScreen.kt](../android/app/src/main/java/com/vostok/ru3/ui/progress/ProgressScreen.kt)（平板端 4 列横排 KPI + 页尾实时显示 `Восток 东方3 · v2.0.0 · XXHz`）与 [MorphologySheet.kt](../android/app/src/main/java/com/vostok/ru3/ui/components/MorphologySheet.kt)（`sheetMaxWidth = 680.dp`）全面适配大屏版心阅读宽度。
+  4. **构建与验证**：`.\gradlew.bat testDebugUnitTest compileDebugAndroidTestKotlin assembleDebug` 编译通过（`BUILD SUCCESSFUL in 8s`），**23 项** Android Debug 单元测试全部通过（0 失败 0 跳过），输出 [app-debug.apk](../android/app/build/outputs/apk/debug/app-debug.apk)（**174.42 MB**，`Восток 东方3` `v2.0.0`）。
+
 ### 2026-12-12 · Antigravity · 语法精要零符号排版、简约书卷徽章图标与 `Восток 东方3` v2.0.0 发布
 
 - **完成方**：Antigravity (Pro)

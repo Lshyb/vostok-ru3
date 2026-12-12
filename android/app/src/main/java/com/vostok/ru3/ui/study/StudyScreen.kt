@@ -1,5 +1,14 @@
 package com.vostok.ru3.ui.study
 
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -19,6 +28,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
@@ -34,6 +44,7 @@ import androidx.compose.ui.unit.sp
 import com.vostok.ru3.core.model.Word
 import com.vostok.ru3.ui.*
 import com.vostok.ru3.ui.components.*
+import kotlin.math.roundToInt
 
 @Composable
 fun StudyScreen(
@@ -51,7 +62,7 @@ fun StudyScreen(
         val gap = ((maxHeight - 572.dp) / 3.5f).coerceIn(4.dp, 66.dp)
         val rowHeight = (52.dp + (maxHeight - 590.dp) * .06f).coerceIn(52.dp, 64.dp)
         Column(
-            Modifier.widthIn(max = 640.dp).fillMaxWidth().verticalScroll(scroll)
+            Modifier.widthIn(max = 680.dp).fillMaxWidth().verticalScroll(scroll)
                 .padding(horizontal = if (maxWidth < 380.dp) 16.dp else 22.dp)
                 .padding(bottom = 12.dp)
         ) {
@@ -81,70 +92,123 @@ fun StudyScreen(
                 Text(current.toString().padStart(2, '0') + " / " + state.cards.size,
                     fontSize = 16.sp, fontFamily = FontFamily.Serif)
             }
+            val animatedProgress by animateFloatAsState(
+                targetValue = current.toFloat() / state.cards.size,
+                animationSpec = EditorialMotion.SnappySpring,
+                label = "studyProgress"
+            )
             LinearProgressIndicator(
-                progress = { current.toFloat() / state.cards.size },
+                progress = { animatedProgress },
                 modifier = Modifier.fillMaxWidth().height(4.dp),
                 trackColor = colors.outlineVariant, strokeCap = StrokeCap.Butt,
                 gapSize = 0.dp, drawStopIndicator = {}
             )
+            val bookmarkScale by animateFloatAsState(
+                targetValue = if (saved) 1.12f else 1f,
+                animationSpec = EditorialMotion.SnappySpring,
+                label = "bookmarkScale"
+            )
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                 StudyOptions(state, callbacks)
                 Spacer(Modifier.weight(1f))
-                IconButton(onClick = { callbacks.onToggleBookmark(word.id) }) {
+                IconButton(
+                    onClick = { callbacks.onToggleBookmark(word.id) },
+                    modifier = Modifier.graphicsLayer {
+                        scaleX = bookmarkScale
+                        scaleY = bookmarkScale
+                    }
+                ) {
                     Icon(if (saved) Icons.Outlined.Bookmark else Icons.Outlined.BookmarkBorder,
                         if (saved) "取消收藏" else "收藏", tint = if (saved) colors.primary else colors.onSurface)
                 }
             }
 
             Spacer(Modifier.height(gap / 2))
-            if (listening) {
-                Column(Modifier.fillMaxWidth().clickable(role = Role.Button) {
-                    callbacks.onPlayAudio(word.audioPath)
-                }.padding(vertical = 14.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                    Icon(Icons.Outlined.Headphones, null, Modifier.size(44.dp), tint = colors.primary)
-                    Text("点击听发音", color = colors.primary, fontSize = 18.sp)
-                }
-            } else {
-                Headword(word.lemmaStressed, state.showStress)
-                Row(Modifier.fillMaxWidth().padding(top = 6.dp),
-                    horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically) {
-                    Text(word.grammarLabel(), fontSize = 16.sp, color = colors.onSurfaceVariant)
-                    Spacer(Modifier.padding(start = 14.dp, end = 4.dp).width(1.dp).height(21.dp).background(colors.outline))
-                    TextButton(onClick = { callbacks.onPlayAudio(word.audioPath) }) {
-                        Icon(Icons.AutoMirrored.Filled.VolumeUp, null, Modifier.size(22.dp))
-                        Spacer(Modifier.width(7.dp))
-                        Text("听发音", fontSize = 16.sp)
-                    }
-                }
-            }
-            Spacer(Modifier.height(gap))
-            if (revealed) {
-                val selected = state.selectedOptionIndex
-                if (selected != null && selected != card.correctOptionIndex) {
-                    Text("你的选择  " + card.options[selected], color = colors.error)
-                }
-                Text(when (selected) {
-                    null -> "释义"
-                    card.correctOptionIndex -> "回答正确"
-                    else -> "正确释义"
-                }, color = colors.primary, fontSize = 14.sp)
-                AnswerDetails(word, state.showStress, callbacks)
-            } else {
-                Text("选择正确释义", style = MaterialTheme.typography.titleMedium,
-                    fontSize = 19.sp, fontWeight = FontWeight.Bold)
-                Spacer(Modifier.height(5.dp))
-                Column(Modifier.selectableGroup()) {
-                    card.options.forEachIndexed { i, option ->
-                        AnswerRow(i, null, card.correctOptionIndex, false, callbacks.onSelectStudyOption, rowHeight) {
-                            Text(option, fontSize = 19.sp, lineHeight = 25.sp)
+            AnimatedContent(
+                targetState = word.id,
+                transitionSpec = {
+                    (fadeIn(tween(EditorialMotion.CARD_DURATION_MS, easing = EditorialMotion.EditorialEasing)) +
+                        slideInHorizontally(
+                            tween(EditorialMotion.CARD_DURATION_MS, easing = EditorialMotion.EditorialEasing),
+                            initialOffsetX = { (it * 0.05f).roundToInt() }
+                        )) togetherWith
+                        (fadeOut(tween(150)) +
+                            slideOutHorizontally(tween(150), targetOffsetX = { -(it * 0.05f).roundToInt() }))
+                },
+                label = "studyCardTransition"
+            ) { _ ->
+                Column(Modifier.fillMaxWidth()) {
+                    if (listening) {
+                        Column(
+                            Modifier.fillMaxWidth()
+                                .editorialPressScale(0.97f)
+                                .clickable(role = Role.Button) {
+                                    callbacks.onPlayAudio(word.audioPath)
+                                }.padding(vertical = 14.dp),
+                            horizontalAlignment = Alignment.CenterHorizontally
+                        ) {
+                            Icon(Icons.Outlined.Headphones, null, Modifier.size(44.dp), tint = colors.primary)
+                            Text("点击听发音", color = colors.primary, fontSize = 18.sp)
+                        }
+                    } else {
+                        Headword(word.lemmaStressed, state.showStress)
+                        Row(
+                            Modifier.fillMaxWidth().padding(top = 6.dp),
+                            horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Text(word.grammarLabel(), fontSize = 16.sp, color = colors.onSurfaceVariant)
+                            Spacer(Modifier.padding(start = 14.dp, end = 4.dp).width(1.dp).height(21.dp).background(colors.outline))
+                            TextButton(onClick = { callbacks.onPlayAudio(word.audioPath) }) {
+                                Icon(Icons.AutoMirrored.Filled.VolumeUp, null, Modifier.size(22.dp))
+                                Spacer(Modifier.width(7.dp))
+                                Text("听发音", fontSize = 16.sp)
+                            }
                         }
                     }
-                }
-                Spacer(Modifier.height(gap / 2))
-                TextButton(onClick = callbacks.onRevealStudyCard, modifier = Modifier.align(Alignment.CenterHorizontally)) {
-                    Text("查看释义与例句", fontSize = 16.sp)
-                    Spacer(Modifier.width(8.dp))
-                    Icon(Icons.AutoMirrored.Outlined.ArrowForward, null, Modifier.size(19.dp))
+                    Spacer(Modifier.height(gap))
+                    AnimatedContent(
+                        targetState = revealed,
+                        transitionSpec = {
+                            (fadeIn(tween(EditorialMotion.CARD_DURATION_MS, easing = EditorialMotion.EditorialEasing)) +
+                                slideInVertically(
+                                    tween(EditorialMotion.CARD_DURATION_MS, easing = EditorialMotion.EditorialEasing),
+                                    initialOffsetY = { (it * 0.06f).roundToInt() }
+                                )) togetherWith fadeOut(tween(130))
+                        },
+                        label = "studyRevealTransition"
+                    ) { isRevealedState ->
+                        Column(Modifier.fillMaxWidth()) {
+                            if (isRevealedState) {
+                                val selected = state.selectedOptionIndex
+                                if (selected != null && selected != card.correctOptionIndex) {
+                                    Text("你的选择  " + card.options[selected], color = colors.error)
+                                }
+                                Text(when (selected) {
+                                    null -> "释义"
+                                    card.correctOptionIndex -> "回答正确"
+                                    else -> "正确释义"
+                                }, color = colors.primary, fontSize = 14.sp)
+                                AnswerDetails(word, state.showStress, callbacks)
+                            } else {
+                                Text("选择正确释义", style = MaterialTheme.typography.titleMedium,
+                                    fontSize = 19.sp, fontWeight = FontWeight.Bold)
+                                Spacer(Modifier.height(5.dp))
+                                Column(Modifier.selectableGroup()) {
+                                    card.options.forEachIndexed { i, option ->
+                                        AnswerRow(i, null, card.correctOptionIndex, false, callbacks.onSelectStudyOption, rowHeight) {
+                                            Text(option, fontSize = 19.sp, lineHeight = 25.sp)
+                                        }
+                                    }
+                                }
+                                Spacer(Modifier.height(gap / 2))
+                                TextButton(onClick = callbacks.onRevealStudyCard, modifier = Modifier.align(Alignment.CenterHorizontally)) {
+                                    Text("查看释义与例句", fontSize = 16.sp)
+                                    Spacer(Modifier.width(8.dp))
+                                    Icon(Icons.AutoMirrored.Outlined.ArrowForward, null, Modifier.size(19.dp))
+                                }
+                            }
+                        }
+                    }
                 }
             }
         }
@@ -248,7 +312,7 @@ private fun AnswerDetails(word: Word, showStress: Boolean, callbacks: VostokUiCa
                 val colors = MaterialTheme.colorScheme
                 Surface(
                     onClick = { callbacks.onRateCard(word.id, rating) },
-                    modifier = Modifier.weight(1f),
+                    modifier = Modifier.weight(1f).editorialPressScale(0.95f),
                     color = if (primary) colors.primary else colors.surfaceVariant,
                     contentColor = if (primary) colors.onPrimary else colors.onSurface,
                     shape = RoundedCornerShape(3.dp)

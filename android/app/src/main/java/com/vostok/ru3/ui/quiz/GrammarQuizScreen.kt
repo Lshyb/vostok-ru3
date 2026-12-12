@@ -1,6 +1,15 @@
 package com.vostok.ru3.ui.quiz
 
+import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.expandVertically
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.shrinkVertically
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -17,6 +26,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
@@ -63,12 +73,15 @@ import com.vostok.ru3.ui.VostokUiCallbacks
 import com.vostok.ru3.ui.components.AnswerRow
 import com.vostok.ru3.ui.components.EditorialInlineText
 import com.vostok.ru3.ui.components.EditorialMarkdownContent
+import com.vostok.ru3.ui.components.EditorialMotion
 import com.vostok.ru3.ui.components.EditorialPill
+import com.vostok.ru3.ui.components.editorialPressScale
 import com.vostok.ru3.ui.components.PageHeading
 import com.vostok.ru3.ui.components.SectionTabs
 import com.vostok.ru3.ui.components.StressedRussianText
 import com.vostok.ru3.ui.components.UnitPicker
 import com.vostok.ru3.ui.theme.VostokColors
+import kotlin.math.roundToInt
 
 @Composable
 fun GrammarQuizScreen(
@@ -83,42 +96,61 @@ fun GrammarQuizScreen(
     var modeIndex by rememberSaveable { mutableIntStateOf(0) }
     val modeLabels = listOf("单词精讲", "连词成句", "汉译俄", "词形测验", "语法精要")
 
-    Column(
-        modifier = modifier.fillMaxSize(),
-        verticalArrangement = Arrangement.spacedBy(8.dp)
-    ) {
-        Column(Modifier.padding(horizontal = 18.dp)) {
-            PageHeading("考题语法") {
-                UnitPicker(examState.selectedUnit, examState.loadedUnits, callbacks.onSelectUnit)
+    Box(modifier = modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
+        Column(
+            modifier = Modifier
+                .widthIn(max = 820.dp)
+                .fillMaxSize(),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            Column(Modifier.padding(horizontal = 18.dp)) {
+                PageHeading("考题语法") {
+                    UnitPicker(examState.selectedUnit, examState.loadedUnits, callbacks.onSelectUnit)
+                }
             }
-        }
 
-        SectionTabs(modeLabels, modeIndex) { idx ->
-            modeIndex = idx
-            when (idx) {
-                0 -> callbacks.onSelectExamDrillType(ExamDrillType.WORD_DEEP_DIVE)
-                1 -> callbacks.onSelectExamDrillType(ExamDrillType.SENTENCE_BUILDER)
-                2 -> callbacks.onSelectExamDrillType(ExamDrillType.ZH_TO_RU)
+            SectionTabs(modeLabels, modeIndex) { idx ->
+                modeIndex = idx
+                when (idx) {
+                    0 -> callbacks.onSelectExamDrillType(ExamDrillType.WORD_DEEP_DIVE)
+                    1 -> callbacks.onSelectExamDrillType(ExamDrillType.SENTENCE_BUILDER)
+                    2 -> callbacks.onSelectExamDrillType(ExamDrillType.ZH_TO_RU)
+                }
             }
-        }
 
-        when (modeIndex) {
-            in 0..2 -> ExamDrillsList(
-                drills = examState.drills,
-                drillType = examState.selectedType,
-                showStress = showStress,
-                callbacks = callbacks
-            )
-            3 -> InflectionQuizBody(
-                state = state,
-                showStress = showStress,
-                callbacks = callbacks
-            )
-            else -> GrammarGuidesList(
-                guides = grammarGuides,
-                showStress = showStress,
-                callbacks = callbacks
-            )
+            AnimatedContent(
+                targetState = modeIndex,
+                transitionSpec = {
+                    val dir = if (targetState > initialState) 1 else -1
+                    (fadeIn(tween(EditorialMotion.TAB_DURATION_MS, easing = EditorialMotion.EditorialEasing)) +
+                        slideInHorizontally(
+                            tween(EditorialMotion.TAB_DURATION_MS, easing = EditorialMotion.EditorialEasing),
+                            initialOffsetX = { (it * 0.04f * dir).roundToInt() }
+                        )) togetherWith
+                        (fadeOut(tween(140)) +
+                            slideOutHorizontally(tween(140), targetOffsetX = { -(it * 0.04f * dir).roundToInt() }))
+                },
+                label = "quizModeTransition"
+            ) { activeMode ->
+                when (activeMode) {
+                    in 0..2 -> ExamDrillsList(
+                        drills = examState.drills,
+                        drillType = examState.selectedType,
+                        showStress = showStress,
+                        callbacks = callbacks
+                    )
+                    3 -> InflectionQuizBody(
+                        state = state,
+                        showStress = showStress,
+                        callbacks = callbacks
+                    )
+                    else -> GrammarGuidesList(
+                        guides = grammarGuides,
+                        showStress = showStress,
+                        callbacks = callbacks
+                    )
+                }
+            }
         }
     }
 }
@@ -246,7 +278,11 @@ private fun ExamDrillEntry(
             Text(if (revealed) "收起标准答案与解析" else "核对标准答案与重音")
         }
 
-        AnimatedVisibility(visible = revealed) {
+        AnimatedVisibility(
+            visible = revealed,
+            enter = expandVertically(EditorialMotion.GentleIntSizeSpring) + fadeIn(tween(180)),
+            exit = shrinkVertically(EditorialMotion.GentleIntSizeSpring) + fadeOut(tween(140))
+        ) {
             Column(
                 modifier = Modifier.fillMaxWidth(),
                 verticalArrangement = Arrangement.spacedBy(8.dp)
@@ -377,94 +413,113 @@ private fun InflectionQuizBody(
             return
         }
 
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(horizontal = 18.dp),
-            verticalArrangement = Arrangement.spacedBy(10.dp)
-        ) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                EditorialPill(text = question.category.labelZh, selected = true)
-                question.audioPath?.let { path ->
-                    IconButton(onClick = { callbacks.onPlayAudio(path) }) {
-                        Icon(
-                            Icons.AutoMirrored.Filled.VolumeUp,
-                            contentDescription = "听原音",
-                            tint = colors.primary
-                        )
-                    }
-                }
-            }
-
-            Text(
-                text = question.promptZh,
-                style = MaterialTheme.typography.titleMedium,
-                fontWeight = FontWeight.SemiBold
-            )
-            StressedRussianText(
-                text = question.stemRuStressed,
-                style = MaterialTheme.typography.headlineSmall.copy(fontSize = 26.sp),
-                showStress = showStress
-            )
-            question.contextRuStressed?.let { ctx ->
-                StressedRussianText(
-                    text = ctx,
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = colors.onSurfaceVariant,
-                    showStress = showStress
-                )
-            }
-            HorizontalDivider(color = colors.outlineVariant)
-        }
-
-        Column(
-            Modifier
-                .fillMaxWidth()
-                .padding(horizontal = 18.dp)
-                .selectableGroup()
-        ) {
-            question.options.forEachIndexed { idx, opt ->
-                AnswerRow(
-                    index = idx,
-                    chosen = state.selectedIndex,
-                    correctIndex = question.correctIndex,
-                    revealed = state.selectedIndex != null,
-                    onSelect = callbacks.onSelectQuizOption
-                ) {
-                    StressedRussianText(opt, style = MaterialTheme.typography.bodyLarge, showStress = showStress)
-                }
-            }
-        }
-
-        if (state.selectedIndex != null) {
+        AnimatedContent(
+            targetState = question.id,
+            transitionSpec = {
+                (fadeIn(tween(EditorialMotion.CARD_DURATION_MS, easing = EditorialMotion.EditorialEasing)) +
+                    slideInHorizontally(
+                        tween(EditorialMotion.CARD_DURATION_MS, easing = EditorialMotion.EditorialEasing),
+                        initialOffsetX = { (it * 0.04f).roundToInt() }
+                    )) togetherWith
+                    (fadeOut(tween(140)) +
+                        slideOutHorizontally(tween(140), targetOffsetX = { -(it * 0.04f).roundToInt() }))
+            },
+            label = "quizQuestionTransition"
+        ) { _ ->
             Column(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 18.dp),
-                verticalArrangement = Arrangement.spacedBy(10.dp)
+                modifier = Modifier.fillMaxWidth(),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                LeftRuledBlock(
-                    background = colors.surfaceVariant,
-                    ruleColor = colors.primary
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 18.dp),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        EditorialPill(text = question.category.labelZh, selected = true)
+                        question.audioPath?.let { path ->
+                            IconButton(onClick = { callbacks.onPlayAudio(path) }) {
+                                Icon(
+                                    Icons.AutoMirrored.Filled.VolumeUp,
+                                    contentDescription = "听原音",
+                                    tint = colors.primary
+                                )
+                            }
+                        }
+                    }
+
                     Text(
-                        text = "语法解析",
-                        style = MaterialTheme.typography.labelLarge,
-                        color = colors.primary,
+                        text = question.promptZh,
+                        style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.SemiBold
                     )
-                    Text(question.explanationZh, style = MaterialTheme.typography.bodyMedium)
+                    StressedRussianText(
+                        text = question.stemRuStressed,
+                        style = MaterialTheme.typography.headlineSmall.copy(fontSize = 26.sp),
+                        showStress = showStress
+                    )
+                    question.contextRuStressed?.let { ctx ->
+                        StressedRussianText(
+                            text = ctx,
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = colors.onSurfaceVariant,
+                            showStress = showStress
+                        )
+                    }
+                    HorizontalDivider(color = colors.outlineVariant)
                 }
-                Button(
-                    onClick = callbacks.onNextQuizQuestion,
-                    modifier = Modifier.fillMaxWidth(),
-                    shape = RoundedCornerShape(3.dp)
+
+                Column(
+                    Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 18.dp)
+                        .selectableGroup()
                 ) {
-                    Text("下一题")
+                    question.options.forEachIndexed { idx, opt ->
+                        AnswerRow(
+                            index = idx,
+                            chosen = state.selectedIndex,
+                            correctIndex = question.correctIndex,
+                            revealed = state.selectedIndex != null,
+                            onSelect = callbacks.onSelectQuizOption
+                        ) {
+                            StressedRussianText(opt, style = MaterialTheme.typography.bodyLarge, showStress = showStress)
+                        }
+                    }
+                }
+
+                if (state.selectedIndex != null) {
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 18.dp),
+                        verticalArrangement = Arrangement.spacedBy(10.dp)
+                    ) {
+                        LeftRuledBlock(
+                            background = colors.surfaceVariant,
+                            ruleColor = colors.primary
+                        ) {
+                            Text(
+                                text = "语法解析",
+                                style = MaterialTheme.typography.labelLarge,
+                                color = colors.primary,
+                                fontWeight = FontWeight.SemiBold
+                            )
+                            Text(question.explanationZh, style = MaterialTheme.typography.bodyMedium)
+                        }
+                        Button(
+                            onClick = callbacks.onNextQuizQuestion,
+                            modifier = Modifier.fillMaxWidth().editorialPressScale(0.97f),
+                            shape = RoundedCornerShape(3.dp)
+                        ) {
+                            Text("下一题")
+                        }
+                    }
                 }
             }
         }
@@ -576,7 +631,11 @@ private fun GrammarGuideEntry(
             color = colors.primary
         )
 
-        AnimatedVisibility(visible = expanded) {
+        AnimatedVisibility(
+            visible = expanded,
+            enter = expandVertically(EditorialMotion.GentleIntSizeSpring) + fadeIn(tween(180)),
+            exit = shrinkVertically(EditorialMotion.GentleIntSizeSpring) + fadeOut(tween(140))
+        ) {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 EditorialMarkdownContent(
                     markdown = guide.summaryMd,

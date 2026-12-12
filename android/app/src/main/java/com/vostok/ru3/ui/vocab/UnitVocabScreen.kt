@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -61,10 +62,13 @@ fun UnitVocabScreen(
     val colors = MaterialTheme.colorScheme
     val maxUnit = state.loadedUnits.maxOrNull() ?: 12
 
-    Column(
-        modifier = modifier.fillMaxSize(),
-        verticalArrangement = Arrangement.spacedBy(8.dp)
-    ) {
+    Box(modifier = modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
+        Column(
+            modifier = Modifier
+                .widthIn(max = 820.dp)
+                .fillMaxSize(),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
         Column(Modifier.padding(horizontal = 18.dp)) {
             PageHeading("单元词库") {
                 UnitPicker(state.selectedUnit, state.loadedUnits, callbacks.onSelectUnit)
@@ -192,5 +196,6 @@ fun UnitVocabScreen(
                 }
             }
         }
+    }
     }
 }

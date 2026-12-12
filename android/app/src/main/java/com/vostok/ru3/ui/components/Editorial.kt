@@ -1,5 +1,7 @@
 package com.vostok.ru3.ui.components
 
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
@@ -18,6 +20,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
@@ -47,22 +50,126 @@ fun EditorialNavigation(selected: Int, select: (Int) -> Unit) {
         Row(Modifier.fillMaxWidth().selectableGroup()) {
             tabs.forEachIndexed { index, (label, icon) ->
                 val active = selected == index
-                val tint = if (active) colors.primary else colors.onSurfaceVariant
+                val tint by animateColorAsState(
+                    targetValue = if (active) colors.primary else colors.onSurfaceVariant,
+                    animationSpec = EditorialMotion.ColorSpec,
+                    label = "navTint"
+                )
+                val barScale by animateFloatAsState(
+                    targetValue = if (active) 1f else 0f,
+                    animationSpec = EditorialMotion.SnappySpring,
+                    label = "navIndicator"
+                )
                 Column(
                     Modifier.weight(1f).selectable(active, role = Role.Tab) { select(index) }
                         .heightIn(min = 66.dp).padding(bottom = 6.dp),
                     horizontalAlignment = Alignment.CenterHorizontally
                 ) {
-                    Spacer(Modifier.width(48.dp).height(2.dp).background(
-                        if (active) tint else colors.surface
-                    ))
+                    Spacer(
+                        Modifier.width(48.dp).height(2.dp)
+                            .graphicsLayer {
+                                scaleX = barScale
+                                alpha = barScale
+                            }
+                            .background(colors.primary)
+                    )
                     Spacer(Modifier.height(8.dp))
                     Icon(icon, contentDescription = null, tint = tint, modifier = Modifier.size(23.dp))
-                    Text(label, fontSize = 12.sp, lineHeight = 20.sp, color = tint,
-                        fontWeight = if (active) FontWeight.SemiBold else FontWeight.Normal)
+                    Text(
+                        label, fontSize = 12.sp, lineHeight = 20.sp, color = tint,
+                        fontWeight = if (active) FontWeight.SemiBold else FontWeight.Normal
+                    )
                 }
             }
         }
+    }
+}
+
+/**
+ * Vertical Editorial navigation rail used automatically on tablet screens (e.g. Xiaomi Pad 7S Pro >= 600dp).
+ */
+@Composable
+fun EditorialNavigationRail(selected: Int, select: (Int) -> Unit) {
+    val colors = MaterialTheme.colorScheme
+    Row(
+        Modifier
+            .fillMaxHeight()
+            .background(colors.surface)
+            .statusBarsPadding()
+            .navigationBarsPadding()
+    ) {
+        Column(
+            modifier = Modifier
+                .width(92.dp)
+                .fillMaxHeight()
+                .padding(vertical = 18.dp)
+                .selectableGroup(),
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            // Archival star emblem at top of rail
+            Canvas(Modifier.size(20.dp)) {
+                val r = size.width / 2f
+                drawPath(Path().apply {
+                    moveTo(r, 0f)
+                    lineTo(1.18f * r, .82f * r)
+                    lineTo(2 * r, r)
+                    lineTo(1.18f * r, 1.18f * r)
+                    lineTo(r, 2 * r)
+                    lineTo(.82f * r, 1.18f * r)
+                    lineTo(0f, r)
+                    lineTo(.82f * r, .82f * r)
+                    close()
+                }, colors.primary)
+            }
+            Spacer(Modifier.height(10.dp))
+
+            tabs.forEachIndexed { index, (label, icon) ->
+                val active = selected == index
+                val tint by animateColorAsState(
+                    targetValue = if (active) colors.primary else colors.onSurfaceVariant,
+                    animationSpec = EditorialMotion.ColorSpec,
+                    label = "railTint"
+                )
+                val barScale by animateFloatAsState(
+                    targetValue = if (active) 1f else 0f,
+                    animationSpec = EditorialMotion.SnappySpring,
+                    label = "railBar"
+                )
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .heightIn(min = 64.dp)
+                        .selectable(active, role = Role.Tab) { select(index) },
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Spacer(
+                        Modifier
+                            .width(2.5.dp)
+                            .height(34.dp)
+                            .graphicsLayer {
+                                scaleY = barScale
+                                alpha = barScale
+                            }
+                            .background(colors.primary)
+                    )
+                    Column(
+                        modifier = Modifier.weight(1f),
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.spacedBy(4.dp)
+                    ) {
+                        Icon(icon, contentDescription = null, tint = tint, modifier = Modifier.size(24.dp))
+                        Text(
+                            label,
+                            fontSize = 12.sp,
+                            color = tint,
+                            fontWeight = if (active) FontWeight.SemiBold else FontWeight.Normal
+                        )
+                    }
+                }
+            }
+        }
+        VerticalDivider(color = colors.outlineVariant)
     }
 }
 
@@ -70,8 +177,10 @@ fun EditorialNavigation(selected: Int, select: (Int) -> Unit) {
 fun PageHeading(title: String, trailing: @Composable () -> Unit = {}) {
     val colors = MaterialTheme.colorScheme
     Row(Modifier.fillMaxWidth().heightIn(min = 64.dp), verticalAlignment = Alignment.CenterVertically) {
-        Text(title, fontFamily = FontFamily.Serif, fontSize = if (title == "Восток") 33.sp else 25.sp,
-            color = colors.onSurface, letterSpacing = 0.sp)
+        Text(
+            title, fontFamily = FontFamily.Serif, fontSize = if (title == "Восток") 33.sp else 25.sp,
+            color = colors.onSurface, letterSpacing = 0.sp
+        )
         Spacer(Modifier.width(9.dp))
         Canvas(Modifier.size(18.dp)) {
             val r = size.width / 2
@@ -98,8 +207,11 @@ fun UnitPicker(unit: Int, loaded: List<Int>, select: (Int) -> Unit) {
     var expanded by remember { mutableStateOf(false) }
     fun name(number: Int) = if (number == 0) "全书串联" else "第 $number 课"
     Box {
-        Row(Modifier.clickable(role = Role.Button, onClickLabel = "切换课程") { expanded = true }
-            .heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) {
+        Row(
+            Modifier.clickable(role = Role.Button, onClickLabel = "切换课程") { expanded = true }
+                .heightIn(min = 48.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
             Text(name(unit), fontSize = 17.sp, fontWeight = FontWeight.Medium)
             Icon(Icons.Outlined.ExpandMore, null)
         }
@@ -144,14 +256,24 @@ fun AnswerRow(
     val correct = revealed && index == correctIndex
     val wrong = revealed && chosen == index && !correct
     val colors = MaterialTheme.colorScheme
-    val tint = if (correct) VostokColors.SuccessSage else colors.primary
-    val fill = when {
-        correct -> VostokColors.SuccessContainer
-        wrong -> VostokColors.ErrorContainer
-        else -> colors.surface
-    }
+    val tint by animateColorAsState(
+        targetValue = if (correct) VostokColors.SuccessSage else colors.primary,
+        animationSpec = EditorialMotion.ColorSpec,
+        label = "rowTint"
+    )
+    val fill by animateColorAsState(
+        targetValue = when {
+            correct -> VostokColors.SuccessContainer
+            wrong -> VostokColors.ErrorContainer
+            else -> colors.surface
+        },
+        animationSpec = EditorialMotion.ColorSpec,
+        label = "rowFill"
+    )
     Row(
-        Modifier.fillMaxWidth().background(fill)
+        Modifier.fillMaxWidth()
+            .editorialPressScale(if (revealed) 1f else 0.985f)
+            .background(fill)
             .selectable(chosen == index, enabled = !revealed, role = Role.RadioButton) { onSelect(index) }
             .semantics {
                 if (correct) stateDescription = "正确答案"
@@ -160,15 +282,20 @@ fun AnswerRow(
             .heightIn(min = minHeight).padding(horizontal = 7.dp, vertical = 9.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
-        Text(('A' + index).toString(), fontFamily = FontFamily.Serif, fontStyle = FontStyle.Italic,
-            fontSize = 21.sp, color = tint, modifier = Modifier.width(36.dp))
+        Text(
+            ('A' + index).toString(), fontFamily = FontFamily.Serif, fontStyle = FontStyle.Italic,
+            fontSize = 21.sp, color = tint, modifier = Modifier.width(36.dp)
+        )
         Box(Modifier.weight(1f)) { content() }
         Spacer(Modifier.width(8.dp))
-        Icon(when {
-            correct -> Icons.Outlined.CheckCircle
-            wrong -> Icons.Outlined.Cancel
-            else -> Icons.Outlined.RadioButtonUnchecked
-        }, null, tint = if (correct || wrong) tint else colors.outline, modifier = Modifier.size(20.dp))
+        Icon(
+            when {
+                correct -> Icons.Outlined.CheckCircle
+                wrong -> Icons.Outlined.Cancel
+                else -> Icons.Outlined.RadioButtonUnchecked
+            },
+            null, tint = if (correct || wrong) tint else colors.outline, modifier = Modifier.size(20.dp)
+        )
     }
     HorizontalDivider()
 }
@@ -185,6 +312,16 @@ fun SectionTabs(labels: List<String>, selected: Int, onSelect: (Int) -> Unit) {
     ) {
         labels.forEachIndexed { index, label ->
             val active = index == selected
+            val labelColor by animateColorAsState(
+                targetValue = if (active) colors.primary else colors.onSurfaceVariant,
+                animationSpec = EditorialMotion.ColorSpec,
+                label = "tabColor"
+            )
+            val indicatorScale by animateFloatAsState(
+                targetValue = if (active) 1f else 0f,
+                animationSpec = EditorialMotion.SnappySpring,
+                label = "tabBar"
+            )
             Box(
                 Modifier.weight(1f).fillMaxHeight().heightIn(min = 48.dp)
                     .selectable(active, role = Role.Tab) { if (!active) onSelect(index) },
@@ -192,7 +329,7 @@ fun SectionTabs(labels: List<String>, selected: Int, onSelect: (Int) -> Unit) {
             ) {
                 Text(
                     label,
-                    color = if (active) colors.primary else colors.onSurfaceVariant,
+                    color = labelColor,
                     fontSize = if (dense) 12.sp else 13.sp,
                     lineHeight = 18.sp,
                     maxLines = 1,
@@ -202,8 +339,15 @@ fun SectionTabs(labels: List<String>, selected: Int, onSelect: (Int) -> Unit) {
                     fontWeight = if (active) FontWeight.Bold else FontWeight.Normal,
                     modifier = Modifier.padding(horizontal = 2.dp, vertical = 10.dp)
                 )
-                if (active) Spacer(Modifier.align(Alignment.BottomCenter).fillMaxWidth(.76f)
-                    .height(2.dp).background(colors.primary))
+                Spacer(
+                    Modifier.align(Alignment.BottomCenter).fillMaxWidth(.76f)
+                        .height(2.dp)
+                        .graphicsLayer {
+                            scaleX = indicatorScale
+                            alpha = indicatorScale
+                        }
+                        .background(colors.primary)
+                )
             }
         }
     }
@@ -217,11 +361,24 @@ fun EditorialPill(
     modifier: Modifier = Modifier
 ) {
     val colors = MaterialTheme.colorScheme
-    val fill = if (selected) colors.primaryContainer else colors.surface
-    val border = if (selected) colors.primary else colors.outlineVariant
-    val fg = if (selected) colors.primary else colors.onSurfaceVariant
+    val fill by animateColorAsState(
+        targetValue = if (selected) colors.primaryContainer else colors.surface,
+        animationSpec = EditorialMotion.ColorSpec,
+        label = "pillFill"
+    )
+    val border by animateColorAsState(
+        targetValue = if (selected) colors.primary else colors.outlineVariant,
+        animationSpec = EditorialMotion.ColorSpec,
+        label = "pillBorder"
+    )
+    val fg by animateColorAsState(
+        targetValue = if (selected) colors.primary else colors.onSurfaceVariant,
+        animationSpec = EditorialMotion.ColorSpec,
+        label = "pillFg"
+    )
+    val interactiveModifier = if (onClick != null) modifier.editorialPressScale(0.96f) else modifier
     Surface(
-        modifier = modifier,
+        modifier = interactiveModifier,
         color = fill,
         contentColor = fg,
         shape = RoundedCornerShape(3.dp),
@@ -276,8 +433,13 @@ fun EditorialSectionHeader(
 @Composable
 fun EditorialProgressBar(progress: Float, modifier: Modifier = Modifier) {
     val colors = MaterialTheme.colorScheme
+    val animatedProgress by animateFloatAsState(
+        targetValue = progress.coerceIn(0f, 1f),
+        animationSpec = EditorialMotion.SnappySpring,
+        label = "editorialProgress"
+    )
     LinearProgressIndicator(
-        progress = { progress.coerceIn(0f, 1f) },
+        progress = { animatedProgress },
         modifier = modifier.fillMaxWidth().height(4.dp),
         color = colors.primary,
         trackColor = colors.outlineVariant,

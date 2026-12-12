@@ -3,6 +3,7 @@ package com.vostok.ru3.ui.progress
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -11,6 +12,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
@@ -41,6 +43,7 @@ import com.vostok.ru3.ui.components.posLabelZh
 fun ProgressScreen(
     state: ProgressUiState,
     showStress: Boolean,
+    refreshRateHz: Int = 60,
     callbacks: VostokUiCallbacks,
     modifier: Modifier = Modifier
 ) {
@@ -48,55 +51,58 @@ fun ProgressScreen(
     val totalMastered = state.unitMasteries.sumOf { it.mastered }
     val colors = MaterialTheme.colorScheme
 
-    Column(
-        modifier = modifier
-            .fillMaxSize()
-            .verticalScroll(rememberScrollState())
-            .padding(horizontal = 18.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp)
+    BoxWithConstraints(
+        modifier = modifier.fillMaxSize(),
+        contentAlignment = Alignment.TopCenter
     ) {
-        Column {
-            PageHeading("学习进度")
-            Text(
-                text = "全书 ${state.unitMasteries.size} 课 · 共 $totalWords 词",
-                modifier = Modifier.padding(top = 10.dp),
-                style = MaterialTheme.typography.bodyMedium,
-                color = colors.onSurfaceVariant
-            )
-        }
+        val isWide = maxWidth >= 600.dp
 
-        Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(18.dp)
-            ) {
-                EditorialStat(
-                    title = "今日已学",
-                    value = "${state.studiedToday} / ${state.dailyGoal}",
-                    modifier = Modifier.weight(1f)
-                )
-                EditorialStat(
-                    title = "待复习",
-                    value = "${state.dueCount} 词",
-                    modifier = Modifier.weight(1f)
-                )
-            }
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(18.dp)
-            ) {
-                EditorialStat(
-                    title = "连续打卡",
-                    value = "${state.streakDays} 天",
-                    modifier = Modifier.weight(1f)
-                )
-                EditorialStat(
-                    title = "全书掌握",
-                    value = "$totalMastered / $totalWords",
-                    modifier = Modifier.weight(1f)
+        Column(
+            modifier = Modifier
+                .widthIn(max = 820.dp)
+                .fillMaxWidth()
+                .verticalScroll(rememberScrollState())
+                .padding(horizontal = 18.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            Column {
+                PageHeading("学习进度")
+                Text(
+                    text = "全书 ${state.unitMasteries.size} 课 · 共 $totalWords 词",
+                    modifier = Modifier.padding(top = 10.dp),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = colors.onSurfaceVariant
                 )
             }
-        }
+
+            if (isWide) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(18.dp)
+                ) {
+                    EditorialStat("今日已学", "${state.studiedToday} / ${state.dailyGoal}", Modifier.weight(1f))
+                    EditorialStat("待复习", "${state.dueCount} 词", Modifier.weight(1f))
+                    EditorialStat("连续打卡", "${state.streakDays} 天", Modifier.weight(1f))
+                    EditorialStat("全书掌握", "$totalMastered / $totalWords", Modifier.weight(1f))
+                }
+            } else {
+                Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(18.dp)
+                    ) {
+                        EditorialStat("今日已学", "${state.studiedToday} / ${state.dailyGoal}", Modifier.weight(1f))
+                        EditorialStat("待复习", "${state.dueCount} 词", Modifier.weight(1f))
+                    }
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(18.dp)
+                    ) {
+                        EditorialStat("连续打卡", "${state.streakDays} 天", Modifier.weight(1f))
+                        EditorialStat("全书掌握", "$totalMastered / $totalWords", Modifier.weight(1f))
+                    }
+                }
+            }
 
         EditorialSectionHeader(
             title = "各单元掌握进度",
@@ -196,7 +202,7 @@ fun ProgressScreen(
         Spacer(modifier = Modifier.height(6.dp))
         HorizontalDivider(color = colors.outlineVariant)
         Text(
-            text = "Восток 东方3 · v${BuildConfig.VERSION_NAME}",
+            text = "Восток 东方3 · v${BuildConfig.VERSION_NAME} · ${refreshRateHz}Hz",
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(vertical = 8.dp),
@@ -206,6 +212,7 @@ fun ProgressScreen(
             color = colors.onSurfaceVariant
         )
         Spacer(modifier = Modifier.height(10.dp))
+        }
     }
 }
 
