@@ -21,8 +21,8 @@
 | **教材 PDF** | ✅ 就绪 | `C:\Users\Jinbao\Downloads\Documents\大学俄语东方（新版）学生用书3.pdf`（425.75 MB，298 页，600 DPI 纯扫描版，无文字层） |
 | **Python 3.12** | ✅ 已安装 | 已带 `pymupdf`、`pypdf`、`PIL`、`sqlite3`；需在 `pipeline/.venv` 安装 `edge-tts`、`pymorphy3`、`pymorphy3-dicts-ru`、`jsonschema` |
 | **Git / Node.js / winget** | ✅ 已安装 | 可正常版本控制 |
-| **JDK 17+ (`java`/`javac`)** | ❌ 未安装 | Android Gradle 构建必需；建议用 `winget install Microsoft.OpenJDK.17` |
-| **Android SDK / CLI / adb** | ❌ 未安装 | 需安装 Android Studio 或 `android` CLI + `platforms;android-35`、`build-tools;35.0.0`、`platform-tools`；并在 `android/local.properties` 配置 `sdk.dir`（以及生成 Gradle Wrapper） |
+| **JDK 17+ (`java`/`javac`)** | ✅ 已安装 | Microsoft OpenJDK `17.0.21.1`（`JAVA_HOME=C:\Program Files\Microsoft\jdk-17.0.21.103-hotspot\`） |
+| **Android SDK / CLI / adb** | ✅ 已安装 | `android` CLI `1.1.17123800`；已装 `platforms/android-35`、`build-tools/35.0.0`、`platform-tools`（`adb 37.0.3`）、`cmdline-tools/latest`；已配置 `android/local.properties`（`sdk.dir=C:/Users/Jinbao/AppData/Local/Android/Sdk`），后续首次构建时可生成 Gradle Wrapper |
 | **FFmpeg** | ❌ 未安装 | 可选（若需把 `edge-tts` 的 MP3 进一步压缩为低码率 MP3/Opus 时使用） |
 
 ---
