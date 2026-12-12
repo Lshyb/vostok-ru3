@@ -1,0 +1,4333 @@
+{
+  "unit_number": 1,
+  "unit_title_ru": "ПОРТРЕТ, ВНЕШНОСТЬ ЧЕЛОВЕКА",
+  "unit_title_zh": "人物肖像与外貌",
+  "source_pdf_pages": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "words": [
+    {
+      "id": "u01_vneshnost_noun",
+      "unit": 1,
+      "lemma": "внешность",
+      "lemma_stressed": "вне́шность",
+      "pos": "noun",
+      "meaning_zh": "外表，外貌",
+      "textbook_note": "[阴] 对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p001",
+          "ru_stressed": "описа́ние вне́шности челове́ка",
+          "zh": "描写人的外貌",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u01_p002",
+          "ru_stressed": "краси́вая вне́шность",
+          "zh": "漂亮的外貌",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_19",
+          "ru_stressed": "Но э́то не то́лько потому́, что мне нра́вится его́ вне́шность. Я рад, что мне есть на кого́ равня́ться.",
+          "zh": "但这不仅是因为我喜欢他的外貌。我很高兴自己有可以效仿看齐的榜样。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_rost_noun",
+      "unit": 1,
+      "lemma": "рост",
+      "lemma_stressed": "рост",
+      "pos": "noun",
+      "meaning_zh": "身高；生长",
+      "textbook_note": "[阳] 对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p003",
+          "ru_stressed": "сре́днего ро́ста",
+          "zh": "中等个子的",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u01_p004",
+          "ru_stressed": "высо́кого ро́ста",
+          "zh": "高个子的",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d1_03",
+          "ru_stressed": "Ему́ лет три́дцать. Сре́днего ро́ста.",
+          "zh": "他大概三十岁，中等个子。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 2,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_01",
+          "ru_stressed": "Он высо́кого ро́ста? — Да, он высо́кий. — Нет, он невысо́кого ро́ста.",
+          "zh": "他个子高吗？——是的，他很高。——不，他个子不高。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 4,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_khudoi_adj",
+      "unit": 1,
+      "lemma": "худой",
+      "lemma_stressed": "худо́й",
+      "pos": "adj",
+      "meaning_zh": "瘦的，消瘦的",
+      "textbook_note": "对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p005",
+          "ru_stressed": "худо́е телосложе́ние",
+          "zh": "消瘦的身材",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u01_p006",
+          "ru_stressed": "худо́й молодо́й челове́к",
+          "zh": "消瘦的年轻人",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d1_04",
+          "ru_stressed": "Худо́й? По́лный? — Скоре́е, худо́й.",
+          "zh": "瘦吗？还是胖？——确切地说，偏瘦。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 2,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_polnyi_adj",
+      "unit": 1,
+      "lemma": "полный",
+      "lemma_stressed": "по́лный",
+      "pos": "adj",
+      "meaning_zh": "（肥）胖的；丰满的；完全的",
+      "textbook_note": "对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p007",
+          "ru_stressed": "по́лные гу́бы",
+          "zh": "丰满的嘴唇",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u01_p008",
+          "ru_stressed": "по́лное лицо́",
+          "zh": "圆胖的脸",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d1_04",
+          "ru_stressed": "Худо́й? По́лный? — Скоре́е, худо́й.",
+          "zh": "瘦吗？还是胖？——确切地说，偏瘦。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 2,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_skoree_adv",
+      "unit": 1,
+      "lemma": "скорее",
+      "lemma_stressed": "скоре́е",
+      "pos": "adv",
+      "meaning_zh": "确切地说；较快地",
+      "textbook_note": "对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p009",
+          "ru_stressed": "скоре́е се́рого цве́та",
+          "zh": "更偏灰色",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d1_04",
+          "ru_stressed": "Худо́й? По́лный? — Скоре́е, худо́й.",
+          "zh": "瘦吗？还是胖？——确切地说，偏瘦。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 2,
+          "audio_path": null
+        },
+        {
+          "id": "u01_t1_04",
+          "ru_stressed": "Ве́чером и́ли в па́смурную пого́ду его́ глаза́ скоре́е се́рого цве́та, но у́тром и при я́рком дневно́м све́те они́ я́рко-голубы́е.",
+          "zh": "傍晚或阴天时，他的眼睛更偏灰色，但在清晨和明亮的日光下则是亮蓝色的。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_volosy_noun",
+      "unit": 1,
+      "lemma": "волосы",
+      "lemma_stressed": "во́лосы",
+      "pos": "noun",
+      "meaning_zh": "头发",
+      "textbook_note": "[复] 对话生词（Book p.3），常用复数",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "pl",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p010",
+          "ru_stressed": "све́тлые во́лосы",
+          "zh": "浅色头发",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u01_p011",
+          "ru_stressed": "кашта́новые во́лосы",
+          "zh": "栗色头发",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d1_05",
+          "ru_stressed": "У него́ све́тлые во́лосы, ещё светле́е, чем у тебя́.",
+          "zh": "他有一头浅色头发，比你的还要浅。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 2,
+          "audio_path": null
+        },
+        {
+          "id": "u01_t1_07",
+          "ru_stressed": "У па́пы жёсткие во́лосы кашта́нового цве́та. Постри́жен он ко́ротко и таку́ю стри́жку но́сит, ско́лько я его́ по́мню.",
+          "zh": "爸爸的头发是浓密硬挺的栗色短发。从我记事起，他就一直留着这样的短发。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_16",
+          "ru_stressed": "У него́ бы́ли кудря́вые ру́сые во́лосы и све́тлые глаза́.",
+          "zh": "他长着卷曲的浅褐色头发和浅色的眼睛。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 2,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_karii_adj",
+      "unit": 1,
+      "lemma": "карий",
+      "lemma_stressed": "ка́рий",
+      "pos": "adj",
+      "meaning_zh": "（指人的眼睛）暗棕色的，深棕色的",
+      "textbook_note": "对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p012",
+          "ru_stressed": "ка́рие глаза́",
+          "zh": "深棕色眼睛",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u01_p013",
+          "ru_stressed": "све́тло-ка́рие глаза́",
+          "zh": "浅棕色眼睛",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d1_06",
+          "ru_stressed": "Ка́рие, больши́е. И у него́ пра́вильные черты́ лица́.",
+          "zh": "深棕色的，大眼睛。而且他的五官很端正。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 2,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_pravilnyi_adj",
+      "unit": 1,
+      "lemma": "правильный",
+      "lemma_stressed": "пра́вильный",
+      "pos": "adj",
+      "meaning_zh": "端正的；正确的",
+      "textbook_note": "对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p014",
+          "ru_stressed": "пра́вильные черты́ лица́",
+          "zh": "端正的五官",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d1_06",
+          "ru_stressed": "Ка́рие, больши́е. И у него́ пра́вильные черты́ лица́.",
+          "zh": "深棕色的，大眼睛。而且他的五官很端正。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 2,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_cherta_noun",
+      "unit": 1,
+      "lemma": "черта",
+      "lemma_stressed": "черта́",
+      "pos": "noun",
+      "meaning_zh": "脸型；特点",
+      "textbook_note": "[阴] 对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p015",
+          "ru_stressed": "гла́вные черты́",
+          "zh": "主要特征",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d1_06",
+          "ru_stressed": "Ка́рие, больши́е. И у него́ пра́вильные черты́ лица́.",
+          "zh": "深棕色的，大眼睛。而且他的五官很端正。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 2,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_dvoyurodnyi_adj",
+      "unit": 1,
+      "lemma": "двоюродный",
+      "lemma_stressed": "двою́родный",
+      "pos": "adj",
+      "meaning_zh": "叔伯的，堂亲的，表亲的",
+      "textbook_note": "对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p016",
+          "ru_stressed": "двою́родный брат",
+          "zh": "堂/表兄弟",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u01_p017",
+          "ru_stressed": "двою́родная сестра́",
+          "zh": "堂/表姐妹",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d1_07",
+          "ru_stressed": "А, поняла́, э́то Ю́ра, мой двою́родный брат.",
+          "zh": "啊，我明白了，那是尤拉，我的表哥（表弟）。",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 2,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_tolstyi_adj",
+      "unit": 1,
+      "lemma": "толстый",
+      "lemma_stressed": "то́лстый",
+      "pos": "adj",
+      "meaning_zh": "胖的；厚的",
+      "textbook_note": "对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p018",
+          "ru_stressed": "то́лстый дед",
+          "zh": "胖老爷爷",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_11",
+          "ru_stressed": "Дед был то́лстый, с огро́мными уса́ми и больши́м кра́сным но́сом.",
+          "zh": "老爷爷很胖，留着浓密的大胡子，长着一个大红鼻子。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 11,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_korenastyi_adj",
+      "unit": 1,
+      "lemma": "коренастый",
+      "lemma_stressed": "корена́стый",
+      "pos": "adj",
+      "meaning_zh": "身材不高而结实的，矮壮的",
+      "textbook_note": "对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p019",
+          "ru_stressed": "корена́стое телосложе́ние",
+          "zh": "矮壮的体格",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d1_04",
+          "ru_stressed": "Худо́й? По́лный? — Скоре́е, худо́й.",
+          "zh": "瘦吗？还是胖？——确切地说，偏瘦。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 2,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_kudryavyi_adj",
+      "unit": 1,
+      "lemma": "кудрявый",
+      "lemma_stressed": "кудря́вый",
+      "pos": "adj",
+      "meaning_zh": "卷曲的，生有卷发的",
+      "textbook_note": "对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p020",
+          "ru_stressed": "кудря́вые во́лосы",
+          "zh": "卷发",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_02",
+          "ru_stressed": "Э́то стро́йная де́вушка. Она́ с кудря́выми и ры́жими волоса́ми.",
+          "zh": "这是一位身材苗条的姑娘。她长着一头卷曲的棕红色头发。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 5,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_16",
+          "ru_stressed": "У него́ бы́ли кудря́вые ру́сые во́лосы и све́тлые глаза́.",
+          "zh": "他长着卷曲的浅褐色头发和浅色的眼睛。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 2,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_dlinnyi_adj",
+      "unit": 1,
+      "lemma": "длинный",
+      "lemma_stressed": "дли́нный",
+      "pos": "adj",
+      "meaning_zh": "长的",
+      "textbook_note": "对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p021",
+          "ru_stressed": "дли́нные ресни́цы",
+          "zh": "长睫毛",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u01_p022",
+          "ru_stressed": "дли́нный нос",
+          "zh": "长鼻子",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_02",
+          "ru_stressed": "У па́пы глубо́кие голубы́е глаза́ с дли́нными и густы́ми ресни́цами.",
+          "zh": "爸爸有一双深邃的蓝眼睛，长着又长又浓密的睫毛。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_17",
+          "ru_stressed": "Она́ шате́нка с дли́нными кашта́новыми волоса́ми, завя́занными в ко́нский хвост.",
+          "zh": "她是栗色头发的女生，长发扎成了马尾巴。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 3,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_rusyi_adj",
+      "unit": 1,
+      "lemma": "русый",
+      "lemma_stressed": "ру́сый",
+      "pos": "adj",
+      "meaning_zh": "淡褐色的（指毛发）",
+      "textbook_note": "对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p023",
+          "ru_stressed": "ру́сые во́лосы",
+          "zh": "淡褐色头发",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_16",
+          "ru_stressed": "У него́ бы́ли кудря́вые ру́сые во́лосы и све́тлые глаза́.",
+          "zh": "他长着卷曲的浅褐色头发和浅色的眼睛。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 2,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_ryzhii_adj",
+      "unit": 1,
+      "lemma": "рыжий",
+      "lemma_stressed": "ры́жий",
+      "pos": "adj",
+      "meaning_zh": "棕红色的（指毛发）",
+      "textbook_note": "对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p024",
+          "ru_stressed": "ры́жие во́лосы",
+          "zh": "棕红色头发",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_02",
+          "ru_stressed": "Э́то стро́йная де́вушка. Она́ с кудря́выми и ры́жими волоса́ми.",
+          "zh": "这是一位身材苗条的姑娘。她长着一头卷曲的棕红色头发。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 5,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_goluboi_adj",
+      "unit": 1,
+      "lemma": "голубой",
+      "lemma_stressed": "голубо́й",
+      "pos": "adj",
+      "meaning_zh": "浅蓝色的，天蓝色的",
+      "textbook_note": "对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p025",
+          "ru_stressed": "голубы́е глаза́",
+          "zh": "蓝眼睛",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u01_p026",
+          "ru_stressed": "я́рко-голубы́е глаза́",
+          "zh": "亮蓝色眼睛",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_02",
+          "ru_stressed": "У па́пы глубо́кие голубы́е глаза́ с дли́нными и густы́ми ресни́цами.",
+          "zh": "爸爸有一双深邃的蓝眼睛，长着又长又浓密的睫毛。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        },
+        {
+          "id": "u01_t1_04",
+          "ru_stressed": "Ве́чером и́ли в па́смурную пого́ду его́ глаза́ скоре́е се́рого цве́та, но у́тром и при я́рком дневно́м све́те они́ я́рко-голубы́е.",
+          "zh": "傍晚或阴天时，他的眼睛更偏灰色，但在清晨和明亮的日光下则是亮蓝色的。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_zelyonyi_adj",
+      "unit": 1,
+      "lemma": "зелёный",
+      "lemma_stressed": "зелёный",
+      "pos": "adj",
+      "meaning_zh": "绿色的",
+      "textbook_note": "对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p027",
+          "ru_stressed": "зелёные глаза́",
+          "zh": "绿眼睛",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_11",
+          "ru_stressed": "Дед был то́лстый, с огро́мными уса́ми и больши́м кра́сным но́сом.",
+          "zh": "老爷爷很胖，留着浓密的大胡子，长着一个大红鼻子。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 11,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_chyornyi_adj",
+      "unit": 1,
+      "lemma": "чёрный",
+      "lemma_stressed": "чёрный",
+      "pos": "adj",
+      "meaning_zh": "黑色的；黑暗的；艰难的",
+      "textbook_note": "对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p028",
+          "ru_stressed": "чёрные бро́ви",
+          "zh": "黑眉毛",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u01_p029",
+          "ru_stressed": "в чёрном пла́тье",
+          "zh": "穿着黑连衣裙",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d2_04",
+          "ru_stressed": "А та стро́йная де́вушка, блонди́нка, в чёрном пла́тье?",
+          "zh": "那位身材苗条、穿黑连衣裙的金发姑娘呢？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 2,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_13",
+          "ru_stressed": "Я обрати́л внима́ние на его́ высо́кий гла́дкий лоб, густы́е чёрные бро́ви и прямо́й уве́ренный взгляд.",
+          "zh": "我注意到他宽阔光滑的额头、浓黑的眉毛和坦率自信的目光。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 11,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_18",
+          "ru_stressed": "Он широкопле́чий брюне́т с чёрными глаза́ми и коро́ткими волоса́ми.",
+          "zh": "他是个宽肩的黑发男子，黑眼睛，短发。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 3,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_vecherinka_noun",
+      "unit": 1,
+      "lemma": "вечеринка",
+      "lemma_stressed": "вечери́нка",
+      "pos": "noun",
+      "meaning_zh": "娱乐（或联欢性的）晚会",
+      "textbook_note": "[阴] 对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p030",
+          "ru_stressed": "прийти́ на вечери́нку",
+          "zh": "来参加联欢晚会",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u01_p031",
+          "ru_stressed": "познако́миться на вечери́нке",
+          "zh": "在晚会上认识",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d2_01",
+          "ru_stressed": "Приве́т, дорога́я! Ра́да, что ты пришла́ к нам на вечери́нку!",
+          "zh": "嗨，亲爱的！真高兴你能来参加我们的联欢晚会！",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 2,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_21",
+          "ru_stressed": "Неда́вно у нас бы́ло весёлое пра́здничное настрое́ние по́сле вечери́нки.",
+          "zh": "不久前联欢晚会后我们都保持着愉快喜庆的心情。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 8,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_24",
+          "ru_stressed": "Я не смогу́ отказа́ться от приглаше́ния на вечери́нку.",
+          "zh": "我无法拒绝参加联欢晚会的邀请。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 8,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_perezhivat_verb",
+      "unit": 1,
+      "lemma": "переживать",
+      "lemma_stressed": "пережива́ть",
+      "pos": "verb",
+      "meaning_zh": "〈口〉激动，不安；经受，体验",
+      "textbook_note": "несов. // сов. пережи́ть (что и́ли без доп.) 对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "пережи́ть",
+          "government": [
+            {
+              "pattern": "что и́ли без доп.",
+              "case": "acc",
+              "note_zh": "为……不安；经受……"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p032",
+          "ru_stressed": "не пережива́й",
+          "zh": "别紧张/别担心",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d2_02",
+          "ru_stressed": "Не пережива́й! Сейча́с я тебе́ про всех всё расскажу́ и познако́млю тебя́ с мои́ми друзья́ми.",
+          "zh": "别紧张！我这就把大家都给你介绍一下，并带你认识我的朋友们。",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 2,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_perezhit_verb",
+      "unit": 1,
+      "lemma": "пережить",
+      "lemma_stressed": "пережи́ть",
+      "pos": "verb",
+      "meaning_zh": "度过，经受（困难等）；〈口〉激动，不安",
+      "textbook_note": "сов. ← несов. пережива́ть (Book p.3)",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "пережива́ть",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "熬过，经受……"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p033",
+          "ru_stressed": "пережи́ть тру́дности",
+          "zh": "度过困难",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_26",
+          "ru_stressed": "Пережи́ть все тру́дности нам помогла́ подде́ржка друзе́й.",
+          "zh": "朋友们的支持帮助度过了长期的艰难时期。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 3,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_pro_prep",
+      "unit": 1,
+      "lemma": "про",
+      "lemma_stressed": "про",
+      "pos": "prep",
+      "meaning_zh": "〈口〉关于",
+      "textbook_note": "[前]〈口〉对话生词（Book p.3），支配第四格（кого-что）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p034",
+          "ru_stressed": "рассказа́ть про всех",
+          "zh": "讲述关于大家的事",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d2_02",
+          "ru_stressed": "Не пережива́й! Сейча́с я тебе́ про всех всё расскажу́ и познако́млю тебя́ с мои́ми друзья́ми.",
+          "zh": "别紧张！我这就把大家都给你介绍一下，并带你认识我的朋友们。",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 2,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_paren_noun",
+      "unit": 1,
+      "lemma": "парень",
+      "lemma_stressed": "па́рень",
+      "pos": "noun",
+      "meaning_zh": "小伙子",
+      "textbook_note": "[阳] 对话生词（Book p.3），复数 родительный парне́й",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "animate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p035",
+          "ru_stressed": "хоро́ший па́рень",
+          "zh": "好小伙子",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u01_p036",
+          "ru_stressed": "па́рень в джи́нсах",
+          "zh": "穿牛仔裤的小伙子",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d2_03",
+          "ru_stressed": "Ви́дишь того́ рыжеволо́сого па́рня в костю́ме? Кто э́то?",
+          "zh": "看见那个穿西装的红发小伙子了吗？他是谁？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 2,
+          "audio_path": null
+        },
+        {
+          "id": "u01_d2_06",
+          "ru_stressed": "Па́рень в джи́нсах и ма́йке? Э́то Андре́й. Хоро́ший па́рень!",
+          "zh": "那个穿牛仔裤和背心的小伙子吗？那是安德烈，人很好的小伙子！",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 2,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_kostyum_noun",
+      "unit": 1,
+      "lemma": "костюм",
+      "lemma_stressed": "костю́м",
+      "pos": "noun",
+      "meaning_zh": "服装，衣服；一套衣服，一套西装",
+      "textbook_note": "[阳] 对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p037",
+          "ru_stressed": "в костю́ме",
+          "zh": "穿着西装",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u01_p038",
+          "ru_stressed": "в спорти́вном костю́ме",
+          "zh": "穿着运动服",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d2_03",
+          "ru_stressed": "Ви́дишь того́ рыжеволо́сого па́рня в костю́ме? Кто э́то?",
+          "zh": "看见那个穿西装的红发小伙子了吗？他是谁？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 2,
+          "audio_path": null
+        },
+        {
+          "id": "u01_t1_17",
+          "ru_stressed": "Роди́тели одева́ются наря́дно, ма́ма хо́дит в краси́вом пла́тье и на каблука́х, а па́па — в костю́ме.",
+          "zh": "父母穿得很漂亮，妈妈穿着漂亮的连衣裙、踩着高跟鞋，而爸爸则穿着西装。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_blondinka_noun",
+      "unit": 1,
+      "lemma": "блондинка",
+      "lemma_stressed": "блонди́нка",
+      "pos": "noun",
+      "meaning_zh": "金发女子",
+      "textbook_note": "[阴] 对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "animate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p039",
+          "ru_stressed": "стро́йная блонди́нка",
+          "zh": "苗条的金发女子",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d2_04",
+          "ru_stressed": "А та стро́йная де́вушка, блонди́нка, в чёрном пла́тье?",
+          "zh": "那位身材苗条、穿黑连衣裙的金发姑娘呢？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 2,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_rukovoditel_noun",
+      "unit": 1,
+      "lemma": "руководитель",
+      "lemma_stressed": "руководи́тель",
+      "pos": "noun",
+      "meaning_zh": "领导，负责人",
+      "textbook_note": "[阳] 对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "animate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p040",
+          "ru_stressed": "стро́гий руководи́тель",
+          "zh": "严格的领导",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d2_05",
+          "ru_stressed": "А, э́то Викто́рия Мане́ева, генера́льный дире́ктор на́шего аге́нтства. О́чень стро́гий и справедли́вый руководи́тель.",
+          "zh": "啊，那是维克托莉娅·马涅耶娃，我们公司的总经理。她是一位非常严格又公正的领导。",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 2,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_dzhinsy_noun",
+      "unit": 1,
+      "lemma": "джинсы",
+      "lemma_stressed": "джи́нсы",
+      "pos": "noun",
+      "meaning_zh": "牛仔裤",
+      "textbook_note": "[复] 对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "pl",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p041",
+          "ru_stressed": "в си́них джи́нсах",
+          "zh": "穿着蓝牛仔裤",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u01_p042",
+          "ru_stressed": "в джи́нсах и сви́тере",
+          "zh": "穿牛仔裤和毛衣",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d2_06",
+          "ru_stressed": "Па́рень в джи́нсах и ма́йке? Э́то Андре́й. Хоро́ший па́рень!",
+          "zh": "那个穿牛仔裤和背心的小伙子吗？那是安德烈，人很好的小伙子！",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 2,
+          "audio_path": null
+        },
+        {
+          "id": "u01_t1_16",
+          "ru_stressed": "В повседне́вной жи́зни он хо́дит в джи́нсах и сви́тере.",
+          "zh": "日常生活中他常穿牛仔裤和毛衣。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_svetlovolosyi_adj",
+      "unit": 1,
+      "lemma": "светловолосый",
+      "lemma_stressed": "светловоло́сый",
+      "pos": "adj",
+      "meaning_zh": "浅色头发的",
+      "textbook_note": "对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p043",
+          "ru_stressed": "светловоло́сый па́рень",
+          "zh": "浅色头发的小伙子",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d1_05",
+          "ru_stressed": "У него́ све́тлые во́лосы, ещё светле́е, чем у тебя́.",
+          "zh": "他有一头浅色头发，比你的还要浅。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 2,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_shirokoplechii_adj",
+      "unit": 1,
+      "lemma": "широкоплечий",
+      "lemma_stressed": "широкопле́чий",
+      "pos": "adj",
+      "meaning_zh": "宽肩的",
+      "textbook_note": "对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p044",
+          "ru_stressed": "широкопле́чее телосложе́ние",
+          "zh": "宽肩体格",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_18",
+          "ru_stressed": "Он широкопле́чий брюне́т с чёрными глаза́ми и коро́ткими волоса́ми.",
+          "zh": "他是个宽肩的黑发男子，黑眼睛，短发。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 3,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_chernoglazyi_adj",
+      "unit": 1,
+      "lemma": "черноглазый",
+      "lemma_stressed": "черногла́зый",
+      "pos": "adj",
+      "meaning_zh": "黑眼睛的",
+      "textbook_note": "对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p045",
+          "ru_stressed": "черногла́зый ма́льчик",
+          "zh": "黑眼睛的小男孩",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_18",
+          "ru_stressed": "Он широкопле́чий брюне́т с чёрными глаза́ми и коро́ткими волоса́ми.",
+          "zh": "他是个宽肩的黑发男子，黑眼睛，短发。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 3,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_galstuk_noun",
+      "unit": 1,
+      "lemma": "галстук",
+      "lemma_stressed": "га́лстук",
+      "pos": "noun",
+      "meaning_zh": "领带",
+      "textbook_note": "[阳] 对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p046",
+          "ru_stressed": "в га́лстуке",
+          "zh": "系着领带",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u01_p047",
+          "ru_stressed": "колле́кция га́лстуков",
+          "zh": "一套领带收藏",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_18",
+          "ru_stressed": "У па́пы це́лая колле́кция га́лстуков, а руба́шки у него́ есть любы́х отте́нков.",
+          "zh": "爸爸收藏了一整套领带，而且他的衬衫各种色调都有。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_bryunetka_noun",
+      "unit": 1,
+      "lemma": "брюнетка",
+      "lemma_stressed": "брюне́тка",
+      "pos": "noun",
+      "meaning_zh": "黑发女人",
+      "textbook_note": "[阴] 对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "animate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p048",
+          "ru_stressed": "краси́вая брюне́тка",
+          "zh": "漂亮的黑发女性",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_18",
+          "ru_stressed": "Он широкопле́чий брюне́т с чёрными глаза́ми и коро́ткими волоса́ми.",
+          "zh": "他是个宽肩的黑发男子，黑眼睛，短发。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 3,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_shatenka_noun",
+      "unit": 1,
+      "lemma": "шатенка",
+      "lemma_stressed": "шате́нка",
+      "pos": "noun",
+      "meaning_zh": "栗色头发的女人",
+      "textbook_note": "[阴] 对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "animate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p049",
+          "ru_stressed": "шате́нка с дли́нными волоса́ми",
+          "zh": "长发栗色女生",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_17",
+          "ru_stressed": "Она́ шате́нка с дли́нными кашта́новыми волоса́ми, завя́занными в ко́нский хвост.",
+          "zh": "她是栗色头发的女生，长发扎成了马尾巴。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 3,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_konskii_khvost_phrase",
+      "unit": 1,
+      "lemma": "конский хвост",
+      "lemma_stressed": "ко́нский хвост",
+      "pos": "phrase",
+      "meaning_zh": "马尾巴（发型）",
+      "textbook_note": "固定搭配 对话生词（Book p.3）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p050",
+          "ru_stressed": "с ко́нским хвосто́м",
+          "zh": "扎着马尾辫的",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_17",
+          "ru_stressed": "Она́ шате́нка с дли́нными кашта́новыми волоса́ми, завя́занными в ко́нский хвост.",
+          "zh": "她是栗色头发的女生，长发扎成了马尾巴。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 3,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_ideal_noun",
+      "unit": 1,
+      "lemma": "идеал",
+      "lemma_stressed": "идеа́л",
+      "pos": "noun",
+      "meaning_zh": "合乎理想的人；标准，典范",
+      "textbook_note": "[阳] 课文生词（Book p.7）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p051",
+          "ru_stressed": "идеа́л для подража́ния",
+          "zh": "效仿的榜样",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u01_p052",
+          "ru_stressed": "явля́ться идеа́лом",
+          "zh": "成为典范",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_01",
+          "ru_stressed": "Я всегда́ хоте́л быть похо́жим на моего́ па́пу. Он явля́ется идеа́лом в мое́й жи́зни.",
+          "zh": "我一直想变得像爸爸那样。他是我生活中的理想典范。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_gustoi_adj",
+      "unit": 1,
+      "lemma": "густой",
+      "lemma_stressed": "густо́й",
+      "pos": "adj",
+      "meaning_zh": "密集的，浓密的",
+      "textbook_note": "课文生词（Book p.7）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p053",
+          "ru_stressed": "густы́е ресни́цы",
+          "zh": "浓密的睫毛",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u01_p054",
+          "ru_stressed": "густы́е бро́ви",
+          "zh": "浓眉",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_02",
+          "ru_stressed": "У па́пы глубо́кие голубы́е глаза́ с дли́нными и густы́ми ресни́цами.",
+          "zh": "爸爸有一双深邃的蓝眼睛，长着又长又浓密的睫毛。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_13",
+          "ru_stressed": "Я обрати́л внима́ние на его́ высо́кий гла́дкий лоб, густы́е чёрные бро́ви и прямо́й уве́ренный взгляд.",
+          "zh": "我注意到他宽阔光滑的额头、浓黑的眉毛和坦率自信的目光。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 11,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_resnitsy_noun",
+      "unit": 1,
+      "lemma": "ресницы",
+      "lemma_stressed": "ресни́цы",
+      "pos": "noun",
+      "meaning_zh": "睫毛",
+      "textbook_note": "[复] 课文生词（Book p.7），单数 ресни́ца",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "pl",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p055",
+          "ru_stressed": "с дли́нными ресни́цами",
+          "zh": "长着长睫毛的",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_02",
+          "ru_stressed": "У па́пы глубо́кие голубы́е глаза́ с дли́нными и густы́ми ресни́цами.",
+          "zh": "爸爸有一双深邃的蓝眼睛，长着又长又浓密的睫毛。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_naskvoz_adv",
+      "unit": 1,
+      "lemma": "насквозь",
+      "lemma_stressed": "наскво́зь",
+      "pos": "adv",
+      "meaning_zh": "穿过地，透过地",
+      "textbook_note": "[副] 课文生词（Book p.7）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p056",
+          "ru_stressed": "ви́деть наскво́зь",
+          "zh": "看穿，看透",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_03",
+          "ru_stressed": "Когда́ он смо́трит на меня́, мне ка́жется, что он ви́дит меня́ наскво́зь.",
+          "zh": "当他看着我时，我觉得他仿佛能把我一眼看穿。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_pasmurnyi_adj",
+      "unit": 1,
+      "lemma": "пасмурный",
+      "lemma_stressed": "па́смурный",
+      "pos": "adj",
+      "meaning_zh": "阴暗的；忧郁的",
+      "textbook_note": "课文生词（Book p.7）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p057",
+          "ru_stressed": "в па́смурную пого́ду",
+          "zh": "在阴天",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_04",
+          "ru_stressed": "Ве́чером и́ли в па́смурную пого́ду его́ глаза́ скоре́е се́рого цве́та, но у́тром и при я́рком дневно́м све́те они́ я́рко-голубы́е.",
+          "zh": "傍晚或阴天时，他的眼睛更偏灰色，但在清晨和明亮的日光下则是亮蓝色的。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_pri_prep",
+      "unit": 1,
+      "lemma": "при",
+      "lemma_stressed": "при",
+      "pos": "prep",
+      "meaning_zh": "在……时期；在……情况下；附属于",
+      "textbook_note": "[前] (ком-чём) 课文生词（Book p.7），支配第六格",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p058",
+          "ru_stressed": "при я́рком све́те",
+          "zh": "在明亮的光线下",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_04",
+          "ru_stressed": "Ве́чером и́ли в па́смурную пого́ду его́ глаза́ скоре́е се́рого цве́та, но у́тром и при я́рком дневно́м све́те они́ я́рко-голубы́е.",
+          "zh": "傍晚或阴天时，他的眼睛更偏灰色，但在清晨和明亮的日光下则是亮蓝色的。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_dostatochno_adv",
+      "unit": 1,
+      "lemma": "достаточно",
+      "lemma_stressed": "доста́точно",
+      "pos": "adv",
+      "meaning_zh": "足够地，充分地",
+      "textbook_note": "[副] 课文生词（Book p.7）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p059",
+          "ru_stressed": "доста́точно кру́пный",
+          "zh": "相当大的",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_05",
+          "ru_stressed": "Нос у па́пы доста́точно кру́пный, чуть курно́сый. Его́ гу́бы дово́льно отчётливой фо́рмы, но из-за бороды́ их не так си́льно заме́тно.",
+          "zh": "爸爸的鼻子相当大，略微有点上翘。他的嘴唇轮廓相当分明，但因为留着胡子，不太容易注意到。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_chut_adv",
+      "unit": 1,
+      "lemma": "чуть",
+      "lemma_stressed": "чуть",
+      "pos": "adv",
+      "meaning_zh": "稍微，有点儿",
+      "textbook_note": "[副] 课文生词（Book p.7）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p060",
+          "ru_stressed": "чуть курно́сый",
+          "zh": "稍微有点翘鼻子的",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_05",
+          "ru_stressed": "Нос у па́пы доста́точно кру́пный, чуть курно́сый. Его́ гу́бы дово́льно отчётливой фо́рмы, но из-за бороды́ их не так си́льно заме́тно.",
+          "zh": "爸爸的鼻子相当大，略微有点上翘。他的嘴唇轮廓相当分明，但因为留着胡子，不太容易注意到。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_kurnosyi_adj",
+      "unit": 1,
+      "lemma": "курносый",
+      "lemma_stressed": "курно́сый",
+      "pos": "adj",
+      "meaning_zh": "翘鼻子的（指人）",
+      "textbook_note": "课文生词（Book p.7）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p061",
+          "ru_stressed": "курно́сый нос",
+          "zh": "微翘的鼻子",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_05",
+          "ru_stressed": "Нос у па́пы доста́точно кру́пный, чуть курно́сый. Его́ гу́бы дово́льно отчётливой фо́рмы, но из-за бороды́ их не так си́льно заме́тно.",
+          "zh": "爸爸的鼻子相当大，略微有点上翘。他的嘴唇轮廓相当分明，但因为留着胡子，不太容易注意到。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_guba_noun",
+      "unit": 1,
+      "lemma": "губа",
+      "lemma_stressed": "губа́",
+      "pos": "noun",
+      "meaning_zh": "嘴唇",
+      "textbook_note": "[阴] 课文生词（Book p.7），常用复数 гу́бы",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p062",
+          "ru_stressed": "то́нкие гу́бы",
+          "zh": "薄嘴唇",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_05",
+          "ru_stressed": "Нос у па́пы доста́точно кру́пный, чуть курно́сый. Его́ гу́бы дово́льно отчётливой фо́рмы, но из-за бороды́ их не так си́льно заме́тно.",
+          "zh": "爸爸的鼻子相当大，略微有点上翘。他的嘴唇轮廓相当分明，但因为留着胡子，不太容易注意到。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_03",
+          "ru_stressed": "У неё бле́дная ко́жа с весну́шками, прямо́й нос, се́рые глаза́ и то́нкие гу́бы.",
+          "zh": "她皮肤白皙带些雀斑，鼻子挺直，长着灰色的眼睛和薄嘴唇。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 5,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_velikolepnyi_adj",
+      "unit": 1,
+      "lemma": "великолепный",
+      "lemma_stressed": "великоле́пный",
+      "pos": "adj",
+      "meaning_zh": "华美的；出色的",
+      "textbook_note": "课文生词（Book p.7）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p063",
+          "ru_stressed": "великоле́пное пла́тье",
+          "zh": "华美的连衣裙",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_19",
+          "ru_stressed": "В э́том великоле́пном пла́тье и с краси́вой причёской она́ вы́глядит о́чень эффе́ктно.",
+          "zh": "穿着这件华美的连衣裙、梳着漂亮的发型，她看上去非常出众。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_boroda_noun",
+      "unit": 1,
+      "lemma": "борода",
+      "lemma_stressed": "борода́",
+      "pos": "noun",
+      "meaning_zh": "（下巴上的）胡子",
+      "textbook_note": "[阴] 课文生词（Book p.7）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p064",
+          "ru_stressed": "с бородо́й",
+          "zh": "留着胡子的",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u01_p065",
+          "ru_stressed": "из-за бороды́",
+          "zh": "因为胡子的缘故",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_05",
+          "ru_stressed": "Нос у па́пы доста́точно кру́пный, чуть курно́сый. Его́ гу́бы дово́льно отчётливой фо́рмы, но из-за бороды́ их не так си́льно заме́тно.",
+          "zh": "爸爸的鼻子相当大，略微有点上翘。他的嘴唇轮廓相当分明，但因为留着胡子，不太容易注意到。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        },
+        {
+          "id": "u01_t1_06",
+          "ru_stressed": "Мне ка́жется, что с бородо́й па́па вы́глядит гора́здо бо́лее зре́лым и му́жественным.",
+          "zh": "我觉得留着胡子的爸爸看起来更加成熟、更有男子气概。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_zrelyi_adj",
+      "unit": 1,
+      "lemma": "зрелый",
+      "lemma_stressed": "зре́лый",
+      "pos": "adj",
+      "meaning_zh": "成年的；成熟的",
+      "textbook_note": "课文生词（Book p.7）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p066",
+          "ru_stressed": "бо́лее зре́лый челове́к",
+          "zh": "更成熟的人",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_06",
+          "ru_stressed": "Мне ка́жется, что с бородо́й па́па вы́глядит гора́здо бо́лее зре́лым и му́жественным.",
+          "zh": "我觉得留着胡子的爸爸看起来更加成熟、更有男子气概。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_muzhestvennyi_adj",
+      "unit": 1,
+      "lemma": "мужественный",
+      "lemma_stressed": "му́жественный",
+      "pos": "adj",
+      "meaning_zh": "勇敢的，英勇的；有男子气概的",
+      "textbook_note": "课文生词（Book p.7）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p067",
+          "ru_stressed": "вы́глядеть му́жественным",
+          "zh": "显得很有男子气概",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_06",
+          "ru_stressed": "Мне ка́жется, что с бородо́й па́па вы́глядит гора́здо бо́лее зре́лым и му́жественным.",
+          "zh": "我觉得留着胡子的爸爸看起来更加成熟、更有男子气概。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_15",
+          "ru_stressed": "В борьбе́ с тру́дностями он станови́лся му́жественнее и взросле́е.",
+          "zh": "在与困难的斗争中，他变得越来越坚毅和成熟。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 12,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_kashtanovyi_adj",
+      "unit": 1,
+      "lemma": "каштановый",
+      "lemma_stressed": "кашта́новый",
+      "pos": "adj",
+      "meaning_zh": "栗色的，深棕色的",
+      "textbook_note": "课文生词（Book p.7）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p068",
+          "ru_stressed": "во́лосы кашта́нового цве́та",
+          "zh": "栗色头发",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_07",
+          "ru_stressed": "У па́пы жёсткие во́лосы кашта́нового цве́та. Постри́жен он ко́ротко и таку́ю стри́жку но́сит, ско́лько я его́ по́мню.",
+          "zh": "爸爸的头发是浓密硬挺的栗色短发。从我记事起，他就一直留着这样的短发。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_17",
+          "ru_stressed": "Она́ шате́нка с дли́нными кашта́новыми волоса́ми, завя́занными в ко́нский хвост.",
+          "zh": "她是栗色头发的女生，长发扎成了马尾巴。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 3,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_postrich_verb",
+      "unit": 1,
+      "lemma": "постричь",
+      "lemma_stressed": "постри́чь",
+      "pos": "verb",
+      "meaning_zh": "理发，剪发",
+      "textbook_note": "сов. // несов. пострига́ть 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "пострига́ть",
+          "government": [
+            {
+              "pattern": "кого-что",
+              "case": "acc",
+              "note_zh": "给……理发，剪（头发）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p069",
+          "ru_stressed": "постри́чься ко́ротко",
+          "zh": "剪短发",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_07",
+          "ru_stressed": "У па́пы жёсткие во́лосы кашта́нового цве́та. Постри́жен он ко́ротко и таку́ю стри́жку но́сит, ско́лько я его́ по́мню.",
+          "zh": "爸爸的头发是浓密硬挺的栗色短发。从我记事起，他就一直留着这样的短发。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_25",
+          "ru_stressed": "Когда́ я постри́гся, мне сказа́ли, что но́вая стри́жка мне о́чень идёт.",
+          "zh": "我剪完头发后，大家都说新发型很适合我。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 8,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_postrigat_verb",
+      "unit": 1,
+      "lemma": "постригать",
+      "lemma_stressed": "пострига́ть",
+      "pos": "verb",
+      "meaning_zh": "理发，剪发",
+      "textbook_note": "несов. // сов. постри́чь 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "постри́чь",
+          "government": [
+            {
+              "pattern": "кого-что",
+              "case": "acc",
+              "note_zh": "给……理发"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p070",
+          "ru_stressed": "пострига́ть во́лосы",
+          "zh": "剪头发",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_07",
+          "ru_stressed": "У па́пы жёсткие во́лосы кашта́нового цве́та. Постри́жен он ко́ротко и таку́ю стри́жку но́сит, ско́лько я его́ по́мню.",
+          "zh": "爸爸的头发是浓密硬挺的栗色短发。从我记事起，他就一直留着这样的短发。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_strizhka_noun",
+      "unit": 1,
+      "lemma": "стрижка",
+      "lemma_stressed": "стри́жка",
+      "pos": "noun",
+      "meaning_zh": "发式；剪，剪短",
+      "textbook_note": "[阴] 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p071",
+          "ru_stressed": "носи́ть коро́ткую стри́жку",
+          "zh": "留短发",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_07",
+          "ru_stressed": "У па́пы жёсткие во́лосы кашта́нового цве́та. Постри́жен он ко́ротко и таку́ю стри́жку но́сит, ско́лько я его́ по́мню.",
+          "zh": "爸爸的头发是浓密硬挺的栗色短发。从我记事起，他就一直留着这样的短发。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_22",
+          "ru_stressed": "Он никогда́ не но́сит дли́нных воло́с и предпочита́ет коро́ткую стри́жку.",
+          "zh": "他从来不留长发，更喜欢短发。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 6,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_25",
+          "ru_stressed": "Когда́ я постри́гся, мне сказа́ли, что но́вая стри́жка мне о́чень идёт.",
+          "zh": "我剪完头发后，大家都说新发型很适合我。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 8,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_nosit_verb",
+      "unit": 1,
+      "lemma": "носить",
+      "lemma_stressed": "носи́ть",
+      "pos": "verb",
+      "meaning_zh": "穿，戴；留（……发式）",
+      "textbook_note": "несов. 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": null,
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "经常穿戴……；留……发式"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p072",
+          "ru_stressed": "носи́ть таку́ю стри́жку",
+          "zh": "留这样的发型",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_07",
+          "ru_stressed": "У па́пы жёсткие во́лосы кашта́нового цве́та. Постри́жен он ко́ротко и таку́ю стри́жку но́сит, ско́лько я его́ по́мню.",
+          "zh": "爸爸的头发是浓密硬挺的栗色短发。从我记事起，他就一直留着这样的短发。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_22",
+          "ru_stressed": "Он никогда́ не но́сит дли́нных воло́с и предпочита́ет коро́ткую стри́жку.",
+          "zh": "他从来不留长发，更喜欢短发。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 6,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_slishkom_adv",
+      "unit": 1,
+      "lemma": "слишком",
+      "lemma_stressed": "сли́шком",
+      "pos": "adv",
+      "meaning_zh": "太，过于",
+      "textbook_note": "[副] 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p073",
+          "ru_stressed": "сли́шком больши́е у́ши",
+          "zh": "太大的耳朵",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_08",
+          "ru_stressed": "В де́тстве мне всегда́ каза́лось, что у меня́ сли́шком больши́е у́ши. Ока́зывается, в э́том я похо́ж на па́пу.",
+          "zh": "小时候我总觉得自己的耳朵太大了。原来在这点上我像爸爸。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_23",
+          "ru_stressed": "Не́которым лю́дям нельзя́ есть сли́шком жи́рную пи́щу, э́то вре́дно для здоро́вья.",
+          "zh": "有些人不能吃过于油腻的食物，这不利于健康。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 8,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_okazyvatsya_verb",
+      "unit": 1,
+      "lemma": "оказываться",
+      "lemma_stressed": "ока́зываться",
+      "pos": "verb",
+      "meaning_zh": "实际上是，原来是",
+      "textbook_note": "несов. // сов. оказа́ться (кем-чем) 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "оказа́ться",
+          "government": [
+            {
+              "pattern": "кем-чем",
+              "case": "ins",
+              "note_zh": "原来是，结果成为……"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p074",
+          "ru_stressed": "ока́зывается, что",
+          "zh": "原来……",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_08",
+          "ru_stressed": "В де́тстве мне всегда́ каза́лось, что у меня́ сли́шком больши́е у́ши. Ока́зывается, в э́том я похо́ж на па́пу.",
+          "zh": "小时候我总觉得自己的耳朵太大了。原来在这点上我像爸爸。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_20",
+          "ru_stressed": "Ока́зывается, э́тот пожило́й мужчи́на с седы́ми волоса́ми — изве́стный профе́ссор.",
+          "zh": "原来那位满头银发的老人是位著名的教授。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 2,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_okazatsya_verb",
+      "unit": 1,
+      "lemma": "оказаться",
+      "lemma_stressed": "оказа́ться",
+      "pos": "verb",
+      "meaning_zh": "结果是，原来是；处于……境地",
+      "textbook_note": "сов. // несов. ока́зываться (кем-чем) 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "ока́зываться",
+          "government": [
+            {
+              "pattern": "кем-чем",
+              "case": "ins",
+              "note_zh": "原来是……"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p075",
+          "ru_stressed": "оказа́ться похо́жим",
+          "zh": "结果发现长得像",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_08",
+          "ru_stressed": "В де́тстве мне всегда́ каза́лось, что у меня́ сли́шком больши́е у́ши. Ока́зывается, в э́том я похо́ж на па́пу.",
+          "zh": "小时候我总觉得自己的耳朵太大了。原来在这点上我像爸爸。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_ogromnyi_adj",
+      "unit": 1,
+      "lemma": "огромный",
+      "lemma_stressed": "огро́мный",
+      "pos": "adj",
+      "meaning_zh": "很大的，巨大的",
+      "textbook_note": "课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p076",
+          "ru_stressed": "огро́мное коли́чество",
+          "zh": "巨大的数量",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u01_p077",
+          "ru_stressed": "с огро́мными уса́ми",
+          "zh": "留着大胡子的",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_09",
+          "ru_stressed": "Не могу́ сказа́ть, что они́ у него́ огро́мные, но, во вся́ком слу́чае, е́сли сра́внивать с мои́ми знако́мыми, то па́пины у́ши бо́льше сре́днего.",
+          "zh": "不能说他的耳朵特别大，但无论如何，跟我的熟人们比起来，爸爸的耳朵算偏大的。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_11",
+          "ru_stressed": "Дед был то́лстый, с огро́мными уса́ми и больши́м кра́сным но́сом.",
+          "zh": "老爷爷很胖，留着浓密的大胡子，长着一个大红鼻子。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 11,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_vsyakii_pron",
+      "unit": 1,
+      "lemma": "всякий",
+      "lemma_stressed": "вся́кий",
+      "pos": "pron",
+      "meaning_zh": "任何的，各种的",
+      "textbook_note": "课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p078",
+          "ru_stressed": "во вся́ком слу́чае",
+          "zh": "无论如何",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_09",
+          "ru_stressed": "Не могу́ сказа́ть, что они́ у него́ огро́мные, но, во вся́ком слу́чае, е́сли сра́внивать с мои́ми знако́мыми, то па́пины у́ши бо́льше сре́днего.",
+          "zh": "不能说他的耳朵特别大，但无论如何，跟我的熟人们比起来，爸爸的耳朵算偏大的。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_vo_vsyakom_sluchae_phrase",
+      "unit": 1,
+      "lemma": "во всяком случае",
+      "lemma_stressed": "во вся́ком слу́чае",
+      "pos": "phrase",
+      "meaning_zh": "无论如何，在任何情况下",
+      "textbook_note": "固定短语 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p079",
+          "ru_stressed": "во вся́ком слу́чае э́то ва́жно",
+          "zh": "无论如何这很重要",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_09",
+          "ru_stressed": "Не могу́ сказа́ть, что они́ у него́ огро́мные, но, во вся́ком слу́чае, е́сли сра́внивать с мои́ми знако́мыми, то па́пины у́ши бо́льше сре́днего.",
+          "zh": "不能说他的耳朵特别大，但无论如何，跟我的熟人们比起来，爸爸的耳朵算偏大的。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_teloslozhenie_noun",
+      "unit": 1,
+      "lemma": "телосложение",
+      "lemma_stressed": "телосложе́ние",
+      "pos": "noun",
+      "meaning_zh": "身材，体格",
+      "textbook_note": "[中] 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p080",
+          "ru_stressed": "спорти́вное телосложе́ние",
+          "zh": "运动型身材",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u01_p081",
+          "ru_stressed": "кре́пкое телосложе́ние",
+          "zh": "健壮的身材",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_10",
+          "ru_stressed": "У него́ телосложе́ние спорти́вное: широ́кие пле́чи, си́льные ру́ки.",
+          "zh": "他体格健壮：宽阔的肩膀，有力的双手。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_plecho_noun",
+      "unit": 1,
+      "lemma": "плечо",
+      "lemma_stressed": "плечо́",
+      "pos": "noun",
+      "meaning_zh": "肩膀",
+      "textbook_note": "[中] 课文生词（Book p.8），复数 пле́чи",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p082",
+          "ru_stressed": "широ́кие пле́чи",
+          "zh": "宽阔的肩膀",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u01_p083",
+          "ru_stressed": "у́зкие пле́чи",
+          "zh": "窄肩膀",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_10",
+          "ru_stressed": "У него́ телосложе́ние спорти́вное: широ́кие пле́чи, си́льные ру́ки.",
+          "zh": "他体格健壮：宽阔的肩膀，有力的双手。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_fizkultura_noun",
+      "unit": 1,
+      "lemma": "физкультура",
+      "lemma_stressed": "физкульту́ра",
+      "pos": "noun",
+      "meaning_zh": "体育",
+      "textbook_note": "[阴] 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p084",
+          "ru_stressed": "любо́вь к физкульту́ре",
+          "zh": "对体育的热爱",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_11",
+          "ru_stressed": "Действи́тельно, любо́вь к физкульту́ре и веде́ние здоро́вого о́браза жи́зни — основны́е увлече́ния па́пы.",
+          "zh": "的确，热爱体育运动和保持健康的生活方式是爸爸的主要爱好。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_zdorovyi_adj",
+      "unit": 1,
+      "lemma": "здоровый",
+      "lemma_stressed": "здоро́вый",
+      "pos": "adj",
+      "meaning_zh": "健康的",
+      "textbook_note": "课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p085",
+          "ru_stressed": "здоро́вый о́браз жи́зни",
+          "zh": "健康的生活方式",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u01_p086",
+          "ru_stressed": "здоро́вое те́ло",
+          "zh": "健康的体魄",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_11",
+          "ru_stressed": "Действи́тельно, любо́вь к физкульту́ре и веде́ние здоро́вого о́браза жи́зни — основны́е увлече́ния па́пы.",
+          "zh": "的确，热爱体育运动和保持健康的生活方式是爸爸的主要爱好。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        },
+        {
+          "id": "u01_t1_12",
+          "ru_stressed": "Он уве́рен, то́лько здоро́вое и краси́вое те́ло мо́жет сде́лать челове́ка счастли́вым и успе́шным.",
+          "zh": "他坚信，只有健康美好的体魄才能让人幸福且成功。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_06",
+          "ru_stressed": "Пе́тенька был здоро́в, о́чень вы́рос и стал ещё бо́льше похо́ж на ма́му.",
+          "zh": "彼坚卡身体很健康，长高了许多，越来越像妈妈了。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 9,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_obraz_noun",
+      "unit": 1,
+      "lemma": "образ",
+      "lemma_stressed": "о́браз",
+      "pos": "noun",
+      "meaning_zh": "方式；面容，容貌",
+      "textbook_note": "[阳] 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p087",
+          "ru_stressed": "веде́ние здоро́вого о́браза жи́зни",
+          "zh": "保持健康的生活方式",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_11",
+          "ru_stressed": "Действи́тельно, любо́вь к физкульту́ре и веде́ние здоро́вого о́браза жи́зни — основны́е увлече́ния па́пы.",
+          "zh": "的确，热爱体育运动和保持健康的生活方式是爸爸的主要爱好。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_uvlechenie_noun",
+      "unit": 1,
+      "lemma": "увлечение",
+      "lemma_stressed": "увлече́ние",
+      "pos": "noun",
+      "meaning_zh": "爱好，热衷的事物",
+      "textbook_note": "[中] 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p088",
+          "ru_stressed": "основны́е увлече́ния",
+          "zh": "主要爱好",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_11",
+          "ru_stressed": "Действи́тельно, любо́вь к физкульту́ре и веде́ние здоро́вого о́браза жи́зни — основны́е увлече́ния па́пы.",
+          "zh": "的确，热爱体育运动和保持健康的生活方式是爸爸的主要爱好。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_telo_noun",
+      "unit": 1,
+      "lemma": "тело",
+      "lemma_stressed": "те́ло",
+      "pos": "noun",
+      "meaning_zh": "身体",
+      "textbook_note": "[中] 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p089",
+          "ru_stressed": "ухо́женное те́ло",
+          "zh": "保养良好的体魄",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_12",
+          "ru_stressed": "Он уве́рен, то́лько здоро́вое и краси́вое те́ло мо́жет сде́лать челове́ка счастли́вым и успе́шным.",
+          "zh": "他坚信，只有健康美好的体魄才能让人幸福且成功。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        },
+        {
+          "id": "u01_t1_14",
+          "ru_stressed": "Па́па хорошо́ нам пока́зывает, что спорти́вное ухо́женное те́ло — секре́т хоро́шего настрое́ния!",
+          "zh": "爸爸很好地向我们证明了：运动且保养得当的身体是好心情的秘诀！",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_uspeshnyi_adj",
+      "unit": 1,
+      "lemma": "успешный",
+      "lemma_stressed": "успе́шный",
+      "pos": "adj",
+      "meaning_zh": "成功的，顺利的",
+      "textbook_note": "课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p090",
+          "ru_stressed": "успе́шный челове́к",
+          "zh": "成功的人",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_12",
+          "ru_stressed": "Он уве́рен, то́лько здоро́вое и краси́вое те́ло мо́жет сде́лать челове́ка счастли́вым и успе́шным.",
+          "zh": "他坚信，只有健康美好的体魄才能让人幸福且成功。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_staratsya_verb",
+      "unit": 1,
+      "lemma": "стараться",
+      "lemma_stressed": "стара́ться",
+      "pos": "verb",
+      "meaning_zh": "勤奋（工作），努力（干）；力求，竭力",
+      "textbook_note": "несов. // сов. постара́ться (с инф.) 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "постара́ться",
+          "government": [
+            {
+              "pattern": "с инф.",
+              "case": "inf",
+              "note_zh": "努力做某事"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p091",
+          "ru_stressed": "стара́ться следи́ть за собо́й",
+          "zh": "努力注意自身仪容",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_13",
+          "ru_stressed": "Кро́ме того́, па́па стара́ется следи́ть за свои́м пита́нием, он всегда́ отка́зывается от жи́рной пи́щи.",
+          "zh": "此外，爸爸努力注意自己的饮食，他总是拒绝油腻的食物。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_07",
+          "ru_stressed": "Когда́ я был ребёнком, я стара́лся быть похо́жим на большо́го.",
+          "zh": "我小时候总是努力表现得像个大人。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 9,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_postaratsya_verb",
+      "unit": 1,
+      "lemma": "постараться",
+      "lemma_stressed": "постара́ться",
+      "pos": "verb",
+      "meaning_zh": "努力，尽力",
+      "textbook_note": "сов. // несов. стара́ться (с инф.) 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "стара́ться",
+          "government": [
+            {
+              "pattern": "с инф.",
+              "case": "inf",
+              "note_zh": "尽力去……"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p092",
+          "ru_stressed": "постара́ться поня́ть",
+          "zh": "努力理解",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_07",
+          "ru_stressed": "Когда́ я был ребёнком, я стара́лся быть похо́жим на большо́го.",
+          "zh": "我小时候总是努力表现得像个大人。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 9,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_sledit_verb",
+      "unit": 1,
+      "lemma": "следить",
+      "lemma_stressed": "следи́ть",
+      "pos": "verb",
+      "meaning_zh": "关注；照料，照顾；跟踪，监视",
+      "textbook_note": "несов. (за кем-чем и́ли без доп.) 课文生词（Book p.8 & p.10）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": null,
+          "government": [
+            {
+              "pattern": "за кем-чем",
+              "case": "ins",
+              "note_zh": "留意、关注、照顾（身体/外貌/孩子等）"
+            },
+            {
+              "pattern": "за кем",
+              "case": "ins",
+              "note_zh": "跟踪、监视某人"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p093",
+          "ru_stressed": "следи́ть за свои́м пита́нием",
+          "zh": "注意自己的饮食",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u01_p094",
+          "ru_stressed": "следи́ть за вне́шним ви́дом",
+          "zh": "注重仪表",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u01_p095",
+          "ru_stressed": "следи́ть за мо́дой",
+          "zh": "关注时尚",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_13",
+          "ru_stressed": "Кро́ме того́, па́па стара́ется следи́ть за свои́м пита́нием, он всегда́ отка́зывается от жи́рной пи́щи.",
+          "zh": "此外，爸爸努力注意自己的饮食，他总是拒绝油腻的食物。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        },
+        {
+          "id": "u01_t1_15",
+          "ru_stressed": "Па́па всегда́ одева́ется со вку́сом. Ему́ нра́вится следи́ть за свои́м вне́шним ви́дом.",
+          "zh": "爸爸穿衣一向很有品位。他喜欢打理自己的仪容仪表。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_09",
+          "ru_stressed": "Все его́ мане́ры и вне́шний вид ука́зывали на то, что он хорошо́ воспи́тан и тща́тельно следи́т за собо́й.",
+          "zh": "他所有的举止和仪表都表明他很有教养，而且非常注重自身仪表。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 10,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_pitanie_noun",
+      "unit": 1,
+      "lemma": "питание",
+      "lemma_stressed": "пита́ние",
+      "pos": "noun",
+      "meaning_zh": "伙食；给养；饮食",
+      "textbook_note": "[中] 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p096",
+          "ru_stressed": "здоро́вое пита́ние",
+          "zh": "健康饮食",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_13",
+          "ru_stressed": "Кро́ме того́, па́па стара́ется следи́ть за свои́м пита́нием, он всегда́ отка́зывается от жи́рной пи́щи.",
+          "zh": "此外，爸爸努力注意自己的饮食，他总是拒绝油腻的食物。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_otkazyvatsya_verb",
+      "unit": 1,
+      "lemma": "отказываться",
+      "lemma_stressed": "отка́зываться",
+      "pos": "verb",
+      "meaning_zh": "拒绝，推辞",
+      "textbook_note": "несов. // сов. отказа́ться (от кого́-чего́ и́ли с инф.) 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "отказа́ться",
+          "government": [
+            {
+              "pattern": "от кого́-чего́",
+              "case": "gen",
+              "note_zh": "戒除、拒绝某物"
+            },
+            {
+              "pattern": "с инф.",
+              "case": "inf",
+              "note_zh": "拒绝做某事"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p097",
+          "ru_stressed": "отка́зываться от жи́рной пи́щи",
+          "zh": "拒绝油腻食物",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_13",
+          "ru_stressed": "Кро́ме того́, па́па стара́ется следи́ть за свои́м пита́нием, он всегда́ отка́зывается от жи́рной пи́щи.",
+          "zh": "此外，爸爸努力注意自己的饮食，他总是拒绝油腻的食物。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_otkazatsya_verb",
+      "unit": 1,
+      "lemma": "отказаться",
+      "lemma_stressed": "отказа́ться",
+      "pos": "verb",
+      "meaning_zh": "拒绝，推辞",
+      "textbook_note": "сов. // несов. отка́зываться (от кого́-чего́ и́ли с инф.) 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "отка́зываться",
+          "government": [
+            {
+              "pattern": "от кого́-чего́",
+              "case": "gen",
+              "note_zh": "拒绝某物"
+            },
+            {
+              "pattern": "с инф.",
+              "case": "inf",
+              "note_zh": "拒绝做某事"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p098",
+          "ru_stressed": "отказа́ться от приглаше́ния",
+          "zh": "婉拒邀请",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_24",
+          "ru_stressed": "Я не смогу́ отказа́ться от приглаше́ния на вечери́нку.",
+          "zh": "我无法拒绝参加联欢晚会的邀请。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 8,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_zhirnyi_adj",
+      "unit": 1,
+      "lemma": "жирный",
+      "lemma_stressed": "жи́рный",
+      "pos": "adj",
+      "meaning_zh": "多油的，肥的",
+      "textbook_note": "课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p099",
+          "ru_stressed": "жи́рная пи́ща",
+          "zh": "油腻的食物",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_13",
+          "ru_stressed": "Кро́ме того́, па́па стара́ется следи́ть за свои́м пита́нием, он всегда́ отка́зывается от жи́рной пи́щи.",
+          "zh": "此外，爸爸努力注意自己的饮食，他总是拒绝油腻的食物。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_23",
+          "ru_stressed": "Не́которым лю́дям нельзя́ есть сли́шком жи́рную пи́щу, э́то вре́дно для здоро́вья.",
+          "zh": "有些人不能吃过于油腻的食物，这不利于健康。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 8,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_pishcha_noun",
+      "unit": 1,
+      "lemma": "пища",
+      "lemma_stressed": "пи́ща",
+      "pos": "noun",
+      "meaning_zh": "食物",
+      "textbook_note": "[阴] 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p100",
+          "ru_stressed": "вку́сная и здоро́вая пи́ща",
+          "zh": "美味健康的食物",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_13",
+          "ru_stressed": "Кро́ме того́, па́па стара́ется следи́ть за свои́м пита́нием, он всегда́ отка́зывается от жи́рной пи́щи.",
+          "zh": "此外，爸爸努力注意自己的饮食，他总是拒绝油腻的食物。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_23",
+          "ru_stressed": "Не́которым лю́дям нельзя́ есть сли́шком жи́рную пи́щу, э́то вре́дно для здоро́вья.",
+          "zh": "有些人不能吃过于油腻的食物，这不利于健康。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 8,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_nastroenie_noun",
+      "unit": 1,
+      "lemma": "настроение",
+      "lemma_stressed": "настрое́ние",
+      "pos": "noun",
+      "meaning_zh": "情绪，心情",
+      "textbook_note": "[中] 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p101",
+          "ru_stressed": "секре́т хоро́шего настрое́ния",
+          "zh": "好心情的秘诀",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_14",
+          "ru_stressed": "Па́па хорошо́ нам пока́зывает, что спорти́вное ухо́женное те́ло — секре́т хоро́шего настрое́ния!",
+          "zh": "爸爸很好地向我们证明了：运动且保养得当的身体是好心情的秘诀！",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_21",
+          "ru_stressed": "Неда́вно у нас бы́ло весёлое пра́здничное настрое́ние по́сле вечери́нки.",
+          "zh": "不久前联欢晚会后我们都保持着愉快喜庆的心情。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 8,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_vneshnii_adj",
+      "unit": 1,
+      "lemma": "внешний",
+      "lemma_stressed": "вне́шний",
+      "pos": "adj",
+      "meaning_zh": "外表的；外部的；对外的",
+      "textbook_note": "课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p102",
+          "ru_stressed": "вне́шний вид",
+          "zh": "外貌，仪表",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_15",
+          "ru_stressed": "Па́па всегда́ одева́ется со вку́сом. Ему́ нра́вится следи́ть за свои́м вне́шним ви́дом.",
+          "zh": "爸爸穿衣一向很有品位。他喜欢打理自己的仪容仪表。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_09",
+          "ru_stressed": "Все его́ мане́ры и вне́шний вид ука́зывали на то, что он хорошо́ воспи́тан и тща́тельно следи́т за собо́й.",
+          "zh": "他所有的举止和仪表都表明他很有教养，而且非常注重自身仪表。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 10,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_povsednevnyi_adj",
+      "unit": 1,
+      "lemma": "повседневный",
+      "lemma_stressed": "повседне́вный",
+      "pos": "adj",
+      "meaning_zh": "日常的；普通的",
+      "textbook_note": "课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p103",
+          "ru_stressed": "в повседне́вной жи́зни",
+          "zh": "在日常生活中",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_16",
+          "ru_stressed": "В повседне́вной жи́зни он хо́дит в джи́нсах и сви́тере.",
+          "zh": "日常生活中他常穿牛仔裤和毛衣。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_naryadno_adv",
+      "unit": 1,
+      "lemma": "нарядно",
+      "lemma_stressed": "наря́дно",
+      "pos": "adv",
+      "meaning_zh": "漂亮地，盛装打扮地",
+      "textbook_note": "[副] 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p104",
+          "ru_stressed": "одева́ться наря́дно",
+          "zh": "穿得漂亮考究",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_17",
+          "ru_stressed": "Роди́тели одева́ются наря́дно, ма́ма хо́дит в краси́вом пла́тье и на каблука́х, а па́па — в костю́ме.",
+          "zh": "父母穿得很漂亮，妈妈穿着漂亮的连衣裙、踩着高跟鞋，而爸爸则穿着西装。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_kabluk_noun",
+      "unit": 1,
+      "lemma": "каблук",
+      "lemma_stressed": "каблу́к",
+      "pos": "noun",
+      "meaning_zh": "鞋跟",
+      "textbook_note": "[阳] 课文生词（Book p.8），复数 каблуки́",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p105",
+          "ru_stressed": "ходи́ть на каблука́х",
+          "zh": "穿高跟鞋",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_17",
+          "ru_stressed": "Роди́тели одева́ются наря́дно, ма́ма хо́дит в краси́вом пла́тье и на каблука́х, а па́па — в костю́ме.",
+          "zh": "父母穿得很漂亮，妈妈穿着漂亮的连衣裙、踩着高跟鞋，而爸爸则穿着西装。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_kollektsiya_noun",
+      "unit": 1,
+      "lemma": "коллекция",
+      "lemma_stressed": "колле́кция",
+      "pos": "noun",
+      "meaning_zh": "（整套的、成套的）搜集品，收藏品",
+      "textbook_note": "[阴] 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p106",
+          "ru_stressed": "це́лая колле́кция",
+          "zh": "一整套藏品",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_18",
+          "ru_stressed": "У па́пы це́лая колле́кция га́лстуков, а руба́шки у него́ есть любы́х отте́нков.",
+          "zh": "爸爸收藏了一整套领带，而且他的衬衫各种色调都有。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_ottenok_noun",
+      "unit": 1,
+      "lemma": "оттенок",
+      "lemma_stressed": "отте́нок",
+      "pos": "noun",
+      "meaning_zh": "色调；细微差别",
+      "textbook_note": "[阳] 课文生词（Book p.8）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p107",
+          "ru_stressed": "любы́х отте́нков",
+          "zh": "各种色调的",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_18",
+          "ru_stressed": "У па́пы це́лая колле́кция га́лстуков, а руба́шки у него́ есть любы́х отте́нков.",
+          "zh": "爸爸收藏了一整套领带，而且他的衬衫各种色调都有。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_ravnyatsya_verb",
+      "unit": 1,
+      "lemma": "равняться",
+      "lemma_stressed": "равня́ться",
+      "pos": "verb",
+      "meaning_zh": "向……学习，看齐；相比；等于",
+      "textbook_note": "несов. (на кого́, по кому́, с кем-чем, чему́) 课文生词（Book p.8 & pp.10-11）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": null,
+          "government": [
+            {
+              "pattern": "на кого́ / по кому́",
+              "case": "acc/dat",
+              "note_zh": "向……看齐，以……为榜样"
+            },
+            {
+              "pattern": "с кем-чем в чём",
+              "case": "ins",
+              "note_zh": "在某方面与……相比"
+            },
+            {
+              "pattern": "чему́",
+              "case": "dat",
+              "note_zh": "等于，相当于"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p108",
+          "ru_stressed": "равня́ться на отца́",
+          "zh": "向父亲看齐",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u01_p109",
+          "ru_stressed": "два́жды два равня́ется четырём",
+          "zh": "二乘二等于四",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_19",
+          "ru_stressed": "Но э́то не то́лько потому́, что мне нра́вится его́ вне́шность. Я рад, что мне есть на кого́ равня́ться.",
+          "zh": "但这不仅是因为我喜欢他的外貌。我很高兴自己有可以效仿看齐的榜样。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_10",
+          "ru_stressed": "Мой брат ста́рше меня́ на де́вять лет, он о́чень ва́жный для меня́ челове́к, на кото́рого я всегда́ равня́юсь.",
+          "zh": "我哥哥比我大九岁，他对我来说是非常重要的人，我一直以他为榜样。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 10,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_vyglyadet_verb",
+      "unit": 1,
+      "lemma": "выглядеть",
+      "lemma_stressed": "вы́глядеть",
+      "pos": "verb",
+      "meaning_zh": "看上去，显得，看起来",
+      "textbook_note": "несов. (как / каки́м) 对话与 Зада́ние 6 重点动词（Book pp.2,6）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": null,
+          "government": [
+            {
+              "pattern": "как",
+              "case": "adv",
+              "note_zh": "看上去怎么样（хорошо́, моло́же свои́х лет）"
+            },
+            {
+              "pattern": "каки́м(-ой)",
+              "case": "ins",
+              "note_zh": "看起来是什么样子（здоро́вым, уста́лым）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p110",
+          "ru_stressed": "вы́глядеть моло́же свои́х лет",
+          "zh": "看起来比实际年龄年轻",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u01_p111",
+          "ru_stressed": "вы́глядеть здоро́вым",
+          "zh": "显得健康",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d1_02",
+          "ru_stressed": "Кто бы э́то мог быть? Как он вы́глядит?",
+          "zh": "这会是谁呢？他长什么样子？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 2,
+          "audio_path": null
+        },
+        {
+          "id": "u01_t1_06",
+          "ru_stressed": "Мне ка́жется, что с бородо́й па́па вы́глядит гора́здо бо́лее зре́лым и му́жественным.",
+          "zh": "我觉得留着胡子的爸爸看起来更加成熟、更有男子气概。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_04",
+          "ru_stressed": "Мое́й ма́ме пятьдеся́т пять лет. Но она́ вы́глядит намно́го моло́же свои́х лет.",
+          "zh": "我妈妈 55 岁了。但她看起来比实际年龄年轻得多。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 6,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_05",
+          "ru_stressed": "Как хорошо́ вы вы́глядите! Сра́зу ви́дно, что прекра́сно отдохну́ли.",
+          "zh": "您气色真好！一看就知道休息得非常棒。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 6,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_pokhozhii_adj",
+      "unit": 1,
+      "lemma": "похожий",
+      "lemma_stressed": "похо́жий",
+      "pos": "adj",
+      "meaning_zh": "相像的，类似的",
+      "textbook_note": "短尾 похо́ж (-а, -е, -и) Зада́ние 9 重点形容词（Book pp.6,9）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p112",
+          "ru_stressed": "быть похо́жим на ма́му",
+          "zh": "长得像妈妈",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u01_p113",
+          "ru_stressed": "как две ка́пли воды́",
+          "zh": "一模一样",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_01",
+          "ru_stressed": "Я всегда́ хоте́л быть похо́жим на моего́ па́пу. Он явля́ется идеа́лом в мое́й жи́зни.",
+          "zh": "我一直想变得像爸爸那样。他是我生活中的理想典范。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        },
+        {
+          "id": "u01_t1_08",
+          "ru_stressed": "В де́тстве мне всегда́ каза́лось, что у меня́ сли́шком больши́е у́ши. Ока́зывается, в э́том я похо́ж на па́пу.",
+          "zh": "小时候我总觉得自己的耳朵太大了。原来在这点上我像爸爸。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_06",
+          "ru_stressed": "Пе́тенька был здоро́в, о́чень вы́рос и стал ещё бо́льше похо́ж на ма́му.",
+          "zh": "彼坚卡身体很健康，长高了许多，越来越像妈妈了。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 9,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_08",
+          "ru_stressed": "Мы с бра́том похо́жи друг на дру́га вне́шне как две ка́пли воды́.",
+          "zh": "我和哥哥（弟弟）从外表上看简直一模一样。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 9,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_stroinyi_adj",
+      "unit": 1,
+      "lemma": "стройный",
+      "lemma_stressed": "стро́йный",
+      "pos": "adj",
+      "meaning_zh": "身材匀称的，苗条的",
+      "textbook_note": "Для заме́ны & 对话 2（Book p.2）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p114",
+          "ru_stressed": "стро́йная де́вушка",
+          "zh": "苗条的姑娘",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_d2_04",
+          "ru_stressed": "А та стро́йная де́вушка, блонди́нка, в чёрном пла́тье?",
+          "zh": "那位身材苗条、穿黑连衣裙的金发姑娘呢？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 2,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_02",
+          "ru_stressed": "Э́то стро́йная де́вушка. Она́ с кудря́выми и ры́жими волоса́ми.",
+          "zh": "这是一位身材苗条的姑娘。她长着一头卷曲的棕红色头发。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 5,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_pozhiloi_adj",
+      "unit": 1,
+      "lemma": "пожилой",
+      "lemma_stressed": "пожило́й",
+      "pos": "adj",
+      "meaning_zh": "上年纪的，年老的",
+      "textbook_note": "Для заме́ны（Book p.2）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p115",
+          "ru_stressed": "пожило́й челове́к",
+          "zh": "上了年纪的人",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_20",
+          "ru_stressed": "Ока́зывается, э́тот пожило́й мужчи́на с седы́ми волоса́ми — изве́стный профе́ссор.",
+          "zh": "原来那位满头银发的老人是位著名的教授。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 2,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_sedoi_adj",
+      "unit": 1,
+      "lemma": "седой",
+      "lemma_stressed": "седо́й",
+      "pos": "adj",
+      "meaning_zh": "花白的，银白的（指头发、胡须）",
+      "textbook_note": "Для заме́ны & Зада́ние 4（Book pp.2,5）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p116",
+          "ru_stressed": "седы́е во́лосы",
+          "zh": "白发",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_20",
+          "ru_stressed": "Ока́зывается, э́тот пожило́й мужчи́на с седы́ми волоса́ми — изве́стный профе́ссор.",
+          "zh": "原来那位满头银发的老人是位著名的教授。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 2,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_pryamoi_adj",
+      "unit": 1,
+      "lemma": "прямой",
+      "lemma_stressed": "прямо́й",
+      "pos": "adj",
+      "meaning_zh": "直的，笔直的；坦率的",
+      "textbook_note": "Для заме́ны & Зада́ние 4（Book pp.2,5,11）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p117",
+          "ru_stressed": "прямы́е во́лосы",
+          "zh": "直发",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u01_p118",
+          "ru_stressed": "прямо́й нос",
+          "zh": "挺直的鼻子",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_03",
+          "ru_stressed": "У неё бле́дная ко́жа с весну́шками, прямо́й нос, се́рые глаза́ и то́нкие гу́бы.",
+          "zh": "她皮肤白皙带些雀斑，鼻子挺直，长着灰色的眼睛和薄嘴唇。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 5,
+          "audio_path": null
+        },
+        {
+          "id": "u01_ex_13",
+          "ru_stressed": "Я обрати́л внима́ние на его́ высо́кий гла́дкий лоб, густы́е чёрные бро́ви и прямо́й уве́ренный взгляд.",
+          "zh": "我注意到他宽阔光滑的额头、浓黑的眉毛和坦率自信的目光。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 11,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_tyomnyi_adj",
+      "unit": 1,
+      "lemma": "тёмный",
+      "lemma_stressed": "тёмный",
+      "pos": "adj",
+      "meaning_zh": "深色的，黑的；暗的",
+      "textbook_note": "Для заме́ны & Зада́ние 4（Book pp.2,5）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p119",
+          "ru_stressed": "тёмные во́лосы",
+          "zh": "深色头发",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u01_p120",
+          "ru_stressed": "тёмная ко́жа",
+          "zh": "深色皮肤",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_13",
+          "ru_stressed": "Я обрати́л внима́ние на его́ высо́кий гла́дкий лоб, густы́е чёрные бро́ви и прямо́й уве́ренный взгляд.",
+          "zh": "我注意到他宽阔光滑的额头、浓黑的眉毛和坦率自信的目光。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 11,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_uzkii_adj",
+      "unit": 1,
+      "lemma": "узкий",
+      "lemma_stressed": "у́зкий",
+      "pos": "adj",
+      "meaning_zh": "窄的，狭长的",
+      "textbook_note": "Для заме́ны & Зада́ние 4（Book pp.2,5）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p121",
+          "ru_stressed": "у́зкие глаза́",
+          "zh": "细长的眼睛",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u01_p122",
+          "ru_stressed": "у́зкий лоб",
+          "zh": "窄额头",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_03",
+          "ru_stressed": "У неё бле́дная ко́жа с весну́шками, прямо́й нос, се́рые глаза́ и то́нкие гу́бы.",
+          "zh": "她皮肤白皙带些雀斑，鼻子挺直，长着灰色的眼睛和薄嘴唇。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 5,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_kruglyi_adj",
+      "unit": 1,
+      "lemma": "круглый",
+      "lemma_stressed": "кру́глый",
+      "pos": "adj",
+      "meaning_zh": "圆的，圆形的",
+      "textbook_note": "Для заме́ны & Зада́ние 4（Book pp.2,5）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p123",
+          "ru_stressed": "кру́глое лицо́",
+          "zh": "圆脸",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_03",
+          "ru_stressed": "У неё бле́дная ко́жа с весну́шками, прямо́й нос, се́рые глаза́ и то́нкие гу́бы.",
+          "zh": "她皮肤白皙带些雀斑，鼻子挺直，长着灰色的眼睛和薄嘴唇。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 5,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_krepkii_adj",
+      "unit": 1,
+      "lemma": "крепкий",
+      "lemma_stressed": "кре́пкий",
+      "pos": "adj",
+      "meaning_zh": "结实的，强壮的",
+      "textbook_note": "Зада́ние 4 & 5（Book p.5）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p124",
+          "ru_stressed": "он кре́пкий",
+          "zh": "他很结实",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_10",
+          "ru_stressed": "У него́ телосложе́ние спорти́вное: широ́кие пле́чи, си́льные ру́ки.",
+          "zh": "他体格健壮：宽阔的肩膀，有力的双手。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_blednyi_adj",
+      "unit": 1,
+      "lemma": "бледный",
+      "lemma_stressed": "бле́дный",
+      "pos": "adj",
+      "meaning_zh": "苍白的，白皙的",
+      "textbook_note": "Зада́ние 4 & 5（Book p.5）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p125",
+          "ru_stressed": "бле́дная ко́жа",
+          "zh": "白皙/苍白的皮肤",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_03",
+          "ru_stressed": "У неё бле́дная ко́жа с весну́шками, прямо́й нос, се́рые глаза́ и то́нкие гу́бы.",
+          "zh": "她皮肤白皙带些雀斑，鼻子挺直，长着灰色的眼睛和薄嘴唇。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 5,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_smuglyi_adj",
+      "unit": 1,
+      "lemma": "смуглый",
+      "lemma_stressed": "сму́глый",
+      "pos": "adj",
+      "meaning_zh": "皮肤黝黑的，微黑的",
+      "textbook_note": "Зада́ние 4（Book p.5）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p126",
+          "ru_stressed": "сму́глая ко́жа",
+          "zh": "黝黑的皮肤",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_27",
+          "ru_stressed": "По́сле ле́та ко́жа лица́ у него́ ста́ла сму́глой и загоре́лой.",
+          "zh": "过了一个夏天，他脸上的皮肤显得黝黑而充满阳光气息。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 5,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_zagorelyi_adj",
+      "unit": 1,
+      "lemma": "загорелый",
+      "lemma_stressed": "загоре́лый",
+      "pos": "adj",
+      "meaning_zh": "晒黑的，呈古铜色的",
+      "textbook_note": "Зада́ние 4（Book p.5）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p127",
+          "ru_stressed": "загоре́лая ко́жа",
+          "zh": "晒成古铜色的皮肤",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_27",
+          "ru_stressed": "По́сле ле́та ко́жа лица́ у него́ ста́ла сму́глой и загоре́лой.",
+          "zh": "过了一个夏天，他脸上的皮肤显得黝黑而充满阳光气息。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 5,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_volnistyi_adj",
+      "unit": 1,
+      "lemma": "волнистый",
+      "lemma_stressed": "волни́стый",
+      "pos": "adj",
+      "meaning_zh": "波浪形的，自然卷的",
+      "textbook_note": "Зада́ние 4（Book p.5）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p128",
+          "ru_stressed": "волни́стые во́лосы",
+          "zh": "波浪卷发",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_02",
+          "ru_stressed": "Э́то стро́йная де́вушка. Она́ с кудря́выми и ры́жими волоса́ми.",
+          "zh": "这是一位身材苗条的姑娘。她长着一头卷曲的棕红色头发。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 5,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_redkii_adj",
+      "unit": 1,
+      "lemma": "редкий",
+      "lemma_stressed": "ре́дкий",
+      "pos": "adj",
+      "meaning_zh": "稀疏的；罕见的",
+      "textbook_note": "Зада́ние 4（Book p.5）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u01_p129",
+          "ru_stressed": "ре́дкие во́лосы",
+          "zh": "稀疏的头发",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_07",
+          "ru_stressed": "У па́пы жёсткие во́лосы кашта́нового цве́та. Постри́жен он ко́ротко и таку́ю стри́жку но́сит, ско́лько я его́ по́мню.",
+          "zh": "爸爸的头发是浓密硬挺的栗色短发。从我记事起，他就一直留着这样的短发。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 6,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_usy_noun",
+      "unit": 1,
+      "lemma": "усы",
+      "lemma_stressed": "усы́",
+      "pos": "noun",
+      "meaning_zh": "八字胡，嘴唇上的胡须",
+      "textbook_note": "[复] Зада́ние 13（Book p.11）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "pl",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p130",
+          "ru_stressed": "с огро́мными уса́ми",
+          "zh": "留着大八字胡的",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_11",
+          "ru_stressed": "Дед был то́лстый, с огро́мными уса́ми и больши́м кра́сным но́сом.",
+          "zh": "老爷爷很胖，留着浓密的大胡子，长着一个大红鼻子。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 11,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_brov_noun",
+      "unit": 1,
+      "lemma": "бровь",
+      "lemma_stressed": "бровь",
+      "pos": "noun",
+      "meaning_zh": "眉毛",
+      "textbook_note": "[阴] Зада́ние 13（Book p.11）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p131",
+          "ru_stressed": "густы́е чёрные бро́ви",
+          "zh": "浓黑的眉毛",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_ex_13",
+          "ru_stressed": "Я обрати́л внима́ние на его́ высо́кий гла́дкий лоб, густы́е чёрные бро́ви и прямо́й уве́ренный взгляд.",
+          "zh": "我注意到他宽阔光滑的额头、浓黑的眉毛和坦率自信的目光。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 11,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_odevatsya_verb",
+      "unit": 1,
+      "lemma": "одеваться",
+      "lemma_stressed": "одева́ться",
+      "pos": "verb",
+      "meaning_zh": "穿衣，打扮",
+      "textbook_note": "несов. Зада́ние 11 辨析动词（Book pp.7,10）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "оде́ться",
+          "government": [
+            {
+              "pattern": "как / во что",
+              "case": "adv",
+              "note_zh": "穿得如何（со вку́сом / наря́дно）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p132",
+          "ru_stressed": "одева́ться со вку́сом",
+          "zh": "穿衣有品位",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_15",
+          "ru_stressed": "Па́па всегда́ одева́ется со вку́сом. Ему́ нра́вится следи́ть за свои́м вне́шним ви́дом.",
+          "zh": "爸爸穿衣一向很有品位。他喜欢打理自己的仪容仪表。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        },
+        {
+          "id": "u01_t1_17",
+          "ru_stressed": "Роди́тели одева́ются наря́дно, ма́ма хо́дит в краси́вом пла́тье и на каблука́х, а па́па — в костю́ме.",
+          "zh": "父母穿得很漂亮，妈妈穿着漂亮的连衣裙、踩着高跟鞋，而爸爸则穿着西装。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u01_nadevat_verb",
+      "unit": 1,
+      "lemma": "надевать",
+      "lemma_stressed": "надева́ть",
+      "pos": "verb",
+      "meaning_zh": "穿上，戴上（强调动作）",
+      "textbook_note": "несов. // сов. наде́ть Зада́ние 11 辨析动词（Book pp.7,10）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "наде́ть",
+          "government": [
+            {
+              "pattern": "что на кого-что",
+              "case": "acc",
+              "note_zh": "穿上（衣物）、戴上（帽子/眼镜）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u01_p133",
+          "ru_stressed": "надева́ть лёгкую футбо́лку",
+          "zh": "穿上轻便T恤",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u01_t1_20",
+          "ru_stressed": "Когда́ хо́дит в спортза́л и́ли на спорти́вные соревнова́ния, па́па всегда́ надева́ет лёгкую футбо́лку и предпочита́ет кроссо́вки.",
+          "zh": "去健身房或参加体育比赛时，爸爸总是穿上轻便的T恤衫，并喜欢穿运动鞋。",
+          "source": "text",
+          "speaker_gender": "m",
+          "page_num": 7,
+          "audio_path": null
+        }
+      ]
+    }
+  ]
+}

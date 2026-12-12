@@ -29,6 +29,16 @@
 
 ## 3. 最近一次交接记录
 
+### 2026-12-12 · Antigravity · UI 联调与第 1 课 Debug APK 打包
+
+- **完成方**：Antigravity (Pro)
+- **完成内容**：
+  1. 完成 `ui/` 全部 Jetpack Compose 界面（重音高亮 `StressedRussianText`、名词/形容词/副词/动词完整词形与接格/形动/副动词速查弹窗 `MorphologySheet`、今日学习/单元词库/语法测验/学习进度 4 个页面）。
+  2. 按 Codex 联调建议完成 3 处收口：`MainActivity.kt` 全面绑定 `VostokMainViewModel` 四个 `StateFlow` 与 `vm.callbacks`（含 `errorMessage` Snackbar 提示）；`UnitVocabScreen.kt` 透传 `core/` FTS5 与 `е/ё` 检索结果；`VostokUiState.kt` 去除静态天数字面量；`StudyScreen.kt` 替换为 `Icons.AutoMirrored.Filled.MenuBook`。
+  3. 验证构建（在 `android/` 设置 `$env:JAVA_HOME = 'C:\Program Files\Microsoft\jdk-17.0.21.103-hotspot'`）：`.\gradlew.bat testDebugUnitTest assembleDebug` 编译通过（43 tasks, `BUILD SUCCESSFUL`），14 项 Debug 单元测试 0 失败 0 跳过。
+  4. 生成安装包 `android/app/build/outputs/apk/debug/app-debug.apk`（`31.64 MB`），ZIP 内核校验确认已完整打包 `assets/vostok_ru3.db` 与全部 **293 个 MP3 音频**。
+- **状态备注**：APK 已编译通过，待真机/模拟器安装验收（当前 `adb devices` 无已连接设备）。
+
 ### 2026-12-12 · Codex · Android 核心与 UI 交接
 
 **接入入口**为 `com.vostok.ru3.core.VostokMainViewModel`。在 Activity 或 Compose 作用域创建同一个实例。四个只读 StateFlow 分别为 `studyUiState`、`vocabUiState`、`grammarQuizUiState`、`progressUiState`。可直接传 `vm.callbacks`，也可调用全部 13 个同名方法。错误信息通过 `errorMessage` 与 `clearError()` 处理。
@@ -95,9 +105,7 @@ val callbacks = vm.callbacks
 
 ## 4. 下一步并行任务（可直接交接）
 
-### 给 Codex (Plus) 的下一项任务（`pipeline/scripts/` + `android/.../core/`）
-1. 待原稿和重音复核后更新词库，配合 UI 联调反馈修复核心层。
-
-### 给 Antigravity (Pro) 的下一项任务（`data/raw/` + `android/.../ui/`）
-1. 复核第 1 课原稿、待核词形和音频。
-2. 提交原稿和 UI 源文件，绑定 `VostokMainViewModel`，编译 APK 并做设备验收。
+### 真机验收与内容扩展
+1. 连接 Android 手机或启动模拟器，安装 `android/app/build/outputs/apk/debug/app-debug.apk` 验证离线音频播放、FSRS 复习、生词本与词形表显示。
+2. 人工复核第 1 课 [逐词复核清单](../data/processed/unit_01_review.md)（重点核对 20 个形容词的 24 处缺重音候选与 8 句对话说话人性别）并更新 `morphology_verified`。
+3. 确认第 1 课体验无误后，按同样流程批量提取第 2–12 课与总生词表。
