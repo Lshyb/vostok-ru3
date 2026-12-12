@@ -4964,7 +4964,58 @@
       "textbook_note": "[形/形动词] 课文生词（Book p.100）",
       "audio_path": "audio/words/u05_vklyuchyonnyi_adj.mp3",
       "morphology_verified": false,
-      "morphology": null,
+      "morphology": {
+        "adj": {
+          "declension": {
+            "m": {
+              "nom": "включённый",
+              "gen": "включённого",
+              "dat": "включённому",
+              "acc": "включённый",
+              "ins": "включённым",
+              "pre": "включённом"
+            },
+            "f": {
+              "nom": "включённая",
+              "gen": "включённой",
+              "dat": "включённой",
+              "acc": "включённую",
+              "ins": "включённой",
+              "pre": "включённой"
+            },
+            "n": {
+              "nom": "включённое",
+              "gen": "включённого",
+              "dat": "включённому",
+              "acc": "включённое",
+              "ins": "включённым",
+              "pre": "включённом"
+            },
+            "pl": {
+              "nom": "включённые",
+              "gen": "включённых",
+              "dat": "включённым",
+              "acc": "включённые",
+              "ins": "включёнными",
+              "pre": "включённых"
+            }
+          },
+          "short_forms": {
+            "m": "включён",
+            "f": "включена́",
+            "n": "включено́",
+            "pl": "включены́"
+          },
+          "comparative": {
+            "simple": null,
+            "compound": null
+          },
+          "superlative": {
+            "simple": null,
+            "compound": null
+          }
+        }
+      },
       "phrases": [
         {
           "id": "u05_p088",
@@ -4996,7 +5047,58 @@
       "textbook_note": "[形/形动词] 课文生词（Book p.100）",
       "audio_path": "audio/words/u05_vskrytyi_adj.mp3",
       "morphology_verified": false,
-      "morphology": null,
+      "morphology": {
+        "adj": {
+          "declension": {
+            "m": {
+              "nom": "вскры́тый",
+              "gen": "вскры́того",
+              "dat": "вскры́тому",
+              "acc": "вскры́тый",
+              "ins": "вскры́тым",
+              "pre": "вскры́том"
+            },
+            "f": {
+              "nom": "вскры́тая",
+              "gen": "вскры́той",
+              "dat": "вскры́той",
+              "acc": "вскры́тую",
+              "ins": "вскры́той",
+              "pre": "вскры́той"
+            },
+            "n": {
+              "nom": "вскры́тое",
+              "gen": "вскры́того",
+              "dat": "вскры́тому",
+              "acc": "вскры́тое",
+              "ins": "вскры́тым",
+              "pre": "вскры́том"
+            },
+            "pl": {
+              "nom": "вскры́тые",
+              "gen": "вскры́тых",
+              "dat": "вскры́тым",
+              "acc": "вскры́тые",
+              "ins": "вскры́тыми",
+              "pre": "вскры́тых"
+            }
+          },
+          "short_forms": {
+            "m": "вскрыт",
+            "f": "вскры́та",
+            "n": "вскры́то",
+            "pl": "вскры́ты"
+          },
+          "comparative": {
+            "simple": null,
+            "compound": null
+          },
+          "superlative": {
+            "simple": null,
+            "compound": null
+          }
+        }
+      },
       "phrases": [
         {
           "id": "u05_p089",

@@ -29,6 +29,12 @@
 
 ## 3. 最近一次交接记录
 
+### 2026-12-12 · Codex · 第 1–8 课词形补全与重音消歧（feat/pipeline-core）
+
+- 形容词兼形动词限定同一时态与语态，数词复合词仅继承长尾，区分可变格缩写和不变格缩写。4 个形容词和 вуз 增加 116 个格位或短尾值。按词条和语法位置区分 узкий、селить 的 8 处重音。未改原始数据和词条 ID，仍保留待核标记。
+- 在仓库根目录用项目 venv 执行 `python -m unittest discover -s pipeline/scripts/tests -q`（24 项通过）、`python pipeline/scripts/enrich_morphology.py --stress-dir <venv> --output-dir <临时目录>`（逐条比对，仅 7 词变化）、`python pipeline/scripts/validate_unit.py` 和 `python pipeline/scripts/build_sqlite.py --output <临时库>`（8 课 1,142 词，879 题，外键、完整性及 FTS5 通过）。在 android/ 使用临时库执行 `.\gradlew.bat :app:testDebugUnitTest --rerun :app:testReleaseUnitTest --rerun --offline`，各 15 项通过。
+- 当前 APK 的 3,973 个 MP3 均有对应引用，ZIP 校验通过。第 1–8 课仍有 118 词的 178 个词形缺重音，20 词有空格位（含只用复数等正常情况）。合入后重新运行全量管道，再做真机验收。第 9–12 课仅在临时目录试跑，未提交草稿或覆盖主工作树。
+
 ### 2026-12-12 · Codex · 练习音频回归（feat/pipeline-core，基于 e02368e）
 
 - 修复播放器拒绝 `audio/drills/*.mp3` 的问题。仍只允许四类本地 MP3 路径，新增数据库映射、合法路径和非法输入测试。

@@ -39,8 +39,11 @@ def parses(lemma, *tags):
 def form(lexeme, *tags):
     # Exact tag matches prevent inflect() falling back to a different case or POS.
     wanted = set(tags)
+    excluded = {"Arch", "Infr", "Erro", "Cmp2"}
+    if "Abbr" not in wanted:
+        excluded.add("Abbr")
     matches = [p for p in lexeme if wanted <= p.tag.grammemes
-               and not p.tag.grammemes.intersection({"Arch", "Infr", "Abbr", "Erro", "Cmp2"})]
+               and not p.tag.grammemes.intersection(excluded)]
     if not matches:
         return None
     best = min(matches, key=lambda p: (
@@ -70,8 +73,11 @@ def noun(lemma, notes):
             continue
         lexeme = p.lexeme
         result = dict(gender=gender, animacy=animacy, indeclinable="Fixd" in p.tag)
+        # A lexicalized abbreviation (вуз) can decline. Fixed initialisms
+        # such as СМИ should not produce a quiz with six identical answers.
+        extra = ("Abbr",) if "Abbr" in p.tag and "Fixd" not in p.tag else ()
         for name, number in (("singular", "sing"), ("plural", "plur")):
-            table = {k: form(lexeme, "NOUN", number, v) for k, v in CASES.items()}
+            table = {k: form(lexeme, "NOUN", number, v, *extra) for k, v in CASES.items()}
             result[name] = table if any(table.values()) else None
         return result
     return None
@@ -95,22 +101,41 @@ def degrees(lexeme, stressed, *, adverb=False):
 
 
 def adjective(lemma, stressed):
-    candidates = parses(lemma, "ADJF", "masc", "sing", "nomn")
+    head = ("masc", "sing", "nomn")
+    candidates = parses(lemma, "ADJF", *head)
+    prefix = ""
     if not candidates:
-        return None
-    lexeme = [p for p in candidates[0].lexeme if ("Supr" in p.tag) == ("Supr" in candidates[0].tag)]
+        # The textbook also labels attributive participles as adjectives.
+        candidates = parses(lemma, "PRTF", *head)
+    if not candidates:
+        # Relative compounds use the dictionary head's long forms only.
+        compound = re.fullmatch(r"(двух|трёх|четырёх|пяти|шести|семи|восьми|девяти|десяти)(местный|дневный)", lemma)
+        if not compound:
+            return None
+        prefix, base = compound.groups()
+        candidates = parses(base, "ADJF", *head)
+        if not candidates:
+            return None
+    candidate = candidates[0]
+    pos = candidate.tag.POS
+    lexeme = [p for p in candidate.lexeme if ("Supr" in p.tag) == ("Supr" in candidate.tag)]
+    if pos == "PRTF":
+        # A verb lexeme contains both voices and potentially both tenses.
+        lexeme = [p for p in lexeme if p.tag.voice == candidate.tag.voice
+                  and p.tag.tense == candidate.tag.tense]
     table = {}
     for key, gender in GENDERS.items():
         table[key] = {}
         for case, tag in CASES.items():
             # The schema has one accusative cell. Use the inanimate reading.
             tags = ("inan",) if case == "acc" and key in ("m", "pl") else ()
-            table[key][case] = form(lexeme, "ADJF", *gender, tag, *tags)
-    short = by_gender(lexeme, "ADJS")
+            value = form(lexeme, pos, *gender, tag, *tags)
+            table[key][case] = prefix + value if value else None
+    short = {} if prefix else by_gender(lexeme, "PRTS" if pos == "PRTF" else "ADJS")
     # OpenCorpora includes theoretical forms for some non-gradable adjectives.
-    gradable = "Qual" in candidates[0].tag and "Supr" not in candidates[0].tag
+    gradable = not prefix and pos == "ADJF" and "Qual" in candidate.tag and "Supr" not in candidate.tag
     return {"declension": table, "short_forms": short if any(short.values()) else None,
-            **degrees(candidates[0].lexeme if gradable else [], stressed)}
+            **degrees(candidate.lexeme if gradable else [], stressed)}
 
 
 def adverb(lemma, stressed):
@@ -231,6 +256,23 @@ def stress_tables(directory: Path, wanted: set[str]):
     return positions, ambiguous
 
 
+# Surface spelling alone cannot disambiguate these stresses. Keys include
+# the grammatical slot so present and imperative forms can differ.
+# https://ru.wiktionary.org/wiki/узкий
+# https://ru.wiktionary.org/wiki/селить (paradigm 4c, as in the textbook се́лят)
+SLOT_STRESS = {
+    ("узкий", "adj", "comparative", "simple"): "у́же",
+    ("селить", "verb", "present_or_future", "sg2"): "се́лишь",
+    ("селить", "verb", "present_or_future", "sg3"): "се́лит",
+    ("селить", "verb", "present_or_future", "pl1"): "се́лим",
+    ("селить", "verb", "present_or_future", "pl2"): "се́лите",
+    ("селить", "verb", "present_or_future", "pl3"): "се́лят",
+    ("селить", "verb", "imperative", "sg"): "сели́",
+    ("селить", "verb", "imperative", "pl"): "сели́те",
+    ("селить", "verb", "gerunds", "impf"): "селя́",
+}
+
+
 def add_stress(words, directory):
     pending = []
     for word in words:
@@ -242,7 +284,10 @@ def add_stress(words, directory):
                 continue
             if units.ACUTE in value or "ё" in value.lower():
                 continue
-            if value == word["lemma"].lower():
+            specific = SLOT_STRESS.get((word["lemma"].lower(), *path))
+            if specific and specific.replace(units.ACUTE, "") == value:
+                parent[path[-1]] = specific
+            elif value == word["lemma"].lower():
                 parent[path[-1]] = word["lemma_stressed"]
             elif sum(c in units.VOWELS for c in value.lower()) > 1:
                 pending.append((path, parent, value))
