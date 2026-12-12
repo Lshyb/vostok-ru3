@@ -6,18 +6,9 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.BarChart
-import androidx.compose.material.icons.filled.Book
-import androidx.compose.material.icons.filled.Quiz
-import androidx.compose.material.icons.filled.School
-import androidx.compose.material3.Icon
-import androidx.compose.material3.NavigationBar
-import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
@@ -25,11 +16,12 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.vostok.ru3.core.VostokMainViewModel
+import com.vostok.ru3.ui.components.EditorialNavigation
 import com.vostok.ru3.ui.components.WordDetailBottomSheet
 import com.vostok.ru3.ui.progress.ProgressScreen
 import com.vostok.ru3.ui.quiz.GrammarQuizScreen
@@ -49,21 +41,10 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-private data class NavTab(
-    val label: String,
-    val icon: ImageVector
-)
-
-private val APP_TABS = listOf(
-    NavTab("今日学习", Icons.Filled.School),
-    NavTab("单元词库", Icons.Filled.Book),
-    NavTab("考题语法", Icons.Filled.Quiz),
-    NavTab("学习进度", Icons.Filled.BarChart)
-)
-
 @Composable
 fun VostokAppShell(vm: VostokMainViewModel = viewModel()) {
     var selectedTab by rememberSaveable { mutableIntStateOf(0) }
+    val tabState = rememberSaveableStateHolder()
     val snackbarHostState = remember { SnackbarHostState() }
 
     val study by vm.studyUiState.collectAsState()
@@ -85,49 +66,43 @@ fun VostokAppShell(vm: VostokMainViewModel = viewModel()) {
     Scaffold(
         modifier = Modifier.fillMaxSize(),
         snackbarHost = { SnackbarHost(snackbarHostState) },
-        bottomBar = {
-            NavigationBar {
-                APP_TABS.forEachIndexed { index, tab ->
-                    NavigationBarItem(
-                        selected = selectedTab == index,
-                        onClick = { selectedTab = index },
-                        icon = { Icon(tab.icon, contentDescription = tab.label) },
-                        label = { Text(tab.label) }
-                    )
-                }
-            }
-        }
+        bottomBar = { EditorialNavigation(selectedTab) { selectedTab = it } }
     ) { innerPadding ->
         val contentModifier = Modifier
             .fillMaxSize()
             .padding(innerPadding)
 
-        when (selectedTab) {
-            0 -> StudyScreen(
-                state = study,
-                callbacks = callbacks,
-                modifier = contentModifier
-            )
-            1 -> UnitVocabScreen(
-                state = vocab,
-                showStress = study.showStress,
-                callbacks = callbacks,
-                modifier = contentModifier
-            )
-            2 -> GrammarQuizScreen(
-                state = grammar,
-                examState = examDrills,
-                grammarGuides = grammarGuides,
-                showStress = study.showStress,
-                callbacks = callbacks,
-                modifier = contentModifier
-            )
-            else -> ProgressScreen(
-                state = progress,
-                showStress = study.showStress,
-                callbacks = callbacks,
-                modifier = contentModifier
-            )
+        tabState.SaveableStateProvider(selectedTab) {
+            when (selectedTab) {
+                0 -> StudyScreen(
+                    state = study,
+                    unitTitle = progress.unitMasteries.firstOrNull {
+                        it.unitNumber == study.currentCard?.word?.unit
+                    }?.titleZh.orEmpty(),
+                    callbacks = callbacks,
+                    modifier = contentModifier
+                )
+                1 -> UnitVocabScreen(
+                    state = vocab,
+                    showStress = study.showStress,
+                    callbacks = callbacks,
+                    modifier = contentModifier
+                )
+                2 -> GrammarQuizScreen(
+                    state = grammar,
+                    examState = examDrills,
+                    grammarGuides = grammarGuides,
+                    showStress = study.showStress,
+                    callbacks = callbacks,
+                    modifier = contentModifier
+                )
+                else -> ProgressScreen(
+                    state = progress,
+                    showStress = study.showStress,
+                    callbacks = callbacks,
+                    modifier = contentModifier
+                )
+            }
         }
     }
 

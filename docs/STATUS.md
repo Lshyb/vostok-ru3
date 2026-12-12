@@ -29,6 +29,24 @@
 
 ## 3. 最近一次交接记录
 
+### 2026-12-12 · Antigravity · 接手并完成 Codex “Восток ✦” 俄语书卷风（Editorial）全量 UI 重构 + 核心合入
+
+- **完成方**：Antigravity (Pro)（合并 Codex `feat/pipeline-core` 并接手 Codex 工作树未提交的 Editorial UI 方案完成全页面重设计）
+- **完成内容**：
+  1. **合入 Codex `feat/pipeline-core` 核心修复**：
+     - 整合 `OfflineAudioPlayer.kt`（放行 `audio/drills/*.mp3` 本地播放）、`QuizEngine.kt` / `CourseQuizTest.kt` / `QuizEngineTest.kt`（防歧义测验与错位重音过滤）、`course_forms.py` / `enrich_morphology.py` / `test_morphology.py` 与全 12 课 699 处形态/重音修订；
+     - 重新运行 `build_sqlite.py` 编译全 12 课数据库 `vostok_ru3.db`（`4.44 MB`），Python **29 项**测试全过，6,097 个唯一音频路径零缺失。
+  2. **移植并补全“Восток ✦” Editorial 新 UI 视觉体系**：
+     - 采用 Codex 确立的纸墨审美方案：`#F9F6F0` 米白书纸底、`#23211F` 深墨正文、`#93382F` 铁锈红重音与主色、`#33604D` 鼠尾草绿正确反馈、`Serif` 俄语/标题排版、2–4dp 微圆角与细线分隔（无冗余阴影与卡片包裹）；
+     - 移植 Codex 已完成的 [Theme.kt](../android/app/src/main/java/com/vostok/ru3/ui/theme/Theme.kt)、[StudyScreen.kt](../android/app/src/main/java/com/vostok/ru3/ui/study/StudyScreen.kt)（矢量精准绘制重音撇号 `Headword`、`EditorialNavigation`、`AnswerRow`、`UnitPicker`）与 [StudyUiTest.kt](../android/app/src/androidTest/java/com/vostok/ru3/StudyUiTest.kt)；
+     - 扩展 [Editorial.kt](../android/app/src/main/java/com/vostok/ru3/ui/components/Editorial.kt)（`SectionTabs` 单行 5–6 标签适配、`EditorialPill`、`EditorialSectionHeader`、`EditorialProgressBar`）；
+     - 完成 [MainActivity.kt](../android/app/src/main/java/com/vostok/ru3/MainActivity.kt) 与全部其余页面的 Editorial 化彻底改造：
+       - [UnitVocabScreen.kt](../android/app/src/main/java/com/vostok/ru3/ui/vocab/UnitVocabScreen.kt)：支持清空搜索、全书串联/分课计数、收藏标记与细线词条清单；
+       - [GrammarQuizScreen.kt](../android/app/src/main/java/com/vostok/ru3/ui/quiz/GrammarQuizScreen.kt)：以单行 5 栏 `SectionTabs`（单词精讲 / 连词成句 / 汉译俄 / 词形测验 / **语法精要**）替换多重筹码框，采用左线提示框（`LeftRuledBlock`）与 `EditorialPill` 查词/跨课跳转；
+       - [ProgressScreen.kt](../android/app/src/main/java/com/vostok/ru3/ui/progress/ProgressScreen.kt)：无边框书卷 KPI 指标、各单元平头进度条与生词本清单；
+       - [MorphologySheet.kt](../android/app/src/main/java/com/vostok/ru3/ui/components/MorphologySheet.kt)：将全部筹码和嵌套卡片替换为平铺细线变格/变位表格与 `SectionTabs` 形容词性数切换。
+  3. **构建与验证**：`.\gradlew.bat testDebugUnitTest compileDebugAndroidTestKotlin assembleDebug` 编译通过（`BUILD SUCCESSFUL in 17s`），**18 项** Android Debug 单元测试全部通过（含 `CourseQuizTest` 全 12 课 4 类题型校验、`0` 失败、`0` 跳过），Instrumentation UI 测试 `StudyUiTest` 编译通过；输出安装包 [app-debug.apk](../android/app/build/outputs/apk/debug/app-debug.apk)（**174.13 MB**，含 `assets/vostok_ru3.db` 与全部 **6,097 个 MP3**）。
+
 ### 2026-12-12 · Antigravity · 1–12 课全书贯通、录音偏移修复与黄颖语法总汇最终打包
 
 - **完成方**：Antigravity (Pro)

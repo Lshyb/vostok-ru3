@@ -1,63 +1,66 @@
 package com.vostok.ru3.ui.theme
 
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.darkColorScheme
-import androidx.compose.material3.lightColorScheme
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.unit.dp
 
 object VostokColors {
-    val VolgaNavy = Color(0xFF14315C)
-    val VolgaNavyLight = Color(0xFF284D88)
-    val StressCrimson = Color(0xFFC62828)
-    val StressCrimsonDark = Color(0xFFFF8A80)
-    val WarmParchment = Color(0xFFFAF8F4)
-    val CardWhite = Color(0xFFFFFFFF)
-    val SurfaceTint = Color(0xFFF0F4FA)
-    val SuccessSage = Color(0xFF2E7D32)
-    val SuccessContainer = Color(0xFFE8F5E9)
-    val WarningAmber = Color(0xFFD97706)
-    val WarningContainer = Color(0xFFFEF3C7)
-    val ErrorContainer = Color(0xFFFFEBEE)
+    val Paper = Color(0xFFF9F6F0)
+    val Ink = Color(0xFF23211F)
+    val Oxide = Color(0xFF93382F)
+    val SuccessSage = Color(0xFF33604D)
+    val SuccessContainer = Color(0xFFE3ECE2)
+    val ErrorContainer = Color(0xFFF6E3DE)
 }
 
-private val LightColors = lightColorScheme(
-    primary = VostokColors.VolgaNavy,
-    onPrimary = Color.White,
-    primaryContainer = Color(0xFFDCE6F7),
-    onPrimaryContainer = VostokColors.VolgaNavy,
-    secondary = VostokColors.StressCrimson,
-    onSecondary = Color.White,
-    secondaryContainer = Color(0xFFFFDAD6),
-    onSecondaryContainer = Color(0xFF410002),
-    background = VostokColors.WarmParchment,
-    onBackground = Color(0xFF1B1C1F),
-    surface = VostokColors.CardWhite,
-    onSurface = Color(0xFF1B1C1F),
-    surfaceVariant = VostokColors.SurfaceTint,
-    onSurfaceVariant = Color(0xFF49505C),
-    outline = Color(0xFFD5DCE6)
+private val light = lightColorScheme(
+    background = VostokColors.Paper, surface = VostokColors.Paper,
+    onBackground = VostokColors.Ink, onSurface = VostokColors.Ink,
+    primary = VostokColors.Oxide, onPrimary = Color.White,
+    secondary = VostokColors.Oxide, onSecondary = Color.White,
+    primaryContainer = Color(0xFFF2E4DC), onPrimaryContainer = Color(0xFF69261F),
+    secondaryContainer = Color(0xFFF2E4DC), onSecondaryContainer = Color(0xFF69261F),
+    surfaceVariant = Color(0xFFEEEAE1), onSurfaceVariant = Color(0xFF605B55),
+    surfaceContainer = Color(0xFFF4F0E8), surfaceContainerHigh = Color(0xFFF0ECE4),
+    surfaceContainerLow = Color(0xFFF6F2EB), surfaceContainerHighest = Color(0xFFEBE6DB),
+    surfaceTint = Color.Transparent, outline = Color(0xFF857F77),
+    outlineVariant = Color(0xFFC9C3B9), error = VostokColors.Oxide,
+    errorContainer = VostokColors.ErrorContainer
 )
 
-private val DarkColors = darkColorScheme(
-    primary = Color(0xFF9AB9F5),
-    onPrimary = Color(0xFF0A2246),
-    primaryContainer = Color(0xFF1C3A6B),
-    onPrimaryContainer = Color(0xFFDCE6F7),
-    secondary = VostokColors.StressCrimsonDark,
-    onSecondary = Color(0xFF4B0C0C),
-    background = Color(0xFF121418),
-    surface = Color(0xFF1B1E24),
-    surfaceVariant = Color(0xFF252A33)
+private val dark = darkColorScheme(
+    primary = Color(0xFFFFB4A8), secondary = Color(0xFFFFB4A8),
+    onPrimary = Color(0xFF511B15), onSecondary = Color(0xFF511B15),
+    primaryContainer = Color(0xFF582B24), onPrimaryContainer = Color(0xFFFFE1D9),
+    secondaryContainer = Color(0xFF582B24), onSecondaryContainer = Color(0xFFFFE1D9),
+    background = Color(0xFF1B1917), surface = Color(0xFF1B1917),
+    onBackground = VostokColors.Paper, onSurface = VostokColors.Paper,
+    surfaceVariant = Color(0xFF322E2A), onSurfaceVariant = Color(0xFFD3CCC2),
+    outlineVariant = Color(0xFF564F47)
 )
+
+private val type = Typography().let {
+    it.copy(
+        headlineMedium = it.headlineMedium.copy(fontFamily = FontFamily.Serif),
+        headlineSmall = it.headlineSmall.copy(fontFamily = FontFamily.Serif),
+        displaySmall = it.displaySmall.copy(fontFamily = FontFamily.Serif)
+    )
+}
 
 @Composable
-fun VostokRu3Theme(
-    darkTheme: Boolean = false,
-    content: @Composable () -> Unit
-) {
+fun VostokRu3Theme(darkTheme: Boolean = false, content: @Composable () -> Unit) {
     MaterialTheme(
-        colorScheme = if (darkTheme) DarkColors else LightColors,
+        colorScheme = if (darkTheme) dark else light,
+        typography = type,
+        shapes = Shapes(
+            extraSmall = RoundedCornerShape(2.dp),
+            small = RoundedCornerShape(3.dp),
+            medium = RoundedCornerShape(4.dp),
+            large = RoundedCornerShape(6.dp)
+        ),
         content = content
     )
 }

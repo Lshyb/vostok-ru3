@@ -1,5 +1,7 @@
 package com.vostok.ru3.ui.progress
 
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -8,26 +10,30 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.VolumeUp
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.vostok.ru3.ui.ProgressUiState
 import com.vostok.ru3.ui.VostokUiCallbacks
+import com.vostok.ru3.ui.components.EditorialProgressBar
+import com.vostok.ru3.ui.components.EditorialSectionHeader
+import com.vostok.ru3.ui.components.PageHeading
 import com.vostok.ru3.ui.components.StressedRussianText
+import com.vostok.ru3.ui.components.posLabelZh
 
 @Composable
 fun ProgressScreen(
@@ -38,151 +44,181 @@ fun ProgressScreen(
 ) {
     val totalWords = state.unitMasteries.sumOf { it.total }
     val totalMastered = state.unitMasteries.sumOf { it.mastered }
+    val colors = MaterialTheme.colorScheme
 
     Column(
         modifier = modifier
             .fillMaxSize()
             .verticalScroll(rememberScrollState())
-            .padding(16.dp),
-        verticalArrangement = Arrangement.spacedBy(14.dp)
+            .padding(horizontal = 18.dp),
+        verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
-        Text("学习总览（已载入 ${state.unitMasteries.size} 课 · 共 $totalWords 词）", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
-
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.spacedBy(12.dp)
-        ) {
-            StatCard(
-                title = "今日已学",
-                value = "${state.studiedToday} / ${state.dailyGoal}",
-                modifier = Modifier.weight(1f)
-            )
-            StatCard(
-                title = "待复习",
-                value = "${state.dueCount} 词",
-                modifier = Modifier.weight(1f)
-            )
-        }
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.spacedBy(12.dp)
-        ) {
-            StatCard(
-                title = "连续打卡",
-                value = "${state.streakDays} 天",
-                modifier = Modifier.weight(1f)
-            )
-            StatCard(
-                title = "全书掌握",
-                value = "$totalMastered / $totalWords",
-                modifier = Modifier.weight(1f)
+        Column {
+            PageHeading("学习进度")
+            Text(
+                text = "全书 ${state.unitMasteries.size} 课 · 共 $totalWords 词",
+                modifier = Modifier.padding(top = 10.dp),
+                style = MaterialTheme.typography.bodyMedium,
+                color = colors.onSurfaceVariant
             )
         }
 
-        Text("各单元掌握进度", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
-        Card(
-            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-            shape = RoundedCornerShape(16.dp)
-        ) {
-            Column(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(14.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp)
+        Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(18.dp)
             ) {
-                state.unitMasteries.forEach { u ->
-                    val ratio = if (u.total <= 0) 0f else (u.mastered.toFloat() / u.total)
-                    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                        Row(
-                            modifier = Modifier.fillMaxWidth(),
-                            horizontalArrangement = Arrangement.SpaceBetween
-                        ) {
-                            Text("第 ${u.unitNumber} 课 · ${u.titleZh}", style = MaterialTheme.typography.bodyMedium)
-                            Text(
-                                text = "${u.mastered}/${u.total}",
-                                style = MaterialTheme.typography.labelMedium,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant
-                            )
-                        }
-                        LinearProgressIndicator(
-                            progress = { ratio.coerceIn(0f, 1f) },
-                            modifier = Modifier.fillMaxWidth()
+                EditorialStat(
+                    title = "今日已学",
+                    value = "${state.studiedToday} / ${state.dailyGoal}",
+                    modifier = Modifier.weight(1f)
+                )
+                EditorialStat(
+                    title = "待复习",
+                    value = "${state.dueCount} 词",
+                    modifier = Modifier.weight(1f)
+                )
+            }
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(18.dp)
+            ) {
+                EditorialStat(
+                    title = "连续打卡",
+                    value = "${state.streakDays} 天",
+                    modifier = Modifier.weight(1f)
+                )
+                EditorialStat(
+                    title = "全书掌握",
+                    value = "$totalMastered / $totalWords",
+                    modifier = Modifier.weight(1f)
+                )
+            }
+        }
+
+        EditorialSectionHeader(
+            title = "各单元掌握进度",
+            trailing = "$totalMastered / $totalWords"
+        )
+
+        Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            state.unitMasteries.forEach { u ->
+                val ratio = if (u.total <= 0) 0f else (u.mastered.toFloat() / u.total)
+                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(
+                            text = u.unitNumber.toString().padStart(2, '0'),
+                            fontFamily = FontFamily.Serif,
+                            fontSize = 14.sp,
+                            color = colors.primary,
+                            modifier = Modifier.width(28.dp)
+                        )
+                        Text(
+                            text = u.titleZh,
+                            modifier = Modifier.weight(1f),
+                            style = MaterialTheme.typography.bodyMedium
+                        )
+                        Text(
+                            text = "${u.mastered} / ${u.total}",
+                            style = MaterialTheme.typography.labelMedium,
+                            fontFamily = FontFamily.Serif,
+                            color = colors.onSurfaceVariant
                         )
                     }
+                    EditorialProgressBar(progress = ratio)
                 }
             }
         }
 
-        Text("生词本 (${state.bookmarkedWords.size})", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+        EditorialSectionHeader(
+            title = "生词本",
+            trailing = "${state.bookmarkedWords.size} 词"
+        )
+
         if (state.bookmarkedWords.isEmpty()) {
-            Card(
-                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-                shape = RoundedCornerShape(14.dp)
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(colors.surfaceVariant)
+                    .padding(horizontal = 14.dp, vertical = 12.dp)
             ) {
                 Text(
                     text = "暂无收藏生词。学习或查词时点击右上角书签即可加入。",
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(16.dp),
                     style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                    color = colors.onSurfaceVariant
                 )
             }
         } else {
-            state.bookmarkedWords.forEach { word ->
-                Card(
-                    onClick = { callbacks.onOpenWordById(word.id) },
-                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-                    shape = RoundedCornerShape(14.dp)
-                ) {
+            Column {
+                state.bookmarkedWords.forEachIndexed { idx, word ->
+                    if (idx > 0) HorizontalDivider(color = colors.outlineVariant)
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .padding(horizontal = 14.dp, vertical = 10.dp),
+                            .clickable { callbacks.onOpenWordById(word.id) }
+                            .padding(vertical = 11.dp),
                         verticalAlignment = Alignment.CenterVertically
                     ) {
                         Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "УРОК ${word.unit.toString().padStart(2, '0')} · ${posLabelZh(word.pos)}",
+                                style = MaterialTheme.typography.labelSmall,
+                                fontFamily = FontFamily.Serif,
+                                color = colors.primary
+                            )
                             StressedRussianText(
                                 text = word.lemmaStressed,
-                                style = MaterialTheme.typography.titleMedium,
+                                style = MaterialTheme.typography.headlineSmall.copy(fontSize = 22.sp),
                                 showStress = showStress
                             )
                             Text(
-                                text = "第${word.unit}课 · ${word.meaningZh}",
+                                text = word.meaningZh,
                                 style = MaterialTheme.typography.bodySmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                                color = colors.onSurfaceVariant
                             )
                         }
                         IconButton(onClick = { callbacks.onPlayAudio(word.audioPath) }) {
-                            Icon(Icons.AutoMirrored.Filled.VolumeUp, contentDescription = "播放发音", tint = MaterialTheme.colorScheme.primary)
+                            Icon(
+                                Icons.AutoMirrored.Filled.VolumeUp,
+                                contentDescription = "播放发音",
+                                tint = colors.primary
+                            )
                         }
                     }
                 }
             }
         }
-        Spacer(modifier = Modifier.height(8.dp))
+        Spacer(modifier = Modifier.height(12.dp))
     }
 }
 
 @Composable
-private fun StatCard(
+private fun EditorialStat(
     title: String,
     value: String,
     modifier: Modifier = Modifier
 ) {
-    Card(
+    val colors = MaterialTheme.colorScheme
+    Column(
         modifier = modifier,
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-        shape = RoundedCornerShape(16.dp)
+        verticalArrangement = Arrangement.spacedBy(5.dp)
     ) {
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(14.dp),
-            verticalArrangement = Arrangement.spacedBy(4.dp)
-        ) {
-            Text(title, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            Text(value, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
-        }
+        HorizontalDivider(color = colors.onSurface)
+        Spacer(modifier = Modifier.height(2.dp))
+        Text(
+            text = title,
+            style = MaterialTheme.typography.labelMedium,
+            color = colors.onSurfaceVariant
+        )
+        Text(
+            text = value,
+            fontSize = 24.sp,
+            fontFamily = FontFamily.Serif,
+            fontWeight = FontWeight.Normal,
+            color = colors.primary
+        )
     }
 }
