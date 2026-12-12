@@ -14,6 +14,8 @@ from unittest.mock import patch
 from pipeline.scripts import build_sqlite as database
 from pipeline.scripts import enrich_morphology as morph
 from pipeline.scripts import generate_audio as audio
+from pipeline.scripts import link_units as linker
+from pipeline.scripts import validate_exam_drills as drills_mod
 from pipeline.scripts import validate_unit as units
 
 FIXTURE = Path(__file__).parent / "fixtures/unit_01.json"
@@ -321,6 +323,90 @@ class DatabaseTests(unittest.TestCase):
                 database.build_database([self.unit], self.db)
         self.assertEqual(self.db.read_bytes(), b"old")
         self.assertEqual(list(self.db.parent.iterdir()), [self.db])
+
+
+class ExamDrillsAndLinkingTests(unittest.TestCase):
+    def test_validate_exam_drills_and_cross_unit_links(self):
+        u1 = processed()
+        u2 = deepcopy(u1)
+        u2["unit_number"] = 2
+        u2["words"] = [
+            {
+                "id": "u02_prochitat_verb",
+                "unit": 2,
+                "lemma": "прочитать",
+                "lemma_stressed": "прочита\u0301ть",
+                "pos": "verb",
+                "meaning_zh": "读完",
+                "textbook_note": "сов.",
+                "audio_path": "audio/words/u02_prochitat_verb.mp3",
+                "morphology_verified": False,
+                "morphology": {
+                    "verb": {
+                        "aspect": "pf",
+                        "aspect_pair": "чита\u0301ть",
+                        "government": [],
+                        "conjugation_type": "I",
+                        "present_or_future": {
+                            "sg1": "прочита\u0301ю", "sg2": "прочита\u0301ешь", "sg3": "прочита\u0301ет",
+                            "pl1": "прочита\u0301ем", "pl2": "прочита\u0301ете", "pl3": "прочита\u0301ют",
+                        },
+                        "past": {"m": "прочита\u0301л", "f": "прочита\u0301ла", "n": "прочита\u0301ло", "pl": "прочита\u0301ли"},
+                        "imperative": {"sg": "прочита\u0301й", "pl": "прочита\u0301йте"},
+                        "participles": {
+                            "active_present": None, "active_past": "прочита\u0301вший",
+                            "passive_present": None, "passive_past": "прочи\u0301танный",
+                            "passive_past_short": {"m": "прочи\u0301тан", "f": "прочи\u0301тана", "n": "прочи\u0301тано", "pl": "прочи\u0301таны"},
+                        },
+                        "gerunds": {"impf": "чита\u0301я", "pf": "прочита\u0301в"},
+                    }
+                },
+                "phrases": [],
+                "examples": [
+                    {
+                        "id": "u02_ex_read",
+                        "ru_stressed": "Я бы\u0301стро прочита\u0301л э\u0301ту кни\u0301гу.",
+                        "zh": "我很快读完了这本书。",
+                        "source": "exercise",
+                        "speaker_gender": None,
+                        "page_num": 25,
+                        "audio_path": "audio/examples/u02_ex_read.mp3",
+                    }
+                ],
+            }
+        ]
+        batch = {
+            "unit_number": 1,
+            "drills": [
+                {
+                    "id": "u01_sb_01",
+                    "unit": 1,
+                    "drill_type": "sentence_builder",
+                    "section": "grammar",
+                    "page_num": 21,
+                    "title": "连词成句 1",
+                    "prompt_text": "Мы, чита́ть, э́тот, книга",
+                    "answer_ru_stressed": "Мы чита\u0301ем э\u0301ту кни\u0301гу.",
+                    "answer_zh": "我们在读这本书。",
+                    "grammar_note": "第四格直接宾语",
+                    "linked_word_ids": ["u01_chitat_verb"],
+                    "audio_path": None,
+                }
+            ],
+        }
+        drills_mod.validate_drills_batch([batch])
+        links = linker.build_cross_unit_links([u1, u2], [batch])
+        rel_pairs = {(r["source_word_id"], r["target_word_id"], r["relation_type"]) for r in links["word_relations"]}
+        self.assertIn(("u01_chitat_verb", "u02_prochitat_verb", "aspect_pair"), rel_pairs)
+        self.assertIn(("u01_kniga_noun", "u02_ex_read"), links["cross_word_examples"])
+        self.assertIn("u01_kniga_noun", links["drill_word_links"]["u01_sb_01"])
+
+        with TemporaryDirectory() as tmp:
+            db_path = Path(tmp) / "vostok_ru3.db"
+            database.build_database([u1, u2], db_path, drill_batches=[batch], links=links)
+            with closing(sqlite3.connect(db_path)) as db:
+                self.assertEqual(db.execute("SELECT COUNT(*) FROM exam_drills").fetchone()[0], 1)
+                self.assertGreaterEqual(db.execute("SELECT COUNT(*) FROM word_relations").fetchone()[0], 2)
 
 
 if __name__ == "__main__":

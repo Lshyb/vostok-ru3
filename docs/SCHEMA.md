@@ -109,6 +109,33 @@ CREATE VIRTUAL TABLE IF NOT EXISTS fts_words USING fts5(
     meaning_zh,
     tokenize = 'unicode61'
 );
+
+CREATE TABLE IF NOT EXISTS exam_drills (
+    id                   TEXT PRIMARY KEY,
+    unit                 INTEGER NOT NULL REFERENCES units(unit_number),
+    drill_type           TEXT NOT NULL, -- 'word_deep_dive' | 'sentence_builder' | 'zh_to_ru'
+    section              TEXT NOT NULL, -- 'lexics' | 'grammar'
+    page_num             INTEGER,
+    title                TEXT NOT NULL,
+    prompt_text          TEXT NOT NULL,
+    answer_ru_stressed   TEXT NOT NULL,
+    answer_zh            TEXT NOT NULL,
+    grammar_note         TEXT,
+    linked_word_ids_json TEXT NOT NULL DEFAULT '[]',
+    audio_path           TEXT
+);
+
+CREATE INDEX IF NOT EXISTS idx_exam_drills_unit_type ON exam_drills(unit, drill_type);
+
+CREATE TABLE IF NOT EXISTS word_relations (
+    source_word_id TEXT NOT NULL REFERENCES words(id) ON DELETE CASCADE,
+    target_word_id TEXT NOT NULL REFERENCES words(id) ON DELETE CASCADE,
+    relation_type  TEXT NOT NULL, -- 'aspect_pair' | 'same_root' | 'topic_link' | 'grammar_chain'
+    note_zh        TEXT NOT NULL,
+    PRIMARY KEY (source_word_id, target_word_id, relation_type)
+);
+
+CREATE INDEX IF NOT EXISTS idx_word_relations_source ON word_relations(source_word_id);
 ```
 
 ### 3.2 可写用户进度库：`user_progress.db`
@@ -156,4 +183,5 @@ CREATE TABLE IF NOT EXISTS bookmarks (
   - 单词音频：`audio/words/<word_id>.mp3`
   - 短语音频：`audio/phrases/<phrase_id>.mp3`
   - 例句/对话音频：`audio/examples/<example_id>.mp3`
+  - 考题精讲/连词成句/汉译俄音频：`audio/drills/<drill_id>.mp3`
 - Android 端使用 Media3 ExoPlayer 直接通过 `asset:///<audio_path>` 播放离线文件。

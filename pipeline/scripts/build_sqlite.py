@@ -1,4 +1,4 @@
-"""Compile all validated lesson files into the replaceable read-only asset database."""
+"""Compile all validated lesson files, exam drills, and cross-unit links into vostok_ru3.db."""
 
 from __future__ import annotations
 
@@ -9,8 +9,10 @@ from contextlib import closing
 from pathlib import Path
 
 if __package__:
+    from . import validate_exam_drills as drills_mod
     from . import validate_unit as units
 else:
+    import validate_exam_drills as drills_mod
     import validate_unit as units
 
 # docs/TEXTBOOK_MAP.md gives PDF = printed page + 9.
@@ -81,6 +83,33 @@ CREATE VIRTUAL TABLE IF NOT EXISTS fts_words USING fts5(
     meaning_zh,
     tokenize = 'unicode61'
 );
+
+CREATE TABLE IF NOT EXISTS exam_drills (
+    id                   TEXT PRIMARY KEY,
+    unit                 INTEGER NOT NULL REFERENCES units(unit_number),
+    drill_type           TEXT NOT NULL, -- 'word_deep_dive' | 'sentence_builder' | 'zh_to_ru'
+    section              TEXT NOT NULL, -- 'lexics' | 'grammar'
+    page_num             INTEGER,
+    title                TEXT NOT NULL,
+    prompt_text          TEXT NOT NULL,
+    answer_ru_stressed   TEXT NOT NULL,
+    answer_zh            TEXT NOT NULL,
+    grammar_note         TEXT,
+    linked_word_ids_json TEXT NOT NULL DEFAULT '[]',
+    audio_path           TEXT
+);
+
+CREATE INDEX IF NOT EXISTS idx_exam_drills_unit_type ON exam_drills(unit, drill_type);
+
+CREATE TABLE IF NOT EXISTS word_relations (
+    source_word_id TEXT NOT NULL REFERENCES words(id) ON DELETE CASCADE,
+    target_word_id TEXT NOT NULL REFERENCES words(id) ON DELETE CASCADE,
+    relation_type  TEXT NOT NULL, -- 'aspect_pair' | 'same_root' | 'topic_link' | 'grammar_chain'
+    note_zh        TEXT NOT NULL,
+    PRIMARY KEY (source_word_id, target_word_id, relation_type)
+);
+
+CREATE INDEX IF NOT EXISTS idx_word_relations_source ON word_relations(source_word_id);
 """
 
 
@@ -120,15 +149,52 @@ def insert_lesson(db, lesson):
             db.execute("INSERT OR IGNORE INTO word_examples VALUES (?,?)", (wid, eid))
 
 
-def build_database(lessons, output: Path):
+def insert_drills_and_links(db, drill_batches, links):
+    drill_links = (links or {}).get("drill_word_links", {})
+    for batch in drill_batches or []:
+        for drill in batch["drills"]:
+            did = drill["id"]
+            linked = drill_links.get(did, drill.get("linked_word_ids", []))
+            audio = drill.get("audio_path") or drills_mod.drill_audio_path(drill)
+            db.execute(
+                "INSERT INTO exam_drills VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+                (
+                    did,
+                    drill["unit"],
+                    drill["drill_type"],
+                    drill["section"],
+                    drill["page_num"],
+                    drill["title"],
+                    drill["prompt_text"],
+                    drill["answer_ru_stressed"],
+                    drill["answer_zh"],
+                    drill["grammar_note"],
+                    json.dumps(linked, ensure_ascii=False),
+                    audio,
+                ),
+            )
+    if links:
+        for rel in links.get("word_relations", []):
+            db.execute(
+                "INSERT OR IGNORE INTO word_relations VALUES (?,?,?,?)",
+                (rel["source_word_id"], rel["target_word_id"], rel["relation_type"], rel["note_zh"]),
+            )
+        for wid, eid in links.get("cross_word_examples", []):
+            db.execute("INSERT OR IGNORE INTO word_examples VALUES (?,?)", (wid, eid))
+
+
+def build_database(lessons, output: Path, *, drill_batches=None, links=None):
     if not lessons:
         raise ValueError("no units to package")
     units.validate_units(lessons)
+    if drill_batches:
+        drills_mod.validate_drills_batch(drill_batches)
     with units.atomic_output(output) as temp:
         with closing(sqlite3.connect(temp)) as db, db:
             db.executescript(DDL)
             for lesson in lessons:
                 insert_lesson(db, lesson)
+            insert_drills_and_links(db, drill_batches, links)
             if db.execute("PRAGMA foreign_key_check").fetchall():
                 raise ValueError("foreign key check failed")
             if db.execute("PRAGMA integrity_check").fetchall() != [("ok",)]:
@@ -139,16 +205,24 @@ def build_database(lessons, output: Path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input-dir", type=Path, default=units.PATHS["processed_dir"])
+    parser.add_argument("--drills-dir", type=Path, default=units.PATHS["raw_dir"])
+    parser.add_argument("--links-file", type=Path,
+                        default=units.PATHS["processed_dir"] / "cross_unit_links.json")
     parser.add_argument("--output", type=Path,
                         default=units.PATHS["android_assets_dir"] / "vostok_ru3.db")
     args = parser.parse_args()
     try:
         files = sorted(args.input_dir.glob("unit_*.json"))
         lessons = [units.read_json(path) for path in files]
-        build_database(lessons, args.output)
+        drill_files = sorted(args.drills_dir.glob("exam_unit_*.json"))
+        drill_batches = [units.read_json(p) for p in drill_files] if drill_files else None
+        links = units.read_json(args.links_file) if args.links_file.is_file() else None
+        build_database(lessons, args.output, drill_batches=drill_batches, links=links)
     except (OSError, ValueError, sqlite3.Error) as exc:
         parser.exit(1, f"{exc}\n")
-    print(f"Built {args.output} from {len(lessons)} unit(s)")
+    drill_total = sum(len(b["drills"]) for b in (drill_batches or []))
+    rel_total = len((links or {}).get("word_relations", []))
+    print(f"Built {args.output} from {len(lessons)} unit(s), {drill_total} drill(s), {rel_total} link(s)")
 
 
 if __name__ == "__main__":

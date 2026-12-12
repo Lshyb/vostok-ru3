@@ -1,4 +1,4 @@
-"""Synthesize MP3s from processed units and mirror them into Android assets."""
+"""Synthesize MP3s from processed units (and optional exam drills) and mirror them into Android assets."""
 
 from __future__ import annotations
 
@@ -11,12 +11,14 @@ from pathlib import Path
 import edge_tts
 
 if __package__:
+    from . import validate_exam_drills as drills_mod
     from . import validate_unit as units
 else:
+    import validate_exam_drills as drills_mod
     import validate_unit as units
 
 
-def audio_jobs(lessons):
+def audio_jobs(lessons, drill_batches=None):
     voices = units.CONFIG["tts"]
     jobs = {}
     for lesson in lessons:
@@ -28,6 +30,12 @@ def audio_jobs(lessons):
                     voice = voices[f"dialogue_{role}_voice"]
                 text = item["lemma_stressed" if kind == "words" else "ru_stressed"]
                 jobs[units.audio_path(kind, item)] = (text, voice)
+    for batch in drill_batches or []:
+        for drill in batch["drills"]:
+            jobs[drills_mod.drill_audio_path(drill)] = (
+                drill["answer_ru_stressed"],
+                voices["word_voice"],
+            )
     return jobs
 
 
@@ -37,11 +45,13 @@ def fingerprint(path, text, voice):
     return digest.hexdigest()
 
 
-async def generate(lessons, audio_dir: Path, assets_dir: Path, *, jobs=4, force=False):
+async def generate(lessons, audio_dir: Path, assets_dir: Path, *, jobs=4, force=False, drill_batches=None):
     if jobs < 1:
         raise ValueError("--jobs must be positive")
     units.validate_units(lessons)
-    queue = audio_jobs(lessons)
+    if drill_batches:
+        drills_mod.validate_drills_batch(drill_batches)
+    queue = audio_jobs(lessons, drill_batches)
     limit = asyncio.Semaphore(jobs)
 
     async def synthesize(relative, text, voice):
@@ -83,12 +93,23 @@ def main():
     units.add_inputs(parser)
     parser.add_argument("--audio-dir", type=Path, default=units.PATHS["audio_dir"])
     parser.add_argument("--assets-dir", type=Path, default=units.PATHS["android_assets_dir"])
+    parser.add_argument("--drills-dir", type=Path, default=units.PATHS["raw_dir"])
+    parser.add_argument("--include-drills", action="store_true",
+                        help="also synthesize audio for exam_unit_*.json")
     parser.add_argument("--jobs", type=int, default=4)
     parser.add_argument("--force", action="store_true", help="regenerate cached recordings")
     args = parser.parse_args()
     try:
-        made, total = asyncio.run(generate(units.read_inputs(args), args.audio_dir,
-                                           args.assets_dir, jobs=args.jobs, force=args.force))
+        lessons = units.read_inputs(args)
+        drill_batches = None
+        if args.include_drills:
+            pattern = f"exam_unit_{args.unit:02d}.json" if args.unit else "exam_unit_*.json"
+            drill_files = sorted(args.drills_dir.glob(pattern))
+            if drill_files:
+                drill_batches = [units.read_json(p) for p in drill_files]
+        made, total = asyncio.run(generate(lessons, args.audio_dir, args.assets_dir,
+                                           jobs=args.jobs, force=args.force,
+                                           drill_batches=drill_batches))
     except (OSError, ValueError, RuntimeError) as exc:
         parser.exit(1, f"{exc}\n")
     print(f"{made} generated, {total - made} cached, {total} MP3s synced")
