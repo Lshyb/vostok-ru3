@@ -12417,11 +12417,11 @@
   ],
   "cross_word_examples": [
     [
-      "u09_yarkii_adj",
+      "u08_svet_noun",
       "u01_t1_04"
     ],
     [
-      "u08_svet_noun",
+      "u09_yarkii_adj",
       "u01_t1_04"
     ],
     [
@@ -12457,27 +12457,27 @@
       "u01_d2_01"
     ],
     [
-      "u09_prazdnichnyi_adj",
-      "u01_ex_21"
-    ],
-    [
       "u02_vesyolyi_adj",
       "u01_ex_21"
     ],
     [
-      "u09_priglashenie_noun",
-      "u01_ex_24"
+      "u09_prazdnichnyi_adj",
+      "u01_ex_21"
     ],
     [
       "u10_otkazatsya_verb",
       "u01_ex_24"
     ],
     [
-      "u03_odevatsya_verb",
-      "u01_t1_17"
+      "u09_priglashenie_noun",
+      "u01_ex_24"
     ],
     [
       "u12_naryadnyi_adj",
+      "u01_t1_17"
+    ],
+    [
+      "u03_odevatsya_verb",
       "u01_t1_17"
     ],
     [
@@ -12493,11 +12493,11 @@
       "u01_t1_03"
     ],
     [
-      "u04_krupnyi_adj",
+      "u07_dovolnyi_adj",
       "u01_t1_05"
     ],
     [
-      "u07_dovolnyi_adj",
+      "u04_krupnyi_adj",
       "u01_t1_05"
     ],
     [
@@ -12509,19 +12509,19 @@
       "u01_t1_06"
     ],
     [
-      "u04_predpochitat_verb",
-      "u01_ex_22"
-    ],
-    [
       "u03_nikogda_adv",
       "u01_ex_22"
     ],
     [
-      "u07_okazyvatsya_verb",
-      "u01_t1_08"
+      "u04_predpochitat_verb",
+      "u01_ex_22"
     ],
     [
       "u07_kazatsya_verb",
+      "u01_t1_08"
+    ],
+    [
+      "u07_okazyvatsya_verb",
       "u01_t1_08"
     ],
     [
@@ -12557,11 +12557,11 @@
       "u01_t1_11"
     ],
     [
-      "u03_uvlechenie_noun",
+      "u03_osnovnoi_adj",
       "u01_t1_11"
     ],
     [
-      "u03_osnovnoi_adj",
+      "u03_uvlechenie_noun",
       "u01_t1_11"
     ],
     [
@@ -12589,7 +12589,7 @@
       "u01_ex_04"
     ],
     [
-      "u12_futbolka_noun",
+      "u09_sorevnovanie_noun",
       "u01_t1_20"
     ],
     [
@@ -12597,11 +12597,11 @@
       "u01_t1_20"
     ],
     [
-      "u09_sorevnovanie_noun",
+      "u10_legkii_adj",
       "u01_t1_20"
     ],
     [
-      "u10_legkii_adj",
+      "u12_futbolka_noun",
       "u01_t1_20"
     ],
     [
@@ -12653,7 +12653,7 @@
       "u02_d2_02"
     ],
     [
-      "u11_udivitelnyi_adj",
+      "u03_nichto_pron",
       "u02_d2_03"
     ],
     [
@@ -12661,7 +12661,7 @@
       "u02_d2_03"
     ],
     [
-      "u03_nichto_pron",
+      "u11_udivitelnyi_adj",
       "u02_d2_03"
     ],
     [
@@ -12669,7 +12669,7 @@
       "u02_d2_07"
     ],
     [
-      "u03_nikuda_adv",
+      "u06_esli_conj",
       "u02_d2_08"
     ],
     [
@@ -12677,15 +12677,15 @@
       "u02_d2_08"
     ],
     [
-      "u06_esli_conj",
+      "u03_nikuda_adv",
       "u02_d2_08"
     ],
     [
-      "u10_legkii_adj",
+      "u03_znakomitsya_verb",
       "u02_ex_12"
     ],
     [
-      "u03_znakomitsya_verb",
+      "u10_legkii_adj",
       "u02_ex_12"
     ],
     [
@@ -12709,11 +12709,11 @@
       "u02_t1_03"
     ],
     [
-      "u09_prinyato_adv",
+      "u09_prinyat_verb",
       "u02_t1_11"
     ],
     [
-      "u09_prinyat_verb",
+      "u09_prinyato_adv",
       "u02_t1_11"
     ],
     [
@@ -12741,11 +12741,11 @@
       "u02_ex_04"
     ],
     [
-      "u01_rukovoditel_noun",
+      "u04_predlozhenie_noun",
       "u02_ex_21"
     ],
     [
-      "u04_predlozhenie_noun",
+      "u01_rukovoditel_noun",
       "u02_ex_21"
     ],
     [
@@ -12777,10 +12777,6 @@
       "u02_t1_04"
     ],
     [
-      "u03_zabyt_verb",
-      "u02_t1_05"
-    ],
-    [
       "u08_statya_noun",
       "u02_t1_05"
     ],
@@ -12789,11 +12785,15 @@
       "u02_t1_05"
     ],
     [
-      "u04_krupnyi_adj",
-      "u02_t1_08"
+      "u03_zabyt_verb",
+      "u02_t1_05"
     ],
     [
       "u06_prozhit_verb",
+      "u02_t1_08"
+    ],
+    [
+      "u04_krupnyi_adj",
       "u02_t1_08"
     ],
     [
@@ -12829,6 +12829,10 @@
       "u02_ex_24"
     ],
     [
+      "u12_samyi_pron",
+      "u02_t1_20"
+    ],
+    [
       "u04_polzovatsya_verb",
       "u02_t1_20"
     ],
@@ -12837,15 +12841,11 @@
       "u02_t1_20"
     ],
     [
-      "u12_samyi_pron",
-      "u02_t1_20"
-    ],
-    [
-      "u05_lichnyi_adj",
+      "u11_udivitelnyi_adj",
       "u02_t1_19"
     ],
     [
-      "u11_udivitelnyi_adj",
+      "u05_lichnyi_adj",
       "u02_t1_19"
     ],
     [
@@ -12869,10 +12869,6 @@
       "u02_ex_01"
     ],
     [
-      "u07_romantichno_adv",
-      "u02_ex_34"
-    ],
-    [
       "u03_puteshestvie_noun",
       "u02_ex_34"
     ],
@@ -12881,12 +12877,12 @@
       "u02_ex_34"
     ],
     [
-      "u10_vyzyvat_verb",
-      "u02_ex_31"
+      "u07_romantichno_adv",
+      "u02_ex_34"
     ],
     [
-      "u08_vypolnit_verb",
-      "u02_ex_33"
+      "u10_vyzyvat_verb",
+      "u02_ex_31"
     ],
     [
       "u07_passivno_adv",
@@ -12894,6 +12890,10 @@
     ],
     [
       "u03_aktivno_adv",
+      "u02_ex_33"
+    ],
+    [
+      "u08_vypolnit_verb",
       "u02_ex_33"
     ],
     [
@@ -12917,11 +12917,11 @@
       "u02_gr_05"
     ],
     [
-      "u03_volnovatsya_verb",
+      "u06_vkhodit_verb",
       "u02_gr_06"
     ],
     [
-      "u06_vkhodit_verb",
+      "u03_volnovatsya_verb",
       "u02_gr_06"
     ],
     [
@@ -12937,11 +12937,11 @@
       "u02_gr_13"
     ],
     [
-      "u04_poslat_verb",
+      "u03_zanyatie_noun",
       "u02_gr_15"
     ],
     [
-      "u03_zanyatie_noun",
+      "u04_poslat_verb",
       "u02_gr_15"
     ],
     [
@@ -12977,27 +12977,27 @@
       "u02_gr_26"
     ],
     [
-      "u02_prosto_adv",
-      "u03_d1_04"
-    ],
-    [
       "u01_slishkom_adv",
       "u03_d1_04"
     ],
     [
-      "u01_zdorovyi_adj",
-      "u03_d1_10"
+      "u02_prosto_adv",
+      "u03_d1_04"
     ],
     [
       "u01_uvlechenie_noun",
       "u03_d1_10"
     ],
     [
-      "u01_kollektsiya_noun",
-      "u03_d2_06"
+      "u01_zdorovyi_adj",
+      "u03_d1_10"
     ],
     [
       "u02_prikhodit_verb",
+      "u03_d2_06"
+    ],
+    [
+      "u01_kollektsiya_noun",
       "u03_d2_06"
     ],
     [
@@ -13009,16 +13009,20 @@
       "u03_d1_sub_02"
     ],
     [
-      "u08_serial_noun",
+      "u09_provodit_verb",
       "u03_d2_02"
     ],
     [
-      "u09_provodit_verb",
+      "u08_serial_noun",
       "u03_d2_02"
     ],
     [
       "u12_igrat_verb",
       "u03_d2_03"
+    ],
+    [
+      "u12_igrat_verb",
+      "u03_t1_12"
     ],
     [
       "u07_sotsset_noun",
@@ -13029,15 +13033,11 @@
       "u03_t1_12"
     ],
     [
-      "u12_igrat_verb",
-      "u03_t1_12"
-    ],
-    [
-      "u02_zabytyi_adj",
+      "u05_elektronnyi_adj",
       "u03_d2_05"
     ],
     [
-      "u05_elektronnyi_adj",
+      "u02_zabytyi_adj",
       "u03_d2_05"
     ],
     [
@@ -13057,19 +13057,19 @@
       "u03_t1_05"
     ],
     [
-      "u04_puteshestvie_noun",
-      "u03_t1_06"
-    ],
-    [
       "u09_krug_noun",
       "u03_t1_06"
     ],
     [
-      "u01_staratsya_verb",
+      "u04_puteshestvie_noun",
+      "u03_t1_06"
+    ],
+    [
+      "u02_aktivnyi_adj",
       "u03_t1_07"
     ],
     [
-      "u02_predstavlyat_verb",
+      "u01_staratsya_verb",
       "u03_t1_07"
     ],
     [
@@ -13077,7 +13077,7 @@
       "u03_t1_07"
     ],
     [
-      "u02_aktivnyi_adj",
+      "u02_predstavlyat_verb",
       "u03_t1_07"
     ],
     [
@@ -13109,15 +13109,15 @@
       "u03_t1_17"
     ],
     [
-      "u02_vesyolyi_adj",
-      "u03_t1_18"
-    ],
-    [
       "u01_nastroenie_noun",
       "u03_t1_18"
     ],
     [
       "u10_appetit_noun",
+      "u03_t1_18"
+    ],
+    [
+      "u02_vesyolyi_adj",
       "u03_t1_18"
     ],
     [
@@ -13145,10 +13145,6 @@
       "u03_t1_14"
     ],
     [
-      "u04_odnako_conj",
-      "u03_ex_10"
-    ],
-    [
       "u06_vydelit_verb",
       "u03_ex_10"
     ],
@@ -13157,12 +13153,12 @@
       "u03_ex_10"
     ],
     [
-      "u04_puteshestvie_noun",
-      "u03_ex_02"
+      "u04_odnako_conj",
+      "u03_ex_10"
     ],
     [
-      "u02_umet_verb",
-      "u03_ex_03"
+      "u04_puteshestvie_noun",
+      "u03_ex_02"
     ],
     [
       "u02_seryoznyi_adj",
@@ -13170,6 +13166,10 @@
     ],
     [
       "u12_igrat_verb",
+      "u03_ex_03"
+    ],
+    [
+      "u02_umet_verb",
       "u03_ex_03"
     ],
     [
@@ -13241,11 +13241,11 @@
       "u04_d1_01"
     ],
     [
-      "u03_marshrut_noun",
+      "u02_pamyatnik_noun",
       "u04_t1_11"
     ],
     [
-      "u02_pamyatnik_noun",
+      "u03_marshrut_noun",
       "u04_t1_11"
     ],
     [
@@ -13273,10 +13273,6 @@
       "u04_d1_04"
     ],
     [
-      "u03_puteshestvie_noun",
-      "u04_d2_04"
-    ],
-    [
       "u10_sovetovat_verb",
       "u04_d2_04"
     ],
@@ -13285,15 +13281,19 @@
       "u04_d2_04"
     ],
     [
+      "u03_puteshestvie_noun",
+      "u04_d2_04"
+    ],
+    [
+      "u02_pamyatnik_noun",
+      "u04_d2_08"
+    ],
+    [
       "u01_velikolepnyi_adj",
       "u04_d2_08"
     ],
     [
       "u11_velikolepnyi_adj",
-      "u04_d2_08"
-    ],
-    [
-      "u02_pamyatnik_noun",
       "u04_d2_08"
     ],
     [
@@ -13305,14 +13305,6 @@
       "u04_d2_09"
     ],
     [
-      "u01_zelyonyi_adj",
-      "u04_d2_10"
-    ],
-    [
-      "u02_poekhat_verb",
-      "u04_d2_10"
-    ],
-    [
       "u11_sluchai_noun",
       "u04_d2_10"
     ],
@@ -13321,11 +13313,19 @@
       "u04_d2_10"
     ],
     [
-      "u10_osnovat_verb",
-      "u04_t1_01"
+      "u01_zelyonyi_adj",
+      "u04_d2_10"
+    ],
+    [
+      "u02_poekhat_verb",
+      "u04_d2_10"
     ],
     [
       "u12_samyi_pron",
+      "u04_t1_01"
+    ],
+    [
+      "u10_osnovat_verb",
       "u04_t1_01"
     ],
     [
@@ -13337,24 +13337,12 @@
       "u04_t1_10"
     ],
     [
-      "u12_tysyacha_noun",
-      "u04_t1_10"
-    ],
-    [
       "u11_ermitazh_noun",
       "u04_t1_10"
     ],
     [
-      "u02_voiti_verb",
-      "u04_t1_16"
-    ],
-    [
-      "u06_voiti_verb",
-      "u04_t1_16"
-    ],
-    [
-      "u12_populyarnost_noun",
-      "u04_t1_16"
+      "u12_tysyacha_noun",
+      "u04_t1_10"
     ],
     [
       "u02_posetitel_noun",
@@ -13365,8 +13353,16 @@
       "u04_t1_16"
     ],
     [
-      "u01_kruglyi_adj",
-      "u04_t1_03"
+      "u12_populyarnost_noun",
+      "u04_t1_16"
+    ],
+    [
+      "u02_voiti_verb",
+      "u04_t1_16"
+    ],
+    [
+      "u06_voiti_verb",
+      "u04_t1_16"
     ],
     [
       "u02_priezzhat_verb",
@@ -13377,28 +13373,36 @@
       "u04_t1_03"
     ],
     [
-      "u07_napominat_verb",
-      "u04_t1_06"
+      "u01_kruglyi_adj",
+      "u04_t1_03"
     ],
     [
-      "u02_predstavlyat_verb",
-      "u04_t1_07"
+      "u07_napominat_verb",
+      "u04_t1_06"
     ],
     [
       "u03_kamen_noun",
       "u04_t1_07"
     ],
     [
-      "u03_peizazh_noun",
-      "u04_t1_04"
+      "u02_predstavlyat_verb",
+      "u04_t1_07"
     ],
     [
       "u09_tyulpan_noun",
       "u04_t1_04"
     ],
     [
+      "u03_peizazh_noun",
+      "u04_t1_04"
+    ],
+    [
       "u07_napominat_verb",
       "u04_ex_12"
+    ],
+    [
+      "u02_poiti_verb",
+      "u04_t1_05"
     ],
     [
       "u02_unikalnyi_adj",
@@ -13409,19 +13413,15 @@
       "u04_t1_05"
     ],
     [
-      "u02_poiti_verb",
-      "u04_t1_05"
-    ],
-    [
       "u01_chut_adv",
       "u04_t1_09"
     ],
     [
-      "u01_kruglyi_adj",
+      "u09_sutki_noun",
       "u04_t1_13"
     ],
     [
-      "u09_sutki_noun",
+      "u01_kruglyi_adj",
       "u04_t1_13"
     ],
     [
@@ -13433,15 +13433,7 @@
       "u04_ex_07"
     ],
     [
-      "u02_prokhodit_verb",
-      "u04_t1_14"
-    ],
-    [
       "u03_raznoobraznyi_adj",
-      "u04_t1_14"
-    ],
-    [
-      "u09_narodnyi_adj",
       "u04_t1_14"
     ],
     [
@@ -13449,7 +13441,15 @@
       "u04_t1_14"
     ],
     [
+      "u02_prokhodit_verb",
+      "u04_t1_14"
+    ],
+    [
       "u01_obraz_noun",
+      "u04_t1_14"
+    ],
+    [
+      "u09_narodnyi_adj",
       "u04_t1_14"
     ],
     [
@@ -13493,7 +13493,7 @@
       "u04_ex_09"
     ],
     [
-      "u09_polyubovatsya_verb",
+      "u06_prozhit_verb",
       "u04_ex_10"
     ],
     [
@@ -13509,7 +13509,7 @@
       "u04_ex_10"
     ],
     [
-      "u06_prozhit_verb",
+      "u09_polyubovatsya_verb",
       "u04_ex_10"
     ],
     [
@@ -13597,15 +13597,15 @@
       "u04_ex_39"
     ],
     [
-      "u08_khudozhestvennyi_adj",
-      "u05_d1_03"
-    ],
-    [
       "u01_redkii_adj",
       "u05_d1_03"
     ],
     [
       "u02_redkii_adj",
+      "u05_d1_03"
+    ],
+    [
+      "u08_khudozhestvennyi_adj",
       "u05_d1_03"
     ],
     [
@@ -13617,11 +13617,11 @@
       "u05_d1_02"
     ],
     [
-      "u12_predlagat_verb",
+      "u08_virtualnyi_adj",
       "u05_d2_07"
     ],
     [
-      "u08_virtualnyi_adj",
+      "u12_predlagat_verb",
       "u05_d2_07"
     ],
     [
@@ -13633,15 +13633,7 @@
       "u05_d2_01"
     ],
     [
-      "u11_besplatnyi_adj",
-      "u05_d2_04"
-    ],
-    [
       "u03_fotografiya_noun",
-      "u05_d2_04"
-    ],
-    [
-      "u06_korpus_noun",
       "u05_d2_04"
     ],
     [
@@ -13649,7 +13641,15 @@
       "u05_d2_04"
     ],
     [
+      "u11_besplatnyi_adj",
+      "u05_d2_04"
+    ],
+    [
       "u06_registratsiya_noun",
+      "u05_d2_04"
+    ],
+    [
+      "u06_korpus_noun",
       "u05_d2_04"
     ],
     [
@@ -13685,10 +13685,6 @@
       "u05_t1_04"
     ],
     [
-      "u06_uchashchiisya_noun",
-      "u05_d1_04"
-    ],
-    [
       "u02_kurs_noun",
       "u05_d1_04"
     ],
@@ -13697,7 +13693,11 @@
       "u05_d1_04"
     ],
     [
-      "u08_skachat_verb",
+      "u06_uchashchiisya_noun",
+      "u05_d1_04"
+    ],
+    [
+      "u04_programma_noun",
       "u05_ex_09"
     ],
     [
@@ -13705,28 +13705,8 @@
       "u05_ex_09"
     ],
     [
-      "u04_programma_noun",
+      "u08_skachat_verb",
       "u05_ex_09"
-    ],
-    [
-      "u04_rol_noun",
-      "u05_t1_01"
-    ],
-    [
-      "u03_aktivno_adv",
-      "u05_t1_01"
-    ],
-    [
-      "u04_znachenie_noun",
-      "u05_t1_01"
-    ],
-    [
-      "u02_aktivnyi_adj",
-      "u05_t1_01"
-    ],
-    [
-      "u12_tysyacha_noun",
-      "u05_t1_01"
     ],
     [
       "u02_statya_noun",
@@ -13737,12 +13717,40 @@
       "u05_t1_01"
     ],
     [
+      "u02_aktivnyi_adj",
+      "u05_t1_01"
+    ],
+    [
+      "u03_aktivno_adv",
+      "u05_t1_01"
+    ],
+    [
+      "u12_tysyacha_noun",
+      "u05_t1_01"
+    ],
+    [
       "u02_privesti_verb",
+      "u05_t1_01"
+    ],
+    [
+      "u04_rol_noun",
+      "u05_t1_01"
+    ],
+    [
+      "u04_znachenie_noun",
       "u05_t1_01"
     ],
     [
       "u03_rannii_adj",
       "u05_t1_02"
+    ],
+    [
+      "u04_nastoyashchii_adj",
+      "u05_t1_03"
+    ],
+    [
+      "u02_seryoznyi_adj",
+      "u05_t1_03"
     ],
     [
       "u03_interesovatsya_verb",
@@ -13757,22 +13765,6 @@
       "u05_t1_03"
     ],
     [
-      "u04_nastoyashchii_adj",
-      "u05_t1_03"
-    ],
-    [
-      "u02_seryoznyi_adj",
-      "u05_t1_03"
-    ],
-    [
-      "u02_prokhodit_verb",
-      "u05_t1_05"
-    ],
-    [
-      "u01_polnyi_adj",
-      "u05_t1_05"
-    ],
-    [
       "u02_aktivnyi_adj",
       "u05_t1_05"
     ],
@@ -13785,16 +13777,32 @@
       "u05_t1_05"
     ],
     [
-      "u03_interes_noun",
-      "u05_t1_06"
+      "u01_polnyi_adj",
+      "u05_t1_05"
+    ],
+    [
+      "u02_prokhodit_verb",
+      "u05_t1_05"
     ],
     [
       "u04_pozvolit_verb",
       "u05_t1_06"
     ],
     [
+      "u03_interes_noun",
+      "u05_t1_06"
+    ],
+    [
       "u03_khobbi_noun",
       "u05_t1_06"
+    ],
+    [
+      "u03_nechego_pron",
+      "u05_t1_07"
+    ],
+    [
+      "u03_ryadom_adv",
+      "u05_t1_07"
     ],
     [
       "u04_vklyuchit_verb",
@@ -13805,15 +13813,7 @@
       "u05_t1_07"
     ],
     [
-      "u03_ryadom_adv",
-      "u05_t1_07"
-    ],
-    [
-      "u03_nechego_pron",
-      "u05_t1_07"
-    ],
-    [
-      "u03_znakomitsya_verb",
+      "u04_arkhitektura_noun",
       "u05_t1_08"
     ],
     [
@@ -13821,15 +13821,15 @@
       "u05_t1_08"
     ],
     [
-      "u04_arkhitektura_noun",
+      "u03_znakomitsya_verb",
       "u05_t1_08"
     ],
     [
-      "u11_uvlekatelno_adv",
+      "u03_zhivopis_noun",
       "u05_t1_10"
     ],
     [
-      "u06_uchashchiisya_noun",
+      "u07_zhelatelno_adv",
       "u05_t1_10"
     ],
     [
@@ -13837,11 +13837,15 @@
       "u05_t1_10"
     ],
     [
+      "u06_uchashchiisya_noun",
+      "u05_t1_10"
+    ],
+    [
       "u06_podavat_verb",
       "u05_t1_10"
     ],
     [
-      "u07_zhelatelno_adv",
+      "u11_uvlekatelno_adv",
       "u05_t1_10"
     ],
     [
@@ -13857,10 +13861,6 @@
       "u05_t1_10"
     ],
     [
-      "u03_zhivopis_noun",
-      "u05_t1_10"
-    ],
-    [
       "u02_znanie_noun",
       "u05_ex_08"
     ],
@@ -13873,11 +13873,7 @@
       "u05_ex_04"
     ],
     [
-      "u02_uchenyi_noun",
-      "u05_ex_02"
-    ],
-    [
-      "u08_fakt_noun",
+      "u12_otkrytie_noun",
       "u05_ex_02"
     ],
     [
@@ -13885,7 +13881,11 @@
       "u05_ex_02"
     ],
     [
-      "u12_otkrytie_noun",
+      "u08_fakt_noun",
+      "u05_ex_02"
+    ],
+    [
+      "u02_uchenyi_noun",
       "u05_ex_02"
     ],
     [
@@ -13941,11 +13941,11 @@
       "u06_d2_11"
     ],
     [
-      "u02_pereiti_verb",
+      "u02_spokoinyi_adj",
       "u06_ex_04"
     ],
     [
-      "u02_spokoinyi_adj",
+      "u02_pereiti_verb",
       "u06_ex_04"
     ],
     [
@@ -13963,10 +13963,6 @@
     [
       "u03_osnovnoi_adj",
       "u06_t_21"
-    ],
-    [
-      "u03_vstrechatsya_verb",
-      "u06_t_04"
     ],
     [
       "u02_skuchno_adv",
@@ -13989,15 +13985,19 @@
       "u06_t_04"
     ],
     [
+      "u03_vstrechatsya_verb",
+      "u06_t_04"
+    ],
+    [
       "u04_vybor_noun",
       "u06_t_07"
     ],
     [
-      "u10_kukhnya_noun",
+      "u01_pryamoi_adj",
       "u06_t_10"
     ],
     [
-      "u01_pryamoi_adj",
+      "u10_kukhnya_noun",
       "u06_t_10"
     ],
     [
@@ -14005,36 +14005,40 @@
       "u06_t_09"
     ],
     [
-      "u10_kukhnya_noun",
-      "u06_t_09"
-    ],
-    [
       "u03_obshchii_adj",
       "u06_t_09"
     ],
     [
-      "u09_dvoe_num",
-      "u06_t_13"
+      "u10_kukhnya_noun",
+      "u06_t_09"
     ],
     [
       "u02_redkii_adj",
       "u06_t_13"
     ],
     [
-      "u01_staratsya_verb",
-      "u06_t_27"
+      "u09_dvoe_num",
+      "u06_t_13"
     ],
     [
       "u02_spokoinyi_adj",
       "u06_t_27"
     ],
     [
-      "u02_obshchatsya_verb",
-      "u06_t_28"
+      "u01_staratsya_verb",
+      "u06_t_27"
     ],
     [
       "u02_kurs_noun",
       "u06_t_28"
+    ],
+    [
+      "u02_obshchatsya_verb",
+      "u06_t_28"
+    ],
+    [
+      "u10_natsionalnyi_adj",
+      "u06_t_16"
     ],
     [
       "u04_kulturnyi_adj",
@@ -14045,19 +14049,15 @@
       "u06_t_16"
     ],
     [
-      "u10_natsionalnyi_adj",
-      "u06_t_16"
-    ],
-    [
       "u04_populyarnyi_adj",
       "u06_t_16"
     ],
     [
-      "u02_vkhodit_verb",
+      "u10_natsionalnyi_adj",
       "u06_ex_02"
     ],
     [
-      "u10_natsionalnyi_adj",
+      "u02_vkhodit_verb",
       "u06_ex_02"
     ],
     [
@@ -14077,15 +14077,7 @@
       "u06_t_26"
     ],
     [
-      "u07_oblast_noun",
-      "u06_ex_11"
-    ],
-    [
-      "u10_obespechit_verb",
-      "u06_ex_11"
-    ],
-    [
-      "u11_sluchai_noun",
+      "u02_seryoznyi_adj",
       "u06_ex_11"
     ],
     [
@@ -14093,7 +14085,15 @@
       "u06_ex_11"
     ],
     [
-      "u02_seryoznyi_adj",
+      "u11_sluchai_noun",
+      "u06_ex_11"
+    ],
+    [
+      "u07_oblast_noun",
+      "u06_ex_11"
+    ],
+    [
+      "u10_obespechit_verb",
       "u06_ex_11"
     ],
     [
@@ -14125,11 +14125,11 @@
       "u06_t_22"
     ],
     [
-      "u03_idealnyi_adj",
+      "u04_pozvolit_verb",
       "u06_ex_07"
     ],
     [
-      "u04_pozvolit_verb",
+      "u03_idealnyi_adj",
       "u06_ex_07"
     ],
     [
@@ -14153,11 +14153,11 @@
       "u06_ex_16"
     ],
     [
-      "u03_obshchii_adj",
+      "u03_udovolstvie_noun",
       "u07_d1_03"
     ],
     [
-      "u03_udovolstvie_noun",
+      "u03_obshchii_adj",
       "u07_d1_03"
     ],
     [
@@ -14165,19 +14165,19 @@
       "u07_t1_14"
     ],
     [
-      "u10_poleznyi_adj",
-      "u07_d1_alt_03"
-    ],
-    [
       "u02_obshchatsya_verb",
       "u07_d1_alt_03"
     ],
     [
-      "u02_passivnyi_adj",
-      "u07_t1_16"
+      "u10_poleznyi_adj",
+      "u07_d1_alt_03"
     ],
     [
       "u08_privyknut_verb",
+      "u07_t1_16"
+    ],
+    [
+      "u02_passivnyi_adj",
       "u07_t1_16"
     ],
     [
@@ -14185,15 +14185,7 @@
       "u07_d1_06"
     ],
     [
-      "u04_kulturnyi_adj",
-      "u07_d1_09"
-    ],
-    [
       "u04_programma_noun",
-      "u07_d1_09"
-    ],
-    [
-      "u04_dostoprimechatelnost_noun",
       "u07_d1_09"
     ],
     [
@@ -14201,15 +14193,23 @@
       "u07_d1_09"
     ],
     [
+      "u04_kulturnyi_adj",
+      "u07_d1_09"
+    ],
+    [
+      "u04_dostoprimechatelnost_noun",
+      "u07_d1_09"
+    ],
+    [
       "u12_uzhas_noun",
       "u07_d1_alt_01"
     ],
     [
-      "u02_sovershenno_adv",
+      "u04_sovershit_verb",
       "u07_d2_02"
     ],
     [
-      "u04_sovershit_verb",
+      "u02_sovershenno_adv",
       "u07_d2_02"
     ],
     [
@@ -14229,19 +14229,7 @@
       "u07_d2_alt_01"
     ],
     [
-      "u02_unikalnyi_adj",
-      "u07_t1_18"
-    ],
-    [
-      "u05_uvlekatelnyi_adj",
-      "u07_t1_18"
-    ],
-    [
-      "u11_uvlekatelno_adv",
-      "u07_t1_18"
-    ],
-    [
-      "u09_traditsiya_noun",
+      "u01_okazatsya_verb",
       "u07_t1_18"
     ],
     [
@@ -14253,16 +14241,24 @@
       "u07_t1_18"
     ],
     [
+      "u05_uvlekatelnyi_adj",
+      "u07_t1_18"
+    ],
+    [
+      "u11_uvlekatelno_adv",
+      "u07_t1_18"
+    ],
+    [
+      "u02_unikalnyi_adj",
+      "u07_t1_18"
+    ],
+    [
+      "u09_traditsiya_noun",
+      "u07_t1_18"
+    ],
+    [
       "u09_obychai_noun",
       "u07_t1_18"
-    ],
-    [
-      "u01_okazatsya_verb",
-      "u07_t1_18"
-    ],
-    [
-      "u10_udivlyat_verb",
-      "u07_t1_04"
     ],
     [
       "u02_udivitelnyi_adj",
@@ -14273,15 +14269,19 @@
       "u07_t1_04"
     ],
     [
+      "u10_udivlyat_verb",
+      "u07_t1_04"
+    ],
+    [
       "u02_romantichnyi_adj",
       "u07_t1_06"
     ],
     [
-      "u05_prislat_verb",
+      "u04_odnako_conj",
       "u07_t1_09"
     ],
     [
-      "u04_odnako_conj",
+      "u05_prislat_verb",
       "u07_t1_09"
     ],
     [
@@ -14293,20 +14293,12 @@
       "u07_t1_07"
     ],
     [
-      "u12_million_noun",
-      "u07_t1_12"
-    ],
-    [
       "u04_ezhegodno_adv",
       "u07_t1_12"
     ],
     [
-      "u03_serial_noun",
-      "u07_t1_15"
-    ],
-    [
-      "u08_serial_noun",
-      "u07_t1_15"
+      "u12_million_noun",
+      "u07_t1_12"
     ],
     [
       "u03_sotsset_noun",
@@ -14317,11 +14309,15 @@
       "u07_t1_15"
     ],
     [
-      "u04_shiroko_adv",
-      "u07_t1_19"
+      "u03_serial_noun",
+      "u07_t1_15"
     ],
     [
-      "u03_uvlechenie_noun",
+      "u08_serial_noun",
+      "u07_t1_15"
+    ],
+    [
+      "u04_shiroko_adv",
       "u07_t1_19"
     ],
     [
@@ -14329,15 +14325,19 @@
       "u07_t1_19"
     ],
     [
+      "u03_uvlechenie_noun",
+      "u07_t1_19"
+    ],
+    [
       "u03_sila_noun",
       "u07_t1_21"
     ],
     [
-      "u01_okazatsya_verb",
+      "u06_priitis_verb",
       "u07_ex_07"
     ],
     [
-      "u06_priitis_verb",
+      "u01_okazatsya_verb",
       "u07_ex_07"
     ],
     [
@@ -14353,11 +14353,11 @@
       "u07_ex_05"
     ],
     [
-      "u02_znanie_noun",
+      "u08_sposob_noun",
       "u07_ex_09"
     ],
     [
-      "u08_sposob_noun",
+      "u02_znanie_noun",
       "u07_ex_09"
     ],
     [
@@ -14369,11 +14369,11 @@
       "u07_ex_17"
     ],
     [
-      "u05_neobkhodimyi_adj",
+      "u02_priekhat_verb",
       "u07_ex_18"
     ],
     [
-      "u02_priekhat_verb",
+      "u05_neobkhodimyi_adj",
       "u07_ex_18"
     ],
     [
@@ -14381,11 +14381,11 @@
       "u07_ex_19"
     ],
     [
-      "u04_napomnit_verb",
+      "u02_poiti_verb",
       "u07_ex_20"
     ],
     [
-      "u02_poiti_verb",
+      "u04_napomnit_verb",
       "u07_ex_20"
     ],
     [
@@ -14393,11 +14393,11 @@
       "u07_ex_21"
     ],
     [
-      "u08_vypolnit_verb",
+      "u02_prosba_noun",
       "u07_ex_22"
     ],
     [
-      "u02_prosba_noun",
+      "u08_vypolnit_verb",
       "u07_ex_22"
     ],
     [
@@ -14437,11 +14437,11 @@
       "u08_d2_04"
     ],
     [
-      "u11_originalnyi_adj",
+      "u02_statya_noun",
       "u08_d2_04"
     ],
     [
-      "u02_statya_noun",
+      "u11_originalnyi_adj",
       "u08_d2_04"
     ],
     [
@@ -14449,19 +14449,19 @@
       "u08_d2_04"
     ],
     [
-      "u03_raznoobraznyi_adj",
-      "u08_d1_04"
-    ],
-    [
       "u04_vybor_noun",
       "u08_d1_04"
     ],
     [
-      "u07_reklama_noun",
-      "u08_d1_10"
+      "u03_raznoobraznyi_adj",
+      "u08_d1_04"
     ],
     [
       "u11_zamechatelnyi_adj",
+      "u08_d1_10"
+    ],
+    [
+      "u07_reklama_noun",
       "u08_d1_10"
     ],
     [
@@ -14469,16 +14469,12 @@
       "u08_d1_10"
     ],
     [
-      "u12_komediya_noun",
-      "u08_d1_05"
-    ],
-    [
       "u06_verno_adv",
       "u08_d1_05"
     ],
     [
-      "u01_polnyi_adj",
-      "u08_d1_08"
+      "u12_komediya_noun",
+      "u08_d1_05"
     ],
     [
       "u05_informatsiya_noun",
@@ -14486,19 +14482,19 @@
     ],
     [
       "u01_polnyi_adj",
-      "u08_t1_19"
+      "u08_d1_08"
     ],
     [
-      "u07_reklama_noun",
-      "u08_d1_09"
+      "u01_polnyi_adj",
+      "u08_t1_19"
     ],
     [
       "u01_slishkom_adv",
       "u08_d1_09"
     ],
     [
-      "u03_obshchii_adj",
-      "u08_t1_02"
+      "u07_reklama_noun",
+      "u08_d1_09"
     ],
     [
       "u01_cherta_noun",
@@ -14506,6 +14502,10 @@
     ],
     [
       "u02_cherta_noun",
+      "u08_t1_02"
+    ],
+    [
+      "u03_obshchii_adj",
       "u08_t1_02"
     ],
     [
@@ -14557,16 +14557,12 @@
       "u08_d2_06"
     ],
     [
-      "u05_skachat_verb",
-      "u08_d2_07"
-    ],
-    [
       "u05_sostavlyat_verb",
       "u08_d2_07"
     ],
     [
-      "u07_neobkhodimo_adv",
-      "u08_ex_14"
+      "u05_skachat_verb",
+      "u08_d2_07"
     ],
     [
       "u02_privodit_verb",
@@ -14574,6 +14570,10 @@
     ],
     [
       "u05_privodit_verb",
+      "u08_ex_14"
+    ],
+    [
+      "u07_neobkhodimo_adv",
       "u08_ex_14"
     ],
     [
@@ -14601,11 +14601,7 @@
       "u08_t1_11"
     ],
     [
-      "u05_samostoyatelno_adv",
-      "u08_t1_14"
-    ],
-    [
-      "u05_dostup_noun",
+      "u04_vybor_noun",
       "u08_t1_14"
     ],
     [
@@ -14613,7 +14609,11 @@
       "u08_t1_14"
     ],
     [
-      "u04_vybor_noun",
+      "u05_dostup_noun",
+      "u08_t1_14"
+    ],
+    [
+      "u05_samostoyatelno_adv",
       "u08_t1_14"
     ],
     [
@@ -14621,15 +14621,15 @@
       "u08_d2_05"
     ],
     [
+      "u05_informatsiya_noun",
+      "u08_t1_05"
+    ],
+    [
       "u10_istochnik_noun",
       "u08_t1_05"
     ],
     [
       "u11_istochnik_noun",
-      "u08_t1_05"
-    ],
-    [
-      "u05_informatsiya_noun",
       "u08_t1_05"
     ],
     [
@@ -14657,11 +14657,11 @@
       "u08_ex_31"
     ],
     [
-      "u02_smelyi_adj",
+      "u07_protsess_noun",
       "u08_t1_10"
     ],
     [
-      "u07_protsess_noun",
+      "u02_smelyi_adj",
       "u08_t1_10"
     ],
     [
@@ -14689,11 +14689,11 @@
       "u08_t1_16"
     ],
     [
-      "u06_zabirat_verb",
+      "u05_virtualnyi_adj",
       "u08_t1_16"
     ],
     [
-      "u05_virtualnyi_adj",
+      "u06_zabirat_verb",
       "u08_t1_16"
     ],
     [
@@ -14709,11 +14709,11 @@
       "u08_t1_18"
     ],
     [
-      "u04_vklyuchat_verb",
+      "u12_predstavitel_noun",
       "u08_ex_08"
     ],
     [
-      "u12_predstavitel_noun",
+      "u04_vklyuchat_verb",
       "u08_ex_08"
     ],
     [
@@ -14741,11 +14741,11 @@
       "u08_ex_11"
     ],
     [
-      "u06_zavisimost_noun",
+      "u02_stradat_verb",
       "u08_ex_15"
     ],
     [
-      "u02_stradat_verb",
+      "u06_zavisimost_noun",
       "u08_ex_15"
     ],
     [
@@ -14785,7 +14785,7 @@
       "u09_d1_06"
     ],
     [
-      "u10_blin_noun",
+      "u01_kruglyi_adj",
       "u09_d1_08"
     ],
     [
@@ -14793,7 +14793,7 @@
       "u09_d1_08"
     ],
     [
-      "u01_kruglyi_adj",
+      "u10_blin_noun",
       "u09_d1_08"
     ],
     [
@@ -14825,15 +14825,15 @@
       "u09_ex_02"
     ],
     [
+      "u06_semeinyi_adj",
+      "u09_d2_05"
+    ],
+    [
       "u01_staratsya_verb",
       "u09_d2_05"
     ],
     [
       "u03_krug_noun",
-      "u09_d2_05"
-    ],
-    [
-      "u06_semeinyi_adj",
       "u09_d2_05"
     ],
     [
@@ -14843,6 +14843,14 @@
     [
       "u03_krug_noun",
       "u09_ex_09"
+    ],
+    [
+      "u10_pelmeni_noun",
+      "u09_d2_06"
+    ],
+    [
+      "u10_gotovit_verb",
+      "u09_d2_06"
     ],
     [
       "u04_ustraivat_verb",
@@ -14857,16 +14865,12 @@
       "u09_d2_06"
     ],
     [
-      "u10_gotovit_verb",
-      "u09_d2_06"
-    ],
-    [
-      "u10_pelmeni_noun",
-      "u09_d2_06"
-    ],
-    [
       "u02_vykhodit_verb",
       "u09_d2_z2"
+    ],
+    [
+      "u03_lyubovatsya_verb",
+      "u09_ex_10"
     ],
     [
       "u04_ustraivat_verb",
@@ -14874,10 +14878,6 @@
     ],
     [
       "u06_ustraivat_verb",
-      "u09_ex_10"
-    ],
-    [
-      "u03_lyubovatsya_verb",
       "u09_ex_10"
     ],
     [
@@ -14889,11 +14889,11 @@
       "u09_d1_02"
     ],
     [
-      "u04_narodnyi_adj",
+      "u04_gulyane_noun",
       "u09_d1_02"
     ],
     [
-      "u04_gulyane_noun",
+      "u04_narodnyi_adj",
       "u09_d1_02"
     ],
     [
@@ -14913,6 +14913,10 @@
       "u09_t1_03"
     ],
     [
+      "u02_prikhodit_verb",
+      "u09_t1_07"
+    ],
+    [
       "u03_mnozhestvo_noun",
       "u09_t1_07"
     ],
@@ -14929,10 +14933,6 @@
       "u09_t1_07"
     ],
     [
-      "u02_prikhodit_verb",
-      "u09_t1_07"
-    ],
-    [
       "u02_priletet_verb",
       "u09_t1_17"
     ],
@@ -14945,11 +14945,11 @@
       "u09_t1_14"
     ],
     [
-      "u07_okazatsya_verb",
+      "u02_dobryi_adj",
       "u09_t1_14"
     ],
     [
-      "u02_dobryi_adj",
+      "u07_okazatsya_verb",
       "u09_t1_14"
     ],
     [
@@ -14981,11 +14981,11 @@
       "u09_t1_20"
     ],
     [
-      "u03_serdtse_noun",
+      "u02_prikhodit_verb",
       "u09_t1_20"
     ],
     [
-      "u02_prikhodit_verb",
+      "u03_serdtse_noun",
       "u09_t1_20"
     ],
     [
@@ -14997,19 +14997,19 @@
       "u09_d2_07"
     ],
     [
-      "u07_obychai_noun",
-      "u09_d2_04"
-    ],
-    [
       "u04_osobyi_adj",
       "u09_d2_04"
     ],
     [
       "u07_obychai_noun",
-      "u09_d2_z1"
+      "u09_d2_04"
     ],
     [
       "u12_otlichatsya_verb",
+      "u09_d2_z1"
+    ],
+    [
+      "u07_obychai_noun",
       "u09_d2_z1"
     ],
     [
@@ -15037,11 +15037,11 @@
       "u09_ex_08"
     ],
     [
-      "u11_professionalnyi_adj",
+      "u06_semeinyi_adj",
       "u09_ex_08"
     ],
     [
-      "u06_semeinyi_adj",
+      "u11_professionalnyi_adj",
       "u09_ex_08"
     ],
     [
@@ -15077,10 +15077,6 @@
       "u10_d2_sub_03"
     ],
     [
-      "u09_prazdnichnyi_adj",
-      "u10_t1_05"
-    ],
-    [
       "u03_mnozhestvo_noun",
       "u10_t1_05"
     ],
@@ -15089,8 +15085,8 @@
       "u10_t1_05"
     ],
     [
-      "u09_blin_noun",
-      "u10_d1_06"
+      "u09_prazdnichnyi_adj",
+      "u10_t1_05"
     ],
     [
       "u06_priitis_verb",
@@ -15102,18 +15098,22 @@
     ],
     [
       "u09_blin_noun",
-      "u10_d1_07"
+      "u10_d1_06"
     ],
     [
       "u02_zakazyvat_verb",
       "u10_d1_07"
     ],
     [
-      "u02_zakazyvat_verb",
-      "u10_ex_07"
+      "u09_blin_noun",
+      "u10_d1_07"
     ],
     [
       "u02_zakhodit_verb",
+      "u10_ex_07"
+    ],
+    [
+      "u02_zakazyvat_verb",
       "u10_ex_07"
     ],
     [
@@ -15125,28 +15125,20 @@
       "u10_ex_04"
     ],
     [
-      "u09_prinyato_adv",
-      "u10_d1_09"
-    ],
-    [
       "u09_prinyat_verb",
       "u10_d1_09"
     ],
     [
-      "u12_obozhat_verb",
-      "u10_d2_sub_01"
+      "u09_prinyato_adv",
+      "u10_d1_09"
     ],
     [
       "u01_otkazatsya_verb",
       "u10_d2_sub_01"
     ],
     [
-      "u05_privychka_noun",
-      "u10_t1_15"
-    ],
-    [
-      "u09_prinimat_verb",
-      "u10_t1_15"
+      "u12_obozhat_verb",
+      "u10_d2_sub_01"
     ],
     [
       "u05_sledovat_verb",
@@ -15161,11 +15153,19 @@
       "u10_t1_15"
     ],
     [
-      "u02_udatsya_verb",
-      "u10_ex_09"
+      "u05_privychka_noun",
+      "u10_t1_15"
+    ],
+    [
+      "u09_prinimat_verb",
+      "u10_t1_15"
     ],
     [
       "u09_imenno_adv",
+      "u10_ex_09"
+    ],
+    [
+      "u02_udatsya_verb",
       "u10_ex_09"
     ],
     [
@@ -15253,20 +15253,24 @@
       "u10_t1_02"
     ],
     [
+      "u07_kasha_noun",
+      "u10_t1_02"
+    ],
+    [
       "u09_blin_noun",
       "u10_t1_02"
     ],
     [
-      "u07_kasha_noun",
-      "u10_t1_02"
+      "u04_znamenityi_adj",
+      "u10_t1_03"
     ],
     [
       "u03_raznoobraznyi_adj",
       "u10_t1_03"
     ],
     [
-      "u04_znamenityi_adj",
-      "u10_t1_03"
+      "u06_kartochka_noun",
+      "u10_t1_12"
     ],
     [
       "u05_podavat_verb",
@@ -15277,15 +15281,11 @@
       "u10_t1_12"
     ],
     [
-      "u06_kartochka_noun",
-      "u10_t1_12"
-    ],
-    [
-      "u01_pokhozhii_adj",
+      "u06_natsionalnyi_adj",
       "u10_t1_11"
     ],
     [
-      "u06_natsionalnyi_adj",
+      "u01_pokhozhii_adj",
       "u10_t1_11"
     ],
     [
@@ -15301,15 +15301,15 @@
       "u10_t1_10"
     ],
     [
-      "u01_zelyonyi_adj",
-      "u10_t1_13"
-    ],
-    [
       "u03_udivlyatsya_verb",
       "u10_t1_13"
     ],
     [
-      "u02_otnositsya_verb",
+      "u01_zelyonyi_adj",
+      "u10_t1_13"
+    ],
+    [
+      "u09_trava_noun",
       "u10_t1_14"
     ],
     [
@@ -15317,7 +15317,7 @@
       "u10_t1_14"
     ],
     [
-      "u09_trava_noun",
+      "u02_otnositsya_verb",
       "u10_t1_14"
     ],
     [
@@ -15333,7 +15333,7 @@
       "u10_ex_05"
     ],
     [
-      "u04_kolichestvo_noun",
+      "u06_osobennost_noun",
       "u10_t1_08"
     ],
     [
@@ -15341,7 +15341,7 @@
       "u10_t1_08"
     ],
     [
-      "u06_osobennost_noun",
+      "u04_kolichestvo_noun",
       "u10_t1_08"
     ],
     [
@@ -15361,7 +15361,7 @@
       "u10_ex_17"
     ],
     [
-      "u09_prinyato_adv",
+      "u02_reshenie_noun",
       "u10_ex_17"
     ],
     [
@@ -15369,7 +15369,7 @@
       "u10_ex_17"
     ],
     [
-      "u02_reshenie_noun",
+      "u09_prinyato_adv",
       "u10_ex_17"
     ],
     [
@@ -15385,6 +15385,10 @@
       "u11_d1_03"
     ],
     [
+      "u04_ekskursiya_noun",
+      "u11_d1_11"
+    ],
+    [
       "u09_provodit_verb",
       "u11_d1_11"
     ],
@@ -15393,15 +15397,11 @@
       "u11_d1_11"
     ],
     [
-      "u04_ekskursiya_noun",
-      "u11_d1_11"
-    ],
-    [
-      "u06_vpolne_adv",
+      "u04_poseshchat_verb",
       "u11_d1_05"
     ],
     [
-      "u04_poseshchat_verb",
+      "u06_vpolne_adv",
       "u11_d1_05"
     ],
     [
@@ -15417,15 +15417,15 @@
       "u11_d1_08"
     ],
     [
-      "u09_otmechat_verb",
-      "u11_d1_10"
-    ],
-    [
       "u09_professionalnyi_adj",
       "u11_d1_10"
     ],
     [
       "u09_prazdnik_noun",
+      "u11_d1_10"
+    ],
+    [
+      "u09_otmechat_verb",
       "u11_d1_10"
     ],
     [
@@ -15441,15 +15441,15 @@
       "u11_d2_02"
     ],
     [
-      "u05_nazvanie_noun",
-      "u11_d2_03"
-    ],
-    [
       "u02_cherta_noun",
       "u11_d2_03"
     ],
     [
       "u03_priobresti_verb",
+      "u11_d2_03"
+    ],
+    [
+      "u05_nazvanie_noun",
       "u11_d2_03"
     ],
     [
@@ -15465,40 +15465,36 @@
       "u11_d2_05"
     ],
     [
-      "u02_zaiti_verb",
-      "u11_d2_06"
-    ],
-    [
       "u04_posetit_verb",
       "u11_d2_06"
     ],
     [
-      "u09_kanun_noun",
-      "u11_d2_09"
+      "u02_zaiti_verb",
+      "u11_d2_06"
     ],
     [
       "u03_otkrytsya_verb",
       "u11_d2_09"
     ],
     [
-      "u05_uvlekatelnyi_adj",
-      "u11_d2_08"
+      "u09_kanun_noun",
+      "u11_d2_09"
     ],
     [
       "u02_udivitelnyi_adj",
       "u11_d2_08"
     ],
     [
-      "u07_vozniknut_verb",
-      "u11_t1_01"
+      "u05_uvlekatelnyi_adj",
+      "u11_d2_08"
     ],
     [
       "u05_potrebnost_noun",
       "u11_t1_01"
     ],
     [
-      "u03_gornyi_adj",
-      "u11_ex_05"
+      "u07_vozniknut_verb",
+      "u11_t1_01"
     ],
     [
       "u03_krug_noun",
@@ -15506,6 +15502,10 @@
     ],
     [
       "u09_krug_noun",
+      "u11_ex_05"
+    ],
+    [
+      "u03_gornyi_adj",
       "u11_ex_05"
     ],
     [
@@ -15533,15 +15533,15 @@
       "u11_t1_04"
     ],
     [
+      "u05_sledovat_verb",
+      "u11_t1_06"
+    ],
+    [
       "u10_vyzvat_verb",
       "u11_t1_06"
     ],
     [
       "u01_rukovoditel_noun",
-      "u11_t1_06"
-    ],
-    [
-      "u05_sledovat_verb",
       "u11_t1_06"
     ],
     [
@@ -15565,11 +15565,11 @@
       "u11_t1_11"
     ],
     [
-      "u04_atmosfera_noun",
+      "u02_strannyi_adj",
       "u11_t1_11"
     ],
     [
-      "u02_strannyi_adj",
+      "u04_atmosfera_noun",
       "u11_t1_11"
     ],
     [
@@ -15581,6 +15581,10 @@
       "u11_t1_14"
     ],
     [
+      "u04_dannye_noun",
+      "u11_t1_15"
+    ],
+    [
       "u02_lichno_adv",
       "u11_t1_15"
     ],
@@ -15589,27 +15593,23 @@
       "u11_t1_15"
     ],
     [
-      "u04_dannye_noun",
-      "u11_t1_15"
-    ],
-    [
       "u07_okazatsya_verb",
       "u11_t1_15"
-    ],
-    [
-      "u03_interes_noun",
-      "u11_t1_16"
     ],
     [
       "u04_ekskursiya_noun",
       "u11_t1_16"
     ],
     [
-      "u02_unikalnyi_adj",
-      "u11_t1_17"
+      "u03_interes_noun",
+      "u11_t1_16"
     ],
     [
       "u02_vpechatlenie_noun",
+      "u11_t1_17"
+    ],
+    [
+      "u02_unikalnyi_adj",
       "u11_t1_17"
     ],
     [
@@ -15617,15 +15617,15 @@
       "u11_t1_17"
     ],
     [
-      "u04_kolichestvo_noun",
-      "u11_t1_19"
-    ],
-    [
       "u06_ustanovit_verb",
       "u11_t1_19"
     ],
     [
-      "u05_otnoshenie_noun",
+      "u04_kolichestvo_noun",
+      "u11_t1_19"
+    ],
+    [
+      "u03_dostavit_verb",
       "u11_t1_20"
     ],
     [
@@ -15633,19 +15633,19 @@
       "u11_t1_20"
     ],
     [
-      "u03_dostavit_verb",
-      "u11_t1_20"
-    ],
-    [
       "u08_fakt_noun",
       "u11_t1_20"
     ],
     [
-      "u05_srok_noun",
-      "u11_ex_01"
+      "u05_otnoshenie_noun",
+      "u11_t1_20"
     ],
     [
       "u04_pozvolyat_verb",
+      "u11_ex_01"
+    ],
+    [
+      "u05_srok_noun",
       "u11_ex_01"
     ],
     [
@@ -15725,7 +15725,7 @@
       "u12_d1_08"
     ],
     [
-      "u05_spasti_verb",
+      "u10_vyzyvat_verb",
       "u12_d1_09"
     ],
     [
@@ -15733,11 +15733,11 @@
       "u12_d1_09"
     ],
     [
-      "u03_interes_noun",
+      "u05_spasti_verb",
       "u12_d1_09"
     ],
     [
-      "u10_vyzyvat_verb",
+      "u03_interes_noun",
       "u12_d1_09"
     ],
     [
@@ -15749,11 +15749,11 @@
       "u12_d2_03"
     ],
     [
-      "u09_prazdnik_noun",
+      "u03_balet_noun",
       "u12_d2_03"
     ],
     [
-      "u03_balet_noun",
+      "u09_prazdnik_noun",
       "u12_d2_03"
     ],
     [
@@ -15761,11 +15761,11 @@
       "u12_d2_04"
     ],
     [
-      "u04_znamenityi_adj",
+      "u03_balet_noun",
       "u12_d2_04"
     ],
     [
-      "u03_balet_noun",
+      "u04_znamenityi_adj",
       "u12_d2_04"
     ],
     [
@@ -15781,11 +15781,11 @@
       "u12_d2_z2"
     ],
     [
-      "u03_lyubitel_noun",
+      "u03_balet_noun",
       "u12_d2_z2"
     ],
     [
-      "u03_balet_noun",
+      "u03_lyubitel_noun",
       "u12_d2_z2"
     ],
     [
@@ -15833,11 +15833,11 @@
       "u12_t1_29"
     ],
     [
-      "u08_sredstvo_noun",
+      "u05_sledovat_verb",
       "u12_t1_30"
     ],
     [
-      "u05_sledovat_verb",
+      "u08_sredstvo_noun",
       "u12_t1_30"
     ],
     [
@@ -15845,35 +15845,35 @@
       "u12_t1_12"
     ],
     [
-      "u07_uzhas_noun",
-      "u12_ex3_05"
-    ],
-    [
       "u10_otvrashchenie_noun",
       "u12_ex3_05"
     ],
     [
-      "u02_ukrasit_verb",
-      "u12_t1_15"
+      "u07_uzhas_noun",
+      "u12_ex3_05"
     ],
     [
       "u01_naryadno_adv",
       "u12_t1_15"
     ],
     [
-      "u11_zavedenie_noun",
-      "u12_t1_16"
+      "u02_ukrasit_verb",
+      "u12_t1_15"
     ],
     [
       "u05_otnoshenie_noun",
       "u12_t1_16"
     ],
     [
-      "u04_poseshchenie_noun",
+      "u11_zavedenie_noun",
       "u12_t1_16"
     ],
     [
       "u07_protsess_noun",
+      "u12_t1_16"
+    ],
+    [
+      "u04_poseshchenie_noun",
       "u12_t1_16"
     ],
     [
@@ -15905,11 +15905,11 @@
       "u12_t1_27"
     ],
     [
-      "u04_epokha_noun",
+      "u08_sobytie_noun",
       "u12_t1_27"
     ],
     [
-      "u08_sobytie_noun",
+      "u04_epokha_noun",
       "u12_t1_27"
     ],
     [
@@ -15917,11 +15917,11 @@
       "u12_t1_27"
     ],
     [
-      "u04_kolichestvo_noun",
+      "u01_ogromnyi_adj",
       "u12_t1_28"
     ],
     [
-      "u01_ogromnyi_adj",
+      "u04_kolichestvo_noun",
       "u12_t1_28"
     ],
     [
@@ -16001,9 +16001,9 @@
       "u01_pokhozhii_adj",
       "u01_vneshnost_noun",
       "u01_cherta_noun",
+      "u02_kharakter_noun",
       "u02_cherta_noun",
-      "u11_cherta_noun",
-      "u02_udivitelnyi_adj"
+      "u11_cherta_noun"
     ],
     "u01_dd_pokhozhii_01": [
       "u01_pokhozhii_adj",
@@ -16036,7 +16036,7 @@
       "u01_nadevat_verb",
       "u01_strizhka_noun",
       "u01_dzhinsy_noun",
-      "u09_ochki_noun"
+      "u01_naryadno_adv"
     ],
     "u01_dd_odezhda_01": [
       "u01_nosit_verb",
@@ -16053,8 +16053,8 @@
     ],
     "u01_dd_odezhda_04": [
       "u01_nadevat_verb",
-      "u12_futbolka_noun",
       "u10_legkii_adj",
+      "u12_futbolka_noun",
       "u04_predpochitat_verb"
     ],
     "u01_dd_sledit_s1_01": [
@@ -16062,10 +16062,10 @@
     ],
     "u01_dd_sledit_s1_02": [
       "u01_sledit_verb",
-      "u04_nastoyashchii_adj",
       "u02_statya_noun",
       "u08_statya_noun",
-      "u03_sobirat_verb"
+      "u03_sobirat_verb",
+      "u04_nastoyashchii_adj"
     ],
     "u01_dd_sledit_s1_03": [
       "u01_sledit_verb"
@@ -16127,8 +16127,8 @@
     ],
     "u01_sb_01": [],
     "u01_sb_02": [
-      "u02_vesyolyi_adj",
-      "u03_interes_noun"
+      "u03_interes_noun",
+      "u02_vesyolyi_adj"
     ],
     "u01_sb_03": [
       "u06_uchashchiisya_noun"
@@ -16136,9 +16136,9 @@
     "u01_sb_04": [],
     "u01_sb_05": [],
     "u01_sb_06": [
+      "u04_fontan_noun",
       "u02_voiti_verb",
-      "u06_voiti_verb",
-      "u04_fontan_noun"
+      "u06_voiti_verb"
     ],
     "u01_tr_lex_01": [
       "u01_paren_noun",
@@ -16178,8 +16178,8 @@
       "u02_zaiti_verb"
     ],
     "u01_tr_gram_02": [
-      "u03_shakhmaty_noun",
-      "u12_igrat_verb"
+      "u12_igrat_verb",
+      "u03_shakhmaty_noun"
     ],
     "u01_tr_gram_03": [],
     "u01_tr_gram_04": [
@@ -16206,8 +16206,8 @@
     "u02_dd_otnositsya_1_01": [
       "u02_otnositsya_verb",
       "u02_otnestis_verb",
-      "u10_otnositsya_verb",
-      "u12_sebya_pron"
+      "u12_sebya_pron",
+      "u10_otnositsya_verb"
     ],
     "u02_dd_otnositsya_1_02": [
       "u02_otnositsya_verb",
@@ -16217,9 +16217,9 @@
     "u02_dd_otnositsya_1_03": [
       "u02_otnositsya_verb",
       "u02_legkomyslennyi_adj",
+      "u10_varit_verb",
       "u08_lyubov_noun",
-      "u10_otnositsya_verb",
-      "u10_varit_verb"
+      "u10_otnositsya_verb"
     ],
     "u02_dd_otnositsya_2_01": [
       "u02_otnositsya_verb",
@@ -16282,8 +16282,8 @@
     ],
     "u02_dd_predstavlyat_5_01": [
       "u02_predstavit_verb",
-      "u10_napisat_verb",
-      "u12_sebya_pron"
+      "u12_sebya_pron",
+      "u10_napisat_verb"
     ],
     "u02_dd_predstavlyat_5_02": [
       "u02_predstavit_verb",
@@ -16303,8 +16303,8 @@
     "u02_dd_kharakter_03": [
       "u02_kharakter_noun",
       "u02_vyiti_verb",
-      "u04_rol_noun",
-      "u12_ekran_noun"
+      "u12_ekran_noun",
+      "u04_rol_noun"
     ],
     "u02_dd_kharakter_04": [
       "u02_dobryi_adj",
@@ -16390,8 +16390,8 @@
     "u02_dd_motion_aspect_03": [
       "u02_ukhodit_verb",
       "u02_prinosit_verb",
-      "u03_prinosit_verb",
-      "u03_nikogda_adv"
+      "u03_nikogda_adv",
+      "u03_prinosit_verb"
     ],
     "u02_sb_lex3_01": [
       "u02_aktivnyi_adj",
@@ -16673,9 +16673,9 @@
     "u02_tr_lex15_06": [
       "u02_seryoznyi_adj",
       "u02_predstavit_verb",
-      "u01_vyglyadet_verb",
+      "u12_samyi_pron",
       "u12_sebya_pron",
-      "u12_samyi_pron"
+      "u01_vyglyadet_verb"
     ],
     "u02_tr_gr6_01": [
       "u02_otoiti_verb"
@@ -16742,17 +16742,17 @@
       "u03_zanyatie_noun",
       "u03_uvlechenie_noun",
       "u03_interes_noun",
+      "u01_uvlechenie_noun",
       "u03_puteshestvie_noun",
-      "u04_puteshestvie_noun",
-      "u01_uvlechenie_noun"
+      "u04_puteshestvie_noun"
     ],
     "u03_dd_lex_02": [
       "u03_khobbi_noun",
       "u03_kollektsionirovanie_noun",
       "u03_lyubitel_noun",
       "u03_lyubitelnitsa_noun",
-      "u01_uvlechenie_noun",
-      "u03_uvlechenie_noun"
+      "u03_fotografiya_noun",
+      "u01_uvlechenie_noun"
     ],
     "u03_dd_lex_03": [
       "u03_trebovat_verb",
@@ -16852,9 +16852,9 @@
       "u03_vypolnyatsya_verb"
     ],
     "u03_sb_gr_05": [
-      "u04_izvestnyi_adj",
+      "u12_zritel_noun",
       "u12_aktyor_noun",
-      "u12_zritel_noun"
+      "u04_izvestnyi_adj"
     ],
     "u03_sb_gr_06": [
       "u04_turist_noun"
@@ -16884,9 +16884,9 @@
       "u03_namnogo_adv",
       "u03_kompyuternyi_adj",
       "u03_igra_noun",
+      "u12_igrat_verb",
       "u07_polezno_adv",
-      "u10_poleznyi_adj",
-      "u12_igrat_verb"
+      "u10_poleznyi_adj"
     ],
     "u03_tr_lex_06": [
       "u03_v_zavisimosti_ot_phrase",
@@ -16907,8 +16907,8 @@
       "u03_bodryi_adj",
       "u03_prosypatsya_verb",
       "u03_volchii_appetit_phrase",
-      "u02_vesyolyi_adj",
-      "u01_nastroenie_noun"
+      "u01_nastroenie_noun",
+      "u03_volchii_adj"
     ],
     "u03_tr_gr_01": [
       "u03_odevatsya_verb",
@@ -16967,35 +16967,35 @@
     "u04_dd_posetit": [
       "u04_poseshchat_verb",
       "u04_posetit_verb",
-      "u11_vystavka_noun",
-      "u11_poseshchaemyi_adj"
+      "u11_poseshchaemyi_adj",
+      "u11_vystavka_noun"
     ],
     "u04_dd_osmotret": [
       "u04_osmatrivat_verb",
       "u04_osmotret_verb",
-      "u11_vystavka_noun",
-      "u04_dostoprimechatelnost_noun"
+      "u04_dostoprimechatelnost_noun",
+      "u11_vystavka_noun"
     ],
     "u04_dd_napomnit_1": [
       "u04_napominat_verb",
       "u04_napomnit_verb",
+      "u06_priitis_verb",
       "u02_zabytyi_adj",
       "u03_zabyt_verb",
-      "u06_priitis_verb",
       "u07_napomnit_verb"
     ],
     "u04_dd_napomnit_2": [
       "u04_napominat_verb",
       "u04_skazochnyi_adj",
+      "u07_protsess_noun",
       "u07_napominat_verb",
-      "u09_volshebnyi_adj",
-      "u07_protsess_noun"
+      "u09_volshebnyi_adj"
     ],
     "u04_dd_izvestnyi": [
       "u04_izvestnyi_adj",
-      "u10_kukhnya_noun",
-      "u03_nedarom_adv",
+      "u02_trudolyubie_noun",
       "u12_samyi_pron",
+      "u10_blyudo_noun",
       "u03_lyubitel_noun",
       "u10_vkusnyi_adj"
     ],
@@ -17003,8 +17003,8 @@
       "u04_ispolzovatsya_verb",
       "u04_polzovatsya_verb",
       "u04_populyarnyi_adj",
-      "u12_populyarnost_noun",
-      "u06_khranenie_noun"
+      "u06_khranenie_noun",
+      "u12_populyarnost_noun"
     ],
     "u04_sb_lex10_01": [
       "u04_privlekatelnyi_adj",
@@ -17025,8 +17025,8 @@
     ],
     "u04_sb_lex10_05": [
       "u04_sutki_noun",
-      "u01_kruglyi_adj",
-      "u09_sutki_noun"
+      "u09_sutki_noun",
+      "u01_kruglyi_adj"
     ],
     "u04_sb_lex10_06": [
       "u11_vystavka_noun"
@@ -17142,8 +17142,8 @@
     ],
     "u04_sb_gr14_01": [
       "u04_kosvennaya_rech_phrase",
-      "u02_pereiti_verb",
-      "u01_pozhiloi_adj"
+      "u01_pozhiloi_adj",
+      "u02_pereiti_verb"
     ],
     "u04_sb_gr14_02": [
       "u04_kosvennaya_rech_phrase",
@@ -17151,8 +17151,8 @@
     ],
     "u04_sb_gr14_03": [
       "u04_kosvennaya_rech_phrase",
-      "u03_zanyatie_noun",
-      "u12_igrat_verb"
+      "u12_igrat_verb",
+      "u03_zanyatie_noun"
     ],
     "u04_sb_gr14_04": [
       "u04_kosvennaya_rech_phrase",
@@ -17228,9 +17228,9 @@
     "u04_sb_gr18_03": [
       "u04_pryamaya_rech_phrase",
       "u04_kavychki_noun",
+      "u05_samostoyatelno_adv",
       "u07_polezno_adv",
-      "u10_poleznyi_adj",
-      "u05_samostoyatelno_adv"
+      "u10_poleznyi_adj"
     ],
     "u04_sb_gr18_04": [
       "u04_pryamaya_rech_phrase",
@@ -17259,18 +17259,18 @@
     "u04_tr_lex_03": [
       "u04_predpochitat_verb",
       "u04_lug_noun",
+      "u01_nastroenie_noun",
       "u08_radovat_verb",
-      "u01_zelyonyi_adj",
-      "u03_lyubovatsya_verb",
-      "u09_lyubovatsya_verb"
+      "u03_peizazh_noun",
+      "u03_lyubovatsya_verb"
     ],
     "u04_tr_lex_04": [
       "u04_oblik_noun",
       "u04_arkhitekturnyi_adj",
       "u04_stil_noun",
       "u04_napominat_verb",
-      "u04_venetsiya_noun",
-      "u07_napominat_verb"
+      "u04_neva_noun",
+      "u04_venetsiya_noun"
     ],
     "u04_tr_lex_05": [
       "u04_dvorets_noun",
@@ -17291,15 +17291,15 @@
       "u04_izvestnyi_adj",
       "u04_turisticheskii_adj",
       "u04_turist_noun",
-      "u02_priezzhat_verb",
-      "u08_vsemirnyi_adj"
+      "u08_vsemirnyi_adj",
+      "u02_priezzhat_verb"
     ],
     "u04_tr_lex_08": [
       "u04_polzovatsya_verb",
       "u04_populyarnyi_adj",
       "u04_osobyi_adj",
-      "u12_populyarnost_noun",
-      "u12_samyi_pron"
+      "u12_samyi_pron",
+      "u12_populyarnost_noun"
     ],
     "u04_tr_gr_01": [
       "u04_gde_to_adv",
@@ -17308,8 +17308,8 @@
     ],
     "u04_tr_gr_02": [
       "u04_kto_nibud_pron",
-      "u10_podozhdat_verb",
       "u06_esli_conj",
+      "u10_podozhdat_verb",
       "u02_priiti_verb"
     ],
     "u04_tr_gr_03": [
@@ -17318,8 +17318,8 @@
     ],
     "u04_tr_gr_04": [
       "u04_chto_nibud_pron",
-      "u02_umet_verb",
-      "u12_igrat_verb"
+      "u12_igrat_verb",
+      "u02_umet_verb"
     ],
     "u04_tr_gr_05": [
       "u04_kuda_to_adv",
@@ -17436,16 +17436,16 @@
     "u05_dd_privodit_3_01": [
       "u05_privodit_verb",
       "u05_privesti_verb",
-      "u02_uchenyi_noun",
-      "u08_fakt_noun",
+      "u12_otkrytie_noun",
       "u02_privesti_verb",
-      "u12_otkrytie_noun"
+      "u08_fakt_noun",
+      "u02_uchenyi_noun"
     ],
     "u05_dd_privodit_3_02": [
       "u05_privodit_verb",
       "u05_privesti_verb",
-      "u02_privesti_verb",
-      "u09_tsifra_noun"
+      "u09_tsifra_noun",
+      "u02_privesti_verb"
     ],
     "u05_dd_privodit_4_01": [
       "u05_privodit_verb",
@@ -17474,8 +17474,8 @@
     "u05_dd_sposobstvovat_2_02": [
       "u05_sposobstvovat_verb",
       "u05_informatsiya_noun",
-      "u02_vzglyad_noun",
-      "u02_ponyatie_noun"
+      "u02_ponyatie_noun",
+      "u02_vzglyad_noun"
     ],
     "u05_dd_sposobstvovat_2_03": [
       "u05_sposobstvovat_verb",
@@ -17494,8 +17494,8 @@
       "u05_usvoit_verb",
       "u05_informatsiya_noun",
       "u05_samostoyatelno_adv",
-      "u01_polnyi_adj",
-      "u05_maksimalno_adv"
+      "u05_maksimalno_adv",
+      "u01_polnyi_adj"
     ],
     "u05_dd_lex10_03": [
       "u05_klassika_noun",
@@ -17528,9 +17528,9 @@
     ],
     "u05_dd_gr_point3": [
       "u05_sostavlyat_verb",
-      "u10_perevesti_verb",
+      "u02_priiti_verb",
       "u10_perevodit_verb",
-      "u02_priiti_verb"
+      "u10_perevesti_verb"
     ],
     "u05_dd_gr_point4": [
       "u05_perechityvat_verb",
@@ -17577,15 +17577,15 @@
     ],
     "u05_dd_gr10_04": [
       "u05_prislat_verb",
-      "u10_napisat_verb",
       "u04_ekskursiya_noun",
+      "u10_napisat_verb",
       "u02_poekhat_verb"
     ],
     "u05_dd_gr10_05": [
       "u05_obnaruzhit_verb",
-      "u02_poekhat_verb",
       "u02_zabytyi_adj",
-      "u03_zabyt_verb"
+      "u03_zabyt_verb",
+      "u02_poekhat_verb"
     ],
     "u05_dd_gr10_06": [
       "u05_perechityvat_verb",
@@ -17625,25 +17625,25 @@
     ],
     "u05_dd_gr13_03": [
       "u05_prislat_verb",
-      "u10_vkusnyi_adj",
       "u02_prinesti_verb",
       "u03_prinesti_verb",
+      "u02_prikhodit_verb",
       "u10_svezhii_adj",
-      "u02_prikhodit_verb"
+      "u10_vkusnyi_adj"
     ],
     "u05_dd_gr13_04": [
       "u05_vskrytyi_adj",
       "u06_snyat_verb",
-      "u06_snimat_verb",
-      "u10_kholodnyi_adj"
+      "u10_kholodnyi_adj",
+      "u06_snimat_verb"
     ],
     "u05_dd_gr13_05": [
       "u05_vklyuchyonnyi_adj"
     ],
     "u05_dd_gr13_06": [
       "u05_registratsiya_noun",
-      "u02_ukhodit_verb",
-      "u02_podkhodit_verb"
+      "u02_podkhodit_verb",
+      "u02_ukhodit_verb"
     ],
     "u05_sb_lex03_01": [
       "u05_srok_noun"
@@ -17678,8 +17678,8 @@
     ],
     "u05_sb_lex04_01": [
       "u05_srok_noun",
-      "u09_derzhat_verb",
-      "u06_esli_conj"
+      "u06_esli_conj",
+      "u09_derzhat_verb"
     ],
     "u05_sb_lex04_02": [
       "u05_srok_noun",
@@ -17700,8 +17700,8 @@
       "u05_katalog_noun",
       "u05_otryvok_noun",
       "u05_prezentatsiya_noun",
-      "u02_material_noun",
-      "u02_statya_noun"
+      "u01_redkii_adj",
+      "u02_redkii_adj"
     ],
     "u05_sb_gr01_01": [
       "u05_privychka_noun"
@@ -17743,11 +17743,11 @@
     ],
     "u05_sb_gr03_01": [
       "u05_privychka_noun",
+      "u03_zanyatie_noun",
+      "u10_prigotovit_verb",
       "u09_prinyat_verb",
       "u09_prinyato_adv",
-      "u10_prinyat_verb",
-      "u10_prigotovit_verb",
-      "u10_buterbrod_noun"
+      "u10_prinyat_verb"
     ],
     "u05_sb_gr04_01": [
       "u05_srok_noun",
@@ -17769,9 +17769,9 @@
     ],
     "u05_sb_gr04_06": [
       "u05_srok_noun",
+      "u10_perevodit_verb",
       "u02_statya_noun",
-      "u08_statya_noun",
-      "u10_perevodit_verb"
+      "u08_statya_noun"
     ],
     "u05_sb_gr05_01": [
       "u05_srok_noun"
@@ -17868,8 +17868,8 @@
     ],
     "u05_sb_gr12_04": [
       "u05_srok_noun",
-      "u08_vypolnit_verb",
-      "u02_prosba_noun"
+      "u02_prosba_noun",
+      "u08_vypolnit_verb"
     ],
     "u05_sb_gr12_05": [
       "u05_vnimanie_noun",
@@ -17914,8 +17914,8 @@
     ],
     "u05_sb_gr14_05b": [
       "u05_vskrytyi_adj",
-      "u10_kholodnyi_adj",
-      "u10_otkryt_verb"
+      "u10_otkryt_verb",
+      "u10_kholodnyi_adj"
     ],
     "u05_sb_gr14_06a": [
       "u05_vklyuchyonnyi_adj",
@@ -17953,8 +17953,8 @@
     ],
     "u05_tr_lex16_07": [
       "u05_khudozhestvennaya_literatura_phrase",
-      "u08_khudozhestvennyi_adj",
       "u07_odnovremenno_adv",
+      "u08_khudozhestvennyi_adj",
       "u03_sobirat_verb"
     ],
     "u05_tr_lex16_08": [
@@ -17965,27 +17965,27 @@
     "u05_tr_lex16_09": [
       "u05_elektronnyi_adj",
       "u05_klassika_noun",
+      "u06_sait_noun",
       "u08_klassicheskii_adj",
       "u08_proizvedenie_noun",
-      "u06_sait_noun",
-      "u04_populyarnyi_adj"
+      "u04_literaturnyi_adj"
     ],
     "u05_tr_lex16_10": [
       "u05_otklik_noun",
       "u05_virtualnyi_adj",
-      "u02_vpechatlenie_noun",
-      "u02_obshchatsya_verb"
+      "u02_obshchatsya_verb",
+      "u02_vpechatlenie_noun"
     ],
     "u05_tr_gr15_01": [
       "u05_vskrytyi_adj",
-      "u08_zachem_adv",
+      "u10_otkryt_verb",
       "u02_uiti_verb",
-      "u10_otkryt_verb"
+      "u08_zachem_adv"
     ],
     "u05_tr_gr15_02": [
       "u05_privychka_noun",
-      "u01_kostyum_noun",
-      "u01_nadevat_verb"
+      "u01_nadevat_verb",
+      "u01_kostyum_noun"
     ],
     "u05_tr_gr15_03": [
       "u05_vydavat_verb"
@@ -18022,8 +18022,8 @@
     ],
     "u05_tr_gr16_05": [
       "u05_privychka_noun",
-      "u03_rannii_adj",
-      "u03_nikogda_adv"
+      "u03_nikogda_adv",
+      "u03_rannii_adj"
     ],
     "u05_tr_gr16_06": [
       "u05_zamuchitsya_verb",
@@ -18056,8 +18056,8 @@
       "u06_snimat_verb",
       "u06_snyat_verb",
       "u06_apartamenty_noun",
-      "u04_krupnyi_adj",
       "u03_fotografiya_noun",
+      "u09_ochki_noun",
       "u04_predlozhenie_noun"
     ],
     "u06_dd_comp_adj_01": [
@@ -18069,17 +18069,17 @@
     "u06_dd_vkhodit_01": [
       "u06_vkhodit_verb",
       "u06_natsionalnyi_adj",
-      "u10_kukhnya_noun",
+      "u10_natsionalnyi_adj",
       "u02_vkhodit_verb",
-      "u10_natsionalnyi_adj"
+      "u10_kukhnya_noun"
     ],
     "u06_dd_vkhodit_02": [
       "u06_vkhodit_verb",
       "u06_obuchenie_noun",
-      "u07_navyk_noun",
-      "u02_vkhodit_verb",
       "u05_sistema_noun",
-      "u09_gosudarstvennyi_adj"
+      "u09_gosudarstvennyi_adj",
+      "u07_navyk_noun",
+      "u02_vkhodit_verb"
     ],
     "u06_dd_phrases_08": [
       "u06_sravnenie_noun",
@@ -18092,79 +18092,79 @@
     "u06_dd_podavat_01": [
       "u06_podavat_verb",
       "u06_podat_verb",
-      "u05_podavat_verb",
-      "u02_dobryi_adj",
       "u05_podat_verb",
-      "u10_blyudo_noun"
+      "u10_blyudo_noun",
+      "u02_dobryi_adj",
+      "u05_podavat_verb"
     ],
     "u06_dd_podavat_02": [
       "u06_podavat_verb",
       "u06_podat_verb",
       "u06_zayavlenie_noun",
-      "u05_podavat_verb",
-      "u01_pravilnyi_adj",
-      "u05_podat_verb"
+      "u05_podat_verb",
+      "u05_pomoshch_noun",
+      "u01_pravilnyi_adj"
     ],
     "u06_dd_prikhoditsya_01": [
       "u06_prikhoditsya_verb",
       "u06_priitis_verb",
       "u01_rost_noun",
-      "u09_zanaveska_noun",
-      "u09_prazdnik_noun"
+      "u09_prazdnik_noun",
+      "u09_zanaveska_noun"
     ],
     "u06_dd_prikhoditsya_02": [
       "u06_prikhoditsya_verb",
       "u06_priitis_verb",
       "u06_bezopasnost_noun",
-      "u10_myagkii_adj",
+      "u11_sluchai_noun",
       "u02_podoiti_verb",
-      "u04_zhitel_noun"
+      "u01_obraz_noun"
     ],
     "u06_dd_gr_future_01": [
-      "u06_obshchezhitie_noun",
-      "u01_slishkom_adv",
       "u03_fotografiya_noun",
+      "u01_slishkom_adv",
       "u03_zanyatie_noun",
-      "u08_vypolnit_verb"
+      "u08_vypolnit_verb",
+      "u06_obshchezhitie_noun"
     ],
     "u06_dd_gr_subjunctive": [
       "u06_uslovnyi_adj",
       "u06_naklonenie_noun",
       "u06_by_other",
-      "u01_skoree_adv",
-      "u08_vypolnit_verb",
-      "u05_pomoshch_noun"
+      "u05_pomoshch_noun",
+      "u02_statya_noun",
+      "u08_statya_noun"
     ],
     "u06_dd_gr05_01": [
       "u06_by_other",
       "u06_uslovnyi_adj",
+      "u02_poiti_verb",
       "u02_statya_noun",
       "u08_statya_noun",
-      "u10_perevesti_verb",
-      "u02_poiti_verb"
+      "u10_perevesti_verb"
     ],
     "u06_dd_gr05_02": [
       "u06_by_other",
       "u06_uslovnyi_adj",
       "u05_pomoshch_noun",
-      "u02_poekhat_verb",
       "u02_priiti_verb",
-      "u01_skoree_adv"
+      "u01_skoree_adv",
+      "u02_poekhat_verb"
     ],
     "u06_dd_gr_cond_01": [
       "u06_esli_conj",
       "u06_by_other",
-      "u03_rannii_adj",
       "u04_poslat_verb",
-      "u02_poekhat_verb",
+      "u02_poiti_verb",
+      "u03_rannii_adj",
       "u02_priiti_verb"
     ],
     "u06_sb_lex9_01": [
       "u06_prozhivanie_noun",
       "u06_obshchezhitie_noun",
+      "u12_samyi_pron",
       "u02_lichno_adv",
-      "u05_lichnyi_adj",
-      "u12_samyi_pron"
+      "u05_lichnyi_adj"
     ],
     "u06_sb_lex9_02": [
       "u06_priitis_verb",
@@ -18173,9 +18173,9 @@
     ],
     "u06_sb_lex9_03": [
       "u06_kompromiss_noun",
+      "u04_pozvolit_verb",
       "u06_uchashchiisya_noun",
-      "u03_idealnyi_adj",
-      "u04_pozvolit_verb"
+      "u03_idealnyi_adj"
     ],
     "u06_sb_lex9_04": [
       "u02_obshchatsya_verb"
@@ -18185,17 +18185,17 @@
     ],
     "u06_sb_lex9_06": [
       "u06_obshchezhitie_noun",
-      "u02_priekhat_verb",
       "u02_privodit_verb",
-      "u05_privodit_verb"
+      "u05_privodit_verb",
+      "u02_priekhat_verb"
     ],
     "u06_sb_lex9_07": [
       "u06_ustraivat_verb",
-      "u04_ustraivat_verb",
-      "u11_ustraivat_verb",
+      "u09_moment_noun",
+      "u02_vesyolyi_adj",
       "u04_napominat_verb",
       "u07_napominat_verb",
-      "u09_moment_noun"
+      "u11_nezabyvaemyi_adj"
     ],
     "u06_sb_lex9_08": [
       "u06_zhilyo_noun",
@@ -18218,16 +18218,16 @@
       "u07_uverennyi_adj"
     ],
     "u06_sb_gr02_01": [
-      "u03_zanyatie_noun",
-      "u02_poiti_verb"
+      "u02_poiti_verb",
+      "u03_zanyatie_noun"
     ],
     "u06_sb_gr02_02": [
       "u10_perevodit_verb"
     ],
     "u06_sb_gr02_03": [
-      "u01_slishkom_adv",
       "u02_statya_noun",
       "u08_statya_noun",
+      "u01_slishkom_adv",
       "u10_perevesti_verb"
     ],
     "u06_sb_gr02_04": [
@@ -18328,10 +18328,10 @@
     ],
     "u06_sb_gr09_02": [
       "u06_by_other",
-      "u07_obeshchat_verb",
       "u02_prinesti_verb",
       "u03_prinesti_verb",
-      "u03_marka_noun"
+      "u03_marka_noun",
+      "u07_obeshchat_verb"
     ],
     "u06_sb_gr09_03": [
       "u06_by_other",
@@ -18348,9 +18348,9 @@
     ],
     "u06_sb_gr09_06": [
       "u06_by_other",
-      "u08_opublikovat_verb",
       "u02_statya_noun",
-      "u08_statya_noun"
+      "u08_statya_noun",
+      "u08_opublikovat_verb"
     ],
     "u06_sb_gr10_01": [
       "u06_by_other",
@@ -18373,9 +18373,9 @@
     ],
     "u06_sb_gr10_06": [
       "u06_by_other",
+      "u09_pozdravit_verb",
       "u04_poslat_verb",
-      "u09_otkrytka_noun",
-      "u09_pozdravit_verb"
+      "u09_otkrytka_noun"
     ],
     "u06_sb_gr11_01": [
       "u06_by_other",
@@ -18383,8 +18383,8 @@
     ],
     "u06_sb_gr11_02": [
       "u06_by_other",
-      "u10_pouzhinat_verb",
-      "u02_poiti_verb"
+      "u02_poiti_verb",
+      "u10_pouzhinat_verb"
     ],
     "u06_sb_gr11_03": [
       "u06_by_other",
@@ -18557,15 +18557,15 @@
     "u06_tr_lex14_03": [
       "u07_odnovremenno_adv",
       "u10_postroit_verb",
-      "u12_tysyacha_noun",
       "u09_prinyat_verb",
       "u09_prinyato_adv",
-      "u10_prinyat_verb"
+      "u10_prinyat_verb",
+      "u04_turist_noun"
     ],
     "u06_tr_lex14_04": [
       "u06_prozhivat_verb",
-      "u12_predlagat_verb",
-      "u04_vybor_noun"
+      "u04_vybor_noun",
+      "u12_predlagat_verb"
     ],
     "u06_tr_lex14_05": [
       "u06_obshchezhitie_noun",
@@ -18578,8 +18578,8 @@
       "u06_oznakomitsya_verb",
       "u06_uslovie_noun",
       "u06_prozhivanie_noun",
-      "u05_neobkhodimyi_adj",
-      "u07_neobkhodimo_adv"
+      "u04_vybor_noun",
+      "u05_neobkhodimyi_adj"
     ],
     "u06_tr_lex14_07": [
       "u06_obshchezhitie_noun",
@@ -18600,8 +18600,8 @@
       "u11_proshedshii_adj"
     ],
     "u06_tr_gr04_01": [
-      "u03_nikto_pron",
-      "u03_volnovatsya_verb"
+      "u03_volnovatsya_verb",
+      "u03_nikto_pron"
     ],
     "u06_tr_gr04_02": [
       "u06_magistratura_noun"
@@ -18620,8 +18620,8 @@
     ],
     "u06_tr_gr12_01": [
       "u06_by_other",
-      "u03_udovolstvie_noun",
-      "u02_poiti_verb"
+      "u02_poiti_verb",
+      "u03_udovolstvie_noun"
     ],
     "u06_tr_gr12_02": [
       "u06_by_other",
@@ -18657,8 +18657,8 @@
     "u06_tr_gr18_04": [
       "u06_esli_conj",
       "u06_by_other",
-      "u08_vypolnit_verb",
-      "u08_internet_noun"
+      "u08_internet_noun",
+      "u08_vypolnit_verb"
     ],
     "u06_tr_gr18_05": [
       "u06_by_other",
@@ -18722,9 +18722,9 @@
     ],
     "u07_dd_otstavat_05": [
       "u07_otstat_verb",
+      "u12_samyi_pron",
       "u02_aktivnyi_adj",
-      "u03_aktivno_adv",
-      "u12_samyi_pron"
+      "u03_aktivno_adv"
     ],
     "u07_dd_otstavat_06": [
       "u07_otstat_verb"
@@ -18769,9 +18769,9 @@
     "u07_dd_okazyvatsya_00": [
       "u07_okazyvatsya_verb",
       "u07_okazatsya_verb",
-      "u01_okazyvatsya_verb",
+      "u05_vnimanie_noun",
       "u01_okazatsya_verb",
-      "u05_vnimanie_noun"
+      "u01_okazyvatsya_verb"
     ],
     "u07_dd_okazyvatsya_s1_01": [
       "u07_okazatsya_verb",
@@ -18783,8 +18783,8 @@
     ],
     "u07_dd_okazyvatsya_s2_01": [
       "u07_okazatsya_verb",
-      "u06_uchashchiisya_noun",
-      "u01_okazatsya_verb"
+      "u01_okazatsya_verb",
+      "u06_uchashchiisya_noun"
     ],
     "u07_dd_okazyvatsya_s2_02": [
       "u07_okazyvatsya_verb",
@@ -18796,19 +18796,19 @@
     ],
     "u07_dd_okazyvatsya_s3_02": [
       "u07_okazatsya_verb",
-      "u03_nikto_pron",
-      "u01_okazatsya_verb"
+      "u01_okazatsya_verb",
+      "u03_nikto_pron"
     ],
     "u07_dd_okazyvatsya_s4_01": [
       "u07_okazatsya_verb",
-      "u01_okazatsya_verb",
-      "u01_kruglyi_adj"
+      "u01_kruglyi_adj",
+      "u01_okazatsya_verb"
     ],
     "u07_dd_okazyvatsya_s4_02": [
       "u07_okazatsya_verb",
       "u07_s_nulya_phrase",
-      "u01_okazatsya_verb",
-      "u06_priitis_verb"
+      "u06_priitis_verb",
+      "u01_okazatsya_verb"
     ],
     "u07_dd_gr_imp_aff": [
       "u07_povelitelnoe_naklonenie_phrase",
@@ -18820,13 +18820,13 @@
       "u07_povelitelnoe_naklonenie_phrase",
       "u02_zabytyi_adj",
       "u03_zabyt_verb",
-      "u03_zanyatie_noun",
-      "u03_zabyvat_verb"
+      "u03_zabyvat_verb",
+      "u03_zanyatie_noun"
     ],
     "u07_dd_gr5_01": [
       "u07_povelitelnoe_naklonenie_phrase",
-      "u08_shumnyi_adj",
-      "u10_otkryt_verb"
+      "u10_otkryt_verb",
+      "u08_shumnyi_adj"
     ],
     "u07_dd_gr5_02": [
       "u07_povelitelnoe_naklonenie_phrase"
@@ -18836,17 +18836,17 @@
     ],
     "u07_dd_gr5_04": [
       "u07_povelitelnoe_naklonenie_phrase",
-      "u02_zakazyvat_verb",
-      "u10_zakazyvat_verb",
       "u10_vkusnyi_adj",
       "u02_zakazat_verb",
-      "u10_zakazat_verb"
+      "u10_zakazat_verb",
+      "u02_zakazyvat_verb",
+      "u10_zakazyvat_verb"
     ],
     "u07_dd_gr5_05": [
       "u07_povelitelnoe_naklonenie_phrase",
       "u02_perekhodit_verb",
-      "u02_pereiti_verb",
-      "u08_svet_noun"
+      "u08_svet_noun",
+      "u02_pereiti_verb"
     ],
     "u07_dd_gr5_06": [
       "u07_povelitelnoe_naklonenie_phrase",
@@ -18858,10 +18858,10 @@
     ],
     "u07_dd_gr8_02": [
       "u07_povelitelnoe_naklonenie_phrase",
-      "u02_zabytyi_adj",
-      "u03_zabyt_verb",
       "u02_prinesti_verb",
       "u03_prinesti_verb",
+      "u02_zabytyi_adj",
+      "u03_zabyt_verb",
       "u03_zabyvat_verb"
     ],
     "u07_dd_gr8_03": [
@@ -18872,9 +18872,9 @@
     ],
     "u07_dd_gr8_05": [
       "u07_povelitelnoe_naklonenie_phrase",
+      "u04_bereg_noun",
       "u01_slishkom_adv",
       "u10_kholodnyi_adj",
-      "u04_bereg_noun",
       "u05_zabolet_verb",
       "u10_legkii_adj"
     ],
@@ -18893,8 +18893,8 @@
     ],
     "u07_dd_gr12_01": [
       "u07_pridatochnoe_izyasnitelnoe_phrase",
-      "u10_napisat_verb",
-      "u12_sebya_pron"
+      "u12_sebya_pron",
+      "u10_napisat_verb"
     ],
     "u07_dd_gr12_02": [
       "u07_pridatochnoe_izyasnitelnoe_phrase"
@@ -18911,13 +18911,13 @@
     "u07_sb_lex2_02": [],
     "u07_sb_lex2_03": [],
     "u07_sb_lex2_04": [
-      "u04_polzovatsya_verb",
-      "u03_nikogda_adv"
+      "u03_nikogda_adv",
+      "u04_polzovatsya_verb"
     ],
     "u07_sb_lex2_05": [],
     "u07_sb_lex2_06": [
-      "u02_prokhodit_verb",
-      "u02_uchenyi_noun"
+      "u02_uchenyi_noun",
+      "u02_prokhodit_verb"
     ],
     "u07_sb_lex2_07": [],
     "u07_sb_lex2_08": [],
@@ -18928,17 +18928,17 @@
       "u03_brosit_verb"
     ],
     "u07_sb_lex3_02": [
+      "u02_seryoznyi_adj",
       "u03_zhivopis_noun",
-      "u05_zhivopis_noun",
-      "u02_seryoznyi_adj"
+      "u05_zhivopis_noun"
     ],
     "u07_sb_lex3_03": [],
     "u07_sb_lex3_04": [
       "u08_privyknut_verb"
     ],
     "u07_sb_lex3_05": [
-      "u03_uvlekatsya_verb",
-      "u03_fotografiya_noun"
+      "u03_fotografiya_noun",
+      "u03_uvlekatsya_verb"
     ],
     "u07_sb_lex3_06": [
       "u03_bolezn_noun"
@@ -18994,11 +18994,11 @@
     ],
     "u07_sb_gr1_04": [
       "u07_povelitelnoe_naklonenie_phrase",
-      "u07_ezhednevno_adv",
       "u12_sebya_pron",
       "u10_kholodnyi_adj",
-      "u10_teplyi_adj",
-      "u09_prinyat_verb"
+      "u09_prinyat_verb",
+      "u09_prinyato_adv",
+      "u10_prinyat_verb"
     ],
     "u07_sb_gr1_05": [
       "u07_povelitelnoe_naklonenie_phrase",
@@ -19006,8 +19006,8 @@
     ],
     "u07_sb_gr1_06": [
       "u07_povelitelnoe_naklonenie_phrase",
-      "u10_legkii_adj",
-      "u02_material_noun"
+      "u02_material_noun",
+      "u10_legkii_adj"
     ],
     "u07_sb_gr2_01": [
       "u07_povelitelnoe_naklonenie_phrase",
@@ -19030,14 +19030,14 @@
     ],
     "u07_sb_gr2_05": [
       "u07_povelitelnoe_naklonenie_phrase",
-      "u05_prislat_verb",
+      "u10_napisat_verb",
       "u01_pravilnyi_adj",
-      "u10_napisat_verb"
+      "u05_prislat_verb"
     ],
     "u07_sb_gr3_01": [
       "u07_povelitelnoe_naklonenie_phrase",
-      "u10_otkryt_verb",
-      "u10_podozhdat_verb"
+      "u10_podozhdat_verb",
+      "u10_otkryt_verb"
     ],
     "u07_sb_gr3_02": [
       "u07_povelitelnoe_naklonenie_phrase",
@@ -19103,13 +19103,13 @@
     "u07_sb_gr6_04": [
       "u07_povelitelnoe_naklonenie_phrase",
       "u02_prosto_adv",
-      "u10_legkii_adj",
-      "u10_vyzyvat_verb"
+      "u10_vyzyvat_verb",
+      "u10_legkii_adj"
     ],
     "u07_sb_gr6_05": [
       "u07_povelitelnoe_naklonenie_phrase",
-      "u09_provozhat_verb",
-      "u03_ryadom_adv"
+      "u03_ryadom_adv",
+      "u09_provozhat_verb"
     ],
     "u07_sb_gr6_06": [
       "u07_povelitelnoe_naklonenie_phrase"
@@ -19139,10 +19139,10 @@
     ],
     "u07_sb_gr9_01": [
       "u07_povelitelnoe_naklonenie_phrase",
-      "u03_poteryat_verb",
       "u03_teryat_verb",
-      "u03_nikogda_adv",
-      "u12_pobeda_noun"
+      "u12_pobeda_noun",
+      "u03_poteryat_verb",
+      "u03_nikogda_adv"
     ],
     "u07_sb_gr9_02": [
       "u07_povelitelnoe_naklonenie_phrase",
@@ -19165,8 +19165,8 @@
       "u07_otstavat_verb",
       "u07_otstat_verb",
       "u07_povelitelnoe_naklonenie_phrase",
-      "u06_uchashchiisya_noun",
-      "u03_pokhod_noun"
+      "u03_pokhod_noun",
+      "u06_uchashchiisya_noun"
     ],
     "u07_sb_gr11_01": [
       "u07_pridatochnoe_izyasnitelnoe_phrase",
@@ -19192,8 +19192,8 @@
     ],
     "u07_sb_gr13_02": [
       "u07_pridatochnoe_izyasnitelnoe_phrase",
-      "u10_napisat_verb",
-      "u05_prislat_verb"
+      "u05_prislat_verb",
+      "u10_napisat_verb"
     ],
     "u07_sb_gr13_03": [
       "u07_pridatochnoe_izyasnitelnoe_phrase",
@@ -19222,8 +19222,8 @@
     ],
     "u07_sb_gr14_04": [
       "u07_pridatochnoe_izyasnitelnoe_phrase",
-      "u02_soobshchit_verb",
       "u04_perenesti_verb",
+      "u02_soobshchit_verb",
       "u02_priiti_verb"
     ],
     "u07_sb_gr14_05": [
@@ -19267,8 +19267,8 @@
       "u07_predupredit_verb",
       "u07_poobeshchat_verb",
       "u07_pridatochnoe_izyasnitelnoe_phrase",
-      "u04_napomnit_verb",
-      "u08_vypolnit_verb"
+      "u02_poiti_verb",
+      "u04_napomnit_verb"
     ],
     "u07_sb_gr17_01": [
       "u07_pridatochnoe_izyasnitelnoe_phrase"
@@ -19294,8 +19294,8 @@
     "u07_sb_gr17_06": [
       "u07_pridatochnoe_izyasnitelnoe_phrase",
       "u04_ekskursiya_noun",
-      "u02_poekhat_verb",
-      "u05_zabolet_verb"
+      "u05_zabolet_verb",
+      "u02_poekhat_verb"
     ],
     "u07_sb_gr18_01": [
       "u07_pridatochnoe_izyasnitelnoe_phrase",
@@ -19307,8 +19307,8 @@
     "u07_sb_gr18_03": [
       "u07_neobkhodimo_adv",
       "u07_pridatochnoe_izyasnitelnoe_phrase",
-      "u05_neobkhodimyi_adj",
-      "u02_priekhat_verb"
+      "u02_priekhat_verb",
+      "u05_neobkhodimyi_adj"
     ],
     "u07_sb_gr18_04": [
       "u07_zhelatelno_adv",
@@ -19334,8 +19334,8 @@
     ],
     "u07_sb_gr19_03": [
       "u07_pridatochnoe_izyasnitelnoe_phrase",
-      "u12_samyi_pron",
-      "u05_soglasnyi_adj"
+      "u05_soglasnyi_adj",
+      "u12_samyi_pron"
     ],
     "u07_sb_gr19_04": [
       "u07_vinovatyi_adj",
@@ -19362,9 +19362,9 @@
       "u07_oblast_noun",
       "u07_kommertsiya_noun",
       "u07_tekhnologiya_noun",
-      "u10_schitatsya_verb",
-      "u08_sfera_noun",
-      "u03_puteshestvie_noun"
+      "u03_puteshestvie_noun",
+      "u04_puteshestvie_noun",
+      "u08_sfera_noun"
     ],
     "u07_tr_lex_04": [
       "u10_udivlyat_verb"
@@ -19405,9 +19405,9 @@
     ],
     "u07_tr_gr10_04": [
       "u07_povelitelnoe_naklonenie_phrase",
-      "u10_ostryi_adj",
       "u01_pishcha_noun",
-      "u09_prinimat_verb"
+      "u09_prinimat_verb",
+      "u10_ostryi_adj"
     ],
     "u07_tr_gr10_05": [
       "u07_povelitelnoe_naklonenie_phrase",
@@ -19415,9 +19415,9 @@
     ],
     "u07_tr_gr10_06": [
       "u07_povelitelnoe_naklonenie_phrase",
-      "u04_vklyuchat_verb",
       "u04_vklyuchit_verb",
-      "u05_vklyuchyonnyi_adj"
+      "u05_vklyuchyonnyi_adj",
+      "u04_vklyuchat_verb"
     ],
     "u07_tr_gr20_01": [
       "u07_pridatochnoe_izyasnitelnoe_phrase",
@@ -19445,8 +19445,8 @@
       "u08_izdavat_verb",
       "u08_opublikovat_verb",
       "u08_publikovat_verb",
-      "u05_informatsiya_noun",
-      "u12_vystuplenie_noun"
+      "u02_statya_noun",
+      "u08_statya_noun"
     ],
     "u08_dd_vypisyvat_s1_01": [
       "u08_vypisyvat_verb",
@@ -19491,9 +19491,9 @@
     "u08_dd_soedinyat_s1_01": [
       "u08_soedinyat_verb",
       "u08_soedinit_verb",
+      "u02_prosto_adv",
       "u01_uvlechenie_noun",
-      "u03_uvlechenie_noun",
-      "u02_prosto_adv"
+      "u03_uvlechenie_noun"
     ],
     "u08_dd_soedinyat_s1_02": [
       "u08_soedinyat_verb",
@@ -19518,10 +19518,10 @@
       "u08_soedinit_verb"
     ],
     "u08_dd_gr_nelzya_01": [
-      "u03_otkryvatsya_verb",
-      "u10_kholodnyi_adj",
+      "u02_vykhodit_verb",
       "u02_vyiti_verb",
-      "u02_vykhodit_verb"
+      "u10_kholodnyi_adj",
+      "u03_otkryvatsya_verb"
     ],
     "u08_dd_gr_nelzya_02": [],
     "u08_dd_gr_nelzya_03": [
@@ -19530,14 +19530,14 @@
     ],
     "u08_dd_gr_nelzya_04": [
       "u02_proekhat_verb",
-      "u01_zelyonyi_adj",
       "u08_svet_noun",
-      "u10_podozhdat_verb"
+      "u10_podozhdat_verb",
+      "u01_zelyonyi_adj"
     ],
     "u08_dd_gr_nelzya_05": [
-      "u02_obizhat_verb",
-      "u12_sebya_pron",
       "u02_obidet_verb",
+      "u12_sebya_pron",
+      "u02_obizhat_verb",
       "u05_vnimanie_noun"
     ],
     "u08_dd_gr_short_gov_01": [
@@ -19558,8 +19558,8 @@
     ],
     "u08_sb_gr16_02": [
       "u08_blagodarnyi_adj",
-      "u05_pomoshch_noun",
-      "u07_blagodarnyi_adj"
+      "u07_blagodarnyi_adj",
+      "u05_pomoshch_noun"
     ],
     "u08_sb_gr16_03": [
       "u05_soglasnyi_adj"
@@ -19604,8 +19604,8 @@
       "u08_perestavat_verb",
       "u04_poseshchat_verb",
       "u11_poseshchaemyi_adj",
-      "u03_zanyatie_noun",
-      "u03_sektsiya_noun"
+      "u03_sektsiya_noun",
+      "u05_zabolet_verb"
     ],
     "u08_sb_gr04_04": [
       "u08_perestat_verb",
@@ -19621,9 +19621,9 @@
       "u05_glubokii_adj"
     ],
     "u08_sb_gr12_03": [
+      "u04_ekskursiya_noun",
       "u07_polezno_adv",
-      "u10_poleznyi_adj",
-      "u04_ekskursiya_noun"
+      "u10_poleznyi_adj"
     ],
     "u08_sb_gr12_04": [
       "u04_bereg_noun"
@@ -19679,15 +19679,15 @@
     ],
     "u08_tr_lex_01": [
       "u08_stranitsa_noun",
-      "u01_dostatochno_adv",
-      "u05_informatsiya_noun"
+      "u05_informatsiya_noun",
+      "u01_dostatochno_adv"
     ],
     "u08_tr_lex_02": [
       "u08_smi_noun",
       "u08_sredstvo_noun",
-      "u04_rol_noun",
-      "u12_igrat_verb",
       "u12_samyi_pron",
+      "u12_igrat_verb",
+      "u04_rol_noun",
       "u05_informatsiya_noun"
     ],
     "u08_tr_lex_03": [
@@ -19713,9 +19713,9 @@
     "u08_tr_lex_06": [
       "u08_smi_noun",
       "u08_sposob_noun",
-      "u07_tekhnologiya_noun",
       "u12_samyi_pron",
-      "u05_informatsiya_noun"
+      "u05_informatsiya_noun",
+      "u07_tekhnologiya_noun"
     ],
     "u08_tr_lex_07": [
       "u08_internet_noun",
@@ -19725,9 +19725,9 @@
       "u08_tratit_verb",
       "u08_sotsset_noun",
       "u08_vliyanie_noun",
-      "u04_kolichestvo_noun",
+      "u02_seryoznyi_adj",
       "u01_slishkom_adv",
-      "u03_sotsset_noun"
+      "u04_kolichestvo_noun"
     ],
     "u08_tr_gr_01": [
       "u08_privyknut_verb",
@@ -19750,37 +19750,37 @@
     "u08_tr_gr_06": [],
     "u08_tr_gr_07": [],
     "u08_tr_gr_08": [
-      "u04_izvestnyi_adj",
-      "u04_dostoprimechatelnost_noun"
+      "u04_dostoprimechatelnost_noun",
+      "u04_izvestnyi_adj"
     ],
     "u08_tr_gr_09": [],
     "u08_tr_gr_10": [],
     "u08_tr_gr_11": [
-      "u04_poezdka_noun",
-      "u07_dovolnyi_adj"
+      "u07_dovolnyi_adj",
+      "u04_poezdka_noun"
     ],
     "u09_dd_otmechat_s1_00": [
       "u09_otmechat_verb",
       "u09_otmetit_verb",
-      "u03_interes_noun",
       "u01_cherta_noun",
       "u02_cherta_noun",
-      "u11_cherta_noun"
+      "u11_cherta_noun",
+      "u02_kharakter_noun"
     ],
     "u09_dd_otmechat_s1_01": [
       "u09_otmetit_verb",
       "u09_pozdravlyat_verb",
       "u09_professionalnyi_adj",
-      "u11_professionalnyi_adj",
       "u08_podgotovka_noun",
+      "u11_professionalnyi_adj",
       "u09_prazdnik_noun"
     ],
     "u09_dd_otmechat_s1_02": [
       "u09_otmetit_verb",
       "u09_obychai_noun",
       "u09_traditsiya_noun",
-      "u07_obychai_noun",
-      "u10_kukhnya_noun"
+      "u10_kukhnya_noun",
+      "u07_obychai_noun"
     ],
     "u09_dd_otmechat_s2_00": [
       "u09_otmechat_verb",
@@ -19803,9 +19803,9 @@
       "u09_prinimat_verb",
       "u09_prinyat_verb",
       "u09_pozdravlenie_noun",
+      "u10_zakaz_noun",
       "u09_prinyato_adv",
-      "u10_prinyat_verb",
-      "u10_zakaz_noun"
+      "u10_prinyat_verb"
     ],
     "u09_dd_prinimat_s1_01": [
       "u09_prinimat_verb"
@@ -19824,10 +19824,10 @@
     "u09_dd_prinimat_s2_00": [
       "u09_prinimat_verb",
       "u09_prinyat_verb",
+      "u09_prinyato_adv",
+      "u10_prinyat_verb",
       "u02_posetitel_noun",
-      "u04_posetitel_noun",
-      "u11_posetitel_noun",
-      "u09_prinyato_adv"
+      "u04_posetitel_noun"
     ],
     "u09_dd_prinimat_s2_01": [
       "u09_prinimat_verb",
@@ -19851,9 +19851,9 @@
     "u09_dd_gr01_01": [
       "u09_prichastie_noun",
       "u09_radovatsya_verb",
-      "u03_radovatsya_verb",
+      "u03_vozvrashchatsya_verb",
       "u03_fotografirovat_verb",
-      "u03_vozvrashchatsya_verb"
+      "u03_radovatsya_verb"
     ],
     "u09_dd_gr01_02": [
       "u09_prichastie_noun"
@@ -19869,8 +19869,8 @@
     ],
     "u09_dd_gr01_06": [
       "u09_prichastie_noun",
-      "u07_stroit_verb",
-      "u10_gotovit_verb"
+      "u10_gotovit_verb",
+      "u07_stroit_verb"
     ],
     "u09_dd_gr01_07": [
       "u09_prichastie_noun",
@@ -19878,24 +19878,24 @@
     ],
     "u09_dd_gr02_01": [
       "u09_prichastie_noun",
+      "u08_vypolnyat_verb",
       "u03_interesovatsya_verb",
-      "u04_dannye_noun",
-      "u08_vypolnyat_verb"
+      "u04_dannye_noun"
     ],
     "u09_dd_gr02_02": [
       "u09_prichastie_noun",
       "u02_prinesti_verb",
       "u03_prinesti_verb",
-      "u03_uvlechsya_verb",
-      "u02_umeret_verb"
+      "u02_umeret_verb",
+      "u03_uvlechsya_verb"
     ],
     "u09_dd_gr02_03": [
       "u09_prichastie_noun",
       "u02_proiti_verb",
       "u11_proshedshii_adj",
-      "u02_uiti_verb",
       "u02_privesti_verb",
-      "u05_privesti_verb"
+      "u05_privesti_verb",
+      "u02_uiti_verb"
     ],
     "u09_dd_gr11_01": [
       "u09_dvoe_num"
@@ -19903,8 +19903,8 @@
     "u09_dd_gr11_02": [
       "u09_dvoe_num",
       "u09_sutki_noun",
-      "u02_uiti_verb",
-      "u04_sutki_noun"
+      "u04_sutki_noun",
+      "u02_uiti_verb"
     ],
     "u09_dd_gr11_03": [
       "u09_troe_num"
@@ -19964,9 +19964,9 @@
     "u09_sb_lex03_03": [
       "u09_prazdnovat_verb",
       "u09_v_krugu_phrase",
+      "u12_yubilei_noun",
       "u03_krug_noun",
-      "u09_krug_noun",
-      "u12_yubilei_noun"
+      "u09_krug_noun"
     ],
     "u09_sb_lex03_04": [
       "u09_prazdnovat_verb",
@@ -19978,9 +19978,9 @@
       "u09_otmechat_verb",
       "u09_prazdnovat_verb",
       "u09_prazdnik_noun",
-      "u09_torzhestvennyi_adj",
       "u06_natsionalnyi_adj",
-      "u10_natsionalnyi_adj"
+      "u10_natsionalnyi_adj",
+      "u09_torzhestvennyi_adj"
     ],
     "u09_sb_lex03_06": [
       "u09_otmechat_verb",
@@ -20023,8 +20023,8 @@
     ],
     "u09_sb_gr04_1_4": [
       "u09_prichastie_noun",
-      "u04_posetit_verb",
-      "u04_turist_noun"
+      "u04_turist_noun",
+      "u04_posetit_verb"
     ],
     "u09_sb_gr04_1_5": [
       "u09_prichastie_noun",
@@ -20032,8 +20032,8 @@
     ],
     "u09_sb_gr04_1_6": [
       "u09_prichastie_noun",
-      "u04_posetit_verb",
-      "u04_turist_noun"
+      "u04_turist_noun",
+      "u04_posetit_verb"
     ],
     "u09_sb_gr04_2_1": [
       "u09_prichastie_noun"
@@ -20099,8 +20099,8 @@
     ],
     "u09_sb_gr06_02": [
       "u09_prichastie_noun",
-      "u03_nichto_pron",
-      "u02_ukhodit_verb"
+      "u02_ukhodit_verb",
+      "u03_nichto_pron"
     ],
     "u09_sb_gr06_03": [
       "u09_prichastie_noun"
@@ -20121,14 +20121,14 @@
     ],
     "u09_sb_gr07_01": [
       "u09_prichastie_noun",
-      "u02_uekhat_verb",
-      "u10_postroit_verb"
+      "u10_postroit_verb",
+      "u02_uekhat_verb"
     ],
     "u09_sb_gr07_02": [
       "u09_prichastie_noun",
+      "u04_literaturnyi_adj",
       "u03_perestat_verb",
-      "u08_perestat_verb",
-      "u04_literaturnyi_adj"
+      "u08_perestat_verb"
     ],
     "u09_sb_gr07_03": [
       "u09_prichastie_noun"
@@ -20147,9 +20147,9 @@
     ],
     "u09_sb_gr08_01": [
       "u09_prichastie_noun",
-      "u02_vesyolyi_adj",
+      "u04_bereg_noun",
       "u03_kupatsya_verb",
-      "u04_bereg_noun"
+      "u02_vesyolyi_adj"
     ],
     "u09_sb_gr08_02": [
       "u09_prichastie_noun"
@@ -20196,9 +20196,9 @@
     ],
     "u09_sb_gr12_02": [
       "u09_troe_num",
-      "u02_prokhodit_verb",
       "u10_goryachii_adj",
       "u10_goryachee_noun",
+      "u02_prokhodit_verb",
       "u05_mimo_prep"
     ],
     "u09_sb_gr12_03": [
@@ -20227,13 +20227,13 @@
       "u09_pyatero_num"
     ],
     "u09_sb_gr13_03": [
-      "u06_uchashchiisya_noun",
-      "u02_poekhat_verb"
+      "u02_poekhat_verb",
+      "u06_uchashchiisya_noun"
     ],
     "u09_sb_gr13_04": [
       "u09_chetvero_num",
-      "u02_vesyolyi_adj",
-      "u12_igrat_verb"
+      "u12_igrat_verb",
+      "u02_vesyolyi_adj"
     ],
     "u09_sb_gr13_05": [],
     "u09_sb_gr13_06": [
@@ -20268,15 +20268,15 @@
       "u09_maslenitsa_noun",
       "u09_provody_noun",
       "u09_proshchatsya_verb",
-      "u03_proshchatsya_verb",
-      "u02_vesyolyi_adj"
+      "u02_vesyolyi_adj",
+      "u03_proshchatsya_verb"
     ],
     "u09_tr_lex_02": [
       "u09_maslenitsa_noun",
       "u09_blin_noun",
-      "u10_blin_noun",
       "u01_kruglyi_adj",
-      "u10_teplyi_adj"
+      "u10_teplyi_adj",
+      "u10_blin_noun"
     ],
     "u09_tr_lex_03": [
       "u09_prazdnik_noun",
@@ -20291,7 +20291,7 @@
       "u09_lunnyi_kalendar_phrase",
       "u09_itogo_adv",
       "u09_lunnyi_adj",
-      "u03_prodolzhatsya_verb",
+      "u09_prazdnik_noun",
       "u09_kalendar_noun"
     ],
     "u09_tr_lex_05": [
@@ -20328,8 +20328,8 @@
     ],
     "u09_tr_gr_04": [
       "u09_prichastie_noun",
-      "u04_podrobnyi_adj",
-      "u03_interesovat_verb"
+      "u03_interesovat_verb",
+      "u04_podrobnyi_adj"
     ],
     "u09_tr_gr_05": [
       "u09_prichastie_noun",
@@ -20337,8 +20337,8 @@
     ],
     "u09_tr_gr_06": [
       "u09_prichastie_noun",
-      "u02_vyiti_verb",
       "u08_svet_noun",
+      "u02_vyiti_verb",
       "u08_internet_noun"
     ],
     "u10_dd_razdelit_00": [
@@ -20346,8 +20346,8 @@
       "u10_razdelyat_verb",
       "u10_delit_verb",
       "u02_vzglyad_noun",
-      "u10_kusok_noun",
-      "u03_uchastok_noun"
+      "u03_uchastok_noun",
+      "u10_kusok_noun"
     ],
     "u10_dd_razdelit_s1_01": [
       "u10_razdelit_verb",
@@ -20381,9 +20381,9 @@
     "u10_dd_obespechit_00": [
       "u10_obespechivat_verb",
       "u10_obespechit_verb",
+      "u02_uekhat_verb",
       "u12_sebya_pron",
       "u08_vozmozhnost_noun",
-      "u02_uekhat_verb",
       "u06_komfortno_adv"
     ],
     "u10_dd_obespechit_s1_01": [
@@ -20417,8 +20417,8 @@
       "u10_zhidkii_adj",
       "u10_svekla_noun",
       "u10_borshch_noun",
-      "u10_goryachii_adj",
-      "u10_goryachee_noun"
+      "u10_goryachee_noun",
+      "u10_goryachii_adj"
     ],
     "u10_dd_gov_03": [
       "u10_vyzyvat_verb",
@@ -20430,16 +20430,16 @@
     "u10_dd_gov_04": [
       "u10_udivlyat_verb",
       "u10_kukhnya_noun",
-      "u04_kolichestvo_noun",
-      "u06_osobennost_noun"
+      "u06_osobennost_noun",
+      "u04_kolichestvo_noun"
     ],
     "u10_dd_gov_05": [
       "u10_otnositsya_verb",
       "u10_ukrop_noun",
       "u10_predubezhdenie_noun",
       "u10_petrushka_noun",
-      "u02_otnositsya_verb",
-      "u06_esli_conj"
+      "u06_esli_conj",
+      "u02_otnositsya_verb"
     ],
     "u10_dd_gov_06": [
       "u10_gorditsya_verb",
@@ -20465,32 +20465,32 @@
     "u10_dd_gr03_01": [
       "u10_napisat_verb",
       "u10_vyzvat_verb",
-      "u03_poteryat_verb",
       "u04_priznannyi_adj",
-      "u04_dannye_noun"
+      "u04_dannye_noun",
+      "u03_poteryat_verb"
     ],
     "u10_dd_gr03_02": [
       "u02_proiti_verb",
       "u11_proshedshii_adj",
-      "u02_proizvesti_verb",
       "u07_ispravit_verb",
-      "u08_izmenit_verb",
-      "u02_prinesti_verb"
+      "u02_prinesti_verb",
+      "u03_prinesti_verb",
+      "u02_proizvesti_verb"
     ],
     "u10_dd_gr03_03": [
       "u10_otkryt_verb",
       "u10_prinyat_verb",
       "u06_snyat_verb",
-      "u07_dostignut_verb",
       "u02_zabytyi_adj",
-      "u03_zabyt_verb"
+      "u03_zabyt_verb",
+      "u07_dostignut_verb"
     ],
     "u10_dd_gr05_01": [
       "u02_uchenyi_noun"
     ],
     "u10_dd_gr05_02": [
-      "u02_proizvodit_verb",
-      "u04_nastoyashchii_adj"
+      "u04_nastoyashchii_adj",
+      "u02_proizvodit_verb"
     ],
     "u10_dd_gr05_03": [
       "u10_prigotovit_verb",
@@ -20532,10 +20532,10 @@
     ],
     "u10_dd_gr10_03": [
       "u10_prinyat_verb",
-      "u02_zabytyi_adj",
-      "u03_zabyt_verb",
+      "u09_prinyat_verb",
       "u09_prinyato_adv",
-      "u09_prinyat_verb"
+      "u02_zabytyi_adj",
+      "u03_zabyt_verb"
     ],
     "u10_dd_gr13_01": [
       "u10_osnovat_verb",
@@ -20543,9 +20543,9 @@
     ],
     "u10_dd_gr13_02": [
       "u10_prinyat_verb",
+      "u04_literaturnyi_adj",
       "u09_prinyato_adv",
-      "u09_prinyat_verb",
-      "u04_literaturnyi_adj"
+      "u09_prinyat_verb"
     ],
     "u10_dd_gr13_03": [
       "u10_perevesti_verb"
@@ -20562,8 +20562,8 @@
     ],
     "u10_sb_gr02_01": [],
     "u10_sb_gr02_02": [
-      "u05_sostavlyat_verb",
-      "u02_uchenyi_noun"
+      "u02_uchenyi_noun",
+      "u05_sostavlyat_verb"
     ],
     "u10_sb_gr02_03": [],
     "u10_sb_gr02_04": [
@@ -20573,9 +20573,9 @@
       "u10_perevodit_verb"
     ],
     "u10_sb_gr02_06": [
+      "u12_spektakl_noun",
       "u04_rol_noun",
-      "u04_izvestnyi_adj",
-      "u12_spektakl_noun"
+      "u04_izvestnyi_adj"
     ],
     "u10_sb_gr04_01": [],
     "u10_sb_gr04_02": [],
@@ -20586,17 +20586,17 @@
     "u10_sb_gr04_04": [],
     "u10_sb_gr04_05": [
       "u10_prinyat_verb",
-      "u09_prinyat_verb",
+      "u02_reshenie_noun",
       "u09_prinyato_adv",
-      "u02_reshenie_noun"
+      "u09_prinyat_verb"
     ],
     "u10_sb_gr04_06": [
       "u06_snyat_verb"
     ],
     "u10_sb_gr07_01": [
       "u10_prinyat_verb",
-      "u09_prinyato_adv",
       "u02_priekhat_verb",
+      "u09_prinyato_adv",
       "u09_prinyat_verb"
     ],
     "u10_sb_gr07_02": [
@@ -20682,9 +20682,9 @@
     "u10_sb_gr14_01": [],
     "u10_sb_gr14_02": [
       "u10_zakazat_verb",
-      "u02_zakazat_verb",
       "u03_balet_noun",
-      "u12_balet_noun"
+      "u12_balet_noun",
+      "u02_zakazat_verb"
     ],
     "u10_sb_gr14_03": [
       "u01_skoree_adv"
@@ -20724,9 +20724,9 @@
       "u10_otkryt_verb"
     ],
     "u10_sb_gr16_04": [
+      "u05_sledovat_verb",
       "u02_statya_noun",
-      "u08_statya_noun",
-      "u05_sledovat_verb"
+      "u08_statya_noun"
     ],
     "u10_sb_gr16_05": [
       "u10_napisat_verb"
@@ -20747,8 +20747,8 @@
       "u10_belok_noun",
       "u10_uglevod_noun",
       "u10_blyudo_noun",
-      "u01_pishcha_noun",
-      "u01_slishkom_adv"
+      "u01_slishkom_adv",
+      "u01_pishcha_noun"
     ],
     "u10_tr_lex_04": [
       "u10_kukhnya_noun",
@@ -20756,7 +20756,7 @@
       "u10_svoeobraznyi_adj",
       "u10_natsionalnyi_adj",
       "u10_kolorit_noun",
-      "u04_privlekat_verb"
+      "u06_natsionalnyi_adj"
     ],
     "u10_tr_lex_05": [
       "u10_kukhnya_noun"
@@ -20773,8 +20773,8 @@
       "u10_schitatsya_verb",
       "u10_vizitnaya_kartochka_phrase",
       "u10_kukhnya_noun",
-      "u09_blin_noun",
-      "u10_blyudo_noun"
+      "u10_blyudo_noun",
+      "u06_kartochka_noun"
     ],
     "u10_tr_lex_08": [
       "u10_vkusovoi_adj",
@@ -20820,8 +20820,8 @@
     "u10_tr_gr_10": [
       "u10_prinyat_verb",
       "u09_prinyato_adv",
-      "u09_prinyat_verb",
-      "u02_reshenie_noun"
+      "u02_reshenie_noun",
+      "u09_prinyat_verb"
     ],
     "u10_tr_gr_11": [
       "u10_napisat_verb",
@@ -20829,9 +20829,9 @@
     ],
     "u11_dd_sluchai_00": [
       "u11_sluchai_noun",
-      "u01_vsyakii_pron",
       "u01_redkii_adj",
-      "u02_redkii_adj"
+      "u02_redkii_adj",
+      "u01_vsyakii_pron"
     ],
     "u11_dd_ustroit_00": [
       "u11_ustroit_verb",
@@ -20847,10 +20847,10 @@
     ],
     "u11_dd_ustroit_02": [
       "u11_ustroit_verb",
-      "u06_vpolne_adv",
       "u04_ustroit_verb",
       "u06_ustroit_verb",
-      "u06_esli_conj"
+      "u06_esli_conj",
+      "u06_vpolne_adv"
     ],
     "u11_dd_ustroit_03": [
       "u11_ustroit_verb",
@@ -20879,52 +20879,52 @@
       "u11_oglyanutsya_verb",
       "u02_proiti_verb",
       "u11_proshedshii_adj",
-      "u03_nikto_pron",
-      "u05_mimo_prep"
+      "u05_vnimanie_noun",
+      "u04_osobyi_adj"
     ],
     "u11_dd_oglyadyvatsya_02": [
       "u11_oglyadyvatsya_verb",
       "u11_oglyanutsya_verb",
+      "u03_peizazh_noun",
+      "u01_polnyi_adj",
       "u07_vokrug_adv",
-      "u03_krug_noun",
-      "u09_krug_noun",
-      "u03_gornyi_adj"
+      "u09_slovno_conj"
     ],
     "u11_dd_dostavlyat_01": [
       "u11_dostavlyat_verb",
       "u11_dostavit_verb",
-      "u03_dostavlyat_verb",
+      "u10_zakaz_noun",
       "u03_dostavit_verb",
-      "u10_zakaz_noun"
+      "u03_dostavlyat_verb"
     ],
     "u11_dd_dostavlyat_02": [
       "u11_dostavlyat_verb",
       "u11_dostavit_verb",
       "u12_sebya_pron",
-      "u03_dostavlyat_verb",
-      "u02_predstavlyat_verb",
-      "u03_dostavit_verb"
+      "u03_udovolstvie_noun",
+      "u03_dostavit_verb",
+      "u03_dostavlyat_verb"
     ],
     "u11_dd_gr_deeprichastie_00": [
       "u11_deeprichastie_noun",
+      "u07_stroit_verb",
+      "u02_priiti_verb",
       "u06_uchashchiisya_noun",
       "u05_spasti_verb",
-      "u02_priiti_verb",
-      "u02_privesti_verb",
-      "u05_privesti_verb"
+      "u02_privesti_verb"
     ],
     "u11_dd_gr01_01": [
       "u11_deeprichastie_noun",
+      "u07_stroit_verb",
       "u03_rasstavatsya_verb",
       "u06_rasstavatsya_verb",
-      "u09_derzhat_verb",
-      "u02_umet_verb",
-      "u03_radovatsya_verb"
+      "u03_perepisyvatsya_verb",
+      "u09_derzhat_verb"
     ],
     "u11_dd_gr01_02": [
       "u11_deeprichastie_noun",
-      "u02_proizvesti_verb",
-      "u04_dannye_noun"
+      "u04_dannye_noun",
+      "u02_proizvesti_verb"
     ],
     "u11_dd_gr_oba_obe_00": [
       "u11_oba_num",
@@ -20932,13 +20932,13 @@
     ],
     "u11_sb_lex02_01": [
       "u11_sluchai_noun",
-      "u01_vsyakii_pron",
-      "u09_tsifra_noun"
+      "u09_tsifra_noun",
+      "u01_vsyakii_pron"
     ],
     "u11_sb_lex02_02": [
       "u11_sluchai_noun",
-      "u05_srok_noun",
-      "u04_pozvolyat_verb"
+      "u04_pozvolyat_verb",
+      "u05_srok_noun"
     ],
     "u11_sb_lex02_03": [
       "u11_sluchai_noun"
@@ -20954,42 +20954,42 @@
     ],
     "u11_sb_lex08_01": [
       "u11_tretyakovka_noun",
-      "u09_gosudarstvennyi_adj",
-      "u04_galereya_noun"
+      "u04_galereya_noun",
+      "u09_gosudarstvennyi_adj"
     ],
     "u11_sb_lex08_02": [
-      "u02_vyiti_verb",
       "u04_ekskursiya_noun",
       "u04_poslat_verb",
       "u02_poiti_verb",
+      "u02_vyiti_verb",
       "u04_turist_noun"
     ],
     "u11_sb_lex08_03": [
       "u11_tretyakovka_noun",
-      "u04_ekskursiya_noun",
       "u02_perekhodit_verb",
+      "u04_ekskursiya_noun",
       "u04_galereya_noun",
       "u04_turist_noun"
     ],
     "u11_sb_lex08_04": [
       "u04_ekskursiya_noun",
-      "u03_prodolzhatsya_verb",
-      "u02_priekhat_verb",
       "u04_galereya_noun",
-      "u04_turist_noun"
+      "u02_priekhat_verb",
+      "u04_turist_noun",
+      "u03_prodolzhatsya_verb"
     ],
     "u11_sb_lex10_01": [
       "u11_potrebnost_noun",
-      "u07_vozniknut_verb",
-      "u05_potrebnost_noun"
+      "u05_potrebnost_noun",
+      "u07_vozniknut_verb"
     ],
     "u11_sb_lex10_02": [
       "u11_obyavlenie_noun",
       "u02_prosto_adv"
     ],
     "u11_sb_lex10_03": [
-      "u12_poskolku_conj",
-      "u02_vzglyad_noun"
+      "u02_vzglyad_noun",
+      "u12_poskolku_conj"
     ],
     "u11_sb_lex10_04": [
       "u11_ekskursovod_noun",
@@ -21000,9 +21000,9 @@
       "u02_proizvodit_verb"
     ],
     "u11_sb_lex10_06": [
+      "u07_bogatyi_adj",
       "u02_uchenyi_noun",
-      "u08_sobytie_noun",
-      "u07_bogatyi_adj"
+      "u08_sobytie_noun"
     ],
     "u11_sb_lex10_07": [
       "u11_priobshchatsya_verb",
@@ -21019,17 +21019,17 @@
     ],
     "u11_sb_gr02_02": [
       "u11_deeprichastie_noun",
-      "u02_ukhodit_verb",
-      "u12_sebya_pron",
       "u10_teplyi_adj",
+      "u12_sebya_pron",
+      "u02_ukhodit_verb",
       "u04_turist_noun"
     ],
     "u11_sb_gr02_03": [
       "u11_deeprichastie_noun",
       "u02_vesyolyi_adj",
-      "u03_ryadom_adv",
       "u03_zhivopis_noun",
-      "u05_zhivopis_noun"
+      "u05_zhivopis_noun",
+      "u03_ryadom_adv"
     ],
     "u11_sb_gr02_04": [
       "u11_deeprichastie_noun",
@@ -21038,9 +21038,9 @@
     ],
     "u11_sb_gr02_05": [
       "u11_deeprichastie_noun",
-      "u04_posetit_verb",
+      "u12_prezident_noun",
       "u12_vizit_noun",
-      "u12_prezident_noun"
+      "u04_posetit_verb"
     ],
     "u11_sb_gr02_06": [
       "u11_deeprichastie_noun",
@@ -21059,8 +21059,8 @@
     ],
     "u11_sb_gr03_03": [
       "u11_deeprichastie_noun",
-      "u03_kamen_noun",
-      "u04_bereg_noun"
+      "u04_bereg_noun",
+      "u03_kamen_noun"
     ],
     "u11_sb_gr03_04": [
       "u11_deeprichastie_noun",
@@ -21072,8 +21072,8 @@
     ],
     "u11_sb_gr03_06": [
       "u11_deeprichastie_noun",
-      "u02_tikhii_adj",
-      "u03_podnimatsya_verb"
+      "u03_podnimatsya_verb",
+      "u02_tikhii_adj"
     ],
     "u11_sb_gr04_01": [
       "u11_deeprichastie_noun",
@@ -21155,15 +21155,15 @@
     ],
     "u11_sb_gr07_02": [
       "u11_deeprichastie_noun",
+      "u02_priekhat_verb",
       "u04_poslat_verb",
       "u02_poiti_verb",
-      "u02_priekhat_verb",
       "u01_pryamoi_adj"
     ],
     "u11_sb_gr07_03": [
       "u11_deeprichastie_noun",
-      "u08_vypisat_verb",
-      "u10_retsept_noun"
+      "u10_retsept_noun",
+      "u08_vypisat_verb"
     ],
     "u11_sb_gr07_04": [
       "u11_deeprichastie_noun",
@@ -21178,31 +21178,31 @@
     ],
     "u11_sb_gr08_01": [
       "u11_deeprichastie_noun",
-      "u02_material_noun",
       "u05_primer_noun",
+      "u02_material_noun",
       "u02_privesti_verb",
       "u05_privesti_verb"
     ],
     "u11_sb_gr08_02": [
       "u11_deeprichastie_noun",
-      "u04_turist_noun",
-      "u02_pamyatnik_noun",
       "u03_znakomitsya_verb",
-      "u05_vnimanie_noun"
+      "u02_pamyatnik_noun",
+      "u05_vnimanie_noun",
+      "u04_turist_noun"
     ],
     "u11_sb_gr08_03": [
       "u11_deeprichastie_noun",
-      "u02_prinosit_verb",
-      "u03_prinosit_verb",
-      "u02_priiti_verb",
       "u02_prinesti_verb",
-      "u03_prinesti_verb"
+      "u03_prinesti_verb",
+      "u02_prikhodit_verb",
+      "u02_prinosit_verb",
+      "u03_prinosit_verb"
     ],
     "u11_sb_gr08_04": [
       "u11_deeprichastie_noun",
       "u03_poteryat_verb",
-      "u09_prinimat_verb",
-      "u05_zabolet_verb"
+      "u05_zabolet_verb",
+      "u09_prinimat_verb"
     ],
     "u11_sb_gr08_05": [
       "u11_deeprichastie_noun",
@@ -21218,8 +21218,8 @@
     ],
     "u11_sb_gr09_02": [
       "u11_deeprichastie_noun",
-      "u05_perechityvat_verb",
-      "u03_udovolstvie_noun"
+      "u03_udovolstvie_noun",
+      "u05_perechityvat_verb"
     ],
     "u11_sb_gr09_03": [
       "u11_deeprichastie_noun",
@@ -21337,9 +21337,9 @@
       "u09_dvoe_num"
     ],
     "u11_sb_gr15_02": [
-      "u02_vesyolyi_adj",
       "u09_dvoe_num",
-      "u12_igrat_verb"
+      "u12_igrat_verb",
+      "u02_vesyolyi_adj"
     ],
     "u11_sb_gr15_03": [
       "u11_obe_num"
@@ -21352,23 +21352,23 @@
     ],
     "u11_sb_gr15_06": [
       "u11_oba_num",
-      "u09_ochki_noun",
       "u02_voiti_verb",
-      "u06_voiti_verb"
+      "u06_voiti_verb",
+      "u09_ochki_noun"
     ],
     "u11_tr_lex_01": [
       "u11_poseshchaemyi_adj",
       "u11_tretyakovka_noun",
       "u04_izvestnyi_adj",
-      "u04_galereya_noun",
       "u12_samyi_pron",
+      "u04_galereya_noun",
       "u04_populyarnyi_adj"
     ],
     "u11_tr_lex_02": [
       "u11_besplatnyi_adj",
       "u11_posetitel_noun",
-      "u04_osmatrivat_verb",
       "u05_besplatno_adv",
+      "u04_osmatrivat_verb",
       "u02_posetitel_noun",
       "u04_posetitel_noun"
     ],
@@ -21394,8 +21394,8 @@
       "u11_volonter_noun",
       "u11_posetitel_noun",
       "u11_proshedshii_adj",
-      "u03_zanyatie_noun",
-      "u04_epokha_noun"
+      "u11_kachestvo_noun",
+      "u08_sobytie_noun"
     ],
     "u11_tr_lex_07": [
       "u11_chelovechestvo_noun",
@@ -21422,18 +21422,18 @@
     "u11_tr_gr_06": [
       "u11_dom_muzei_noun",
       "u11_deeprichastie_noun",
-      "u08_proizvedenie_noun",
-      "u04_posetit_verb",
       "u01_tolstyi_adj",
+      "u04_posetit_verb",
+      "u08_proizvedenie_noun",
       "u05_glubokii_adj"
     ],
     "u12_dd_igrat_snimatsya_00": [
       "u12_igrat_verb",
       "u12_snimatsya_verb",
-      "u04_rol_noun",
       "u11_zamechatelnyi_adj",
       "u01_redkii_adj",
-      "u02_redkii_adj"
+      "u02_redkii_adj",
+      "u04_rol_noun"
     ],
     "u12_dd_igrat_snimatsya_01": [
       "u12_igrat_verb",
@@ -21457,8 +21457,8 @@
     "u12_dd_igrat_snimatsya_05": [
       "u12_igrat_verb",
       "u12_sebya_pron",
-      "u02_prosto_adv",
       "u09_izobrazhat_verb",
+      "u02_prosto_adv",
       "u03_igra_noun"
     ],
     "u12_dd_igrat_snimatsya_06": [
@@ -21503,11 +21503,11 @@
     ],
     "u12_dd_nablyudat_s1_02": [
       "u12_nablyudat_verb",
-      "u02_uchenyi_noun",
+      "u07_tekhnologiya_noun",
+      "u04_pozvolyat_verb",
       "u04_zvezda_noun",
       "u09_luna_noun",
-      "u07_tekhnologiya_noun",
-      "u04_pozvolyat_verb"
+      "u02_uchenyi_noun"
     ],
     "u12_dd_nablyudat_s2_01": [
       "u12_nablyudat_verb",
@@ -21535,8 +21535,8 @@
     "u12_dd_nastraivat_s1_02": [
       "u12_nastraivat_verb",
       "u12_nastroit_verb",
-      "u02_priekhat_verb",
-      "u12_nastroi_noun"
+      "u12_nastroi_noun",
+      "u02_priekhat_verb"
     ],
     "u12_dd_nastraivat_s2_01": [
       "u12_nastraivat_verb",
@@ -21557,8 +21557,8 @@
     ],
     "u12_dd_gr_sebya_03": [
       "u12_sebya_pron",
-      "u03_nikuda_adv",
-      "u02_vykhodit_verb"
+      "u02_vykhodit_verb",
+      "u03_nikuda_adv"
     ],
     "u12_dd_gr_sebya_04": [
       "u12_sebya_pron",
@@ -21566,13 +21566,13 @@
     ],
     "u12_dd_gr_sebya_05": [
       "u12_sebya_pron",
-      "u06_snyat_verb",
-      "u02_akkuratnyi_adj"
+      "u02_akkuratnyi_adj",
+      "u06_snyat_verb"
     ],
     "u12_dd_gr_sebya_06": [
       "u12_sebya_pron",
-      "u07_vozrazhat_verb",
-      "u06_esli_conj"
+      "u06_esli_conj",
+      "u07_vozrazhat_verb"
     ],
     "u12_dd_gr_sam_samyi_01": [
       "u12_samyi_pron",
@@ -21617,14 +21617,14 @@
     ],
     "u12_dd_gr_numerals_04": [
       "u12_million_noun",
-      "u07_million_noun",
       "u05_sostavit_verb",
-      "u09_posyolok_noun"
+      "u09_posyolok_noun",
+      "u07_million_noun"
     ],
     "u12_dd_gr_numerals_05": [
       "u12_million_noun",
-      "u07_million_noun",
-      "u05_sostavit_verb"
+      "u05_sostavit_verb",
+      "u07_million_noun"
     ],
     "u12_sb_gr02_01": [
       "u12_sebya_pron",
@@ -21681,13 +21681,13 @@
     "u12_sb_gr05_04": [
       "u12_sebya_pron",
       "u12_sam_pron",
-      "u03_nikogda_adv",
-      "u12_samyi_pron"
+      "u12_samyi_pron",
+      "u03_nikogda_adv"
     ],
     "u12_sb_gr07_01": [
       "u12_chei_pron",
-      "u08_zamena_noun",
-      "u02_priekhat_verb"
+      "u02_priekhat_verb",
+      "u08_zamena_noun"
     ],
     "u12_sb_gr07_02": [
       "u12_chei_pron",
@@ -21702,8 +21702,8 @@
     ],
     "u12_sb_gr07_05": [
       "u12_chei_pron",
-      "u10_energiya_noun",
-      "u04_ekskursiya_noun"
+      "u04_ekskursiya_noun",
+      "u10_energiya_noun"
     ],
     "u12_sb_gr07_06": [
       "u12_chei_pron",
@@ -21768,9 +21768,9 @@
     ],
     "u12_sb_gr10_04": [
       "u12_chei_pron",
-      "u06_tishina_noun",
+      "u03_nichto_pron",
       "u07_vokrug_adv",
-      "u03_nichto_pron"
+      "u06_tishina_noun"
     ],
     "u12_sb_gr10_05": [
       "u12_chei_pron"
@@ -21781,22 +21781,22 @@
     "u12_tr_lex_01": [
       "u12_zritel_noun",
       "u12_uglubitsya_verb",
-      "u04_kulturnyi_adj",
-      "u05_glubokii_adj"
+      "u05_glubokii_adj",
+      "u04_kulturnyi_adj"
     ],
     "u12_tr_lex_02": [
       "u12_provedenie_noun",
       "u12_kinematografist_noun",
       "u12_v_polnoi_mere_phrase",
-      "u01_polnyi_adj",
       "u12_mera_noun",
-      "u04_tvorcheskii_adj"
+      "u04_tvorcheskii_adj",
+      "u01_polnyi_adj"
     ],
     "u12_tr_lex_03": [
       "u12_spektakl_noun",
       "u12_zaranee_adv",
-      "u02_prosto_adv",
       "u09_traditsionnyi_adj",
+      "u02_prosto_adv",
       "u09_prazdnik_noun"
     ],
     "u12_tr_lex_04": [
@@ -21810,16 +21810,16 @@
       "u12_nablyudat_verb",
       "u12_aktyor_noun",
       "u12_zritel_noun",
-      "u03_radovatsya_verb",
-      "u09_radovatsya_verb",
-      "u03_igra_noun"
+      "u04_pozvolyat_verb",
+      "u08_emotsiya_noun",
+      "u08_vozmozhnost_noun"
     ],
     "u12_tr_lex_06": [
       "u12_obladat_verb",
       "u12_raskryvatsya_verb",
       "u12_demokratichnyi_adj",
-      "u08_sobytie_noun",
-      "u05_raskryvat_verb"
+      "u05_raskryvat_verb",
+      "u08_sobytie_noun"
     ],
     "u12_tr_lex_07": [
       "u12_spetseffekt_noun",

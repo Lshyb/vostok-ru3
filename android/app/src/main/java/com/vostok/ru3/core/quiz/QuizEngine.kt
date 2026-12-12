@@ -12,16 +12,31 @@ data class Inflection(
     val key: String, val category: Category, val labelZh: String, val answer: String
 )
 
+private fun plainAnswer(text: String) = text.trim().lowercase().replace("\u0301", "")
+
+private val russianPart = Regex("[а-яё\\u0301]+")
+
+private fun hasValidStress(answer: String): Boolean {
+    val parts = russianPart.findAll(answer.lowercase()).map { it.value }
+    return parts.any() && parts.all { part ->
+        val accent = part.indexOf('\u0301')
+        if (accent < 0) {
+            'ё' in part || part.count { it in "аеиоуыэюя" } <= 1
+        } else {
+            accent > 0 && part[accent - 1] in "аеиоуыэюя" &&
+                'ё' !in part && accent == part.lastIndexOf('\u0301')
+        }
+    }
+}
+
 data class Cloze(
     val wordId: String, val lemmaStressed: String, val form: Inflection,
     val context: String?, val options: List<String>, val correctIndex: Int,
     val morphologyVerified: Boolean
 ) {
     fun accepts(input: String, requireStress: Boolean = false): Boolean {
-        fun normalize(s: String) = s.trim().lowercase().let {
-            if (requireStress) it else it.replace("\u0301", "")
-        }
-        return normalize(input) == normalize(form.answer)
+        return if (requireStress) input.trim().equals(form.answer.trim(), ignoreCase = true)
+        else plainAnswer(input) == plainAnswer(form.answer)
     }
 }
 
@@ -45,10 +60,7 @@ class QuizEngine(private val random: Random = Random.Default) {
     fun forms(word: Word): List<Inflection> = buildList {
         val m = word.morphology ?: return@buildList
         fun put(category: Category, key: String, label: String, answer: String?) {
-            if (answer.isNullOrBlank()) return
-            if (answer.lowercase().split(' ', '-').any { part ->
-                    '\u0301' !in part && 'ё' !in part && part.count { it in "аеиоуыэюя" } > 1
-                }) return
+            if (answer.isNullOrBlank() || !hasValidStress(answer)) return
             add(Inflection(key, category, label, answer))
         }
         fun cases(category: Category, base: String, title: String, table: CaseMap?) {
@@ -68,7 +80,7 @@ class QuizEngine(private val random: Random = Random.Default) {
             put(Category.ADJ_DEGREE, "$base.simple", "$label · 简单式", table.simple)
             put(Category.ADJ_DEGREE, "$base.compound", "$label · 复合式", table.compound)
         }
-        m.noun?.let {
+        m.noun?.takeUnless { it.indeclinable }?.let {
             cases(Category.NOUN_DECLENSION, "singular", "单数", it.singular)
             cases(Category.NOUN_DECLENSION, "plural", "复数", it.plural)
         }
@@ -118,8 +130,11 @@ class QuizEngine(private val random: Random = Random.Default) {
             (category == null || it.category == category) && (key == null || it.key == key) &&
                 (category != Category.ADJ_DEGREE || isDegree)
         }.randomOrNull(random) ?: return null
-        val others = all.filter { it.category == answer.category && it.answer != answer.answer }
-            .map { it.answer }.distinct().shuffled(random)
+        // Never offer a distractor the same question accepts without accents.
+        val expected = plainAnswer(answer.answer)
+        val others = all.filter { it.category == answer.category }
+            .map { it.answer }.filter { plainAnswer(it) != expected }
+            .distinctBy(::plainAnswer).shuffled(random)
         val options = if (others.size >= 3) (others.take(3) + answer.answer).shuffled(random) else emptyList()
         val pattern = Regex("(?<![\\p{L}\\p{M}-])" + Regex.escape(answer.answer) +
             "(?![\\p{L}\\p{M}-])", RegexOption.IGNORE_CASE)

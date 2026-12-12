@@ -268,12 +268,12 @@
       "morphology": {
         "adv": {
           "comparative": {
-            "simple": "приблизительнее",
-            "compound": "бо́лее приблизи́тельно"
+            "simple": null,
+            "compound": null
           },
           "superlative": {
             "simple": null,
-            "compound": "наибо́лее приблизи́тельно"
+            "compound": null
           }
         }
       },
@@ -758,12 +758,12 @@
       "morphology": {
         "adv": {
           "comparative": {
-            "simple": "беспла́тнее",
-            "compound": "бо́лее беспла́тно"
+            "simple": null,
+            "compound": null
           },
           "superlative": {
             "simple": null,
-            "compound": "наибо́лее беспла́тно"
+            "compound": null
           }
         }
       },
@@ -826,7 +826,7 @@
           },
           "imperative": {
             "sg": "предъяви́",
-            "pl": "предъя́вите"
+            "pl": "предъяви́те"
           },
           "participles": {
             "active_present": null,
@@ -1015,12 +1015,12 @@
       "morphology": {
         "adv": {
           "comparative": {
-            "simple": "удалённее",
-            "compound": "бо́лее удалённо"
+            "simple": null,
+            "compound": null
           },
           "superlative": {
             "simple": null,
-            "compound": "наибо́лее удалённо"
+            "compound": null
           }
         }
       },
@@ -1546,19 +1546,14 @@
               "pre": "ка́рточных"
             }
           },
-          "short_forms": {
-            "m": "ка́рточен",
-            "f": "ка́рточна",
-            "n": "ка́рточно",
-            "pl": "ка́рточны"
-          },
+          "short_forms": null,
           "comparative": {
-            "simple": "карточнее",
-            "compound": "бо́лее ка́рточный"
+            "simple": null,
+            "compound": null
           },
           "superlative": {
             "simple": null,
-            "compound": "са́мый ка́рточный"
+            "compound": null
           }
         }
       },
@@ -2232,12 +2227,7 @@
               "pre": "диссертацио́нных"
             }
           },
-          "short_forms": {
-            "m": "диссертацио́нен",
-            "f": "диссертацио́нна",
-            "n": "диссертацио́нно",
-            "pl": "диссертацио́нны"
-          },
+          "short_forms": null,
           "comparative": {
             "simple": null,
             "compound": null
@@ -2444,12 +2434,12 @@
       "morphology": {
         "adv": {
           "comparative": {
-            "simple": "дистанционнее",
-            "compound": "бо́лее дистанцио́нно"
+            "simple": null,
+            "compound": null
           },
           "superlative": {
             "simple": null,
-            "compound": "наибо́лее дистанцио́нно"
+            "compound": null
           }
         }
       },
@@ -2753,12 +2743,7 @@
               "pre": "электро́нных"
             }
           },
-          "short_forms": {
-            "m": "электро́нен",
-            "f": "электро́нна",
-            "n": "электро́нно",
-            "pl": "электро́нны"
-          },
+          "short_forms": null,
           "comparative": {
             "simple": null,
             "compound": null
@@ -4553,12 +4538,12 @@
       "morphology": {
         "adv": {
           "comparative": {
-            "simple": "максима́льнее",
-            "compound": "бо́лее максима́льно"
+            "simple": null,
+            "compound": null
           },
           "superlative": {
             "simple": null,
-            "compound": "наибо́лее максима́льно"
+            "compound": null
           }
         }
       },
@@ -4964,7 +4949,58 @@
       "textbook_note": "[形/形动词] 课文生词（Book p.100）",
       "audio_path": "audio/words/u05_vklyuchyonnyi_adj.mp3",
       "morphology_verified": false,
-      "morphology": null,
+      "morphology": {
+        "adj": {
+          "declension": {
+            "m": {
+              "nom": "включённый",
+              "gen": "включённого",
+              "dat": "включённому",
+              "acc": "включённый",
+              "ins": "включённым",
+              "pre": "включённом"
+            },
+            "f": {
+              "nom": "включённая",
+              "gen": "включённой",
+              "dat": "включённой",
+              "acc": "включённую",
+              "ins": "включённой",
+              "pre": "включённой"
+            },
+            "n": {
+              "nom": "включённое",
+              "gen": "включённого",
+              "dat": "включённому",
+              "acc": "включённое",
+              "ins": "включённым",
+              "pre": "включённом"
+            },
+            "pl": {
+              "nom": "включённые",
+              "gen": "включённых",
+              "dat": "включённым",
+              "acc": "включённые",
+              "ins": "включёнными",
+              "pre": "включённых"
+            }
+          },
+          "short_forms": {
+            "m": "включён",
+            "f": "включена́",
+            "n": "включено́",
+            "pl": "включены́"
+          },
+          "comparative": {
+            "simple": null,
+            "compound": null
+          },
+          "superlative": {
+            "simple": null,
+            "compound": null
+          }
+        }
+      },
       "phrases": [
         {
           "id": "u05_p088",
@@ -4996,7 +5032,58 @@
       "textbook_note": "[形/形动词] 课文生词（Book p.100）",
       "audio_path": "audio/words/u05_vskrytyi_adj.mp3",
       "morphology_verified": false,
-      "morphology": null,
+      "morphology": {
+        "adj": {
+          "declension": {
+            "m": {
+              "nom": "вскры́тый",
+              "gen": "вскры́того",
+              "dat": "вскры́тому",
+              "acc": "вскры́тый",
+              "ins": "вскры́тым",
+              "pre": "вскры́том"
+            },
+            "f": {
+              "nom": "вскры́тая",
+              "gen": "вскры́той",
+              "dat": "вскры́той",
+              "acc": "вскры́тую",
+              "ins": "вскры́той",
+              "pre": "вскры́той"
+            },
+            "n": {
+              "nom": "вскры́тое",
+              "gen": "вскры́того",
+              "dat": "вскры́тому",
+              "acc": "вскры́тое",
+              "ins": "вскры́тым",
+              "pre": "вскры́том"
+            },
+            "pl": {
+              "nom": "вскры́тые",
+              "gen": "вскры́тых",
+              "dat": "вскры́тым",
+              "acc": "вскры́тые",
+              "ins": "вскры́тыми",
+              "pre": "вскры́тых"
+            }
+          },
+          "short_forms": {
+            "m": "вскрыт",
+            "f": "вскры́та",
+            "n": "вскры́то",
+            "pl": "вскры́ты"
+          },
+          "comparative": {
+            "simple": null,
+            "compound": null
+          },
+          "superlative": {
+            "simple": null,
+            "compound": null
+          }
+        }
+      },
       "phrases": [
         {
           "id": "u05_p089",
@@ -5896,11 +5983,11 @@
             },
             "f": {
               "nom": "ли́чная",
-              "gen": "лично́й",
-              "dat": "лично́й",
+              "gen": "ли́чной",
+              "dat": "ли́чной",
               "acc": "ли́чную",
-              "ins": "лично́й",
-              "pre": "лично́й"
+              "ins": "ли́чной",
+              "pre": "ли́чной"
             },
             "n": {
               "nom": "ли́чное",
@@ -7010,7 +7097,7 @@
           ],
           "conjugation_type": "I",
           "present_or_future": {
-            "sg1": "спа́су",
+            "sg1": "спасу́",
             "sg2": "спасёшь",
             "sg3": "спасёт",
             "pl1": "спасём",
@@ -7193,7 +7280,7 @@
           },
           "imperative": {
             "sg": "приводи́",
-            "pl": "приво́дите"
+            "pl": "приводи́те"
           },
           "participles": {
             "active_present": "приводя́щий",
@@ -7907,7 +7994,7 @@
           ],
           "conjugation_type": "I",
           "present_or_future": {
-            "sg1": "ма́шу",
+            "sg1": "машу́",
             "sg2": "ма́шешь",
             "sg3": "ма́шет",
             "pl1": "ма́шем",
@@ -7921,7 +8008,7 @@
             "pl": "маха́ли"
           },
           "imperative": {
-            "sg": "ма́ши",
+            "sg": "маши́",
             "pl": "маши́те"
           },
           "participles": {

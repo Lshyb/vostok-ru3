@@ -1021,12 +1021,7 @@
               "pre": "вое́нных"
             }
           },
-          "short_forms": {
-            "m": "вое́нен",
-            "f": "вое́нна",
-            "n": "вое́нно",
-            "pl": "вое́нны"
-          },
+          "short_forms": null,
           "comparative": {
             "simple": null,
             "compound": null
@@ -1611,12 +1606,7 @@
               "pre": "оте́чественных"
             }
           },
-          "short_forms": {
-            "m": "оте́чествен",
-            "f": "оте́чественна",
-            "n": "оте́чественно",
-            "pl": "оте́чественны"
-          },
+          "short_forms": null,
           "comparative": {
             "simple": null,
             "compound": null
@@ -1953,19 +1943,14 @@
               "pre": "вишнёвых"
             }
           },
-          "short_forms": {
-            "m": "вишнёв",
-            "f": "вишнёва",
-            "n": "вишнёво",
-            "pl": "вишнёвы"
-          },
+          "short_forms": null,
           "comparative": {
-            "simple": "вишнёвее",
-            "compound": "бо́лее вишнёвый"
+            "simple": null,
+            "compound": null
           },
           "superlative": {
-            "simple": "вишнёвейший",
-            "compound": "са́мый вишнёвый"
+            "simple": null,
+            "compound": null
           }
         }
       },
@@ -2375,12 +2360,12 @@
       "morphology": {
         "adv": {
           "comparative": {
-            "simple": "абсолютнее",
-            "compound": "бо́лее абсолю́тно"
+            "simple": null,
+            "compound": null
           },
           "superlative": {
             "simple": null,
-            "compound": "наибо́лее абсолю́тно"
+            "compound": null
           }
         }
       },
@@ -2516,7 +2501,7 @@
           },
           "imperative": {
             "sg": "расходи́сь",
-            "pl": "расхо́дитесь"
+            "pl": "расходи́тесь"
           },
           "participles": {
             "active_present": "расходя́щийся",
@@ -2737,7 +2722,7 @@
           },
           "gerunds": {
             "impf": "углубля́ясь",
-            "pf": "углубясь"
+            "pf": "углуби́вшись"
           }
         }
       },
@@ -2811,7 +2796,7 @@
           },
           "gerunds": {
             "impf": "углубля́ясь",
-            "pf": "углубясь"
+            "pf": "углуби́вшись"
           }
         }
       },
@@ -2995,7 +2980,7 @@
           },
           "imperative": {
             "sg": "уступи́",
-            "pl": "усту́пите"
+            "pl": "уступи́те"
           },
           "participles": {
             "active_present": null,
@@ -3743,7 +3728,7 @@
           },
           "imperative": {
             "sg": "улови́",
-            "pl": "уло́вите"
+            "pl": "улови́те"
           },
           "participles": {
             "active_present": null,
@@ -4100,19 +4085,14 @@
               "pre": "приёмных"
             }
           },
-          "short_forms": {
-            "m": "приёмен",
-            "f": "приёмна",
-            "n": "приёмно",
-            "pl": "приёмны"
-          },
+          "short_forms": null,
           "comparative": {
-            "simple": "приёмнее",
-            "compound": "бо́лее приёмный"
+            "simple": null,
+            "compound": null
           },
           "superlative": {
             "simple": null,
-            "compound": "са́мый приёмный"
+            "compound": null
           }
         }
       },
@@ -4240,7 +4220,7 @@
           },
           "gerunds": {
             "impf": "настра́иваясь",
-            "pf": "настроясь"
+            "pf": "настро́ившись"
           }
         }
       },
@@ -4323,7 +4303,7 @@
           },
           "gerunds": {
             "impf": "настра́иваясь",
-            "pf": "настроясь"
+            "pf": "настро́ившись"
           }
         }
       },
@@ -5555,7 +5535,58 @@
       "textbook_note": "课文生词（Book p.260）",
       "audio_path": "audio/words/u12_potryopannyi_adj.mp3",
       "morphology_verified": false,
-      "morphology": null,
+      "morphology": {
+        "adj": {
+          "declension": {
+            "m": {
+              "nom": "потрёпанный",
+              "gen": "потрёпанного",
+              "dat": "потрёпанному",
+              "acc": "потрёпанный",
+              "ins": "потрёпанным",
+              "pre": "потрёпанном"
+            },
+            "f": {
+              "nom": "потрёпанная",
+              "gen": "потрёпанной",
+              "dat": "потрёпанной",
+              "acc": "потрёпанную",
+              "ins": "потрёпанной",
+              "pre": "потрёпанной"
+            },
+            "n": {
+              "nom": "потрёпанное",
+              "gen": "потрёпанного",
+              "dat": "потрёпанному",
+              "acc": "потрёпанное",
+              "ins": "потрёпанным",
+              "pre": "потрёпанном"
+            },
+            "pl": {
+              "nom": "потрёпанные",
+              "gen": "потрёпанных",
+              "dat": "потрёпанным",
+              "acc": "потрёпанные",
+              "ins": "потрёпанными",
+              "pre": "потрёпанных"
+            }
+          },
+          "short_forms": {
+            "m": "потрёпан",
+            "f": "потрёпана",
+            "n": "потрёпано",
+            "pl": "потрёпаны"
+          },
+          "comparative": {
+            "simple": null,
+            "compound": null
+          },
+          "superlative": {
+            "simple": null,
+            "compound": null
+          }
+        }
+      },
       "phrases": [
         {
           "id": "u12_p096",
@@ -5710,20 +5741,20 @@
           "animacy": "inanimate",
           "indeclinable": false,
           "singular": {
-            "nom": "кока-кола",
-            "gen": "кока-колы",
-            "dat": "кока-коле",
-            "acc": "кока-колу",
-            "ins": "кока-колой",
-            "pre": "кока-коле"
+            "nom": "ко́ка-ко́ла",
+            "gen": "ко́ка-ко́лы",
+            "dat": "ко́ка-ко́ле",
+            "acc": "ко́ка-ко́лу",
+            "ins": "ко́ка-ко́лой",
+            "pre": "ко́ка-ко́ле"
           },
           "plural": {
-            "nom": "кока-колы",
-            "gen": "кока-кол",
-            "dat": "кока-колам",
-            "acc": "кока-колы",
-            "ins": "кока-колами",
-            "pre": "кока-колах"
+            "nom": "ко́ка-ко́лы",
+            "gen": "ко́ка-ко́л",
+            "dat": "ко́ка-ко́лам",
+            "acc": "ко́ка-ко́лы",
+            "ins": "ко́ка-ко́лами",
+            "pre": "ко́ка-ко́лах"
           }
         }
       },

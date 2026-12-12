@@ -48,6 +48,39 @@
      - 编译打包 `vostok_ru3.db`（`4.45 MB`，`PRAGMA integrity_check = ok`，外键检查为空，6,097 个唯一音频路径零缺失）；
      - Python 管道测试 **20 项全过**；`.\gradlew.bat testDebugUnitTest assembleDebug` 编译通过（`BUILD SUCCESSFUL in 14s`）；输出最终安装包 [app-debug.apk](../android/app/build/outputs/apk/debug/app-debug.apk)（**174.05 MB**，内含 `assets/vostok_ru3.db` 及全部 **6,097 个 MP3**）。
 
+### 2026-12-12 · Codex · 全书词形与出题质量检查（feat/pipeline-core，基于 e61d0e5）
+
+- 同一批 1,742 词对比本轮前后的生成器，223 词涉及 699 处调整。包括补重音或替换缺重音变体 146 处、纠正重音 155 处、专名大小写 91 处、副动词选形 8 处、依课文义停用 299 个不宜教学的自动候选。保留原始注记、词条 ID 和待核标志。没有改 UI、MainActivity、原始教材或主工作树。
+- 重音依据包括教材、pymorphy3、[俄语维基词典](https://ru.wiktionary.org/)逐词范式和[重音词典附录](https://rus-yaz.niv.ru/doc/dictionary-of-accents/articles/2/prilozhenie-ii.htm)。用 [OpenRussian 导出表](https://github.com/Badestrand/russian-dictionary)做抽查，词典分歧不自动覆盖教材。仍有 83 词的 87 个词形缺重音（60 个最高级、23 个比较级、4 个形动词短尾），这些词形不参与出题。另有 25 词的 78 个标重音格位与对照表读法不同，可能含变体和同形异义，仍需按教材逐项复核。
+- 题库过滤不变格名词、错误或缺失的重音，选项按忽略重音后的拼写去重。全书实际数据库逐课检查四类测验的可出题性和选项。12 课共 2,240 短语、752 例句、1,363 道专项练习、24 个语法专题和 2,069 条词汇关联。79 题尚无关联词条，未自动强配。
+- 验证使用项目 venv 和离线重音表。以下 `$work` 是本轮临时输出目录，`$dict` 为包含 ru-stress-dict.gz 与 ru-class-a.tsv 的目录。Python 29 项通过，SQLite 完整性、外键和中俄 FTS5 查询通过。临时将 qc12.db 放到独立工作树的 assets/vostok_ru3.db，Android Debug / Release 各 18 项通过、无跳过，测后恢复原资产。
+
+```powershell
+python -m unittest discover -s pipeline/scripts/tests -q
+python pipeline/scripts/enrich_morphology.py --stress-dir "$dict" --output-dir "$work\qc12"
+python pipeline/scripts/validate_unit.py --input-dir "$work\qc12"
+python pipeline/scripts/validate_exam_drills.py
+python pipeline/scripts/validate_grammar_guides.py
+python pipeline/scripts/link_units.py --processed-dir "$work\qc12" --output "$work\qc-links.json"
+python pipeline/scripts/build_sqlite.py --input-dir "$work\qc12" --links-file "$work\qc-links.json" --output "$work\qc12.db"
+# android/
+.\gradlew.bat :app:testDebugUnitTest --rerun :app:testReleaseUnitTest --rerun --offline
+```
+
+- **交接** 主线完成当前写入后，先整合本分支的播放器修复、词形规则和测验测试。若主线数据已有新版本，保留最新 raw，在主线重新运行 enrich_morphology、validate_unit、link_units、build_sqlite 生成派生文件。核对音频同步、重打 APK，真机检查三类练习音频。
+
+### 2026-12-12 · Codex · 第 1–8 课词形补全与重音消歧（feat/pipeline-core）
+
+- 形容词兼形动词限定同一时态与语态，数词复合词仅继承长尾，区分可变格缩写和不变格缩写。4 个形容词和 вуз 增加 116 个格位或短尾值。按词条和语法位置区分 узкий、селить 的 8 处重音。未改原始数据和词条 ID，仍保留待核标记。
+- 在仓库根目录用项目 venv 执行 `python -m unittest discover -s pipeline/scripts/tests -q`（24 项通过）、`python pipeline/scripts/enrich_morphology.py --stress-dir <venv> --output-dir <临时目录>`（逐条比对，仅 7 词变化）、`python pipeline/scripts/validate_unit.py` 和 `python pipeline/scripts/build_sqlite.py --output <临时库>`（8 课 1,142 词，879 题，外键、完整性及 FTS5 通过）。在 android/ 使用临时库执行 `.\gradlew.bat :app:testDebugUnitTest --rerun :app:testReleaseUnitTest --rerun --offline`，各 15 项通过。
+- 当前 APK 的 3,973 个 MP3 均有对应引用，ZIP 校验通过。第 1–8 课仍有 118 词的 178 个词形缺重音，20 词有空格位（含只用复数等正常情况）。合入后重新运行全量管道，再做真机验收。第 9–12 课仅在临时目录试跑，未提交草稿或覆盖主工作树。
+
+### 2026-12-12 · Codex · 练习音频回归（feat/pipeline-core，基于 e02368e）
+
+- 修复播放器拒绝 `audio/drills/*.mp3` 的问题。仍只允许四类本地 MP3 路径，新增数据库映射、合法路径和非法输入测试。
+- 使用已构建 debug APK 内的 8 课词库临时替换独立工作树测试资产，在 android/ 执行 `.\gradlew.bat testDebugUnitTest test --offline`，Debug / Release 各 15 项通过，测试后还原资产。879 条练习路径均通过，未在设备上试听。
+- 待主线当前任务完成后合入、重打 APK，在三种专项练习各试听一条。现有 APK 未包含此修复。
+
 ### 2026-12-12 · Antigravity · 第 1–8 课全量扩展 + 考题中心 + 官方原版录音 APK 打包
 
 - **完成方**：Antigravity (Pro)（接管 Codex 额度耗尽后的全部工作）
