@@ -1,5 +1,6 @@
 {
   "textbook_pdf": "C:\\Users\\Jinbao\\Downloads\\Documents\\大学俄语东方（新版）学生用书3.pdf",
+  "official_audio_dir": "C:\\Users\\Jinbao\\Downloads\\Documents\\东方大学俄语（新版第2版）（3）学生用书-全书完整音频",
   "render_dpi": 180,
   "tts": {
     "word_voice": "ru-RU-SvetlanaNeural",
@@ -7,6 +8,7 @@
     "dialogue_male_voice": "ru-RU-DmitryNeural",
     "format": "mp3"
   },
+  "tts_overrides": {},
   "paths": {
     "raw_dir": "data/raw",
     "pages_dir": "data/pages",

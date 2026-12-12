@@ -225,9 +225,9 @@ class AudioTests(unittest.TestCase):
         with patch.object(audio.edge_tts, "Communicate", FakeTTS):
             self.assertEqual(self.generate(), (7, 7))
             self.assertEqual([text for text, voice in calls if voice == "ru-RU-DmitryNeural"],
-                             ["Я чита́ю кни́гу."])
+                             ["Я читаю книгу."])
             self.assertEqual(sum(voice == "ru-RU-SvetlanaNeural" for _, voice in calls), 6)
-            self.assertIn(("чита́ть кни́гу", "ru-RU-SvetlanaNeural"), calls)
+            self.assertIn(("читать книгу", "ru-RU-SvetlanaNeural"), calls)
             target = self.assets / "audio/examples/u01_line_2.mp3"
             target.unlink()
             self.assertEqual(self.generate(), (0, 7))
@@ -235,10 +235,16 @@ class AudioTests(unittest.TestCase):
             for src in self.source.rglob("*.mp3"):
                 copy = self.assets / "audio" / src.relative_to(self.source)
                 self.assertEqual(src.read_bytes(), copy.read_bytes())
+            # Official WAV markers must be protected even when force=True
+            official_mp3 = self.source / "words/u01_chitat_verb.mp3"
+            official_mp3.write_bytes(b"OFFICIAL_STUDIO_CLIP")
+            official_mp3.with_suffix(".official.json").write_text('{"source":"official_wav"}', encoding="utf-8")
             self.unit["words"][0]["examples"][0]["speaker_gender"] = "m"
             self.assertEqual(self.generate(), (1, 7))
             self.assertEqual(calls[-1][1], "ru-RU-DmitryNeural")
-            self.assertEqual(self.generate(force=True), (7, 7))
+            self.assertEqual(self.generate(force=True), (6, 7))
+            self.assertEqual(official_mp3.read_bytes(), b"OFFICIAL_STUDIO_CLIP")
+            self.assertEqual((self.assets / "audio/words/u01_chitat_verb.mp3").read_bytes(), b"OFFICIAL_STUDIO_CLIP")
 
     def test_gender_in_narration_and_unmarked_dialogue(self):
         for word in self.unit["words"]:
