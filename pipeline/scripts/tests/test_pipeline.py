@@ -1,0 +1,316 @@
+"""Run from repo root with python -m unittest discover -s pipeline/scripts/tests -v."""
+
+import asyncio
+import gzip
+import json
+import sqlite3
+import unittest
+from contextlib import closing
+from copy import deepcopy
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
+
+from pipeline.scripts import build_sqlite as database
+from pipeline.scripts import enrich_morphology as morph
+from pipeline.scripts import generate_audio as audio
+from pipeline.scripts import validate_unit as units
+
+FIXTURE = Path(__file__).parent / "fixtures/unit_01.json"
+
+
+def sample():
+    return units.read_json(FIXTURE)
+
+
+def processed():
+    return morph.enrich_units([sample()])[0]
+
+
+class MorphologyTests(unittest.TestCase):
+    def test_preserves_raw_notes_and_fills_audio_paths(self):
+        raw = sample()
+        raw["words"][0]["morphology"]["verb"]["present_or_future"] = {"sg1": "чита́ю"}
+        before = deepcopy(raw)
+        result = morph.enrich_units([raw])[0]
+        self.assertEqual(before, raw)
+        for source, word in zip(raw["words"], result["words"]):
+            self.assertFalse(word["morphology_verified"])
+            for key in ("id", "lemma", "lemma_stressed", "meaning_zh", "textbook_note"):
+                self.assertEqual(source[key], word[key])
+            for kind, item in units.audio_records(word):
+                self.assertEqual(item["audio_path"], f"audio/{kind}/{item['id']}.mp3")
+        verb = result["words"][0]["morphology"]["verb"]
+        self.assertEqual(verb["present_or_future"]["sg1"], "чита́ю")
+        self.assertEqual(verb["government"], raw["words"][0]["morphology"]["verb"]["government"])
+        self.assertEqual(verb["aspect_pair"], "прочита́ть")
+        self.assertEqual(result, morph.enrich_units([result])[0])
+
+    def test_verb_paradigm_and_pair(self):
+        verb = processed()["words"][0]["morphology"]["verb"]
+        self.assertEqual(verb["aspect"], "impf")
+        self.assertEqual(verb["conjugation_type"], "I")
+        self.assertEqual(list(verb["present_or_future"].values()),
+                         "читаю читаешь читает читаем читаете читают".split())
+        self.assertEqual(list(verb["past"].values()), "читал читала читало читали".split())
+        self.assertEqual(verb["imperative"], {"sg": "читай", "pl": "читайте"})
+        parts = verb["participles"]
+        self.assertEqual(parts["active_present"], "читающий")
+        self.assertEqual(parts["active_past"], "читавший")
+        self.assertEqual(parts["passive_present"], "читаемый")
+        self.assertEqual(parts["passive_past"], "читанный")
+        self.assertEqual(parts["passive_past_short"]["f"], "читана")
+        self.assertEqual(verb["gerunds"], {"impf": "читая", "pf": "прочитав"})
+
+    def test_perfective_and_missing_forms(self):
+        perfective = morph.verb("прочитать", {"aspect_pair": "чита́ть"})
+        self.assertEqual(perfective["aspect"], "pf")
+        self.assertEqual(perfective["present_or_future"]["pl3"], "прочитают")
+        self.assertEqual(perfective["imperative"]["pl"], "прочитайте")
+        self.assertIsNone(perfective["participles"]["active_present"])
+        self.assertEqual(perfective["gerunds"]["impf"], "читая")
+        self.assertIsNone(morph.verb("читать", {})["gerunds"]["pf"])
+        self.assertEqual(morph.verb("говорить", {})["conjugation_type"], "II")
+        reflexive = morph.verb("улыбаться", {})
+        self.assertIsNone(reflexive["participles"]["passive_past_short"])
+        self.assertEqual(reflexive["gerunds"]["impf"], "улыбаясь")
+
+    def test_noun_paradigms(self):
+        noun = processed()["words"][1]["morphology"]["noun"]
+        self.assertEqual((noun["gender"], noun["animacy"]), ("f", "inanimate"))
+        self.assertEqual(list(noun["singular"].values()), "кни́га книги книге книгу книгой книге".split())
+        self.assertEqual(list(noun["plural"].values()), "книги книг книгам книги книгами книгах".split())
+        self.assertEqual(morph.noun("друг", {})["plural"]["acc"], "друзей")
+        self.assertTrue(morph.noun("пальто", {})["indeclinable"])
+        for headword in ("волосы", "ресницы", "усы"):
+            plural = morph.noun(headword, {"gender": "pl"})
+            self.assertEqual(plural["gender"], "pl")
+            self.assertEqual(plural["plural"]["nom"], headword)
+            self.assertTrue(plural["singular"]["nom"])
+        self.assertIsNone(morph.noun("ножницы", {})["singular"])
+        self.assertEqual(morph.noun("ножницы", {})["gender"], "pl")
+
+    def test_adjective_and_adverb(self):
+        words = processed()["words"]
+        adj = words[2]["morphology"]["adj"]
+        for key in ("m", "f", "n", "pl"):
+            self.assertEqual(set(adj["declension"][key]), set(morph.CASES))
+            self.assertTrue(all(adj["declension"][key].values()))
+            self.assertTrue(adj["short_forms"][key])
+        self.assertEqual(adj["declension"]["f"]["acc"], "быструю")
+        self.assertEqual(adj["declension"]["pl"]["acc"], "быстрые")
+        self.assertEqual(adj["comparative"]["simple"], "быстрее")
+        self.assertEqual(adj["superlative"]["simple"], "быстрейший")
+        self.assertEqual(adj["superlative"]["compound"], "са́мый бы́стрый")
+        adv = words[3]["morphology"]["adv"]
+        self.assertEqual(adv["comparative"], {"simple": "быстрее", "compound": "бо́лее бы́стро"})
+        self.assertIsNone(adv["superlative"]["simple"])
+        self.assertEqual(adv["superlative"]["compound"], "наибо́лее бы́стро")
+        self.assertEqual(morph.adverb("строго", "стро́го")["superlative"]["simple"], "строжайше")
+        self.assertIsNone(morph.adverb("всегда", "всегда́")["comparative"]["compound"])
+        self.assertEqual(morph.adjective("хороший", "хоро́ший")["superlative"]["simple"], "лучший")
+
+    def test_no_fabricated_paradigm_or_false_verification(self):
+        raw = sample()
+        raw["words"][1].update(lemma="жжжж", lemma_stressed="жжжж", morphology_verified=True)
+        raw["words"][3].update(pos="other")
+        with patch("sys.stderr"):
+            result = morph.enrich_units([raw])[0]
+        self.assertIsNone(result["words"][1]["morphology"])
+        self.assertFalse(result["words"][1]["morphology_verified"])
+        self.assertIsNone(result["words"][3]["morphology"])
+
+    def test_offline_stress_and_case_disambiguation(self):
+        raw = sample()
+        raw["words"][1].update(lemma="окно", lemma_stressed="окно́")
+        with TemporaryDirectory() as folder:
+            root = Path(folder)
+            with gzip.open(root / "ru-stress-dict.gz", "wt", encoding="utf-8") as f:
+                f.write("читаю\t4\nокна\t1\nокно\t1\n")
+            (root / "ru-class-a.tsv").write_text("окна\t4\t1\n", encoding="utf-8")
+            words = morph.enrich_units([raw], root)[0]["words"]
+        self.assertEqual(words[0]["morphology"]["verb"]["present_or_future"]["sg1"], "чита́ю")
+        noun = words[1]["morphology"]["noun"]
+        self.assertEqual(noun["singular"]["nom"], "окно́")
+        self.assertEqual(noun["singular"]["gen"], "окна́")
+        self.assertEqual(noun["plural"]["acc"], "о́кна")
+        self.assertEqual(noun["plural"]["nom"], "о́кна")
+
+
+class ValidationTests(unittest.TestCase):
+    def test_raw_notes_are_only_allowed_during_enrichment(self):
+        with self.assertRaisesRegex(ValueError, "required"):
+            units.validate_units([sample()])
+        unit = processed()
+        unit["words"][0]["typo"] = 1
+        with self.assertRaisesRegex(ValueError, "typo"):
+            units.validate_units([unit])
+
+    def test_invalid_stresses_and_inconsistent_lemma(self):
+        for text in ("читать", "ч́итать", "́читать", "чи́та́ть", "чита́́ть", "читАть",
+                     "чита'ть", "чита\x60ть", "чита̀ть", "зелё́ный", "зе́лёный"):
+            with self.subTest(text=text):
+                self.assertIsNotNone(units.stress_error(text))
+        for text in ("Зелёный", "Он чита́ет.", "кни́га", "всё", "Её зову́т"):
+            self.assertIsNone(units.stress_error(text))
+        with self.assertRaisesRegex(ValueError, "does not match"):
+            unit = processed()
+            unit["words"][0]["lemma"] = "писать"
+            units.validate_units([unit])
+
+    def test_stress_in_nested_fields(self):
+        unit = processed()
+        with self.assertRaisesRegex(ValueError, "missing U\\+0301"):
+            units.validate_units([unit], strict_stress=True)
+        verb = unit["words"][0]
+        verb["examples"][0]["ru_stressed"] = "Ты читаешь?"
+        verb["phrases"][0]["ru_stressed"] = "ч́итать"
+        verb["morphology"]["verb"]["past"]["m"] = "чи́та́л"
+        with self.assertRaises(ValueError) as error:
+            units.validate_units([unit])
+        for field in ("examples", "phrases", "past.m"):
+            self.assertIn(field, str(error.exception))
+
+    def test_review_report(self):
+        unit = processed()
+        unit["words"][1]["morphology"] = None
+        report = units.review_report([unit])
+        self.assertIn("4 词未核验", report)
+        self.assertIn("present_or_future.sg1 читаю", report)
+        self.assertIn("u01_kniga_noun | 待核 | — | noun", report)
+
+    def test_id_and_reference_checks(self):
+        unit = processed()
+        for key, value, message in (
+            ("id", unit["words"][0]["id"], "duplicate word_id"),
+            ("unit", 2, "expected unit"), ("id", "u02_book", "prefix"),
+            ("audio_path", "audio/../bad", "audio_path"), ("pos", "adj", "morphology"),
+        ):
+            with self.subTest(key=key):
+                changed = deepcopy(unit)
+                changed["words"][1][key] = value
+                with self.assertRaisesRegex(ValueError, message):
+                    units.validate_units([changed])
+        with self.assertRaisesRegex(ValueError, "duplicate word_id"):
+            units.validate_units([unit, unit])
+        unit["words"][1]["examples"][0]["speaker_gender"] = "f"
+        with self.assertRaisesRegex(ValueError, "conflicting example_id"):
+            units.validate_units([unit])
+
+
+class AudioTests(unittest.TestCase):
+    def setUp(self):
+        directory = TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        self.source = Path(directory.name) / "audio"
+        self.assets = Path(directory.name) / "assets"
+        self.unit = processed()
+
+    def generate(self, **options):
+        return asyncio.run(audio.generate([self.unit], self.source, self.assets, **options))
+
+    def test_voices_shared_dialogue_cache_and_resync(self):
+        calls = []
+
+        class FakeTTS:
+            def __init__(self, text, voice):
+                calls.append((text, voice))
+                self.text = text
+
+            async def save(self, path):
+                Path(path).write_bytes(self.text.encode())
+
+        with patch.object(audio.edge_tts, "Communicate", FakeTTS):
+            self.assertEqual(self.generate(), (7, 7))
+            self.assertEqual([text for text, voice in calls if voice == "ru-RU-DmitryNeural"],
+                             ["Я чита́ю кни́гу."])
+            self.assertEqual(sum(voice == "ru-RU-SvetlanaNeural" for _, voice in calls), 6)
+            self.assertIn(("чита́ть кни́гу", "ru-RU-SvetlanaNeural"), calls)
+            target = self.assets / "audio/examples/u01_line_2.mp3"
+            target.unlink()
+            self.assertEqual(self.generate(), (0, 7))
+            self.assertEqual(len(calls), 7)
+            for src in self.source.rglob("*.mp3"):
+                copy = self.assets / "audio" / src.relative_to(self.source)
+                self.assertEqual(src.read_bytes(), copy.read_bytes())
+            self.unit["words"][0]["examples"][0]["speaker_gender"] = "m"
+            self.assertEqual(self.generate(), (1, 7))
+            self.assertEqual(calls[-1][1], "ru-RU-DmitryNeural")
+            self.assertEqual(self.generate(force=True), (7, 7))
+
+    def test_interrupted_audio_keeps_previous_file(self):
+        self.unit["words"] = self.unit["words"][-1:]
+        clip = self.source / "words/u01_bystro_adv.mp3"
+        clip.parent.mkdir(parents=True)
+        clip.write_bytes(b"previous")
+
+        async def broken(path):
+            Path(path).write_bytes(b"partial")
+            raise OSError("interrupted")
+
+        with patch.object(audio.edge_tts, "Communicate") as tts:
+            tts.return_value.save = broken
+            with self.assertRaisesRegex(RuntimeError, "interrupted"):
+                self.generate()
+        self.assertEqual(clip.read_bytes(), b"previous")
+        self.assertEqual(list(self.source.rglob("*.mp3")), [clip])
+        self.assertFalse(self.assets.exists())
+
+
+class DatabaseTests(unittest.TestCase):
+    def setUp(self):
+        directory = TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        self.db = Path(directory.name) / "vostok_ru3.db"
+        self.unit = processed()
+
+    def test_contract_fts_and_example_links(self):
+        database.build_database([self.unit], self.db)
+        docs = (units.ROOT / "docs/SCHEMA.md").read_text(encoding="utf-8")
+        fence = "```"
+        sql = docs.split(fence + "sql", 1)[1].split(fence, 1)[0]
+        with closing(sqlite3.connect(":memory:")) as reference, closing(sqlite3.connect(self.db)) as db:
+            reference.executescript(sql)
+            query = "SELECT type, name, sql FROM sqlite_master ORDER BY name"
+            self.assertEqual(db.execute(query).fetchall(), reference.execute(query).fetchall())
+            self.assertEqual(db.execute("PRAGMA integrity_check").fetchone(), ("ok",))
+            self.assertEqual(db.execute("PRAGMA foreign_key_check").fetchall(), [])
+            self.assertEqual(db.execute("SELECT * FROM units").fetchone(),
+                             (1, "Чте́ние", "阅读（测试样本）", 1, 3, 4))
+            for table, total in (("words", 4), ("phrases", 1), ("fts_words", 4),
+                                 ("examples", 2), ("word_examples", 3)):
+                self.assertEqual(db.execute(f"SELECT count(*) FROM {table}").fetchone()[0], total)
+            for search in ("ЧИТАТЬ", "阅读"):
+                rows = db.execute("SELECT word_id FROM fts_words WHERE fts_words MATCH ?", (search,))
+                self.assertEqual(rows.fetchall(), [("u01_chitat_verb",)])
+            contents = db.execute("SELECT morphology_json FROM words WHERE pos='verb'").fetchone()[0]
+            self.assertEqual(json.loads(contents), self.unit["words"][0]["morphology"])
+            self.assertEqual(db.execute("SELECT audio_path FROM phrases").fetchone(),
+                             ("audio/phrases/u01_read_book.mp3",))
+
+    def test_multiple_units_null_morphology_rebuild(self):
+        second = deepcopy(self.unit)
+        second["unit_number"] = 2
+        second["words"] = second["words"][-1:]
+        second["words"][0].update(id="u02_other", unit=2, morphology=None, pos="other", audio_path=None)
+        for _ in range(2):
+            database.build_database([self.unit, second], self.db)
+        with closing(sqlite3.connect(self.db)) as db:
+            self.assertEqual(db.execute("SELECT count(*) FROM fts_words").fetchone(), (5,))
+            self.assertEqual(db.execute("SELECT morphology_json FROM words WHERE unit=2").fetchone(),
+                             (None,))
+
+    def test_bad_input_or_failed_insert_leaves_old_database(self):
+        self.db.write_bytes(b"old")
+        for batch in ([], [self.unit, self.unit]):
+            with self.assertRaises(ValueError):
+                database.build_database(batch, self.db)
+        with patch.object(database, "insert_lesson", side_effect=sqlite3.OperationalError):
+            with self.assertRaises(sqlite3.OperationalError):
+                database.build_database([self.unit], self.db)
+        self.assertEqual(self.db.read_bytes(), b"old")
+        self.assertEqual(list(self.db.parent.iterdir()), [self.db])
+
+
+if __name__ == "__main__":
+    unittest.main()

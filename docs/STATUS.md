@@ -7,7 +7,7 @@
 ## 1. 阶段总览
 
 - [x] **Phase 0：工作区与架构脚手架初始化**（当前已完成）
-- [ ] **Phase 1：本机开发环境补齐**（JDK 17 + Android SDK/CLI + Python 管道依赖）
+- [x] **Phase 1：本机开发环境补齐**（JDK 17 + Android SDK/CLI + Python 管道依赖）
 - [ ] **Phase 2：第 1 课 MVP 闭环**（扫描页提取 → 词形填充 → TTS 音频 → SQLite 打包）
 - [ ] **Phase 3：Android 原生 App MVP**（FSRS 算法 + Room 双库 + 类百词斩卡片与变位速查 UI）
 - [ ] **Phase 4：批量扩展第 2–12 课与总生词表**
@@ -19,7 +19,7 @@
 | 组件 | 当前状态 | 说明 / 下一步 |
 | :--- | :--- | :--- |
 | **教材 PDF** | ✅ 就绪 | `C:\Users\Jinbao\Downloads\Documents\大学俄语东方（新版）学生用书3.pdf`（425.75 MB，298 页，600 DPI 纯扫描版，无文字层） |
-| **Python 3.12** | ✅ 已安装 | 已带 `pymupdf`、`pypdf`、`PIL`、`sqlite3`；需在 `pipeline/.venv` 安装 `edge-tts`、`pymorphy3`、`pymorphy3-dicts-ru`、`jsonschema` |
+| **Python 3.12** | ✅ 已安装 | `pipeline/.venv` 使用 Python 3.12.8，已安装 requirements.txt 和可选俄语重音词典 |
 | **Git / Node.js / winget** | ✅ 已安装 | 可正常版本控制 |
 | **JDK 17+ (`java`/`javac`)** | ✅ 已安装 | Microsoft OpenJDK `17.0.21.1`（`JAVA_HOME=C:\Program Files\Microsoft\jdk-17.0.21.103-hotspot\`） |
 | **Android SDK / CLI / adb** | ✅ 已安装 | `android` CLI `1.1.17123800`；已装 `platforms/android-35`、`build-tools/35.0.0`、`platform-tools`（`adb 37.0.3`）、`cmdline-tools/latest`；已配置 `android/local.properties`（`sdk.dir=C:/Users/Jinbao/AppData/Local/Android/Sdk`），后续首次构建时可生成 Gradle Wrapper |
@@ -28,6 +28,25 @@
 ---
 
 ## 3. 最近一次交接记录
+
+### 2026-12-12 · Codex · Python 管道
+
+- 在仓库根目录执行 `py -3.12 -m venv pipeline/.venv`，设置 `$py = 'pipeline/.venv/Scripts/python.exe'`。执行 `& $py -m pip install -r pipeline/requirements.txt` 和 `& $py -m pip check`，安装成功，无依赖冲突。
+- `& $py -m unittest discover -s pipeline/scripts/tests -v` 通过 17 项，覆盖词形、重音、接格与体配对、跨词条例句去重、音频缓存和失败保护、DDL 一致性与 FTS5。
+- 以临时目录 `$tmp` 隔离样本，依次运行以下命令。四词样本通过严格重音检查，两个指定声线合成 7 份 MP3，同步副本 SHA-256 一致，重复执行命中 7 份缓存。样本库包含 4 词、1 短语、2 例句和 3 条词句关联。
+
+```powershell
+& $py pipeline/scripts/enrich_morphology.py pipeline/scripts/tests/fixtures/unit_01.json --output-dir "$tmp/processed"
+& $py pipeline/scripts/validate_unit.py --input-dir "$tmp/processed" --strict-stress
+& $py pipeline/scripts/generate_audio.py --input-dir "$tmp/processed" --audio-dir "$tmp/audio" --assets-dir "$tmp/assets" --jobs 2
+& $py pipeline/scripts/build_sqlite.py --input-dir "$tmp/processed" --output "$tmp/assets/vostok_ru3.db"
+```
+
+- 重建环境时将 [Wiktionary 重音表](https://github.com/eugenysilin/russian-ukrainian-stress-data/tree/main/data) 的 `ru-stress-dict.gz` 和 `ru-class-a.tsv` 放在 `pipeline/.venv/`，或用 `--stress-dir` 指定目录。来源为 Wiktionary contributors 与 eugenysilin，许可 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。由位置表转换得到的重音标注沿用该许可。缺表时保留词形待核，不猜重音。
+- 形容词阳性及复数第四格默认用非动物形式。教材已有词形和接格优先。复数词头保留教材的 `pl`，有单数的同时列出单数。副词最高级采用 [Gramota 规则](https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/stepeni-sravneniya-prilagatelnykh)，无词典依据的简单式留空。
+- 下一步由 Codex 运行第 1 课，Antigravity 核对待复核清单中的教材义项和重音。
+
+### 早期脚手架
 
 - **完成方**：Antigravity (Pro)
 - **完成内容**：
@@ -41,11 +60,7 @@
 ## 4. 下一步并行任务（可直接交接）
 
 ### 给 Codex (Plus) 的下一项任务（`pipeline/scripts/` + `android/.../core/`）
-1. 在 `pipeline/` 编写以下脚本并附带单元测试（可用第 1 课样例 fixture 测试）：
-   - `pipeline/scripts/enrich_morphology.py`：读取 `data/raw/unit_XX.json`，用 `pymorphy3` 补全名词变格、形容词变格及比较级/最高级、副词比较级/最高级、动词变位/过去式/命令式/4 种形动词/2 种副动词。
-   - `pipeline/scripts/validate_unit.py`：依据 `schema/unit_vocab.schema.json` 校验并检查 `U+0301` 重音规范及 `word_id` 唯一性。
-   - `pipeline/scripts/generate_audio.py`：调用 `edge-tts` 生成单词、短语和对话分角色音频（女 `ru-RU-SvetlanaNeural` / 男 `ru-RU-DmitryNeural`）。
-   - `pipeline/scripts/build_sqlite.py`：将 `data/processed/unit_*.json` 打包为只读 `android/app/src/main/assets/vostok_ru3.db`（含 `fts_words`）。
+1. 跑通第 1 课，复核音频与索引。
 2. 在 `android/app/src/main/java/com/vostok/ru3/core/` 实现 FSRS 复习调度器、Room `user_progress.db` DAO、只读 `vostok_ru3.db` 读取器与变格/变位出题引擎，并编写 JVM 单元测试。
 
 ### 给 Antigravity (Pro) 的下一项任务（`data/raw/` + `android/.../ui/`）

@@ -23,3 +23,7 @@ android/.idea/
 # OS artifacts
 .DS_Store
 Thumbs.db
+
+# Generated read-only Android vocabulary and speech
+android/app/src/main/assets/audio/**/*.mp3
+android/app/src/main/assets/vostok_ru3.db

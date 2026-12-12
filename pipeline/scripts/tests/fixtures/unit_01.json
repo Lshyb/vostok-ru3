@@ -1,0 +1,48 @@
+{
+  "unit_number": 1,
+  "unit_title_ru": "Чте́ние",
+  "unit_title_zh": "阅读（测试样本）",
+  "source_pdf_pages": [12, 10, 11],
+  "words": [
+    {
+      "id": "u01_chitat_verb", "unit": 1, "pos": "verb",
+      "lemma": "читать", "lemma_stressed": "чита́ть", "meaning_zh": "读，阅读",
+      "textbook_note": "несов. // прочита́ть，接第四格",
+      "audio_path": null, "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf", "aspect_pair": "прочита́ть",
+          "government": [{"pattern": "что", "case": "acc", "note_zh": "读什么"}]
+        }
+      },
+      "phrases": [
+        {"id": "u01_read_book", "ru_stressed": "чита́ть кни́гу", "zh": "读书", "source": "wordlist", "audio_path": null}
+      ],
+      "examples": [
+        {"id": "u01_line_1", "ru_stressed": "Что ты чита́ешь?", "zh": "你在读什么？", "source": "dialogue", "speaker_gender": "f", "page_num": 1, "audio_path": null},
+        {"id": "u01_line_2", "ru_stressed": "Я чита́ю кни́гу.", "zh": "我在读书。", "source": "dialogue", "speaker_gender": "m", "page_num": 1, "audio_path": null}
+      ]
+    },
+    {
+      "id": "u01_kniga_noun", "unit": 1, "pos": "noun",
+      "lemma": "книга", "lemma_stressed": "кни́га", "meaning_zh": "书",
+      "textbook_note": null, "audio_path": null, "morphology_verified": false,
+      "morphology": null, "phrases": [],
+      "examples": [
+        {"id": "u01_line_2", "ru_stressed": "Я чита́ю кни́гу.", "zh": "我在读书。", "source": "dialogue", "speaker_gender": "m", "page_num": 1, "audio_path": null}
+      ]
+    },
+    {
+      "id": "u01_bystryj_adj", "unit": 1, "pos": "adj",
+      "lemma": "быстрый", "lemma_stressed": "бы́стрый", "meaning_zh": "快速的",
+      "textbook_note": null, "audio_path": null, "morphology_verified": false,
+      "morphology": null, "phrases": [], "examples": []
+    },
+    {
+      "id": "u01_bystro_adv", "unit": 1, "pos": "adv",
+      "lemma": "быстро", "lemma_stressed": "бы́стро", "meaning_zh": "迅速地",
+      "textbook_note": null, "audio_path": null, "morphology_verified": false,
+      "morphology": null, "phrases": [], "examples": []
+    }
+  ]
+}
