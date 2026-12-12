@@ -64,6 +64,8 @@ fun ProgressScreen(
     showStress: Boolean,
     refreshRateHz: Int = 60,
     callbacks: VostokUiCallbacks,
+    onExportBackup: () -> Unit = {},
+    onImportBackup: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     val totalWords = state.unitMasteries.sumOf { it.total }
@@ -325,6 +327,39 @@ fun ProgressScreen(
                 }
             }
         }
+        EditorialSectionHeader(
+            title = "数据继承与备份",
+            trailing = "本地进度保护"
+        )
+        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text(
+                text = "覆盖安装新版 APK 会自动继承本机学习进度；也可导出 JSON 文件用于重装恢复或手机↔平板迁移。",
+                style = MaterialTheme.typography.bodySmall,
+                color = colors.onSurfaceVariant
+            )
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                OutlinedButton(
+                    onClick = onExportBackup,
+                    modifier = Modifier.weight(1f).editorialPressScale(0.97f),
+                    shape = RoundedCornerShape(3.dp),
+                    border = BorderStroke(1.dp, colors.primary.copy(alpha = 0.5f))
+                ) {
+                    Text("导出学习进度")
+                }
+                OutlinedButton(
+                    onClick = onImportBackup,
+                    modifier = Modifier.weight(1f).editorialPressScale(0.97f),
+                    shape = RoundedCornerShape(3.dp),
+                    border = BorderStroke(1.dp, colors.outlineVariant)
+                ) {
+                    Text("导入恢复进度")
+                }
+            }
+        }
+
         Spacer(modifier = Modifier.height(6.dp))
         HorizontalDivider(color = colors.outlineVariant)
         Text(

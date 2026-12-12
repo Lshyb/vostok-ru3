@@ -422,9 +422,36 @@ class ExamDrillsAndLinkingTests(unittest.TestCase):
             ],
         }
         drills_mod.validate_drills_batch([batch])
+        u2["words"].append({
+            "id": "u02_listat_verb", "unit": 2, "lemma": "листать", "lemma_stressed": "листа\u0301ть",
+            "pos": "verb", "meaning_zh": "翻阅", "textbook_note": None,
+            "audio_path": "audio/words/u02_listat_verb.mp3", "morphology_verified": False,
+            "morphology": None, "phrases": [], "examples": [],
+        })
+        u2["words"].append({
+            "id": "u02_molchat_verb", "unit": 2, "lemma": "молчать", "lemma_stressed": "молча\u0301ть",
+            "pos": "verb", "meaning_zh": "不读", "textbook_note": None,
+            "audio_path": "audio/words/u02_molchat_verb.mp3", "morphology_verified": False,
+            "morphology": None, "phrases": [], "examples": [],
+        })
+        u2["words"].append({
+            "id": "u02_nechitat_verb", "unit": 2, "lemma": "нечитать", "lemma_stressed": "нечита\u0301ть",
+            "pos": "verb", "meaning_zh": "不读书", "textbook_note": None,
+            "audio_path": "audio/words/u02_nechitat_verb.mp3", "morphology_verified": False,
+            "morphology": None, "phrases": [], "examples": [],
+        })
+        u2["words"].append({
+            "id": "u02_chitat_syn_verb", "unit": 2, "lemma": "почитывать", "lemma_stressed": "почи\u0301тывать",
+            "pos": "verb", "meaning_zh": "阅读", "textbook_note": None,
+            "audio_path": "audio/words/u02_chitat_syn_verb.mp3", "morphology_verified": False,
+            "morphology": None, "phrases": [], "examples": [],
+        })
         links = linker.build_cross_unit_links([u1, u2], [batch])
         rel_pairs = {(r["source_word_id"], r["target_word_id"], r["relation_type"]) for r in links["word_relations"]}
         self.assertIn(("u01_chitat_verb", "u02_prochitat_verb", "aspect_pair"), rel_pairs)
+        self.assertIn(("u01_chitat_verb", "u02_chitat_syn_verb", "synonym"), rel_pairs)
+        self.assertIn(("u01_chitat_verb", "u02_nechitat_verb", "antonym"), rel_pairs)
+        self.assertIn(("u02_listat_verb", "u01_chitat_verb", "lookalike"), rel_pairs)
         self.assertIn(("u01_kniga_noun", "u02_ex_read"), links["cross_word_examples"])
         self.assertIn("u01_kniga_noun", links["drill_word_links"]["u01_sb_01"])
 

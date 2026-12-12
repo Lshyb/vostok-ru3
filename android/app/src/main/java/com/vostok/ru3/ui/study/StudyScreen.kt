@@ -9,6 +9,7 @@ import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideInVertically
 import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -70,11 +71,46 @@ fun StudyScreen(
                 UnitPicker(state.unitNumber, state.loadedUnits, callbacks.onSelectUnit)
             }
             if (card == null) {
-                Spacer(Modifier.height(64.dp))
-                Text(if (unitTitle.isEmpty()) "今日学习" else unitTitle, style = MaterialTheme.typography.headlineSmall)
-                Spacer(Modifier.height(12.dp))
-                Text("当前没有待学卡片。可在右上角切换课程，或到考题语法继续练习。",
-                    color = colors.onSurfaceVariant)
+                Spacer(Modifier.height(40.dp))
+                Text(
+                    text = if (state.totalInUnit == 0) {
+                        if (unitTitle.isEmpty()) "今日学习" else unitTitle
+                    } else {
+                        "本轮学习已完成"
+                    },
+                    style = MaterialTheme.typography.headlineSmall
+                )
+                Spacer(Modifier.height(10.dp))
+                Text(
+                    text = if (state.totalInUnit == 0) {
+                        "当前没有待学卡片。可在右上角切换课程，或到考题语法继续练习。"
+                    } else {
+                        "今日已学 ${state.studiedToday} 词 · 当前范围累计已学 ${state.studiedInUnit} / ${state.totalInUnit} 词。"
+                    },
+                    color = colors.onSurfaceVariant
+                )
+                if (state.totalInUnit > 0) {
+                    Spacer(Modifier.height(22.dp))
+                    val allStudied = state.studiedInUnit >= state.totalInUnit
+                    Button(
+                        onClick = callbacks.onStartNextRound,
+                        modifier = Modifier.fillMaxWidth().editorialPressScale(0.97f),
+                        shape = RoundedCornerShape(3.dp)
+                    ) {
+                        Text(if (allStudied) "再来一轮巩固复习（20 词）" else "继续下一轮新词（+20 词）")
+                    }
+                    if (!allStudied && state.studiedInUnit > 0) {
+                        Spacer(Modifier.height(10.dp))
+                        OutlinedButton(
+                            onClick = callbacks.onReviewStudiedRound,
+                            modifier = Modifier.fillMaxWidth().editorialPressScale(0.97f),
+                            shape = RoundedCornerShape(3.dp),
+                            border = BorderStroke(1.dp, colors.outlineVariant)
+                        ) {
+                            Text("强化复习已学词汇（共 ${state.studiedInUnit} 词）")
+                        }
+                    }
+                }
                 return@Column
             }
             val word = card.word
@@ -316,6 +352,12 @@ private fun AnswerDetails(
                 verb.government.firstOrNull()?.pattern?.let { "接格 $it" })
             if (meta.isNotEmpty()) StressedRussianText(meta.joinToString(" · "), showStress = showStress)
         }
+        LexicalRelationsSection(
+            relations = word.relations,
+            showStress = showStress,
+            onOpenWordById = callbacks.onOpenWordById,
+            maxPerType = 3
+        )
         HorizontalDivider()
         Text("记得怎么样？", fontWeight = FontWeight.SemiBold)
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {

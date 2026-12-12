@@ -55,7 +55,11 @@ data class StudyUiState(
     val selectedOptionIndex: Int? = null,
     val isRevealed: Boolean = false,
     val bookmarkedIds: Set<String> = emptySet(),
-    val loadedUnits: List<Int> = listOf(1)
+    val loadedUnits: List<Int> = listOf(1),
+    val studiedInUnit: Int = 0,
+    val totalInUnit: Int = 0,
+    val studiedToday: Int = 0,
+    val dailyGoal: Int = 30
 ) {
     val currentCard: StudyCardItem?
         get() = cards.getOrNull(currentIndex)
@@ -148,5 +152,7 @@ data class VostokUiCallbacks(
     val onNextQuizQuestion: () -> Unit,
     val onSelectExamDrillType: (ExamDrillType) -> Unit = {},
     val onOpenWordById: (String) -> Unit = {},
-    val onPracticeLevel: (WordMasteryLevel) -> Unit = {}
+    val onPracticeLevel: (WordMasteryLevel) -> Unit = {},
+    val onStartNextRound: () -> Unit = {},
+    val onReviewStudiedRound: () -> Unit = {}
 )

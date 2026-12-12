@@ -29,6 +29,20 @@
 
 ## 3. 最近一次交接记录
 
+### 2026-12-12 · Antigravity · `v2.1.0`：无限续学下一轮、同反形近词直达释义、升级数据继承与本地进度备份恢复
+
+- **完成方**：Antigravity (Pro)
+- **完成内容**：
+  1. **同义词 / 近义词 / 反义词 / 形近词挖掘与可点击跳转**：
+     - 升级 [link_units.py](../pipeline/scripts/link_units.py) 与 [build_sqlite.py](../pipeline/scripts/build_sqlite.py)（同步更新 [SCHEMA.md](SCHEMA.md) 注释）：扩充全 12 课词际关系至 **3,230 条**（含 `synonym=16`、`near_synonym=613`、`antonym=46`、`lookalike=486`、`aspect_pair=536`、`same_root=1505`、`topic_link=22`、`grammar_chain=6`），覆盖 **1,113 / 1,742** 个词条；
+     - 在 [MorphologySheet.kt](../android/app/src/main/java/com/vostok/ru3/ui/components/MorphologySheet.kt) 新增 `LexicalRelationsSection`，同时嵌入 [StudyScreen.kt](../android/app/src/main/java/com/vostok/ru3/ui/study/StudyScreen.kt) 的揭晓释义区与 `WordDetailBottomSheet` 释义下方；在 [VostokMainViewModel.kt](../android/app/src/main/java/com/vostok/ru3/core/VostokMainViewModel.kt) 新增词卡详情历史栈（`detailHistory` + `← 返回上一词`），点击任意同反形近词可跳转查看其完整释义与变位并原路返回。
+  2. **今日学习自主继续下一轮**（[UiMapping.kt](../android/app/src/main/java/com/vostok/ru3/core/UiMapping.kt)、[StudyScreen.kt](../android/app/src/main/java/com/vostok/ru3/ui/study/StudyScreen.kt)）：
+     - 本轮完成后不再强制停在静态完成提示，改为展示 **“本轮学习已完成”** 面板（含今日已学数与当前范围已学总数），支持 **“继续下一轮新词（+20 词）”**（突破每日 30 词默认上限自主无限续学，学完后自动转入巩固模式）及 **“强化复习已学词汇”**（`reviewStudiedRoundDeck` 按 `重来 → 困难 → 最低稳定度` 优先拉取强化）。
+  3. **覆盖升级继承 + 本地 JSON 导入/导出备份**（[ProgressBackup.kt](../android/app/src/main/java/com/vostok/ru3/core/db/ProgressBackup.kt)、[ProgressDatabase.kt](../android/app/src/main/java/com/vostok/ru3/core/db/ProgressDatabase.kt)、[ProgressScreen.kt](../android/app/src/main/java/com/vostok/ru3/ui/progress/ProgressScreen.kt)、[MainActivity.kt](../android/app/src/main/java/com/vostok/ru3/MainActivity.kt)）：
+     - 保持 `applicationId = com.vostok.ru3` 与同签名密钥，升级版本号为 `versionCode = 3` / `versionName = "2.1.0"`（直接覆盖安装无缝保留 `user_progress.db`）；`VocabularyReader.open` 仅在 `noBackupFilesDir` 更新只读词库资产，绝不触碰用户进度库；
+     - 在 **学习进度** 页新增 **“数据继承与备份”**（系统 SAF 文件选择器“导出学习进度” / “导入恢复进度”），采用无损冲突合并策略（保留更高复习次数/更新时间戳的词卡，去重合并日志与收藏）。
+  4. **测试与 APK 验证**：Python 单元测试 **29 项全过**；新增 [ProgressBackupTest.kt](../android/app/src/test/java/com/vostok/ru3/core/db/ProgressBackupTest.kt) 并扩展 `StudySessionQueueTest`，Android `.\gradlew.bat testDebugUnitTest compileDebugAndroidTestKotlin assembleDebug` 通过（**29 项** Android Debug 单元测试全部通过，0 失败 0 跳过），输出 [app-debug.apk](../android/app/build/outputs/apk/debug/app-debug.apk)（**174.28 MB**，`Восток 东方3` `v2.1.0`）。
+
 ### 2026-12-12 · Antigravity · FSRS 记忆调度闭环：重来/困难同轮按频次复现 + 学习进度分水平词表浏览与专项复习
 
 - **完成方**：Antigravity (Pro)

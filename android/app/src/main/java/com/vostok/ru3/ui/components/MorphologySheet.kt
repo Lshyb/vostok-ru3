@@ -24,8 +24,8 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.VolumeUp
-import androidx.compose.material.icons.filled.ExpandLess
 import androidx.compose.material.icons.filled.ExpandMore
 import androidx.compose.material.icons.outlined.Bookmark
 import androidx.compose.material.icons.outlined.BookmarkBorder
@@ -37,6 +37,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -49,6 +50,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.vostok.ru3.core.model.AdjMorphology
@@ -60,6 +62,7 @@ import com.vostok.ru3.core.model.ShortFormsMap
 import com.vostok.ru3.core.model.VerbMorphology
 import com.vostok.ru3.core.model.Word
 import com.vostok.ru3.core.model.WordMorphology
+import com.vostok.ru3.core.model.WordRelation
 
 private val CASE_LABELS = listOf(
     "И.п. 主格" to { c: CaseMap -> c.nom },
@@ -70,12 +73,91 @@ private val CASE_LABELS = listOf(
     "П.п. 前置" to { c: CaseMap -> c.pre }
 )
 
+private val LEXICAL_RELATION_GROUPS = listOf(
+    "synonym" to "同义词",
+    "near_synonym" to "近义词",
+    "antonym" to "反义词",
+    "lookalike" to "形近词"
+)
+private val LEXICAL_TYPES_SET = LEXICAL_RELATION_GROUPS.map { it.first }.toSet()
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun LexicalRelationsSection(
+    relations: List<WordRelation>,
+    showStress: Boolean,
+    onOpenWordById: (String) -> Unit,
+    maxPerType: Int = 6,
+    modifier: Modifier = Modifier
+) {
+    val grouped = LEXICAL_RELATION_GROUPS.mapNotNull { (type, label) ->
+        val items = relations.filter { it.relationType == type }.take(maxPerType)
+        if (items.isEmpty()) null else Triple(type, label, items)
+    }
+    if (grouped.isEmpty()) return
+
+    val colors = MaterialTheme.colorScheme
+    Column(
+        modifier = modifier.fillMaxWidth(),
+        verticalArrangement = Arrangement.spacedBy(8.dp)
+    ) {
+        EditorialSectionHeader(title = "词汇辨析 · 同反形近")
+        grouped.forEach { (type, label, items) ->
+            Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
+                Text(
+                    text = label,
+                    style = MaterialTheme.typography.labelMedium,
+                    color = if (type == "antonym") colors.primary else colors.onSurfaceVariant,
+                    fontWeight = FontWeight.SemiBold
+                )
+                FlowRow(
+                    horizontalArrangement = Arrangement.spacedBy(6.dp),
+                    verticalArrangement = Arrangement.spacedBy(6.dp)
+                ) {
+                    items.forEach { rel ->
+                        Surface(
+                            onClick = { onOpenWordById(rel.targetWordId) },
+                            color = colors.surface,
+                            shape = RoundedCornerShape(3.dp),
+                            border = BorderStroke(
+                                1.dp,
+                                if (type == "antonym") colors.primary.copy(alpha = 0.45f) else colors.outlineVariant
+                            )
+                        ) {
+                            Row(
+                                modifier = Modifier.padding(horizontal = 9.dp, vertical = 5.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(5.dp)
+                            ) {
+                                StressedRussianText(
+                                    text = rel.targetLemmaStressed,
+                                    style = MaterialTheme.typography.labelLarge.copy(fontFamily = FontFamily.Serif),
+                                    showStress = showStress
+                                )
+                                Text(
+                                    text = rel.targetMeaningZh,
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = colors.onSurfaceVariant,
+                                    maxLines = 1,
+                                    overflow = TextOverflow.Ellipsis
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 fun WordDetailBottomSheet(
     word: Word,
     isBookmarked: Boolean,
     showStress: Boolean,
+    canNavigateBack: Boolean = false,
+    onNavigateBack: () -> Unit = {},
     onDismiss: () -> Unit,
     onPlayAudio: (String?) -> Unit,
     onToggleBookmark: () -> Unit,
@@ -99,6 +181,19 @@ fun WordDetailBottomSheet(
                 .padding(bottom = 28.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
+            if (canNavigateBack) {
+                TextButton(
+                    onClick = onNavigateBack,
+                    modifier = Modifier.padding(top = 0.dp)
+                ) {
+                    Icon(
+                        imageVector = Icons.AutoMirrored.Filled.ArrowBack,
+                        contentDescription = null
+                    )
+                    Spacer(modifier = Modifier.width(6.dp))
+                    Text("返回上一词", style = MaterialTheme.typography.labelLarge)
+                }
+            }
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
@@ -158,16 +253,24 @@ fun WordDetailBottomSheet(
 
             MorphologySection(morphology = word.morphology, showStress = showStress)
 
-            if (word.relations.isNotEmpty()) {
+            LexicalRelationsSection(
+                relations = word.relations,
+                showStress = showStress,
+                onOpenWordById = onOpenWordById,
+                maxPerType = 8
+            )
+
+            val networkRelations = word.relations.filter { it.relationType !in LEXICAL_TYPES_SET }
+            if (networkRelations.isNotEmpty()) {
                 EditorialSectionHeader(
                     title = "跨课关联词 · 知识网串联",
-                    trailing = "${word.relations.size} 项"
+                    trailing = "${networkRelations.size} 项"
                 )
                 FlowRow(
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
                     verticalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
-                    word.relations.forEach { rel ->
+                    networkRelations.forEach { rel ->
                         val relLabel = when (rel.relationType) {
                             "aspect_pair" -> "对应体"
                             "same_root" -> "同根词"

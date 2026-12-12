@@ -130,7 +130,7 @@ CREATE INDEX IF NOT EXISTS idx_exam_drills_unit_type ON exam_drills(unit, drill_
 CREATE TABLE IF NOT EXISTS word_relations (
     source_word_id TEXT NOT NULL REFERENCES words(id) ON DELETE CASCADE,
     target_word_id TEXT NOT NULL REFERENCES words(id) ON DELETE CASCADE,
-    relation_type  TEXT NOT NULL, -- 'aspect_pair' | 'same_root' | 'topic_link' | 'grammar_chain'
+    relation_type  TEXT NOT NULL, -- 'aspect_pair' | 'same_root' | 'topic_link' | 'grammar_chain' | 'synonym' | 'near_synonym' | 'antonym' | 'lookalike'
     note_zh        TEXT NOT NULL,
     PRIMARY KEY (source_word_id, target_word_id, relation_type)
 );

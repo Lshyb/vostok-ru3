@@ -50,6 +50,9 @@ interface ProgressDao {
     @Query("SELECT * FROM review_cards ORDER BY due_at, word_id")
     fun observeCards(): Flow<List<ReviewCard>>
 
+    @Query("SELECT * FROM review_cards")
+    suspend fun allCards(): List<ReviewCard>
+
     @Upsert
     suspend fun save(card: ReviewCard)
 
@@ -59,8 +62,14 @@ interface ProgressDao {
     @Query("SELECT * FROM review_logs WHERE reviewed_at >= :since ORDER BY reviewed_at DESC, id DESC")
     fun observeLogs(since: Long): Flow<List<ReviewLog>>
 
+    @Query("SELECT * FROM review_logs")
+    suspend fun allLogs(): List<ReviewLog>
+
     @Query("SELECT * FROM bookmarks ORDER BY created_at DESC, word_id")
     fun observeBookmarks(): Flow<List<Bookmark>>
+
+    @Query("SELECT * FROM bookmarks")
+    suspend fun allBookmarks(): List<Bookmark>
 
     @Upsert
     suspend fun save(bookmark: Bookmark)
@@ -97,6 +106,38 @@ abstract class ProgressDatabase : RoomDatabase() {
             if (added) progress().save(Bookmark(wordId, createdAt = now))
             added
         }
+
+    suspend fun exportBackupJson(now: Long = System.currentTimeMillis()): String {
+        val dao = progress()
+        return encodeProgressBackupJson(
+            cards = dao.allCards(),
+            logs = dao.allLogs(),
+            bookmarks = dao.allBookmarks(),
+            exportedAt = now
+        )
+    }
+
+    suspend fun importBackupJson(rawJson: String): BackupImportSummary {
+        val payload = decodeProgressBackupJson(rawJson)
+        return withTransaction {
+            val dao = progress()
+            val merged = mergeProgressBackup(
+                existingCards = dao.allCards(),
+                existingLogs = dao.allLogs(),
+                existingBookmarks = dao.allBookmarks(),
+                incoming = payload
+            )
+            merged.cards.forEach { dao.save(it) }
+            merged.newLogs.forEach { dao.log(it) }
+            merged.bookmarks.forEach { dao.save(it) }
+            BackupImportSummary(
+                importedCards = merged.importedCardsCount,
+                importedLogs = merged.importedLogsCount,
+                importedBookmarks = merged.importedBookmarksCount,
+                totalCardsAfterMerge = merged.cards.size
+            )
+        }
+    }
 
     companion object {
         fun open(context: Context): ProgressDatabase =

@@ -6,6 +6,8 @@ import com.vostok.ru3.core.model.ReviewCard
 import com.vostok.ru3.core.model.Word
 import com.vostok.ru3.core.progressSnapshot
 import com.vostok.ru3.core.quiz.QuizEngine
+import com.vostok.ru3.core.nextFreshRoundDeck
+import com.vostok.ru3.core.reviewStudiedRoundDeck
 import com.vostok.ru3.core.studyDeck
 import com.vostok.ru3.ui.FsrsRating
 import com.vostok.ru3.ui.StudyCardItem
@@ -205,5 +207,30 @@ class StudySessionQueueTest {
         assertEquals(listOf("u01_w2"), snapshot.wordsByLevel[WordMasteryLevel.HARD]?.map { it.word.id })
         assertEquals(listOf("u01_w3"), snapshot.wordsByLevel[WordMasteryLevel.GOOD]?.map { it.word.id })
         assertEquals(listOf("u01_w4"), snapshot.wordsByLevel[WordMasteryLevel.MASTERED]?.map { it.word.id })
+    }
+
+    @Test
+    fun nextFreshRoundAndReviewStudiedRoundAllowContinuousStudy() {
+        val now = 80_000_000L
+        // First 4 words studied; w2 is AGAIN (weakest), w4 is HARD, w1/w3 are GOOD/MASTERED.
+        val cards = mapOf(
+            "u01_w1" to ReviewCard("u01_w1", stability = 6.0, difficulty = 4.5, reps = 2, state = FsrsScheduler.REVIEW, dueAt = now + 5 * FsrsScheduler.DAY, lastReviewAt = now),
+            "u01_w2" to ReviewCard("u01_w2", stability = 0.25, difficulty = 7.5, reps = 1, state = FsrsScheduler.RELEARNING, dueAt = now + 5 * FsrsScheduler.DAY, lastReviewAt = now),
+            "u01_w3" to ReviewCard("u01_w3", stability = 25.0, difficulty = 3.0, reps = 4, state = FsrsScheduler.REVIEW, dueAt = now + 20 * FsrsScheduler.DAY, lastReviewAt = now),
+            "u01_w4" to ReviewCard("u01_w4", stability = 1.4, difficulty = 6.0, reps = 1, state = FsrsScheduler.LEARNING, dueAt = now + 5 * FsrsScheduler.DAY, lastReviewAt = now)
+        )
+        val ratings = mapOf(
+            "u01_w1" to Rating.GOOD.code,
+            "u01_w2" to Rating.AGAIN.code,
+            "u01_w3" to Rating.EASY.code,
+            "u01_w4" to Rating.HARD.code
+        )
+
+        val nextFresh = engine.nextFreshRoundDeck(pool, cards, now = now, latestRatings = ratings, roundSize = 5)
+        assertEquals(listOf("u01_w5", "u01_w6", "u01_w7", "u01_w8", "u01_w9"), nextFresh.map { it.word.id })
+
+        val weakReview = engine.reviewStudiedRoundDeck(pool, cards, now = now, latestRatings = ratings, roundSize = 10)
+        assertEquals(listOf("u01_w2", "u01_w4", "u01_w1", "u01_w3"), weakReview.map { it.word.id })
+        assertEquals("新一轮强化", weakReview.first().reviewTag)
     }
 }

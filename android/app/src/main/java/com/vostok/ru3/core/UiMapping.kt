@@ -112,6 +112,79 @@ internal fun QuizEngine.focusedLevelDeck(
     )
 }
 
+/**
+ * Starts another voluntary round of fresh words (bypassing the daily 30-word limit), or falls
+ * back to reviewing the weakest studied words when all words in the scope have been studied.
+ */
+internal fun QuizEngine.nextFreshRoundDeck(
+    pool: List<Word>,
+    cards: Map<String, ReviewCard>,
+    now: Long,
+    latestRatings: Map<String, Int> = emptyMap(),
+    roundSize: Int = 20,
+    scheduler: FsrsScheduler = FsrsScheduler()
+): List<StudyCardItem> {
+    val freshCount = pool.count { it.id !in cards }
+    return if (freshCount > 0) {
+        studyDeck(
+            pool = pool,
+            cards = cards,
+            now = now,
+            newLimit = minOf(roundSize, freshCount),
+            latestRatings = latestRatings,
+            scheduler = scheduler
+        )
+    } else {
+        reviewStudiedRoundDeck(pool, cards, now, latestRatings, roundSize, scheduler)
+    }
+}
+
+/**
+ * Builds a focused review round of already-studied words in the scope, prioritizing AGAIN -> HARD
+ * -> lowest stability -> earliest dueAt so weak words are reinforced first.
+ */
+internal fun QuizEngine.reviewStudiedRoundDeck(
+    pool: List<Word>,
+    cards: Map<String, ReviewCard>,
+    now: Long,
+    latestRatings: Map<String, Int> = emptyMap(),
+    roundSize: Int = 20,
+    scheduler: FsrsScheduler = FsrsScheduler()
+): List<StudyCardItem> {
+    val studied = pool.filter { word ->
+        val c = cards[word.id]
+        c != null && (c.reps > 0 || word.id in latestRatings)
+    }.ifEmpty { pool }
+
+    val ordered = studied.sortedWith(
+        compareBy<Word>(
+            { w ->
+                val r = latestRatings[w.id]
+                val c = cards[w.id]
+                when {
+                    r == Rating.AGAIN.code || c?.state == FsrsScheduler.RELEARNING -> 0
+                    r == Rating.HARD.code || c?.state == FsrsScheduler.LEARNING -> 1
+                    else -> 2
+                }
+            },
+            { w -> cards[w.id]?.stability ?: Double.MAX_VALUE },
+            { w -> cards[w.id]?.dueAt ?: Long.MAX_VALUE }
+        )
+    ).take(roundSize)
+
+    return ordered.mapNotNull { word ->
+        val card = cards[word.id]
+        val choice = audioChoice(word, pool) ?: return@mapNotNull null
+        StudyCardItem(
+            word = word,
+            options = choice.options,
+            correctOptionIndex = choice.correctIndex,
+            reviewTag = "新一轮强化",
+            ratingHints = computeRatingHints(card, repeatCount = 0, now = now, scheduler = scheduler)
+        )
+    }
+}
+
 internal fun QuizEngine.questions(pool: List<Word>, category: GrammarCategory?): List<GrammarQuestion> {
     val requested = category?.let { Category.valueOf(it.name) }
     return pool.shuffled().mapNotNull { word ->
