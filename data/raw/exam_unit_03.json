@@ -1,0 +1,801 @@
+{
+  "unit_number": 3,
+  "drills": [
+    {
+      "id": "u03_dd_lex_01",
+      "unit": 3,
+      "drill_type": "word_deep_dive",
+      "section": "lexics",
+      "page_num": 49,
+      "title": "精讲 1：занятие / увлечение / интерес 支配格辨析",
+      "prompt_text": "辨析 заня́тие、увлече́ние 与 интере́с 的格位搭配：分别接什么格与前置词？",
+      "answer_ru_stressed": "заня́тие спо́ртом, увлече́ние футбо́лом, интере́с к спо́рту и к путеше́ствиям.",
+      "answer_zh": "从事体育活动，对足球的迷恋，对体育和旅行的兴趣。",
+      "grammar_note": "заня́тие чем?（第五格）与 увлече́ние чем?（第五格）均表示从事/迷恋某事物，直接接第五格（заня́тие рисова́нием, увлече́ние ма́рками, кино́）；интере́с к чему́? 须加前置词 к 接第三格（интере́с к чте́нию, к му́зыке）。",
+      "linked_word_ids": [
+        "u03_zanyatie_noun",
+        "u03_uvlechenie_noun",
+        "u03_interes_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_dd_lex_02",
+      "unit": 3,
+      "drill_type": "word_deep_dive",
+      "section": "lexics",
+      "page_num": 49,
+      "title": "精讲 2：хо́бби / увлече́ние 作主语的判断句与 люби́тель(ница)",
+      "prompt_text": "用“……是某人的爱好”和“……爱好者（男/女）”句型表达爱好。",
+      "answer_ru_stressed": "Его́ увлече́ние – коллекциони́рование ма́рок. Моё хо́бби – фотогра́фия. Он люби́тель спо́рта, а она́ люби́тельница бале́та.",
+      "answer_zh": "他的爱好是集邮。我的爱好是摄影。他是体育爱好者，她是芭蕾舞爱好者。",
+      "grammar_note": "1. 表语为动名词或名词时用破折号连接（хо́бби 为中性不变格名词，修饰语用 моё/твоё）；2. люби́тель (m.) / люби́тельница (f.) 后接第二格名词（чего́），表示“……爱好者”。",
+      "linked_word_ids": [
+        "u03_khobbi_noun",
+        "u03_kollektsionirovanie_noun",
+        "u03_lyubitel_noun",
+        "u03_lyubitelnitsa_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_dd_lex_03",
+      "unit": 3,
+      "drill_type": "word_deep_dive",
+      "section": "lexics",
+      "page_num": 54,
+      "title": "精讲 3：тре́бовать – потре́бовать（向具体人索要具体物）",
+      "prompt_text": "Зада́ние 10 例句 1：海关人员走近外国旅客，开始向他们索要护照。",
+      "answer_ru_stressed": "Тамо́женник подошёл к иностра́нным пассажи́рам и стал тре́бовать у них паспорта́.",
+      "answer_zh": "海关人员走近外国旅客，开始向他们索要护照。",
+      "grammar_note": "тре́бовать 表示“向谁要求具体东西”时，间接补语可用 от кого́ 或 у кого́（如 от пассажи́ров биле́т, у них паспорта́），二者意思无区别；但若表示根据规定、制度提出要求，应用 от кого́。",
+      "linked_word_ids": [
+        "u03_trebovat_verb",
+        "u03_potrebovat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_dd_lex_04",
+      "unit": 3,
+      "drill_type": "word_deep_dive",
+      "section": "lexics",
+      "page_num": 54,
+      "title": "精讲 4：тре́бовать + что́бы 从句",
+      "prompt_text": "Зада́ние 10 例句 2：从战争的第一天起，姑娘就坚决要求把自己派往前线。",
+      "answer_ru_stressed": "С пе́рвого дня войны́ де́вушка насто́йчиво тре́бовала, что́бы её напра́вили на фронт.",
+      "answer_zh": "从战争的第一天起，姑娘就坚决要求把自己派往前线。",
+      "grammar_note": "тре́бовать 表示要求别人做某事时，可用 что́бы 连接说明从句（从句谓语用过去时，如 что́бы её напра́вили）。",
+      "linked_word_ids": [
+        "u03_trebovat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_dd_lex_05",
+      "unit": 3,
+      "drill_type": "word_deep_dive",
+      "section": "lexics",
+      "page_num": 54,
+      "title": "精讲 5：тре́бовать чего́ от кого́（接抽象名词）",
+      "prompt_text": "Зада́ние 10 例句 3：科学要求人付出巨大的紧张努力和极大的热情。",
+      "answer_ru_stressed": "Нау́ка тре́бует от челове́ка большо́го напряже́ния и вели́кой стра́сти.",
+      "answer_zh": "科学要求人付出巨大的努力和极大的热情。",
+      "grammar_note": "直接补语为抽象名词（如 напряже́ние, страсть, осо́бое внима́ние, высо́кое ка́чество, си́ла во́ли）时，必须用第二格（чего́）；间接补语表示对人的要求时用 от кого́。",
+      "linked_word_ids": [
+        "u03_trebovat_verb",
+        "u03_sila_noun",
+        "u03_volya_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_dd_lex_06",
+      "unit": 3,
+      "drill_type": "word_deep_dive",
+      "section": "lexics",
+      "page_num": 54,
+      "title": "精讲 6：тре́бовать чего́（需要解释 / 不需要特别药物）",
+      "prompt_text": "Зада́ние 10 例句 4–5：事情很清楚，不需要解释。您的病不需要特别的药物。",
+      "answer_ru_stressed": "Де́ло бы́ло поня́тно и не тре́бовало поясне́ния. Ва́ша боле́знь осо́бенных лека́рств не тре́бует, ну́жно то́лько, что́бы был поко́й, о́тдых и хоро́шее пита́ние.",
+      "answer_zh": "事情很清楚，不需要解释。您的病不需要特别的药物，只需要安静、休息和良好的营养。",
+      "grammar_note": "补语为抽象名词（поясне́ния）或泛指、非特定的复数事物（осо́бенных лека́рств）时，用第二格 чего́。",
+      "linked_word_ids": [
+        "u03_trebovat_verb",
+        "u03_bolezn_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_dd_lex_07",
+      "unit": 3,
+      "drill_type": "word_deep_dive",
+      "section": "lexics",
+      "page_num": 54,
+      "title": "精讲 7：тре́бовать что 与 тре́бовать чего́ 对比",
+      "prompt_text": "比较 тре́бовать 后接具体/特定事物（四格）与泛指/非特定事物（二格）的区别。",
+      "answer_ru_stressed": "Он тре́бует свои́ де́ньги. Ремо́нт до́ма тре́бует больши́х де́нег.",
+      "answer_zh": "他在索要自己的钱（特定钱款）。修缮房屋需要大笔资金（泛指钱财）。",
+      "grammar_note": "Обрати́те внима́ние! 具体名词作补语时：若是具体的、特定的事物，用四格 что（свои́ де́ньги）；若是泛指、非特定的事物或抽象需要，用二格 чего́（больши́х де́нег）。",
+      "linked_word_ids": [
+        "u03_trebovat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_dd_gr_01",
+      "unit": 3,
+      "drill_type": "word_deep_dive",
+      "section": "grammar",
+      "page_num": 59,
+      "title": "语法精讲 1：带 -ся 动词表示反身意义",
+      "prompt_text": "对比及物动词与带 -ся 反身动词（动作及于主体本身 себя́）。",
+      "answer_ru_stressed": "Ня́ня мо́ет ребёнка, а я мо́юсь. Мать одева́ет сы́на, а сама́ одева́ется.",
+      "answer_zh": "保姆在给小孩儿洗澡，而我在给自己洗澡。母亲在给儿子穿衣服，她自己也在穿衣服。",
+      "grammar_note": "мы́ться, одева́ться, раздева́ться, умыва́ться, купа́ться, причёсываться 等动词的 -ся 相当于 себя́（自己），表示动作不及于其他事物而返回到行为主体本身。",
+      "linked_word_ids": [
+        "u03_mytsya_verb",
+        "u03_odevatsya_verb",
+        "u03_razdevatsya_verb",
+        "u03_umyvatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_dd_gr_02",
+      "unit": 3,
+      "drill_type": "word_deep_dive",
+      "section": "grammar",
+      "page_num": 59,
+      "title": "语法精讲 2：带 -ся 动词表示相互意义",
+      "prompt_text": "对比普通及物动词与表示“相互（друг дру́га）”意义的带 -ся 动词句型。",
+      "answer_ru_stressed": "Мы с э́той де́вушкой где́-то встреча́лись. Я познако́мился с бра́том дру́га.",
+      "answer_zh": "我和这个女孩儿在哪儿见过面。我认识了朋友的弟弟。",
+      "grammar_note": "встреча́ться, ви́деться, знако́миться, сове́товаться, расстава́ться, проща́ться, здоро́ваться, перепи́сываться, обнима́ться, целова́ться 表示两个或多人的相互行为：主语用复数，或用单数主语 + с кем（第五格）。",
+      "linked_word_ids": [
+        "u03_vstrechatsya_verb",
+        "u03_znakomitsya_verb",
+        "u03_videtsya_verb",
+        "u03_sovetovatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_dd_gr_03",
+      "unit": 3,
+      "drill_type": "word_deep_dive",
+      "section": "grammar",
+      "page_num": 60,
+      "title": "语法精讲 3：带 -ся 动词表示被动意义",
+      "prompt_text": "将主动结构改写为带 -ся 动词的被动结构（客体作第一格主语，主体作第五格补语）。",
+      "answer_ru_stressed": "Дом стро́ится рабо́чими. Э́та пробле́ма бу́дет реша́ться учёными.",
+      "answer_zh": "楼房由工人们修建。这个问题将由科学家们解决。",
+      "grammar_note": "一些未完成体及物动词加 -ся 具有被动意义（обсужда́ться, выполня́ться, исправля́ться, изуча́ться, продава́ться, писа́ться, посеща́ться, выбира́ться）：行为客体作主语（第一格），行为主体作补语（第五格，无前置词）。",
+      "linked_word_ids": [
+        "u03_obsuzhdatsya_verb",
+        "u03_vypolnyatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_dd_gr_04",
+      "unit": 3,
+      "drill_type": "word_deep_dive",
+      "section": "grammar",
+      "page_num": 60,
+      "title": "语法精讲 4：带 -ся 动词表示主体行为或状态变化",
+      "prompt_text": "掌握仅使及物动词变为不及物动词的三类 -ся 动词（起止/情绪/状态变化）。",
+      "answer_ru_stressed": "Разгово́р продолжа́ется. Я удивля́юсь твои́м слова́м. Состоя́ние больно́го улу́чшилось.",
+      "answer_zh": "谈话在继续。我对你的话感到惊讶。病人的状况有所改善。",
+      "grammar_note": "此类动词不具反身/相互/被动义，分三小类：① 开始继续结束（начина́ться, продолжа́ться, конча́ться, прекраща́ться）；② 感觉情绪（ра́доваться, удивля́ться, волнова́ться, беспоко́иться, успока́иваться, обижа́ться）；③ 状态位置变化（поднима́ться, спуска́ться, остана́вливаться, изменя́ться, улучша́ться, увеличиваться, возвраща́ться）。",
+      "linked_word_ids": [
+        "u03_prodolzhatsya_verb",
+        "u03_udivlyatsya_verb",
+        "u03_uluchshatsya_verb",
+        "u03_radovatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_dd_gr_05",
+      "unit": 3,
+      "drill_type": "word_deep_dive",
+      "section": "grammar",
+      "page_num": 64,
+      "title": "语法精讲 5：带 ни- 的否定代词/副词与概括词的否定对应",
+      "prompt_text": "带 ни- 的否定词只用于否定句，并与前置词隔开；对应肯定句中的 все / всё / всегда́。",
+      "answer_ru_stressed": "Никто́ не сдал экза́мены. Он никогда́ не говори́т пра́вды. Ни у кого́ нет э́той кни́ги.",
+      "answer_zh": "谁都没通过考试。他从来不讲实话。谁都没有这本书。",
+      "grammar_note": "1. 带 ни- 词只用于有 не / нет 的否定句；2. 与前置词连用时，前置词置于 ни 和疑问代词之间（ни у кого́, ни о чём, ни с кем）；3. 肯定句的 все, всё, любо́й, вся́кий, везде́, всегда́ 在否定句中相应改为 никто́, ничто́, никако́й, нигде́, никогда́。",
+      "linked_word_ids": [
+        "u03_nikto_pron",
+        "u03_nichto_pron",
+        "u03_nikogda_adv",
+        "u03_nikakoi_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_dd_gr_06",
+      "unit": 3,
+      "drill_type": "word_deep_dive",
+      "section": "grammar",
+      "page_num": 64,
+      "title": "语法精讲 6：带 не- 的否定代词与否定副词无人称句",
+      "prompt_text": "掌握“кому́ + не́кого/не́чего/не́когда/не́куда/не́где + (бы́ло/бу́дет) + 不定式”及肯定对应句型。",
+      "answer_ru_stressed": "Мне не́ о чем вам рассказа́ть. Нам не́где бы́ло сиде́ть. Им есть с кем игра́ть.",
+      "answer_zh": "我没什么给您讲的。我们无处可坐。他们有人一起玩。",
+      "grammar_note": "1. 带 не- 词重音永远在 не- 上，与前置词连用时前置词放在中间（не́ о чем, не́ с кем, не́ у кого）；2. 主体用第三格，谓语用动词不定式，过去时加 бы́ло，将来时加 бу́дет；3. 对应肯定句型为：кому́ + есть (бы́ло, бу́дет) + 疑问词 + 不定式（句中 есть 不可省略）。",
+      "linked_word_ids": [
+        "u03_nechego_pron",
+        "u03_nekogo_pron",
+        "u03_negde_adv",
+        "u03_nekuda_adv"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_dd_gr_07",
+      "unit": 3,
+      "drill_type": "word_deep_dive",
+      "section": "grammar",
+      "page_num": 65,
+      "title": "语法精讲 7：对比 ни о чём vs не́ о чем（Зада́ние 13.1）",
+      "prompt_text": "对比并说明语义区别：Он ни о чём не рассказа́л. / Ему́ не́ о чем бы́ло рассказа́ть.",
+      "answer_ru_stressed": "Он ни о чём не рассказа́л. Ему́ не́ о чем бы́ло рассказа́ть.",
+      "answer_zh": "他什么也没讲。他当时没有什么可讲的。",
+      "grammar_note": "ни о чём не рассказа́л 表示人称句的完全否定（客观上没讲任何事）；ему́ не́ о чем бы́ло рассказа́ть 为无人称句，表示因缺乏客体而无法讲（无话可讲）。",
+      "linked_word_ids": [
+        "u03_nichto_pron",
+        "u03_nechego_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_dd_gr_08",
+      "unit": 3,
+      "drill_type": "word_deep_dive",
+      "section": "grammar",
+      "page_num": 65,
+      "title": "语法精讲 8：对比 никого́ vs не́кого（Зада́ние 13.2）",
+      "prompt_text": "对比并说明语义区别：Я никого́ не спра́шивал. / Мне не́кого бы́ло спра́шивать.",
+      "answer_ru_stressed": "Я никого́ не спра́шивал. Мне не́кого бы́ло спра́шивать.",
+      "answer_zh": "我谁也没问。我当时没有人可以问。",
+      "grammar_note": "Я никого́ не спра́шивал 表示主体没有去问任何人；Мне не́кого бы́ло спра́шивать 表示客观上无人可问。",
+      "linked_word_ids": [
+        "u03_nikto_pron",
+        "u03_nekogo_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_dd_gr_09",
+      "unit": 3,
+      "drill_type": "word_deep_dive",
+      "section": "grammar",
+      "page_num": 65,
+      "title": "语法精讲 9：对比 никогда́ vs не́когда（Зада́ние 13.3）",
+      "prompt_text": "对比并说明语义区别：Я никогда́ не чита́л э́той кни́ги. / Мне не́когда бы́ло чита́ть э́ту кни́гу.",
+      "answer_ru_stressed": "Я никогда́ не чита́л э́той кни́ги. Мне не́когда бы́ло чита́ть э́ту кни́гу.",
+      "answer_zh": "我从来没读过这本书。我当时没时间读这本书。",
+      "grammar_note": "никогда́ 表示时间上“从未”；не́когда 表示“没有时间/抽不出空”，须配第三格主体和不定式。",
+      "linked_word_ids": [
+        "u03_nikogda_adv",
+        "u03_nekogda_adv"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_dd_gr_10",
+      "unit": 3,
+      "drill_type": "word_deep_dive",
+      "section": "grammar",
+      "page_num": 65,
+      "title": "语法精讲 10：对比 нигде́ vs не́где（Зада́ние 13.4）",
+      "prompt_text": "对比并说明语义区别：Мы нигде́ не остана́вливались. / Нам не́где бы́ло остана́вливаться.",
+      "answer_ru_stressed": "Мы нигде́ не остана́вливались. Нам не́где бы́ло остана́вливаться.",
+      "answer_zh": "我们哪儿也没停留。我们当时没有地方可以落脚。",
+      "grammar_note": "нигде́ 表示“在任何地方都不”；не́где 表示“没有地方可（做某事）”。",
+      "linked_word_ids": [
+        "u03_nigde_adv",
+        "u03_negde_adv",
+        "u03_ostanavlivatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_dd_gr_11",
+      "unit": 3,
+      "drill_type": "word_deep_dive",
+      "section": "grammar",
+      "page_num": 65,
+      "title": "语法精讲 11：对比 никуда́ vs не́куда（Зада́ние 13.5）",
+      "prompt_text": "对比并说明语义区别：Он никуда́ не пошёл в воскресе́нье. / Ему́ не́куда бы́ло пойти́ в воскресе́нье.",
+      "answer_ru_stressed": "Он никуда́ не пошёл в воскресе́нье. Ему́ не́куда бы́ло пойти́ в воскресе́нье.",
+      "answer_zh": "星期天他哪儿也没去。星期天他无处可去。",
+      "grammar_note": "никуда́ 表示动作方向上“哪里也不去”；не́куда 表示“没有地方可去”。",
+      "linked_word_ids": [
+        "u03_nikuda_adv",
+        "u03_nekuda_adv"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_dd_gr_12",
+      "unit": 3,
+      "drill_type": "word_deep_dive",
+      "section": "grammar",
+      "page_num": 65,
+      "title": "语法精讲 12：对比 ниотку́да vs не́откуда（Зада́ние 13.6）",
+      "prompt_text": "对比并说明语义区别：Я ниотку́да не жду по́мощи. / Мне не́откуда ждать по́мощи.",
+      "answer_ru_stressed": "Я ниотку́да не жду по́мощи. Мне не́откуда ждать по́мощи.",
+      "answer_zh": "我不指望从任何地方得到帮助。我无处指望得到帮助。",
+      "grammar_note": "ниотку́да 表示“不从任何来源”；не́откуда 表示“没有来源可期待/获得”。",
+      "linked_word_ids": [
+        "u03_neotkuda_adv"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_sb_gr_01",
+      "unit": 3,
+      "drill_type": "sentence_builder",
+      "section": "grammar",
+      "page_num": 61,
+      "title": "连词成句 1（语法 Зада́ние 4.1）",
+      "prompt_text": "Объясне́ния, к, текст, дава́ться, преподава́тель.",
+      "answer_ru_stressed": "Объясне́ния к те́ксту даю́тся преподава́телем.",
+      "answer_zh": "课文的讲解由老师给出。",
+      "grammar_note": "被动意义动词 дава́ться（现在时复数 даю́тся 与主语 объясне́ния 一致）；前置词 к + 第三格 те́ксту；行为主体用第五格 преподава́телем。",
+      "linked_word_ids": [
+        "u03_obsuzhdatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_sb_gr_02",
+      "unit": 3,
+      "drill_type": "sentence_builder",
+      "section": "grammar",
+      "page_num": 61,
+      "title": "连词成句 2（语法 Зада́ние 4.2）",
+      "prompt_text": "Контро́льный, рабо́та, выполня́ться, студе́нты, на, компью́тер.",
+      "answer_ru_stressed": "Контро́льная рабо́та выполня́ется студе́нтами на компью́тере.",
+      "answer_zh": "测验作业由学生们在电脑上完成。",
+      "grammar_note": "客体 контро́льная рабо́та 作主语（阴性单数），被动动词用 выполня́ется，主体用复数第五格 студе́нтами，地点 на компью́тере（第六格）。",
+      "linked_word_ids": [
+        "u03_vypolnyatsya_verb",
+        "u03_kompyuternyi_adj"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_sb_gr_03",
+      "unit": 3,
+      "drill_type": "sentence_builder",
+      "section": "grammar",
+      "page_num": 61,
+      "title": "连词成句 3（语法 Зада́ние 4.3）",
+      "prompt_text": "Ста́роста, выбира́ться, студе́нты, на, группово́й, собра́ние.",
+      "answer_ru_stressed": "Ста́роста выбира́ется студе́нтами на группово́м собра́нии.",
+      "answer_zh": "班长由学生们在班会上选举产生。",
+      "grammar_note": "ста́роста（第一格主语）+ выбира́ется（被动单数）+ студе́нтами（第五格主体）+ на группово́м собра́нии（第六格地点）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u03_sb_gr_04",
+      "unit": 3,
+      "drill_type": "sentence_builder",
+      "section": "grammar",
+      "page_num": 61,
+      "title": "连词成句 4（语法 Зада́ние 4.4）",
+      "prompt_text": "На, уро́к, снача́ла, преподава́тель, объясня́ться, но́вый, грамма́тика, а, пото́м, студе́нты, выполня́ться, упражне́ния.",
+      "answer_ru_stressed": "На уро́ке снача́ла преподава́телем объясня́ется но́вая грамма́тика, а пото́м студе́нтами выполня́ются упражне́ния.",
+      "answer_zh": "课上先由老师讲解新语法，然后由学生们做练习。",
+      "grammar_note": "两个并列被动分句：第一分句主语 но́вая грамма́тика（单数）配 объясня́ется + преподава́телем（第五格）；第二分句主语 упражне́ния（复数）配 выполня́ются + студе́нтами（第五格）。",
+      "linked_word_ids": [
+        "u03_vypolnyatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_sb_gr_05",
+      "unit": 3,
+      "drill_type": "sentence_builder",
+      "section": "grammar",
+      "page_num": 61,
+      "title": "连词成句 5（语法 Зада́ние 4.5）",
+      "prompt_text": "На, встре́ча, с, изве́стный, актёр, зри́тели, задава́ться, интере́сный, вопро́сы.",
+      "answer_ru_stressed": "На встре́че с изве́стным актёром зри́телями задаю́тся интере́сные вопро́сы.",
+      "answer_zh": "在与著名演员的见面会上，观众们提出了有趣的问题。",
+      "grammar_note": "на встре́че（第六格）с изве́стным актёром（第五格）；主语 интере́сные вопро́сы（复数）配 задаю́тся；提问者 зри́телями 用第五格。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u03_sb_gr_06",
+      "unit": 3,
+      "drill_type": "sentence_builder",
+      "section": "grammar",
+      "page_num": 61,
+      "title": "连词成句 6（语法 Зада́ние 4.6）",
+      "prompt_text": "Вели́кий, кита́йский, стена́, ча́сто, посеща́ться, иностра́нный, тури́сты.",
+      "answer_ru_stressed": "Вели́кая кита́йская стена́ ча́сто посеща́ется иностра́нными тури́стами.",
+      "answer_zh": "长城经常有外国游客参观。",
+      "grammar_note": "Вели́кая кита́йская стена́ 作主语（阴性单数），被动动词 посеща́ется，游客 иностра́нными тури́стами 用复数第五格。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_lex_01",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "lexics",
+      "page_num": 57,
+      "title": "汉译俄 1（词汇 Зада́ние 16.1）",
+      "prompt_text": "拥有某种爱好对每个人而言都很重要。",
+      "answer_ru_stressed": "Ка́ждому челове́ку о́чень ва́жно име́ть како́е-нибу́дь хо́бби.",
+      "answer_zh": "拥有某种爱好对每个人而言都很重要。",
+      "grammar_note": "无人称句型 кому́ ва́жно име́ть что（也可说 Име́ть како́е-нибу́дь увлече́ние о́чень ва́жно для ка́ждого челове́ка）；хо́бби 为中性不变格名词。",
+      "linked_word_ids": [
+        "u03_khobbi_noun",
+        "u03_uvlechenie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_lex_02",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "lexics",
+      "page_num": 57,
+      "title": "汉译俄 2（词汇 Зада́ние 16.2）",
+      "prompt_text": "兴趣和爱好给人带来享受，并能让人忘记生活中的烦恼。",
+      "answer_ru_stressed": "Интере́сы и увлече́ния прино́сят челове́ку удово́льствие и помога́ют забы́ть о жи́зненных пробле́мах.",
+      "answer_zh": "兴趣和爱好给人带来享受，并能让人忘记生活中的烦恼。",
+      "grammar_note": "搭配 приноси́ть (доставля́ть) кому́ удово́льствие（给人带来快乐/享受）；забы́ть о чём（忘记……，接第六格）。",
+      "linked_word_ids": [
+        "u03_interes_noun",
+        "u03_uvlechenie_noun",
+        "u03_prinosit_verb",
+        "u03_udovolstvie_noun",
+        "u03_zabyt_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_lex_03",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "lexics",
+      "page_num": 57,
+      "title": "汉译俄 3（词汇 Зада́ние 16.3）",
+      "prompt_text": "我无法想象，若没有音乐自己的生活会是什么样。",
+      "answer_ru_stressed": "Я не представля́ю себе́, како́й была́ бы моя́ жизнь без му́зыки.",
+      "answer_zh": "我无法想象，若没有音乐自己的生活会是什么样。",
+      "grammar_note": "也可套用课文句式 Я не представля́ю свое́й жи́зни без му́зыки；假设语气用 бы + 过去时（была́ бы）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_lex_04",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "lexics",
+      "page_num": 57,
+      "title": "汉译俄 4（词汇 Зада́ние 16.4）",
+      "prompt_text": "清晨的时光最适合跑步和做操。",
+      "answer_ru_stressed": "Ра́ннее у́тро – идеа́льное вре́мя для бе́га и заря́дки.",
+      "answer_zh": "清晨的时光最适合跑步和做操。",
+      "grammar_note": "套用课文表达 ра́ннее у́тро – идеа́льное вре́мя для чего́（做某事的理想时间），бег、заря́дка 用第二格。",
+      "linked_word_ids": [
+        "u03_rannii_adj",
+        "u03_idealnyi_adj",
+        "u03_beg_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_lex_05",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "lexics",
+      "page_num": 57,
+      "title": "汉译俄 5（词汇 Зада́ние 16.5）",
+      "prompt_text": "在户外活动比待在屋子里玩电脑游戏有趣和有益得多。",
+      "answer_ru_stressed": "Находи́ться на приро́де намно́го интере́снее и поле́знее, чем сиде́ть в четырёх стена́х и игра́ть в компью́терные и́гры.",
+      "answer_zh": "在户外活动比待在屋子里玩电脑游戏有趣和有益得多。",
+      "grammar_note": "намно́го + 形容词/副词比较级表示“……得多”；в четырёх стена́х（在四面墙的屋子里）；игра́ть в компью́терные и́гры。",
+      "linked_word_ids": [
+        "u03_namnogo_adv",
+        "u03_kompyuternyi_adj",
+        "u03_igra_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_lex_06",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "lexics",
+      "page_num": 57,
+      "title": "汉译俄 6（词汇 Зада́ние 16.6）",
+      "prompt_text": "我经常从事体育锻炼：根据季节不同去游泳、徒步旅行或参与高山滑雪。",
+      "answer_ru_stressed": "Я регуля́рно занима́юсь спо́ртом: в зави́симости от вре́мени го́да занима́юсь пла́ванием, хожу́ в похо́ды и́ли ката́юсь на го́рных лы́жах.",
+      "answer_zh": "我经常从事体育锻炼：根据季节不同去游泳、徒步旅行或参与高山滑雪。",
+      "grammar_note": "в зави́симости от чего́（根据、取决于……，接第二格）；ходи́ть в похо́ды（去远足）；ката́ться на го́рных лы́жах（滑高山雪）。",
+      "linked_word_ids": [
+        "u03_v_zavisimosti_ot_phrase",
+        "u03_plavanie_noun",
+        "u03_pokhod_noun",
+        "u03_gornyi_adj",
+        "u03_lyzhi_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_lex_07",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "lexics",
+      "page_num": 57,
+      "title": "汉译俄 7（词汇 Зада́ние 16.7）",
+      "prompt_text": "爬山能强健心脏，锻炼双肺。",
+      "answer_ru_stressed": "Прогу́лки в гора́х хорошо́ укрепля́ют се́рдце и трениру́ют лёгкие.",
+      "answer_zh": "爬山能强健心脏，锻炼双肺。",
+      "grammar_note": "укрепля́ть что（强健、巩固）；тренирова́ть что（锻炼）。",
+      "linked_word_ids": [
+        "u03_ukreplyat_verb",
+        "u03_serdtse_noun",
+        "u03_trenirovat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_lex_08",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "lexics",
+      "page_num": 57,
+      "title": "汉译俄 8（词汇 Зада́ние 16.8）",
+      "prompt_text": "从事体育运动后心情愉快，胃口大开。",
+      "answer_ru_stressed": "По́сле заня́тий спо́ртом настрое́ние всегда́ бо́дрое и весёлое, и просыпа́ется во́лчий аппети́т.",
+      "answer_zh": "从事体育运动后心情愉快，胃口大开。",
+      "grammar_note": "固定熟语 во́лчий аппети́т（食欲旺盛）；бо́дрое настрое́ние（精神饱满的心情）。",
+      "linked_word_ids": [
+        "u03_zanyatie_noun",
+        "u03_bodryi_adj",
+        "u03_prosypatsya_verb",
+        "u03_volchii_appetit_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_gr_01",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "grammar",
+      "page_num": 63,
+      "title": "汉译俄 9（语法 Зада́ние 9.1）",
+      "prompt_text": "小男孩儿还不会自己穿衣服，每天早晨都是妈妈给他穿。",
+      "answer_ru_stressed": "Ма́ленький ма́льчик ещё не уме́ет одева́ться сам, ка́ждое у́тро его́ одева́ет ма́ма.",
+      "answer_zh": "小男孩儿还不会自己穿衣服，每天早晨都是妈妈给他穿。",
+      "grammar_note": "对比反身动词 одева́ться（自己穿衣）与及物动词 одева́ть кого́（给别人穿衣）。",
+      "linked_word_ids": [
+        "u03_odevatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_gr_02",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "grammar",
+      "page_num": 63,
+      "title": "汉译俄 10（语法 Зада́ние 9.2）",
+      "prompt_text": "报纸和杂志可以借回家 1 个月。",
+      "answer_ru_stressed": "Газе́ты и журна́лы мо́жно брать домо́й на оди́н ме́сяц (выдаю́тся на дом на ме́сяц).",
+      "answer_zh": "报纸和杂志可以借回家 1 个月。",
+      "grammar_note": "借阅期限用 на + 第四格（на оди́н ме́сяц）；若用被动意味可表达为 Газе́ты и журна́лы выдаю́тся на дом на ме́сяц。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_gr_03",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "grammar",
+      "page_num": 63,
+      "title": "汉译俄 11（语法 Зада́ние 9.3）",
+      "prompt_text": "我习惯用冷水洗脸。",
+      "answer_ru_stressed": "Я привы́к умыва́ться холо́дной водо́й.",
+      "answer_zh": "我习惯用冷水洗脸。",
+      "grammar_note": "反身动词 умыва́ться（给自己洗脸），使用工具/水用第五格 холо́дной водо́й（女生说 Я привы́кла）。",
+      "linked_word_ids": [
+        "u03_umyvatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_gr_04",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "grammar",
+      "page_num": 63,
+      "title": "汉译俄 12（语法 Зада́ние 9.4）",
+      "prompt_text": "我们很久没见面了。",
+      "answer_ru_stressed": "Мы с ва́ми давно́ не ви́делись.",
+      "answer_zh": "我们很久没见面了。",
+      "grammar_note": "相互意义动词 ви́деться（见面），主语可用 мы 或 мы с тобо́й / мы с ва́ми。",
+      "linked_word_ids": [
+        "u03_videtsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_gr_05",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "grammar",
+      "page_num": 63,
+      "title": "汉译俄 13（语法 Зада́ние 9.5）",
+      "prompt_text": "这个超市早上 9 点开门，晚上 9 点关门。",
+      "answer_ru_stressed": "Э́тот суперма́ркет открыва́ется в де́вять часо́в утра́ и закрыва́ется в де́вять часо́в ве́чера.",
+      "answer_zh": "这个超市早上 9 点开门，晚上 9 点关门。",
+      "grammar_note": "不及物动词 открыва́ться（开门/营业）、закрыва́ться（关门/歇业）表示主体自身状态变化。",
+      "linked_word_ids": [
+        "u03_otkryvatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_gr_06",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "grammar",
+      "page_num": 63,
+      "title": "汉译俄 14（语法 Зада́ние 9.6）",
+      "prompt_text": "寒假持续了 5 周。",
+      "answer_ru_stressed": "Зи́мние кани́кулы продолжа́лись пять неде́ль.",
+      "answer_zh": "寒假持续了 5 周。",
+      "grammar_note": "表示起止持续的 -ся 动词 продолжа́ться；持续时间用第四格（без предлога）：пять неде́ль。",
+      "linked_word_ids": [
+        "u03_prodolzhatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_gr_07",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "grammar",
+      "page_num": 66,
+      "title": "汉译俄 15（语法 Зада́ние 16.1）",
+      "prompt_text": "没有什么可以令她高兴的。",
+      "answer_ru_stressed": "Ей не́чему ра́доваться (ничто́ не мо́жет её обра́довать).",
+      "answer_zh": "没有什么可以令她高兴的。",
+      "grammar_note": "ра́доваться чему́（对……高兴，接第三格），否定词 не́чего 的第三格为 не́чему。",
+      "linked_word_ids": [
+        "u03_nechego_pron",
+        "u03_radovatsya_verb",
+        "u03_nichto_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_gr_08",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "grammar",
+      "page_num": 66,
+      "title": "汉译俄 16（语法 Зада́ние 16.2）",
+      "prompt_text": "假期我哪儿也不去，因为无处可去。",
+      "answer_ru_stressed": "На кани́кулах я никуда́ не пое́ду, потому́ что мне не́куда е́хать.",
+      "answer_zh": "假期我哪儿也不去，因为无处可去。",
+      "grammar_note": "同句对比 никуда́ не пое́ду（人称句，动作未去任何地方）与 мне не́куда е́хать（无人称句，客观无处可去）。",
+      "linked_word_ids": [
+        "u03_nikuda_adv",
+        "u03_nekuda_adv"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_gr_09",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "grammar",
+      "page_num": 66,
+      "title": "汉译俄 17（语法 Зада́ние 16.3）",
+      "prompt_text": "别以为我无事可做，我有事可做。",
+      "answer_ru_stressed": "Не ду́майте, что мне не́чего де́лать: мне есть что де́лать.",
+      "answer_zh": "别以为我无事可做，我有事可做。",
+      "grammar_note": "对比否定无人称句 мне не́чего де́лать 与肯定对应句 мне есть что де́лать（есть 不可省略）。",
+      "linked_word_ids": [
+        "u03_nechego_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_gr_10",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "grammar",
+      "page_num": 66,
+      "title": "汉译俄 18（语法 Зада́ние 16.4）",
+      "prompt_text": "我没时间准备考试。",
+      "answer_ru_stressed": "Мне не́когда гото́виться к экза́мену.",
+      "answer_zh": "我没时间准备考试。",
+      "grammar_note": "не́когда（没时间）构成无人称句，主体用第三格 мне，后接动词不定式 гото́виться к чему́。",
+      "linked_word_ids": [
+        "u03_nekogda_adv"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_gr_11",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "grammar",
+      "page_num": 66,
+      "title": "汉译俄 19（语法 Зада́ние 16.5）",
+      "prompt_text": "有人和我一起去车站接妮娜。",
+      "answer_ru_stressed": "Мне есть с кем пойти́ на вокза́л встре́тить Ни́ну.",
+      "answer_zh": "有人和我一起去车站接妮娜。",
+      "grammar_note": "肯定无人称句型 кому́ + есть + 前置词 + 疑问词 + 不定式（мне есть с кем пойти́）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_gr_12",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "grammar",
+      "page_num": 66,
+      "title": "汉译俄 20（语法 Зада́ние 16.6）",
+      "prompt_text": "任何时候，对任何人都不要讲这件事。",
+      "answer_ru_stressed": "Никогда́ и никому́ не расска́зывай об э́том.",
+      "answer_zh": "任何时候，对任何人都不要讲这件事。",
+      "grammar_note": "多个带 ни- 的否定词可并列用于同一个否定句中（никогда́, никому́ + не）。",
+      "linked_word_ids": [
+        "u03_nikogda_adv",
+        "u03_nikto_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_gr_13",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "grammar",
+      "page_num": 66,
+      "title": "汉译俄 21（语法 Зада́ние 16.7）",
+      "prompt_text": "我们无从打听到他的地址，谁都不认识他。",
+      "answer_ru_stressed": "Нам не́откуда узна́ть его́ а́дрес: никто́ его́ не зна́ет.",
+      "answer_zh": "我们无从打听到他的地址，谁都不认识他。",
+      "grammar_note": "“无从/没有人可以问到”用 не́ у кого（前置词 у 置于 не 和 кого 之间）或 не́откуда；后半句用 никто́ не зна́ет。",
+      "linked_word_ids": [
+        "u03_nekogo_pron",
+        "u03_neotkuda_adv",
+        "u03_nikto_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u03_tr_gr_14",
+      "unit": 3,
+      "drill_type": "zh_to_ru",
+      "section": "grammar",
+      "page_num": 66,
+      "title": "汉译俄 22（语法 Зада́ние 16.8）",
+      "prompt_text": "我们谁也没有怀疑你的才能，你会成为一名真正的记者的。",
+      "answer_ru_stressed": "Никто́ из нас не сомнева́лся в твои́х спосо́бностях: ты ста́нешь настоя́щим журнали́стом.",
+      "answer_zh": "我们谁也没有怀疑你的才能，你会成为一名真正的记者的。",
+      "grammar_note": "“我们谁也没有”用 никто́ из нас；сомнева́ться в чём（怀疑某事，接第六格）；стать кем（成为……，接第五格）。",
+      "linked_word_ids": [
+        "u03_nikto_pron"
+      ],
+      "audio_path": null
+    }
+  ]
+}
