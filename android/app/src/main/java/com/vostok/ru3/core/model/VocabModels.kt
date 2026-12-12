@@ -1,5 +1,9 @@
 package com.vostok.ru3.core.model
 
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
@@ -156,15 +160,19 @@ data class Word(
 )
 
 /** FSRS card state stored in mutable `user_progress.db`. */
+@Entity(
+    tableName = "review_cards",
+    indices = [Index(value = ["state", "due_at"], name = "idx_review_cards_due")]
+)
 data class ReviewCard(
-    val wordId: String,
-    val stability: Double = 0.0,
-    val difficulty: Double = 5.0,
-    val elapsedDays: Int = 0,
-    val scheduledDays: Int = 0,
-    val reps: Int = 0,
-    val lapses: Int = 0,
-    val state: Int = 0,
-    val dueAt: Long,
-    val lastReviewAt: Long? = null
+    @PrimaryKey @ColumnInfo(name = "word_id") val wordId: String,
+    @ColumnInfo(defaultValue = "0.0") val stability: Double = 0.0,
+    @ColumnInfo(defaultValue = "5.0") val difficulty: Double = 5.0,
+    @ColumnInfo(name = "elapsed_days", defaultValue = "0") val elapsedDays: Int = 0,
+    @ColumnInfo(name = "scheduled_days", defaultValue = "0") val scheduledDays: Int = 0,
+    @ColumnInfo(defaultValue = "0") val reps: Int = 0,
+    @ColumnInfo(defaultValue = "0") val lapses: Int = 0,
+    @ColumnInfo(defaultValue = "0") val state: Int = 0,
+    @ColumnInfo(name = "due_at") val dueAt: Long = 0L,
+    @ColumnInfo(name = "last_review_at") val lastReviewAt: Long? = null
 )
