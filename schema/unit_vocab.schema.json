@@ -1,0 +1,312 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vostok-ru3.local/schema/unit_vocab.schema.json",
+  "title": "Vostok Russian 3 Unit Vocabulary Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "unit_number",
+    "unit_title_ru",
+    "unit_title_zh",
+    "source_pdf_pages",
+    "words"
+  ],
+  "properties": {
+    "unit_number": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 12
+    },
+    "unit_title_ru": {
+      "type": "string",
+      "minLength": 1
+    },
+    "unit_title_zh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_pdf_pages": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "minItems": 1
+    },
+    "words": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/word"
+      }
+    }
+  },
+  "$defs": {
+    "case_map": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["nom", "gen", "dat", "acc", "ins", "pre"],
+      "properties": {
+        "nom": { "type": ["string", "null"] },
+        "gen": { "type": ["string", "null"] },
+        "dat": { "type": ["string", "null"] },
+        "acc": { "type": ["string", "null"] },
+        "ins": { "type": ["string", "null"] },
+        "pre": { "type": ["string", "null"] }
+      }
+    },
+    "short_forms_map": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["m", "f", "n", "pl"],
+      "properties": {
+        "m": { "type": ["string", "null"] },
+        "f": { "type": ["string", "null"] },
+        "n": { "type": ["string", "null"] },
+        "pl": { "type": ["string", "null"] }
+      }
+    },
+    "degree_forms": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["simple", "compound"],
+      "properties": {
+        "simple": { "type": ["string", "null"] },
+        "compound": { "type": ["string", "null"] }
+      }
+    },
+    "noun_morphology": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["gender", "animacy", "indeclinable", "singular", "plural"],
+      "properties": {
+        "gender": { "type": "string", "enum": ["m", "f", "n", "pl"] },
+        "animacy": { "type": "string", "enum": ["animate", "inanimate"] },
+        "indeclinable": { "type": "boolean" },
+        "singular": {
+          "oneOf": [
+            { "$ref": "#/$defs/case_map" },
+            { "type": "null" }
+          ]
+        },
+        "plural": {
+          "oneOf": [
+            { "$ref": "#/$defs/case_map" },
+            { "type": "null" }
+          ]
+        }
+      }
+    },
+    "adj_morphology": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["declension", "short_forms", "comparative", "superlative"],
+      "properties": {
+        "declension": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["m", "f", "n", "pl"],
+          "properties": {
+            "m": { "$ref": "#/$defs/case_map" },
+            "f": { "$ref": "#/$defs/case_map" },
+            "n": { "$ref": "#/$defs/case_map" },
+            "pl": { "$ref": "#/$defs/case_map" }
+          }
+        },
+        "short_forms": {
+          "oneOf": [
+            { "$ref": "#/$defs/short_forms_map" },
+            { "type": "null" }
+          ]
+        },
+        "comparative": { "$ref": "#/$defs/degree_forms" },
+        "superlative": { "$ref": "#/$defs/degree_forms" }
+      }
+    },
+    "adv_morphology": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["comparative", "superlative"],
+      "properties": {
+        "comparative": { "$ref": "#/$defs/degree_forms" },
+        "superlative": { "$ref": "#/$defs/degree_forms" }
+      }
+    },
+    "verb_government": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["pattern", "case", "note_zh"],
+      "properties": {
+        "pattern": { "type": "string" },
+        "case": { "type": "string" },
+        "note_zh": { "type": "string" }
+      }
+    },
+    "verb_morphology": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "aspect",
+        "aspect_pair",
+        "government",
+        "conjugation_type",
+        "present_or_future",
+        "past",
+        "imperative",
+        "participles",
+        "gerunds"
+      ],
+      "properties": {
+        "aspect": { "type": "string", "enum": ["impf", "pf", "biaspectual"] },
+        "aspect_pair": { "type": ["string", "null"] },
+        "government": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/verb_government" }
+        },
+        "conjugation_type": { "type": ["string", "null"] },
+        "present_or_future": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["sg1", "sg2", "sg3", "pl1", "pl2", "pl3"],
+          "properties": {
+            "sg1": { "type": ["string", "null"] },
+            "sg2": { "type": ["string", "null"] },
+            "sg3": { "type": ["string", "null"] },
+            "pl1": { "type": ["string", "null"] },
+            "pl2": { "type": ["string", "null"] },
+            "pl3": { "type": ["string", "null"] }
+          }
+        },
+        "past": { "$ref": "#/$defs/short_forms_map" },
+        "imperative": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["sg", "pl"],
+          "properties": {
+            "sg": { "type": ["string", "null"] },
+            "pl": { "type": ["string", "null"] }
+          }
+        },
+        "participles": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "active_present",
+            "active_past",
+            "passive_present",
+            "passive_past",
+            "passive_past_short"
+          ],
+          "properties": {
+            "active_present": { "type": ["string", "null"] },
+            "active_past": { "type": ["string", "null"] },
+            "passive_present": { "type": ["string", "null"] },
+            "passive_past": { "type": ["string", "null"] },
+            "passive_past_short": {
+              "oneOf": [
+                { "$ref": "#/$defs/short_forms_map" },
+                { "type": "null" }
+              ]
+            }
+          }
+        },
+        "gerunds": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["impf", "pf"],
+          "properties": {
+            "impf": { "type": ["string", "null"] },
+            "pf": { "type": ["string", "null"] }
+          }
+        }
+      }
+    },
+    "phrase": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "ru_stressed", "zh", "audio_path", "source"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+        "ru_stressed": { "type": "string", "minLength": 1 },
+        "zh": { "type": "string", "minLength": 1 },
+        "audio_path": { "type": ["string", "null"] },
+        "source": {
+          "type": "string",
+          "enum": ["dialogue", "text", "exercise", "wordlist", "grammar"]
+        }
+      }
+    },
+    "example": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "ru_stressed", "zh", "source", "speaker_gender", "page_num", "audio_path"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+        "ru_stressed": { "type": "string", "minLength": 1 },
+        "zh": { "type": "string" },
+        "source": {
+          "type": "string",
+          "enum": ["dialogue", "text", "exercise", "wordlist"]
+        },
+        "speaker_gender": {
+          "type": ["string", "null"],
+          "enum": ["f", "m", null]
+        },
+        "page_num": {
+          "type": ["integer", "null"],
+          "minimum": 1
+        },
+        "audio_path": { "type": ["string", "null"] }
+      }
+    },
+    "word": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "unit",
+        "lemma",
+        "lemma_stressed",
+        "pos",
+        "meaning_zh",
+        "textbook_note",
+        "audio_path",
+        "morphology_verified",
+        "morphology",
+        "phrases",
+        "examples"
+      ],
+      "properties": {
+        "id": { "type": "string", "pattern": "^u[0-9]{2}_[a-z0-9_]+$" },
+        "unit": { "type": "integer", "minimum": 1, "maximum": 12 },
+        "lemma": { "type": "string", "minLength": 1 },
+        "lemma_stressed": { "type": "string", "minLength": 1 },
+        "pos": {
+          "type": "string",
+          "enum": ["noun", "verb", "adj", "adv", "prep", "conj", "pron", "num", "phrase", "other"]
+        },
+        "meaning_zh": { "type": "string", "minLength": 1 },
+        "textbook_note": { "type": ["string", "null"] },
+        "audio_path": { "type": ["string", "null"] },
+        "morphology_verified": { "type": "boolean" },
+        "morphology": {
+          "type": ["object", "null"],
+          "additionalProperties": false,
+          "properties": {
+            "noun": { "$ref": "#/$defs/noun_morphology" },
+            "adj": { "$ref": "#/$defs/adj_morphology" },
+            "adv": { "$ref": "#/$defs/adv_morphology" },
+            "verb": { "$ref": "#/$defs/verb_morphology" }
+          }
+        },
+        "phrases": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/phrase" }
+        },
+        "examples": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/example" }
+        }
+      }
+    }
+  }
+}

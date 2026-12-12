@@ -1,0 +1,25 @@
+# Textbook & large generated media
+docs/textbook/*.pdf
+data/pages/
+data/audio/
+data/processed/*.db
+
+# Python environment & cache
+pipeline/.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Android / Gradle build artifacts
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+*.apk
+*.aab
+
+# OS artifacts
+.DS_Store
+Thumbs.db

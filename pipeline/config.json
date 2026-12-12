@@ -1,0 +1,17 @@
+{
+  "textbook_pdf": "C:\\Users\\Jinbao\\Downloads\\Documents\\大学俄语东方（新版）学生用书3.pdf",
+  "render_dpi": 180,
+  "tts": {
+    "word_voice": "ru-RU-SvetlanaNeural",
+    "dialogue_female_voice": "ru-RU-SvetlanaNeural",
+    "dialogue_male_voice": "ru-RU-DmitryNeural",
+    "format": "mp3"
+  },
+  "paths": {
+    "raw_dir": "data/raw",
+    "pages_dir": "data/pages",
+    "processed_dir": "data/processed",
+    "audio_dir": "data/audio",
+    "android_assets_dir": "android/app/src/main/assets"
+  }
+}
