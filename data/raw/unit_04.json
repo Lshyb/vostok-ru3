@@ -6868,6 +6868,298 @@
           "audio_path": null
         }
       ]
+    },
+    {
+      "id": "u04_astrakhan_noun",
+      "unit": 4,
+      "lemma": "Астрахань",
+      "lemma_stressed": "А́страхань",
+      "pos": "noun",
+      "meaning_zh": "阿斯特拉罕",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": null,
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": [
+        {
+          "id": "u04_d2_08",
+          "ru_stressed": "— Ну, хотя́ бы Каза́нский Кремль, ещё великоле́пный па́мятник на ме́сте боёв в Волгогра́де. А в Астраха́ни, где зако́нчилось на́ше путеше́ствие, мы посмотре́ли карти́нную галере́ю. Я да́же не ду́мала, что там сто́лько рабо́т изве́стных мастеро́в!",
+          "zh": "——比如喀山克里姆林宫，还有伏尔加格勒战役遗址上宏伟的纪念碑。在我们的旅程终点阿斯特拉罕，我们参观了美术馆。我甚至没想到那里有那么多著名大师的作品！",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 69,
+          "audio_path": null
+        }
+      ],
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      }
+    },
+    {
+      "id": "u04_venetsiya_noun",
+      "unit": 4,
+      "lemma": "Венеция",
+      "lemma_stressed": "Вене́ция",
+      "pos": "noun",
+      "meaning_zh": "威尼斯",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": null,
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": [],
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      }
+    },
+    {
+      "id": "u04_vladimir_noun",
+      "unit": 4,
+      "lemma": "Владимир",
+      "lemma_stressed": "Влади́мир",
+      "pos": "noun",
+      "meaning_zh": "弗拉基米尔（市）",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": null,
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": [],
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      }
+    },
+    {
+      "id": "u04_volgograd_noun",
+      "unit": 4,
+      "lemma": "Волгоград",
+      "lemma_stressed": "Волгогра́д",
+      "pos": "noun",
+      "meaning_zh": "伏尔加格勒",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": null,
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": [
+        {
+          "id": "u04_d2_06",
+          "ru_stressed": "— Всё прекра́сно! Мы побыва́ли в Каза́ни, Улья́новске, Волгогра́де... Ви́дели мно́го истори́ческих мест.",
+          "zh": "——一切都棒极了！我们去了喀山、乌里扬诺夫斯克、伏尔加格勒……看到了许多历史名胜。",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 69,
+          "audio_path": null
+        },
+        {
+          "id": "u04_d2_08",
+          "ru_stressed": "— Ну, хотя́ бы Каза́нский Кремль, ещё великоле́пный па́мятник на ме́сте боёв в Волгогра́де. А в Астраха́ни, где зако́нчилось на́ше путеше́ствие, мы посмотре́ли карти́нную галере́ю. Я да́же не ду́мала, что там сто́лько рабо́т изве́стных мастеро́в!",
+          "zh": "——比如喀山克里姆林宫，还有伏尔加格勒战役遗址上宏伟的纪念碑。在我们的旅程终点阿斯特拉罕，我们参观了美术馆。我甚至没想到那里有那么多著名大师的作品！",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 69,
+          "audio_path": null
+        }
+      ],
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      }
+    },
+    {
+      "id": "u04_isaakievsky_sobor_phrase",
+      "unit": 4,
+      "lemma": "Исаакиевский собор",
+      "lemma_stressed": "Исаа́киевский собо́р",
+      "pos": "phrase",
+      "meaning_zh": "伊萨基耶夫大教堂",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": null,
+      "morphology_verified": false,
+      "phrases": [
+        {
+          "id": "u04_p226",
+          "ru_stressed": "Исаа́киевский собо́р",
+          "zh": "伊萨基耶夫大教堂",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": "u04_kazansky_sobor_phrase",
+      "unit": 4,
+      "lemma": "Казанский собор",
+      "lemma_stressed": "Каза́нский собо́р",
+      "pos": "phrase",
+      "meaning_zh": "喀山大教堂",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": null,
+      "morphology_verified": false,
+      "phrases": [
+        {
+          "id": "u04_p227",
+          "ru_stressed": "Каза́нский собо́р",
+          "zh": "喀山大教堂",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": "u04_kazan_noun",
+      "unit": 4,
+      "lemma": "Казань",
+      "lemma_stressed": "Каза́нь",
+      "pos": "noun",
+      "meaning_zh": "喀山",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": null,
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": [],
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      }
+    },
+    {
+      "id": "u04_neva_noun",
+      "unit": 4,
+      "lemma": "Нева",
+      "lemma_stressed": "Нева́",
+      "pos": "noun",
+      "meaning_zh": "涅瓦河",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": null,
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": [
+        {
+          "id": "u04_d1_01",
+          "ru_stressed": "— До́брый день! Я аге́нт туристи́ческой фи́рмы «Нева́». Что вас интересу́ет?",
+          "zh": "——您好！我是“涅瓦”旅行社的代理。您对什么感兴趣？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 68,
+          "audio_path": null
+        },
+        {
+          "id": "u04_t1_01",
+          "ru_stressed": "Санкт-Петербу́рг — оди́н из са́мых краси́вых городо́в в Евро́пе. Он нахо́дится на се́веро-за́паде Росси́и на реке́ Неве́. Основа́л э́тот го́род ру́сский царь Пётр I в 1703 году́.",
+          "zh": "圣彼得堡是欧洲最美丽的城市之一。它位于俄罗斯西北部的涅瓦河畔。俄国沙皇彼得一世于1703年创建了这座城市。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 74,
+          "audio_path": null
+        },
+        {
+          "id": "u04_t1_11",
+          "ru_stressed": "Туристи́ческий маршру́т, как пра́вило, включа́ет знамени́тые собо́ры Петербу́рга: Исаа́киевский и Каза́нский, па́мятник Петру́ Вели́кому, Ле́тний сад, мосты́ че́рез Неву́, Фонта́нку и мно́гое друго́е.",
+          "zh": "旅游路线通常包括彼得堡著名的大教堂——伊萨基耶夫大教堂和喀山大教堂，彼得大帝纪念碑，夏园，以及横跨涅瓦河、丰坦卡河的桥梁等等。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 74,
+          "audio_path": null
+        },
+        {
+          "id": "u04_ex_10",
+          "ru_stressed": "Вы са́ми себе́ хозя́ева. Невозмо́жно опозда́ть, вы са́ми выбира́ете себе́ маршру́т: уви́дели краси́вый пейза́ж — останови́лись полюбова́ться, понра́вился како́й-то го́род — про́жили с удово́льствием день-друго́й.",
+          "zh": "你们完全自己做主。不会迟到，自己选择路线：看到美丽的风景就停下来欣赏，喜欢某个城市就惬意地住上一两天。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 73,
+          "audio_path": null
+        }
+      ],
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      }
+    },
+    {
+      "id": "u04_suzdal_noun",
+      "unit": 4,
+      "lemma": "Суздаль",
+      "lemma_stressed": "Су́здаль",
+      "pos": "noun",
+      "meaning_zh": "苏兹达里",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": null,
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": [],
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      }
+    },
+    {
+      "id": "u04_ulyanovsk_noun",
+      "unit": 4,
+      "lemma": "Ульяновск",
+      "lemma_stressed": "Улья́новск",
+      "pos": "noun",
+      "meaning_zh": "乌里扬诺夫斯克",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": null,
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": [],
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      }
+    },
+    {
+      "id": "u04_fontanka_noun",
+      "unit": 4,
+      "lemma": "Фонтанка",
+      "lemma_stressed": "Фонта́нка",
+      "pos": "noun",
+      "meaning_zh": "丰坦卡河",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": null,
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": [],
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      }
+    },
+    {
+      "id": "u04_yunesko_noun",
+      "unit": 4,
+      "lemma": "ЮНЕСКО",
+      "lemma_stressed": "ЮНЕ́СКО",
+      "pos": "noun",
+      "meaning_zh": "联合国教科文组织",
+      "textbook_note": "总词表补录 (Словарь)",
+      "audio_path": null,
+      "morphology_verified": false,
+      "phrases": [],
+      "examples": []
     }
   ]
 }
