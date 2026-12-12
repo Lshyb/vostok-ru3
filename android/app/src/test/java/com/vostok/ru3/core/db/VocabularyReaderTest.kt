@@ -2,6 +2,7 @@ package com.vostok.ru3.core.db
 
 import androidx.sqlite.driver.bundled.BundledSQLiteDriver
 import androidx.sqlite.execSQL
+import com.vostok.ru3.core.audio.lessonAudioUri
 import com.vostok.ru3.core.quiz.Category
 import com.vostok.ru3.core.quiz.QuizEngine
 import com.vostok.ru3.core.questions
@@ -53,7 +54,9 @@ class VocabularyReaderTest {
                 assertEquals(2, reader.search("", unit = 0).size)
                 assertTrue(reader.search("книга", unit = 2).isEmpty())
                 assertTrue(reader.search("\" OR *").isEmpty())
-                assertEquals("u01_sb_1", reader.examDrills(1).single().id)
+                val drill = reader.examDrills(1).single()
+                assertEquals("u01_sb_1", drill.id)
+                assertEquals("asset:///audio/drills/u01_sb_1.mp3", lessonAudioUri(drill.audioPath))
                 assertEquals(listOf("u01_book", "u02_read"), reader.examDrills(null).single().linkedWordIds)
                 assertNull(reader.word("unknown"))
             }
@@ -62,10 +65,25 @@ class VocabularyReaderTest {
         }
     }
 
+    @Test fun acceptOnlyPackagedLessonAudio() {
+        for (directory in listOf("words", "phrases", "examples", "drills")) {
+            val path = "audio/$directory/u01_test_00.mp3"
+            assertEquals("asset:///$path", lessonAudioUri(path))
+        }
+        for (invalid in listOf(
+            null, "", "audio/drills/../other.mp3", "audio/drills/%2e%2e.mp3",
+            "audio/other/u01.mp3", "audio/drills/u01.wav", "audio/drills/u01.mp3?extra",
+            "https://example.com/audio/drills/u01.mp3", "file:///audio/drills/u01.mp3",
+        )) assertNull(lessonAudioUri(invalid))
+    }
+
     @Test fun inspectPackagedLessonWhenAvailable() = runTest {
         val asset = File("src/main/assets/vostok_ru3.db")
         if (!asset.exists()) return@runTest
         VocabularyReader.openFile(asset).use { reader ->
+            for (drill in reader.examDrills(null)) {
+                drill.audioPath?.let { assertNotNull(drill.id, lessonAudioUri(it)) }
+            }
             val words = reader.unit(1)
             assertEquals(reader.units().first { it.number == 1 }.wordCount, words.size)
             assertTrue(words.isNotEmpty())

@@ -14,8 +14,9 @@ class OfflineAudioPlayer(context: Context) : Closeable {
     private var closed = false
 
     fun play(audioPath: String?): Boolean {
-        if (closed || audioPath == null || !validPath.matches(audioPath)) return false
-        player.setMediaItem(MediaItem.fromUri("asset:///$audioPath"))
+        if (closed) return false
+        val uri = lessonAudioUri(audioPath) ?: return false
+        player.setMediaItem(MediaItem.fromUri(uri))
         player.prepare()
         player.play()
         return true
@@ -34,8 +35,9 @@ class OfflineAudioPlayer(context: Context) : Closeable {
             player.release()
         }
     }
-
-    private companion object {
-        val validPath = Regex("audio/(words|phrases|examples)/[a-z0-9_]+\\.mp3")
-    }
 }
+
+private val lessonAudioPath = Regex("audio/(words|phrases|examples|drills)/[a-z0-9_]+\\.mp3")
+
+internal fun lessonAudioUri(path: String?): String? =
+    path?.takeIf(lessonAudioPath::matches)?.let { "asset:///$it" }

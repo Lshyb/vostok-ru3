@@ -29,6 +29,12 @@
 
 ## 3. 最近一次交接记录
 
+### 2026-12-12 · Codex · 练习音频回归（feat/pipeline-core，基于 e02368e）
+
+- 修复播放器拒绝 `audio/drills/*.mp3` 的问题。仍只允许四类本地 MP3 路径，新增数据库映射、合法路径和非法输入测试。
+- 使用已构建 debug APK 内的 8 课词库临时替换独立工作树测试资产，在 android/ 执行 `.\gradlew.bat testDebugUnitTest test --offline`，Debug / Release 各 15 项通过，测试后还原资产。879 条练习路径均通过，未在设备上试听。
+- 待主线当前任务完成后合入、重打 APK，在三种专项练习各试听一条。现有 APK 未包含此修复。
+
 ### 2026-12-12 · Antigravity · 第 1–8 课全量扩展 + 考题中心 + 官方原版录音 APK 打包
 
 - **完成方**：Antigravity (Pro)（接管 Codex 额度耗尽后的全部工作）
