@@ -9,11 +9,14 @@ import com.vostok.ru3.core.audio.OfflineAudioPlayer
 import com.vostok.ru3.core.db.ProgressDatabase
 import com.vostok.ru3.core.db.UnitInfo
 import com.vostok.ru3.core.db.VocabularyReader
+import com.vostok.ru3.core.model.ExamDrill
 import com.vostok.ru3.core.model.ReviewCard
 import com.vostok.ru3.core.model.Word
 import com.vostok.ru3.core.quiz.QuizEngine
 import com.vostok.ru3.core.review.QuizMode
 import com.vostok.ru3.core.review.Rating
+import com.vostok.ru3.ui.ExamDrillType
+import com.vostok.ru3.ui.ExamDrillsUiState
 import com.vostok.ru3.ui.FsrsRating
 import com.vostok.ru3.ui.GrammarCategory
 import com.vostok.ru3.ui.GrammarQuizUiState
@@ -38,23 +41,35 @@ class VostokMainViewModel(application: Application) : AndroidViewModel(applicati
     private val study = MutableStateFlow(StudyUiState(unitNumber = 1, cards = emptyList()))
     private val vocab = MutableStateFlow(VocabUiState())
     private val grammar = MutableStateFlow(GrammarQuizUiState())
+    private val examDrills = MutableStateFlow(ExamDrillsUiState())
     private val progress = MutableStateFlow(ProgressUiState(streakDays = 0))
+    private val detailWord = MutableStateFlow<Word?>(null)
     private val error = MutableStateFlow<String?>(null)
 
     val studyUiState = study.asStateFlow()
     val vocabUiState = vocab.asStateFlow()
     val grammarQuizUiState = grammar.asStateFlow()
+    val examDrillsUiState = examDrills.asStateFlow()
     val progressUiState = progress.asStateFlow()
+    val activeDetailWord = detailWord.asStateFlow()
     val errorMessage = error.asStateFlow()
 
     val callbacks = VostokUiCallbacks(
-        onPlayAudio = ::onPlayAudio, onToggleBookmark = ::onToggleBookmark,
-        onRateCard = ::onRateCard, onSelectStudyMode = ::onSelectStudyMode,
-        onToggleStress = ::onToggleStress, onSelectStudyOption = ::onSelectStudyOption,
-        onRevealStudyCard = ::onRevealStudyCard, onSelectUnit = ::onSelectUnit,
-        onVocabQueryChange = ::onVocabQueryChange, onSelectPosFilter = ::onSelectPosFilter,
+        onPlayAudio = ::onPlayAudio,
+        onToggleBookmark = ::onToggleBookmark,
+        onRateCard = ::onRateCard,
+        onSelectStudyMode = ::onSelectStudyMode,
+        onToggleStress = ::onToggleStress,
+        onSelectStudyOption = ::onSelectStudyOption,
+        onRevealStudyCard = ::onRevealStudyCard,
+        onSelectUnit = ::onSelectUnit,
+        onVocabQueryChange = ::onVocabQueryChange,
+        onSelectPosFilter = ::onSelectPosFilter,
         onSelectGrammarCategory = ::onSelectGrammarCategory,
-        onSelectQuizOption = ::onSelectQuizOption, onNextQuizQuestion = ::onNextQuizQuestion
+        onSelectQuizOption = ::onSelectQuizOption,
+        onNextQuizQuestion = ::onNextQuizQuestion,
+        onSelectExamDrillType = ::onSelectExamDrillType,
+        onOpenWordById = ::onOpenWordById
     )
 
     private val database = ProgressDatabase.open(application)
@@ -62,6 +77,8 @@ class VostokMainViewModel(application: Application) : AndroidViewModel(applicati
     private var reader: VocabularyReader? = null
     private var player: OfflineAudioPlayer? = null
     private var allWords = emptyMap<String, Word>()
+    private var allDrills = emptyList<ExamDrill>()
+    private var loadedUnitNumbers = listOf(1)
     private var cards = emptyMap<String, ReviewCard>()
     private var searchJob: Job? = null
     private var sessionJob: Job? = null
@@ -84,7 +101,12 @@ class VostokMainViewModel(application: Application) : AndroidViewModel(applicati
             val source = VocabularyReader.open(application)
             reader = source
             val info = source.units()
+            loadedUnitNumbers = info.map { it.number }.ifEmpty { listOf(1) }
             allWords = info.flatMap { source.unit(it.number) }.associateBy { it.id }
+            allDrills = source.examDrills(null)
+            study.update { it.copy(loadedUnits = loadedUnitNumbers) }
+            vocab.update { it.copy(loadedUnits = loadedUnitNumbers) }
+            examDrills.update { it.copy(loadedUnits = loadedUnitNumbers) }
             observeProgress(info)
         }
     }
@@ -120,7 +142,11 @@ class VostokMainViewModel(application: Application) : AndroidViewModel(applicati
         }
     }
 
-    private fun pool() = allWords.values.filter { it.unit == vocab.value.selectedUnit }
+    private fun pool(): List<Word> {
+        val unit = vocab.value.selectedUnit
+        return if (unit == 0) allWords.values.toList()
+        else allWords.values.filter { it.unit == unit }
+    }
 
     private fun refreshDeck() {
         sessionJob?.cancel()
@@ -136,22 +162,67 @@ class VostokMainViewModel(application: Application) : AndroidViewModel(applicati
         }
     }
 
+    /** unit == 0 selects all loaded units (全书串联模式). */
     fun onSelectUnit(unit: Int) {
-        if (unit !in 1..12) return
+        if (unit !in 0..12) return
         vocab.update { it.copy(selectedUnit = unit, words = emptyList()) }
-        study.update { it.copy(unitNumber = unit, cards = emptyList(), currentIndex = 0,
-            selectedOptionIndex = null, isRevealed = false) }
+        study.update {
+            it.copy(
+                unitNumber = unit,
+                cards = emptyList(),
+                currentIndex = 0,
+                selectedOptionIndex = null,
+                isRevealed = false
+            )
+        }
         refreshVocab()
         refreshDeck()
+        refreshDrills()
         onSelectGrammarCategory(grammar.value.selectedCategory)
+    }
+
+    private fun refreshDrills() {
+        val unit = vocab.value.selectedUnit
+        val selectedType = examDrills.value.selectedType
+        val filtered = allDrills.filter {
+            (unit == 0 || it.unit == unit) && it.drillType == selectedType.dbValue
+        }
+        examDrills.update {
+            it.copy(
+                selectedUnit = unit,
+                drills = filtered,
+                loadedUnits = loadedUnitNumbers
+            )
+        }
+    }
+
+    fun onSelectExamDrillType(type: ExamDrillType) {
+        examDrills.update { it.copy(selectedType = type) }
+        refreshDrills()
+    }
+
+    fun onOpenWordById(wordId: String) {
+        val cached = allWords[wordId]
+        if (cached != null) {
+            detailWord.value = cached
+            return
+        }
+        runTask {
+            detailWord.value = reader?.word(wordId)
+        }
+    }
+
+    fun onDismissDetailWord() {
+        detailWord.value = null
     }
 
     private fun refreshVocab() {
         searchJob?.cancel()
         val state = vocab.value
         searchJob = runTask {
+            val unitFilter = if (state.selectedUnit == 0) null else state.selectedUnit
             val hits = if (state.query.isBlank()) pool()
-                else reader?.search(state.query, state.selectedUnit, 500).orEmpty()
+            else reader?.search(state.query, unitFilter, 500).orEmpty()
             val filtered = hits.filter { state.selectedPos == null || it.pos == state.selectedPos }
             vocab.update { it.copy(words = filtered) }
         }
@@ -198,8 +269,13 @@ class VostokMainViewModel(application: Application) : AndroidViewModel(applicati
                 val result = database.recordReview(wordId, grade, mode, (now - shownAt).coerceAtLeast(0), now)
                 cards = cards + (wordId to result)
                 if (study.value.currentCard?.word?.id == wordId) {
-                    study.update { it.copy(currentIndex = it.currentIndex + 1,
-                        selectedOptionIndex = null, isRevealed = false) }
+                    study.update {
+                        it.copy(
+                            currentIndex = it.currentIndex + 1,
+                            selectedOptionIndex = null,
+                            isRevealed = false
+                        )
+                    }
                     shownAt = System.currentTimeMillis()
                 }
             } finally {

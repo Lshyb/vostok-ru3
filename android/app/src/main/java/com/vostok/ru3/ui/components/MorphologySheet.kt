@@ -72,7 +72,8 @@ fun WordDetailBottomSheet(
     showStress: Boolean,
     onDismiss: () -> Unit,
     onPlayAudio: (String?) -> Unit,
-    onToggleBookmark: () -> Unit
+    onToggleBookmark: () -> Unit,
+    onOpenWordById: (String) -> Unit = {}
 ) {
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
 
@@ -159,6 +160,41 @@ fun WordDetailBottomSheet(
 
             MorphologySection(morphology = word.morphology, showStress = showStress)
 
+            if (word.relations.isNotEmpty()) {
+                SectionHeader("跨课关联词 · 知识网串联 (${word.relations.size})")
+                FlowRow(
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalArrangement = Arrangement.spacedBy(6.dp)
+                ) {
+                    word.relations.forEach { rel ->
+                        val relLabel = when (rel.relationType) {
+                            "aspect_pair" -> "对应体"
+                            "same_root" -> "同根词"
+                            "grammar_chain" -> "语法链"
+                            "topic_link" -> "主题串"
+                            else -> rel.relationType
+                        }
+                        AssistChip(
+                            onClick = { onOpenWordById(rel.targetWordId) },
+                            label = {
+                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                    Text(
+                                        text = "U${rel.targetUnit}·$relLabel ",
+                                        style = MaterialTheme.typography.labelSmall,
+                                        color = MaterialTheme.colorScheme.primary
+                                    )
+                                    StressedRussianText(
+                                        text = rel.targetLemmaStressed,
+                                        style = MaterialTheme.typography.labelLarge,
+                                        showStress = showStress
+                                    )
+                                }
+                            }
+                        )
+                    }
+                }
+            }
+
             if (word.phrases.isNotEmpty()) {
                 SectionHeader("课本短语搭配 (${word.phrases.size})")
                 word.phrases.forEach { phrase ->
@@ -217,11 +253,18 @@ fun WordDetailBottomSheet(
                             ) {
                                 Text(
                                     text = buildString {
+                                        if (example.unit != null && example.unit != word.unit) {
+                                            append("跨课串联 第${example.unit}课 · ")
+                                        }
                                         append(exampleSourceLabelZh(example.source))
                                         if (example.pageNum != null) append(" · 第${example.pageNum}页")
                                     },
                                     style = MaterialTheme.typography.labelSmall,
-                                    color = MaterialTheme.colorScheme.primary
+                                    color = if (example.unit != null && example.unit != word.unit) {
+                                        MaterialTheme.colorScheme.secondary
+                                    } else {
+                                        MaterialTheme.colorScheme.primary
+                                    }
                                 )
                                 StressedRussianText(
                                     text = example.ruStressed,

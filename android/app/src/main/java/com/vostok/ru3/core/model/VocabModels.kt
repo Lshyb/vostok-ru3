@@ -7,7 +7,7 @@ import androidx.room.PrimaryKey
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-/** Mirrors `schema/unit_vocab.schema.json` and `docs/SCHEMA.md`. */
+/** Mirrors `schema/unit_vocab.schema.json`, `schema/exam_drills.schema.json`, and `docs/SCHEMA.md`. */
 
 @Serializable
 data class CaseMap(
@@ -140,7 +140,32 @@ data class ExampleSentence(
     val source: String,
     @SerialName("speaker_gender") val speakerGender: String? = null,
     @SerialName("page_num") val pageNum: Int? = null,
-    @SerialName("audio_path") val audioPath: String? = null
+    @SerialName("audio_path") val audioPath: String? = null,
+    val unit: Int? = null
+)
+
+data class WordRelation(
+    val targetWordId: String,
+    val targetLemmaStressed: String,
+    val targetUnit: Int,
+    val targetMeaningZh: String,
+    val relationType: String,
+    val noteZh: String
+)
+
+data class ExamDrill(
+    val id: String,
+    val unit: Int,
+    val drillType: String,
+    val section: String,
+    val pageNum: Int? = null,
+    val title: String,
+    val promptText: String,
+    val answerRuStressed: String,
+    val answerZh: String,
+    val grammarNote: String? = null,
+    val linkedWordIds: List<String> = emptyList(),
+    val audioPath: String? = null
 )
 
 @Serializable
@@ -156,7 +181,8 @@ data class Word(
     @SerialName("morphology_verified") val morphologyVerified: Boolean = false,
     val morphology: WordMorphology? = null,
     val phrases: List<Phrase> = emptyList(),
-    val examples: List<ExampleSentence> = emptyList()
+    val examples: List<ExampleSentence> = emptyList(),
+    @kotlinx.serialization.Transient val relations: List<WordRelation> = emptyList()
 )
 
 /** FSRS card state stored in mutable `user_progress.db`. */

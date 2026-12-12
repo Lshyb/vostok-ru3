@@ -22,25 +22,39 @@ class VocabularyReaderTest {
                 sql.lines().joinToString("\n") { it.substringBefore("--") }.split(';')
                     .filter { it.isNotBlank() }.forEach { db.execSQL(it) }
                 db.execSQL("INSERT INTO units VALUES(1,'Тема','主题',1,22,1)")
+                db.execSQL("INSERT INTO units VALUES(2,'Тема2','主题2',23,44,1)")
                 db.execSQL("""INSERT INTO words VALUES('u01_book',1,'книга','кни́га','noun',
                     '图书',NULL,'audio/words/u01_book.mp3',0,
                     '{"noun":{"gender":"f","animacy":"inanimate","singular":{"gen":"кни́ги"}}}')""")
+                db.execSQL("""INSERT INTO words VALUES('u02_read',2,'читать','чита́ть','verb',
+                    '阅读',NULL,'audio/words/u02_read.mp3',0,NULL)""")
                 db.execSQL("INSERT INTO fts_words VALUES('u01_book','книга','图书')")
+                db.execSQL("INSERT INTO fts_words VALUES('u02_read','читать','阅读')")
                 db.execSQL("INSERT INTO phrases VALUES('p','u01_book','кни́га','书',NULL,'wordlist')")
                 db.execSQL("INSERT INTO examples VALUES('e',1,'Кни́га.','书。','text',NULL,1,NULL)")
                 db.execSQL("INSERT INTO word_examples VALUES('u01_book','e')")
+                db.execSQL("INSERT INTO word_relations VALUES('u01_book','u02_read','topic_link','主题串联')")
+                db.execSQL("""INSERT INTO exam_drills VALUES('u01_sb_1',1,'sentence_builder','grammar',21,
+                    '连词成句 1','книга, читать','Чита́ю кни́гу.','我在读书。','第四格','["u01_book","u02_read"]',
+                    'audio/drills/u01_sb_1.mp3')""")
             }
             VocabularyReader.openFile(file).use { reader ->
-                assertEquals(1, reader.units().single().wordCount)
+                assertEquals(2, reader.units().size)
+                assertEquals(1, reader.units().first().wordCount)
                 val word = reader.word("u01_book")!!
                 assertEquals("кни́ги", word.morphology?.noun?.singular?.gen)
                 assertEquals("p", word.phrases.single().id)
                 assertNull(word.examples.single().speakerGender)
                 assertEquals(1, word.examples.single().pageNum)
+                assertEquals(1, word.examples.single().unit)
+                assertEquals("u02_read", word.relations.single().targetWordId)
                 assertEquals(word, reader.search("КНИ́").single())
                 assertEquals(word, reader.search("书").single())
+                assertEquals(2, reader.search("", unit = 0).size)
                 assertTrue(reader.search("книга", unit = 2).isEmpty())
                 assertTrue(reader.search("\" OR *").isEmpty())
+                assertEquals("u01_sb_1", reader.examDrills(1).single().id)
+                assertEquals(listOf("u01_book", "u02_read"), reader.examDrills(null).single().linkedWordIds)
                 assertNull(reader.word("unknown"))
             }
         } finally {

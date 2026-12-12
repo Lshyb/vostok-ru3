@@ -5,10 +5,12 @@ import androidx.sqlite.SQLiteConnection
 import androidx.sqlite.SQLiteStatement
 import androidx.sqlite.driver.bundled.BundledSQLiteDriver
 import androidx.sqlite.driver.bundled.SQLITE_OPEN_READONLY
+import com.vostok.ru3.core.model.ExamDrill
 import com.vostok.ru3.core.model.ExampleSentence
 import com.vostok.ru3.core.model.Phrase
 import com.vostok.ru3.core.model.Word
 import com.vostok.ru3.core.model.WordMorphology
+import com.vostok.ru3.core.model.WordRelation
 import java.io.Closeable
 import java.io.File
 import java.nio.file.Files
@@ -54,6 +56,34 @@ class VocabularyReader private constructor(private val db: SQLiteConnection) : C
 
     suspend fun unit(number: Int): List<Word> = read { words("w.unit = ?", listOf(number.toString())) }
 
+    suspend fun examDrills(unit: Int? = null): List<ExamDrill> = read {
+        val where = if (unit != null && unit > 0) "WHERE unit = ?" else ""
+        val args = if (unit != null && unit > 0) listOf(unit.toString()) else emptyList()
+        query(
+            """SELECT id,unit,drill_type,section,page_num,title,prompt_text,
+                answer_ru_stressed,answer_zh,grammar_note,linked_word_ids_json,audio_path
+                FROM exam_drills $where ORDER BY unit, rowid""",
+            args
+        ) {
+            val linkedJson = getText(10)
+            val linked = runCatching { Json.decodeFromString<List<String>>(linkedJson) }.getOrDefault(emptyList())
+            ExamDrill(
+                id = getText(0),
+                unit = getLong(1).toInt(),
+                drillType = getText(2),
+                section = getText(3),
+                pageNum = intOrNull(4),
+                title = getText(5),
+                promptText = getText(6),
+                answerRuStressed = getText(7),
+                answerZh = getText(8),
+                grammarNote = stringOrNull(9),
+                linkedWordIds = linked,
+                audioPath = stringOrNull(11)
+            )
+        }
+    }
+
     private val hasFts by lazy {
         query("SELECT sqlite_compileoption_used('ENABLE_FTS5')") { getLong(0) == 1L }.single()
     }
@@ -63,7 +93,7 @@ class VocabularyReader private constructor(private val db: SQLiteConnection) : C
         val term = text.trim().lowercase().replace("\u0301", "")
         val conditions = mutableListOf<String>()
         val args = mutableListOf<String>()
-        if (unit != null) {
+        if (unit != null && unit > 0) {
             conditions += "w.unit = ?"
             args += unit.toString()
         }
@@ -108,14 +138,34 @@ class VocabularyReader private constructor(private val db: SQLiteConnection) : C
                 getText(0) to Phrase(getText(1), getText(2), getText(3), stringOrNull(4), getText(5))
             }.groupBy({ it.first }, { it.second })
             val examples = query(
-                """SELECT we.word_id,e.id,e.ru_stressed,e.zh,e.source,e.speaker_gender,e.page_num,e.audio_path
+                """SELECT we.word_id,e.id,e.ru_stressed,e.zh,e.source,e.speaker_gender,e.page_num,e.audio_path,e.unit
                     FROM word_examples we JOIN examples e ON e.id=we.example_id
                     WHERE we.word_id IN ($marks) ORDER BY we.rowid""", ids
             ) {
                 getText(0) to ExampleSentence(getText(1), getText(2), getText(3), getText(4),
-                    stringOrNull(5), intOrNull(6), stringOrNull(7))
+                    stringOrNull(5), intOrNull(6), stringOrNull(7), intOrNull(8))
             }.groupBy({ it.first }, { it.second })
-            batch.map { it.copy(phrases = phrases[it.id].orEmpty(), examples = examples[it.id].orEmpty()) }
+            val relations = query(
+                """SELECT wr.source_word_id, wr.target_word_id, t.lemma_stressed, t.unit, t.meaning_zh, wr.relation_type, wr.note_zh
+                    FROM word_relations wr JOIN words t ON t.id = wr.target_word_id
+                    WHERE wr.source_word_id IN ($marks) ORDER BY wr.rowid""", ids
+            ) {
+                getText(0) to WordRelation(
+                    targetWordId = getText(1),
+                    targetLemmaStressed = getText(2),
+                    targetUnit = getLong(3).toInt(),
+                    targetMeaningZh = getText(4),
+                    relationType = getText(5),
+                    noteZh = getText(6)
+                )
+            }.groupBy({ it.first }, { it.second })
+            batch.map {
+                it.copy(
+                    phrases = phrases[it.id].orEmpty(),
+                    examples = examples[it.id].orEmpty(),
+                    relations = relations[it.id].orEmpty()
+                )
+            }
         }
     }
 

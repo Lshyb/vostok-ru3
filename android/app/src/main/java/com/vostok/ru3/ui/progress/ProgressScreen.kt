@@ -21,29 +21,23 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import com.vostok.ru3.core.model.Word
 import com.vostok.ru3.ui.ProgressUiState
 import com.vostok.ru3.ui.VostokUiCallbacks
 import com.vostok.ru3.ui.components.StressedRussianText
-import com.vostok.ru3.ui.components.WordDetailBottomSheet
 
 @Composable
 fun ProgressScreen(
     state: ProgressUiState,
     showStress: Boolean,
-    bookmarkedIds: Set<String>,
     callbacks: VostokUiCallbacks,
     modifier: Modifier = Modifier
 ) {
-    var detailWord by remember { mutableStateOf<Word?>(null) }
+    val totalWords = state.unitMasteries.sumOf { it.total }
+    val totalMastered = state.unitMasteries.sumOf { it.mastered }
 
     Column(
         modifier = modifier
@@ -52,7 +46,7 @@ fun ProgressScreen(
             .padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
-        Text("学习总览", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
+        Text("学习总览（已载入 ${state.unitMasteries.size} 课 · 共 $totalWords 词）", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
 
         Row(
             modifier = Modifier.fillMaxWidth(),
@@ -79,8 +73,8 @@ fun ProgressScreen(
                 modifier = Modifier.weight(1f)
             )
             StatCard(
-                title = "生词本收藏",
-                value = "${state.bookmarkedWords.size} 词",
+                title = "全书掌握",
+                value = "$totalMastered / $totalWords",
                 modifier = Modifier.weight(1f)
             )
         }
@@ -137,7 +131,7 @@ fun ProgressScreen(
         } else {
             state.bookmarkedWords.forEach { word ->
                 Card(
-                    onClick = { detailWord = word },
+                    onClick = { callbacks.onOpenWordById(word.id) },
                     colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
                     shape = RoundedCornerShape(14.dp)
                 ) {
@@ -154,7 +148,7 @@ fun ProgressScreen(
                                 showStress = showStress
                             )
                             Text(
-                                text = word.meaningZh,
+                                text = "第${word.unit}课 · ${word.meaningZh}",
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )
@@ -167,17 +161,6 @@ fun ProgressScreen(
             }
         }
         Spacer(modifier = Modifier.height(8.dp))
-    }
-
-    detailWord?.let { selected ->
-        WordDetailBottomSheet(
-            word = selected,
-            isBookmarked = selected.id in bookmarkedIds,
-            showStress = showStress,
-            onDismiss = { detailWord = null },
-            onPlayAudio = callbacks.onPlayAudio,
-            onToggleBookmark = { callbacks.onToggleBookmark(selected.id) }
-        )
     }
 }
 

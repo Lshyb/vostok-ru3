@@ -9,8 +9,8 @@
 - [x] **Phase 0：工作区与架构脚手架初始化**（当前已完成）
 - [x] **Phase 1：本机开发环境补齐**（JDK 17 + Android SDK/CLI + Python 管道依赖）
 - [x] **Phase 2：第 1 课 MVP 闭环**（扫描页提取 → 词形填充 → TTS 音频 → SQLite 打包）
-- [ ] **Phase 3：Android 原生 App MVP**（FSRS 算法 + Room 双库 + 类百词斩卡片与变位速查 UI）
-- [ ] **Phase 4：批量扩展第 2–12 课与总生词表**
+- [x] **Phase 3：Android 原生 App MVP**（FSRS 算法 + Room 双库 + 类百词斩卡片与变位速查 UI）
+- [ ] **Phase 4：批量扩展第 1–12 课与总生词表**（第 1–8 课已上线打包 APK；第 9–12 课按用户指示暂缓）
 
 ---
 
@@ -28,6 +28,19 @@
 ---
 
 ## 3. 最近一次交接记录
+
+### 2026-12-12 · Antigravity · 第 1–8 课全量扩展 + 考题中心 + 官方原版录音 APK 打包
+
+- **完成方**：Antigravity (Pro)（接管 Codex 额度耗尽后的全部工作）
+- **完成内容**：
+  1. **第 1–8 课全量结构化提取与形态补全**：完成第 1–8 课 **1,142 词**、**1,432 条短语**、**520 条例句** 及 **879 道考试重点题型**（单词精讲 + 连词成句 + 汉译俄），全部通过 `validate_unit.py` 与 `validate_exam_drills.py` 校验。
+  2. **1–8 课跨课知识网串联**：通过 `link_units.py` 生成 **1,110 条跨课词汇关联**（体配对、同根词、语法链、主题串）与 **442 条跨课例句复现**（`word_examples` 总计 1,838 条）。
+  3. **官方原版录音切分 + 修复 TTS 发音**：
+     - 修复 `generate_audio.py` 传入 `U+0301` 导致 `edge-tts` 断词发音错误的 Bug，并增加 `.official.json` 保护标记；
+     - 使用 `slice_official_audio.py`（`faster-whisper small` + `lameenc`）从官方完整 WAV 录音切出 **1,016 条原版真人录音**（783 个单词 + 233 条对话/主课文原句，见 [audio_audit.md](../data/processed/audio_audit.md)），其余搭配、练习与考题由修复后的 `edge-tts` 补齐，总计 **3,973 个离线 MP3** 同步至 `assets/audio/`。
+  4. **Android 端跨课串联与考题中心升级**：支持 `全书串联 (1–8课)` 模式（`unit = 0`）、详情页跨课关联词跳转、“考题语法”标签页集成 **单词精讲 / 连词成句 / 汉译俄 / 词形测验**。
+  5. **构建与校验**：`.\gradlew.bat testDebugUnitTest assembleDebug` 编译通过，**14 项 Debug 单元测试全部通过**（0 失败 0 跳过）；打包输出 [app-debug.apk](../android/app/build/outputs/apk/debug/app-debug.apk)（**121.28 MB**），内含完整 `vostok_ru3.db` 与全部 **3,973 个 MP3**。
+- **暂缓说明**：第 9–12 课已按用户要求暂缓提取，待后续恢复时再接续 Wave 3 与总生词表全面核对。
 
 ### 2026-12-12 · Antigravity · UI 联调与第 1 课 Debug APK 打包
 
@@ -105,7 +118,6 @@ val callbacks = vm.callbacks
 
 ## 4. 下一步并行任务（可直接交接）
 
-### 真机验收与内容扩展
-1. 连接 Android 手机或启动模拟器，安装 `android/app/build/outputs/apk/debug/app-debug.apk` 验证离线音频播放、FSRS 复习、生词本与词形表显示。
-2. 人工复核第 1 课 [逐词复核清单](../data/processed/unit_01_review.md)（重点核对 20 个形容词的 24 处缺重音候选与 8 句对话说话人性别）并更新 `morphology_verified`。
-3. 确认第 1 课体验无误后，按同样流程批量提取第 2–12 课与总生词表。
+### 真机验收与后续扩展
+1. 将 `android/app/build/outputs/apk/debug/app-debug.apk` 安装到 Android 手机或模拟器，直接体验第 1–8 课背词、全书串联检索、跨课关联跳转、单词精讲/连词成句/汉译俄及官方录音。
+2. 后续待用户需要或 Codex 额度恢复后，再继续提取第 9–12 课及总生词表（PDF pp. 190–297）并重新打包全书 12 课版本。

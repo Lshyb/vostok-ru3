@@ -28,10 +28,6 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextOverflow
@@ -40,7 +36,6 @@ import com.vostok.ru3.core.model.Word
 import com.vostok.ru3.ui.VocabUiState
 import com.vostok.ru3.ui.VostokUiCallbacks
 import com.vostok.ru3.ui.components.StressedRussianText
-import com.vostok.ru3.ui.components.WordDetailBottomSheet
 import com.vostok.ru3.ui.components.posLabelZh
 
 private val POS_FILTERS = listOf(
@@ -59,7 +54,6 @@ fun UnitVocabScreen(
     callbacks: VostokUiCallbacks,
     modifier: Modifier = Modifier
 ) {
-    var detailWord by remember { mutableStateOf<Word?>(null) }
     val displayWords = state.words
 
     Column(
@@ -72,11 +66,19 @@ fun UnitVocabScreen(
             contentPadding = PaddingValues(horizontal = 16.dp),
             horizontalArrangement = Arrangement.spacedBy(8.dp)
         ) {
+            item {
+                FilterChip(
+                    selected = state.selectedUnit == 0,
+                    onClick = { callbacks.onSelectUnit(0) },
+                    label = { Text("全书串联 (1-${state.loadedUnits.maxOrNull() ?: 1}课)") }
+                )
+            }
             items((1..12).toList()) { unit ->
+                val ready = unit in state.loadedUnits
                 FilterChip(
                     selected = state.selectedUnit == unit,
                     onClick = { callbacks.onSelectUnit(unit) },
-                    label = { Text("第 $unit 课") }
+                    label = { Text(if (ready) "第 $unit 课" else "第 $unit 课(待更)") }
                 )
             }
         }
@@ -87,7 +89,12 @@ fun UnitVocabScreen(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 16.dp),
-            placeholder = { Text("搜索俄语词形或中文释义...") },
+            placeholder = {
+                Text(
+                    if (state.selectedUnit == 0) "全书跨课检索（支持俄语去重音、е/ё、中文）..."
+                    else "搜索第 ${state.selectedUnit} 课俄语词形或中文释义..."
+                )
+            },
             leadingIcon = { Icon(Icons.Filled.Search, contentDescription = null) },
             singleLine = true,
             shape = RoundedCornerShape(14.dp)
@@ -115,7 +122,7 @@ fun UnitVocabScreen(
             ) {
                 Text(
                     text = if (state.query.isBlank() && state.selectedPos == null) {
-                        "第 ${state.selectedUnit} 课词库尚未导入。"
+                        "第 ${state.selectedUnit} 课词库暂未导入（当前已内置第 1–${state.loadedUnits.maxOrNull() ?: 1} 课）。"
                     } else {
                         "没有匹配的词条。"
                     },
@@ -130,7 +137,7 @@ fun UnitVocabScreen(
             ) {
                 items(displayWords, key = { it.id }) { word ->
                     Card(
-                        onClick = { detailWord = word },
+                        onClick = { callbacks.onOpenWordById(word.id) },
                         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
                         shape = RoundedCornerShape(14.dp)
                     ) {
@@ -153,7 +160,7 @@ fun UnitVocabScreen(
                                         shape = RoundedCornerShape(6.dp)
                                     ) {
                                         Text(
-                                            text = buildMiniTag(word),
+                                            text = buildMiniTag(word, showUnit = state.selectedUnit == 0),
                                             modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp),
                                             style = MaterialTheme.typography.labelSmall,
                                             color = MaterialTheme.colorScheme.primary
@@ -182,25 +189,15 @@ fun UnitVocabScreen(
             }
         }
     }
-
-    detailWord?.let { selected ->
-        WordDetailBottomSheet(
-            word = selected,
-            isBookmarked = selected.id in state.bookmarkedIds,
-            showStress = showStress,
-            onDismiss = { detailWord = null },
-            onPlayAudio = callbacks.onPlayAudio,
-            onToggleBookmark = { callbacks.onToggleBookmark(selected.id) }
-        )
-    }
 }
 
-private fun buildMiniTag(word: Word): String {
+private fun buildMiniTag(word: Word, showUnit: Boolean): String {
+    val prefix = if (showUnit) "U${word.unit} · " else ""
     val base = posLabelZh(word.pos)
-    word.morphology?.noun?.let { return "$base · ${it.gender}" }
+    word.morphology?.noun?.let { return "$prefix$base · ${it.gender}" }
     word.morphology?.verb?.let {
         val asp = if (it.aspect == "pf") "сов." else "несов."
-        return "$base · $asp"
+        return "$prefix$base · $asp"
     }
-    return base
+    return "$prefix$base"
 }

@@ -30,6 +30,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.vostok.ru3.core.VostokMainViewModel
+import com.vostok.ru3.ui.components.WordDetailBottomSheet
 import com.vostok.ru3.ui.progress.ProgressScreen
 import com.vostok.ru3.ui.quiz.GrammarQuizScreen
 import com.vostok.ru3.ui.study.StudyScreen
@@ -56,7 +57,7 @@ private data class NavTab(
 private val APP_TABS = listOf(
     NavTab("今日学习", Icons.Filled.School),
     NavTab("单元词库", Icons.Filled.Book),
-    NavTab("语法测验", Icons.Filled.Quiz),
+    NavTab("考题语法", Icons.Filled.Quiz),
     NavTab("学习进度", Icons.Filled.BarChart)
 )
 
@@ -68,7 +69,9 @@ fun VostokAppShell(vm: VostokMainViewModel = viewModel()) {
     val study by vm.studyUiState.collectAsState()
     val vocab by vm.vocabUiState.collectAsState()
     val grammar by vm.grammarQuizUiState.collectAsState()
+    val examDrills by vm.examDrillsUiState.collectAsState()
     val progress by vm.progressUiState.collectAsState()
+    val detailWord by vm.activeDetailWord.collectAsState()
     val errorMessage by vm.errorMessage.collectAsState()
     val callbacks = vm.callbacks
 
@@ -112,6 +115,7 @@ fun VostokAppShell(vm: VostokMainViewModel = viewModel()) {
             )
             2 -> GrammarQuizScreen(
                 state = grammar,
+                examState = examDrills,
                 showStress = study.showStress,
                 callbacks = callbacks,
                 modifier = contentModifier
@@ -119,10 +123,21 @@ fun VostokAppShell(vm: VostokMainViewModel = viewModel()) {
             else -> ProgressScreen(
                 state = progress,
                 showStress = study.showStress,
-                bookmarkedIds = study.bookmarkedIds,
                 callbacks = callbacks,
                 modifier = contentModifier
             )
         }
+    }
+
+    detailWord?.let { selected ->
+        WordDetailBottomSheet(
+            word = selected,
+            isBookmarked = selected.id in study.bookmarkedIds,
+            showStress = study.showStress,
+            onDismiss = vm::onDismissDetailWord,
+            onPlayAudio = callbacks.onPlayAudio,
+            onToggleBookmark = { callbacks.onToggleBookmark(selected.id) },
+            onOpenWordById = callbacks.onOpenWordById
+        )
     }
 }

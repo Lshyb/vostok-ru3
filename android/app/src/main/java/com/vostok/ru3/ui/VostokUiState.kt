@@ -1,5 +1,6 @@
 package com.vostok.ru3.ui
 
+import com.vostok.ru3.core.model.ExamDrill
 import com.vostok.ru3.core.model.Word
 
 enum class StudyMode(val labelZh: String) {
@@ -32,7 +33,8 @@ data class StudyUiState(
     val showStress: Boolean = true,
     val selectedOptionIndex: Int? = null,
     val isRevealed: Boolean = false,
-    val bookmarkedIds: Set<String> = emptySet()
+    val bookmarkedIds: Set<String> = emptySet(),
+    val loadedUnits: List<Int> = listOf(1)
 ) {
     val currentCard: StudyCardItem?
         get() = cards.getOrNull(currentIndex)
@@ -43,7 +45,8 @@ data class VocabUiState(
     val query: String = "",
     val selectedPos: String? = null,
     val words: List<Word> = emptyList(),
-    val bookmarkedIds: Set<String> = emptySet()
+    val bookmarkedIds: Set<String> = emptySet(),
+    val loadedUnits: List<Int> = listOf(1)
 )
 
 enum class GrammarCategory(val labelZh: String) {
@@ -52,6 +55,19 @@ enum class GrammarCategory(val labelZh: String) {
     PARTICIPLE_GERUND("形动/副动词"),
     ADJ_DEGREE("形容词/副词级")
 }
+
+enum class ExamDrillType(val dbValue: String, val labelZh: String) {
+    WORD_DEEP_DIVE("word_deep_dive", "单词精讲"),
+    SENTENCE_BUILDER("sentence_builder", "连词成句"),
+    ZH_TO_RU("zh_to_ru", "汉译俄")
+}
+
+data class ExamDrillsUiState(
+    val selectedUnit: Int = 1,
+    val selectedType: ExamDrillType = ExamDrillType.WORD_DEEP_DIVE,
+    val drills: List<ExamDrill> = emptyList(),
+    val loadedUnits: List<Int> = listOf(1)
+)
 
 data class GrammarQuestion(
     val id: String,
@@ -107,5 +123,7 @@ data class VostokUiCallbacks(
     val onSelectPosFilter: (String?) -> Unit,
     val onSelectGrammarCategory: (GrammarCategory?) -> Unit,
     val onSelectQuizOption: (Int) -> Unit,
-    val onNextQuizQuestion: () -> Unit
+    val onNextQuizQuestion: () -> Unit,
+    val onSelectExamDrillType: (ExamDrillType) -> Unit = {},
+    val onOpenWordById: (String) -> Unit = {}
 )
