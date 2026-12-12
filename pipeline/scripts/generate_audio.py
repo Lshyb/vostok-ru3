@@ -23,7 +23,7 @@ def audio_jobs(lessons):
         for word in lesson["words"]:
             for kind, item in units.audio_records(word):
                 voice = voices["word_voice"]
-                if kind == "examples" and item["source"] == "dialogue":
+                if kind == "examples" and item["speaker_gender"] is not None:
                     role = "male" if item["speaker_gender"] == "m" else "female"
                     voice = voices[f"dialogue_{role}_voice"]
                 text = item["lemma_stressed" if kind == "words" else "ru_stressed"]
@@ -56,7 +56,7 @@ async def generate(lessons, audio_dir: Path, assets_dir: Path, *, jobs=4, force=
                 with units.atomic_output(source) as temp:
                     try:
                         await edge_tts.Communicate(text, voice).save(str(temp))
-                    except edge_tts.exceptions.NoAudioReceived:
+                    except (edge_tts.exceptions.EdgeTTSException, TimeoutError):
                         await asyncio.sleep(3)
                         await edge_tts.Communicate(text, voice).save(str(temp))
                     if not temp.stat().st_size:
@@ -71,7 +71,7 @@ async def generate(lessons, audio_dir: Path, assets_dir: Path, *, jobs=4, force=
     results = await asyncio.gather(
         *(synthesize(path, *job) for path, job in queue.items()), return_exceptions=True
     )
-    errors = [f"{path}: {result}" for path, result in zip(queue, results)
+    errors = [f"{path}: {type(result).__name__}: {str(result).split('?')[0]}" for path, result in zip(queue, results)
               if isinstance(result, BaseException)]
     if errors:
         raise RuntimeError("\n".join(errors))

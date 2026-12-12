@@ -238,6 +238,17 @@ class AudioTests(unittest.TestCase):
             self.assertEqual(calls[-1][1], "ru-RU-DmitryNeural")
             self.assertEqual(self.generate(force=True), (7, 7))
 
+    def test_gender_in_narration_and_unmarked_dialogue(self):
+        for word in self.unit["words"]:
+            for line in word["examples"]:
+                if line["id"] == "u01_line_2":
+                    line["source"] = "text"
+                else:
+                    line["speaker_gender"] = None
+        jobs = audio.audio_jobs([self.unit])
+        self.assertEqual(jobs["audio/examples/u01_line_2.mp3"][1], "ru-RU-DmitryNeural")
+        self.assertEqual(jobs["audio/examples/u01_line_1.mp3"][1], "ru-RU-SvetlanaNeural")
+
     def test_interrupted_audio_keeps_previous_file(self):
         self.unit["words"] = self.unit["words"][-1:]
         clip = self.source / "words/u01_bystro_adv.mp3"

@@ -8,7 +8,7 @@
 
 - [x] **Phase 0：工作区与架构脚手架初始化**（当前已完成）
 - [x] **Phase 1：本机开发环境补齐**（JDK 17 + Android SDK/CLI + Python 管道依赖）
-- [ ] **Phase 2：第 1 课 MVP 闭环**（扫描页提取 → 词形填充 → TTS 音频 → SQLite 打包）
+- [x] **Phase 2：第 1 课 MVP 闭环**（扫描页提取 → 词形填充 → TTS 音频 → SQLite 打包）
 - [ ] **Phase 3：Android 原生 App MVP**（FSRS 算法 + Room 双库 + 类百词斩卡片与变位速查 UI）
 - [ ] **Phase 4：批量扩展第 2–12 课与总生词表**
 
@@ -29,6 +29,24 @@
 
 ## 3. 最近一次交接记录
 
+### 2026-12-12 · Codex · 第 1 课正式数据
+
+在原工作区根目录运行，`$py = 'pipeline/.venv/Scripts/python.exe'`，`$report` 为复核清单的保存路径。
+
+```powershell
+& $py pipeline/scripts/enrich_morphology.py --unit 1
+& $py pipeline/scripts/validate_unit.py --unit 1 --report $report
+& $py pipeline/scripts/generate_audio.py --unit 1 --jobs 5
+& $py pipeline/scripts/build_sqlite.py
+& $py -m unittest discover -s pipeline/scripts/tests -v
+```
+
+- 103 词、133 短语、57 例句通过 JSON Schema、ID、重音格式检查。保留原始 ID、接格、体配对。原稿由 Antigravity 维护，未在本次提交中改动。
+- [逐词复核清单](../data/processed/unit_01_review.md) 列出 103 个 `morphology_verified=false` 的词。98 个有词形表，5 个按契约无需填表。运行 `& $py pipeline/scripts/validate_unit.py --unit 1 --strict-stress` 会报告 20 个形容词的 24 处未标重音候选项，需先核对是否适用于教材义项。原稿未标性别的 8 句对话使用默认女声，明确为男声的 23 句旁白和练习使用 Dmitry。
+- 服务偶发中断，使用 `--jobs 3`、`--jobs 4`、`--jobs 2` 和 `--jobs 1` 断点续跑。293 个不同路径均已同步，270 份 Svetlana、23 份 Dmitry。逐对字节比较一致，37,769 个 MPEG 帧完整，约 906.5 秒，未逐条听审。18 项离线测试通过。
+- 只读打开生成库，`PRAGMA integrity_check` 返回 ok，`PRAGMA foreign_key_check` 返回空。按 units / words / phrases / examples / word_examples / fts_words 顺序，`SELECT COUNT(*)` 分别为 1 / 103 / 133 / 57 / 149 / 103。逐词比对 JSON 一致。FTS5 的 `внешность`、`внеш*`、`外表` 均命中 `u01_vneshnost_noun`。
+- 音频和数据库只在本机，Git 不跟踪。新检出可直接从 processed 运行上面的音频和建库命令。
+
 ### 2026-12-12 · Codex · Python 管道
 
 - 在仓库根目录执行 `py -3.12 -m venv pipeline/.venv`，设置 `$py = 'pipeline/.venv/Scripts/python.exe'`。执行 `& $py -m pip install -r pipeline/requirements.txt` 和 `& $py -m pip check`，安装成功，无依赖冲突。
@@ -44,7 +62,7 @@
 
 - 重建环境时将 [Wiktionary 重音表](https://github.com/eugenysilin/russian-ukrainian-stress-data/tree/main/data) 的 `ru-stress-dict.gz` 和 `ru-class-a.tsv` 放在 `pipeline/.venv/`，或用 `--stress-dir` 指定目录。来源为 Wiktionary contributors 与 eugenysilin，许可 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。由位置表转换得到的重音标注沿用该许可。缺表时保留词形待核，不猜重音。
 - 形容词阳性及复数第四格默认用非动物形式。教材已有词形和接格优先。复数词头保留教材的 `pl`，有单数的同时列出单数。副词最高级采用 [Gramota 规则](https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/stepeni-sravneniya-prilagatelnykh)，无词典依据的简单式留空。
-- 下一步由 Codex 运行第 1 课，Antigravity 核对待复核清单中的教材义项和重音。
+- 下一步请 Antigravity 核对复核清单中的教材义项、缺重音词形及 8 条未标性别对话。
 
 ### 早期脚手架
 
@@ -60,10 +78,8 @@
 ## 4. 下一步并行任务（可直接交接）
 
 ### 给 Codex (Plus) 的下一项任务（`pipeline/scripts/` + `android/.../core/`）
-1. 跑通第 1 课，复核音频与索引。
-2. 在 `android/app/src/main/java/com/vostok/ru3/core/` 实现 FSRS 复习调度器、Room `user_progress.db` DAO、只读 `vostok_ru3.db` 读取器与变格/变位出题引擎，并编写 JVM 单元测试。
+1. 在 `android/app/src/main/java/com/vostok/ru3/core/` 实现 FSRS 复习调度器、Room `user_progress.db` DAO、只读 `vostok_ru3.db` 读取器与变格/变位出题引擎，并编写 JVM 单元测试。
 
 ### 给 Antigravity (Pro) 的下一项任务（`data/raw/` + `android/.../ui/`）
-1. 渲染第 1 课全部 22 页（`python pipeline/scripts/render_pages.py --start 10 --end 31 --dpi 180`），多模态提取对话、课文、生词表、课后练习为 `data/raw/unit_01.json`。
-2. 结合 `docs/TEXTBOOK_MAP.md` 中总生词表标注 `(1)` 的条目补全核对第 1 课生词。
-3. 在 `android/app/src/main/java/com/vostok/ru3/ui/` 实现百词斩风格学习卡片、重音高亮组件、可折叠词形变化表和单元词汇列表。
+1. 复核第 1 课原稿、待核词形和音频。
+2. 在 `android/app/src/main/java/com/vostok/ru3/ui/` 实现百词斩风格学习卡片、重音高亮组件、可折叠词形变化表和单元词汇列表。
