@@ -1,0 +1,5822 @@
+{
+  "unit_number": 8,
+  "unit_title_ru": "МЕДИА В СОВРЕМЕННОЙ ЖИЗНИ",
+  "unit_title_zh": "现代生活中的媒体",
+  "source_pdf_pages": [
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189
+  ],
+  "words": [
+    {
+      "id": "u08_media_noun",
+      "unit": 8,
+      "lemma": "медиа",
+      "lemma_stressed": "ме́диа",
+      "pos": "noun",
+      "meaning_zh": "大众传媒",
+      "textbook_note": "[阴, 不变] 对话生词（Book p.159）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate",
+          "indeclinable": true,
+          "singular": {
+            "nom": "ме́диа",
+            "gen": "ме́диа",
+            "dat": "ме́диа",
+            "acc": "ме́диа",
+            "ins": "ме́диа",
+            "pre": "ме́диа"
+          },
+          "plural": {
+            "nom": "ме́диа",
+            "gen": "ме́диа",
+            "dat": "ме́диа",
+            "acc": "ме́диа",
+            "ins": "ме́диа",
+            "pre": "ме́диа"
+          }
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p001",
+          "ru_stressed": "совреме́нные ме́диа",
+          "zh": "现代媒体",
+          "audio_path": null,
+          "source": "wordlist"
+        },
+        {
+          "id": "u08_p002",
+          "ru_stressed": "роль ме́диа в жи́зни",
+          "zh": "媒体在生活中的作用",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_01",
+          "ru_stressed": "Что́бы поня́ть, каку́ю роль ме́диа игра́ет в мое́й жи́зни, я реши́ла узна́ть, что же тако́е э́то са́мое «ме́диа»?",
+          "zh": "为了弄明白媒体在我的生活中扮演什么角色，我决定去了解一下这个“媒体”到底是什么。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        },
+        {
+          "id": "u08_t1_04",
+          "ru_stressed": "Ме́диа – э́то обши́рное поня́тие, кото́рое включа́ет в себя́ сре́дства коммуника́ции, спо́собы переда́чи информа́ции, а та́кже среду́, кото́рую образу́ют э́ти сре́дства и спо́собы.",
+          "zh": "媒体是一个非常宽泛的概念，它包括交际工具、信息传递方式，以及由这些工具和方式所构成的媒介环境。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_banalnyi_adj",
+      "unit": 8,
+      "lemma": "банальный",
+      "lemma_stressed": "бана́льный",
+      "pos": "adj",
+      "meaning_zh": "平庸的；一般化的；老生常谈的",
+      "textbook_note": "对话生词（Book p.159）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p003",
+          "ru_stressed": "бана́льные сериа́лы",
+          "zh": "老套的连续剧",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p004",
+          "ru_stressed": "бана́льная фра́за",
+          "zh": "陈词滥调",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_01",
+          "ru_stressed": "– Ви́тя! Уже́ по́здно, чего́ ещё смо́тришь телеви́зор? Опя́ть э́ти бана́льные сериа́лы?",
+          "zh": "——维佳！都这么晚了，怎么还在看电视？又是那些老套的连续剧吗？",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_ekranizatsiya_noun",
+      "unit": 8,
+      "lemma": "экранизация",
+      "lemma_stressed": "экраниза́ция",
+      "pos": "noun",
+      "meaning_zh": "搬上银幕，拍成电影",
+      "textbook_note": "[阴] 对话生词（Book p.159）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p005",
+          "ru_stressed": "экраниза́ция класси́ческого произведе́ния",
+          "zh": "经典作品的影视改编",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p006",
+          "ru_stressed": "экраниза́ция рома́на",
+          "zh": "长篇小说的影视改编",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_02",
+          "ru_stressed": "– Что ты! Э́то о́чень интере́сный истори́ческий сериа́л, экраниза́ция класси́ческого произведе́ния.",
+          "zh": "——哪有的事！这是一部非常有趣的历史剧，是根据经典作品改编的电影。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_klassicheskii_adj",
+      "unit": 8,
+      "lemma": "классический",
+      "lemma_stressed": "класси́ческий",
+      "pos": "adj",
+      "meaning_zh": "古典的，经典的",
+      "textbook_note": "对话生词（Book p.159）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p007",
+          "ru_stressed": "класси́ческое произведе́ние",
+          "zh": "经典作品",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p008",
+          "ru_stressed": "класси́ческая литерату́ра",
+          "zh": "古典文学",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_02",
+          "ru_stressed": "– Что ты! Э́то о́чень интере́сный истори́ческий сериа́л, экраниза́ция класси́ческого произведе́ния.",
+          "zh": "——哪有的事！这是一部非常有趣的历史剧，是根据经典作品改编的电影。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_proizvedenie_noun",
+      "unit": 8,
+      "lemma": "произведение",
+      "lemma_stressed": "произведе́ние",
+      "pos": "noun",
+      "meaning_zh": "作品",
+      "textbook_note": "[中] 对话生词（Book p.159）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p009",
+          "ru_stressed": "класси́ческое произведе́ние",
+          "zh": "经典作品",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p010",
+          "ru_stressed": "литерату́рное произведе́ние",
+          "zh": "文学作品",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_02",
+          "ru_stressed": "– Что ты! Э́то о́чень интере́сный истори́ческий сериа́л, экраниза́ция класси́ческого произведе́ния.",
+          "zh": "——哪有的事！这是一部非常有趣的历史剧，是根据经典作品改编的电影。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_razve_other",
+      "unit": 8,
+      "lemma": "разве",
+      "lemma_stressed": "ра́зве",
+      "pos": "other",
+      "meaning_zh": "〈语〉难道，莫非",
+      "textbook_note": "对话生词（Book p.159）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p011",
+          "ru_stressed": "ра́зве в интерне́те нет",
+          "zh": "难道网上没有吗",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_03",
+          "ru_stressed": "– Ра́зве?! Никогда́ не ду́мал, что по телеви́зору пока́зывают что́-то серьёзное. Мне надое́ли бесконе́чные шу́мные ток-шо́у.",
+          "zh": "——真的吗？！我从来没想过电视上会播严肃的内容。我已经看腻了那些没完没了、吵吵闹闹的脱口秀。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        },
+        {
+          "id": "u08_d2_04",
+          "ru_stressed": "– Я не об э́том. Я зна́ю, что э́то интере́сный журна́л, там публику́ют статьи́ с оригина́льным взгля́дом на истори́ческие собы́тия. То́лько заче́м покупа́ть? Ра́зве в интерне́те нет его́ электро́нной ве́рсии?",
+          "zh": "——我不是说这个。我知道这是本很有意思的杂志，里面刊登以独特视角看待历史事件的文章。只是为什么要买呢？难道网上没有它的电子版吗？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_nadoest_verb",
+      "unit": 8,
+      "lemma": "надоесть",
+      "lemma_stressed": "надое́сть",
+      "pos": "verb",
+      "meaning_zh": "使……厌烦；（无人称）厌烦",
+      "textbook_note": "сов. // несов. надоеда́ть (кому́-чему́ чем; кому́-чему́ с инф.) 对话生词（Book p.159）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "надоеда́ть",
+          "government": [
+            {
+              "pattern": "кому́-чему́ чем",
+              "case": "dat",
+              "note_zh": "使某人对……感到厌烦"
+            },
+            {
+              "pattern": "кому́-чему́ + инф.",
+              "case": "dat",
+              "note_zh": "（无人称）使某人厌烦做某事"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p012",
+          "ru_stressed": "мне надое́ли ток-шо́у",
+          "zh": "我厌烦了脱口秀",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p013",
+          "ru_stressed": "надое́ло смотре́ть телеви́зор",
+          "zh": "看电视看腻了",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_03",
+          "ru_stressed": "– Ра́зве?! Никогда́ не ду́мал, что по телеви́зору пока́зывают что́-то серьёзное. Мне надое́ли бесконе́чные шу́мные ток-шо́у.",
+          "zh": "——真的吗？！我从来没想过电视上会播严肃的内容。我已经看腻了那些没完没了、吵吵闹闹的脱口秀。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        },
+        {
+          "id": "u08_ex_16",
+          "ru_stressed": "Де́тям надое́ло смотре́ть телеви́зор, и они́ ста́ли игра́ть.",
+          "zh": "孩子们看电视看腻了，于是开始玩耍。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 173,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_nadoedat_verb",
+      "unit": 8,
+      "lemma": "надоедать",
+      "lemma_stressed": "надоеда́ть",
+      "pos": "verb",
+      "meaning_zh": "使……厌烦；（无人称）厌烦",
+      "textbook_note": "несов. // сов. надое́сть (кому́-чему́ чем; кому́-чему́ с инф.) 对话生词（Book p.159）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "надое́сть",
+          "government": [
+            {
+              "pattern": "кому́-чему́ чем",
+              "case": "dat",
+              "note_zh": "使某人对……感到厌烦"
+            },
+            {
+              "pattern": "кому́-чему́ + инф.",
+              "case": "dat",
+              "note_zh": "（无人称）使某人厌烦做某事"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p014",
+          "ru_stressed": "надоеда́ть вопро́сами",
+          "zh": "用问题烦扰某人",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_03",
+          "ru_stressed": "– Ра́зве?! Никогда́ не ду́мал, что по телеви́зору пока́зывают что́-то серьёзное. Мне надое́ли бесконе́чные шу́мные ток-шо́у.",
+          "zh": "——真的吗？！我从来没想过电视上会播严肃的内容。我已经看腻了那些没完没了、吵吵闹闹的脱口秀。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        },
+        {
+          "id": "u08_ex_16",
+          "ru_stressed": "Де́тям надое́ло смотре́ть телеви́зор, и они́ ста́ли игра́ть.",
+          "zh": "孩子们看电视看腻了，于是开始玩耍。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 173,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_beskonechnyi_adj",
+      "unit": 8,
+      "lemma": "бесконечный",
+      "lemma_stressed": "бесконе́чный",
+      "pos": "adj",
+      "meaning_zh": "没有尽头的，漫长的；没完没了的",
+      "textbook_note": "对话生词（Book p.159）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p015",
+          "ru_stressed": "бесконе́чные ток-шо́у",
+          "zh": "没完没了的脱口秀",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p016",
+          "ru_stressed": "бесконе́чная рекла́ма",
+          "zh": "没完没了的广告",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_03",
+          "ru_stressed": "– Ра́зве?! Никогда́ не ду́мал, что по телеви́зору пока́зывают что́-то серьёзное. Мне надое́ли бесконе́чные шу́мные ток-шо́у.",
+          "zh": "——真的吗？！我从来没想过电视上会播严肃的内容。我已经看腻了那些没完没了、吵吵闹闹的脱口秀。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_shumnyi_adj",
+      "unit": 8,
+      "lemma": "шумный",
+      "lemma_stressed": "шу́мный",
+      "pos": "adj",
+      "meaning_zh": "吵嚷的；喧哗的；轰动一时的；热闹的",
+      "textbook_note": "对话生词（Book p.159）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p017",
+          "ru_stressed": "шу́мные ток-шо́у",
+          "zh": "吵吵闹闹的脱口秀",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p018",
+          "ru_stressed": "шу́мный го́род",
+          "zh": "喧闹的城市",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_03",
+          "ru_stressed": "– Ра́зве?! Никогда́ не ду́мал, что по телеви́зору пока́зывают что́-то серьёзное. Мне надое́ли бесконе́чные шу́мные ток-шо́у.",
+          "zh": "——真的吗？！我从来没想过电视上会播严肃的内容。我已经看腻了那些没完没了、吵吵闹闹的脱口秀。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_tok_shou_noun",
+      "unit": 8,
+      "lemma": "ток-шоу",
+      "lemma_stressed": "ток-шо́у",
+      "pos": "noun",
+      "meaning_zh": "脱口秀",
+      "textbook_note": "[中, 不变] 对话生词（Book p.159）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p019",
+          "ru_stressed": "шу́мные ток-шо́у",
+          "zh": "吵吵闹闹的脱口秀",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p020",
+          "ru_stressed": "смотре́ть ток-шо́у",
+          "zh": "看脱口秀",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_03",
+          "ru_stressed": "– Ра́зве?! Никогда́ не ду́мал, что по телеви́зору пока́зывают что́-то серьёзное. Мне надое́ли бесконе́чные шу́мные ток-шо́у.",
+          "zh": "——真的吗？！我从来没想过电视上会播严肃的内容。我已经看腻了那些没完没了、吵吵闹闹的脱口秀。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_teleprogramma_noun",
+      "unit": 8,
+      "lemma": "телепрограмма",
+      "lemma_stressed": "телепрогра́мма",
+      "pos": "noun",
+      "meaning_zh": "电视节目",
+      "textbook_note": "[阴] 对话生词（Book p.159）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p021",
+          "ru_stressed": "разнообра́зная телепрогра́мма",
+          "zh": "丰富多彩的电视节目",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p022",
+          "ru_stressed": "прочита́ть телепрогра́мму",
+          "zh": "阅读电视节目单",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_04",
+          "ru_stressed": "– Но телепрогра́мма сама́ по себе́ разнообра́зная, и ты мо́жешь вы́брать то, что тебе́ по душе́. Тем бо́лее у нас сто́лько кана́лов для вы́бора.",
+          "zh": "——不过电视节目本身是丰富多样的，你可以选择合自己心意的内容。何况我们有这么多频道可供选择。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_po_dushe_phrase",
+      "unit": 8,
+      "lemma": "по душе",
+      "lemma_stressed": "по душе́",
+      "pos": "phrase",
+      "meaning_zh": "称……的心，令……喜欢",
+      "textbook_note": "对话生词（Book p.159）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p023",
+          "ru_stressed": "то, что тебе́ по душе́",
+          "zh": "合你心意的东西",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p024",
+          "ru_stressed": "прийти́сь по душе́",
+          "zh": "合心意",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_04",
+          "ru_stressed": "– Но телепрогра́мма сама́ по себе́ разнообра́зная, и ты мо́жешь вы́брать то, что тебе́ по душе́. Тем бо́лее у нас сто́лько кана́лов для вы́бора.",
+          "zh": "——不过电视节目本身是丰富多样的，你可以选择合自己心意的内容。何况我们有这么多频道可供选择。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_kanal_noun",
+      "unit": 8,
+      "lemma": "канал",
+      "lemma_stressed": "кана́л",
+      "pos": "noun",
+      "meaning_zh": "频道；运河；（复数）渠道，手段，方法，途径",
+      "textbook_note": "[阳] 对话生词（Book p.159）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p025",
+          "ru_stressed": "по како́му кана́лу",
+          "zh": "通过哪个频道",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p026",
+          "ru_stressed": "комме́рческие кана́лы",
+          "zh": "商业频道",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_04",
+          "ru_stressed": "– Но телепрогра́мма сама́ по себе́ разнообра́зная, и ты мо́жешь вы́брать то, что тебе́ по душе́. Тем бо́лее у нас сто́лько кана́лов для вы́бора.",
+          "zh": "——不过电视节目本身是丰富多样的，你可以选择合自己心意的内容。何况我们有这么多频道可供选择。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        },
+        {
+          "id": "u08_d1_07",
+          "ru_stressed": "– А по како́му кана́лу ты обы́чно смо́тришь но́вости?",
+          "zh": "——那你通常看哪个频道的新闻？",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        },
+        {
+          "id": "u08_d1_10",
+          "ru_stressed": "– Э́то и поня́тно, комме́рческие кана́лы живу́т за счёт рекла́мы. Но не́которые из них замеча́тельны, их смотре́ть да́же прия́тно.",
+          "zh": "——这也好理解，商业频道靠广告维持运营。不过其中有些广告做得很棒，看起来甚至让人觉得愉悦。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_komediya_noun",
+      "unit": 8,
+      "lemma": "комедия",
+      "lemma_stressed": "коме́дия",
+      "pos": "noun",
+      "meaning_zh": "喜剧",
+      "textbook_note": "[阴] 对话生词（Book p.159）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p027",
+          "ru_stressed": "смотре́ть по телеви́зору коме́дии",
+          "zh": "在电视上看喜剧",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_05",
+          "ru_stressed": "– Э́то ве́рно, иногда́ смотрю́ по телеви́зору коме́дии, они́ бо́лее и́ли ме́нее нас ра́дуют.",
+          "zh": "——这倒也是，有时我会在电视上看喜剧，它们多少能让我们开心一些。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_radovat_verb",
+      "unit": 8,
+      "lemma": "радовать",
+      "lemma_stressed": "ра́довать",
+      "pos": "verb",
+      "meaning_zh": "使高兴，使喜悦",
+      "textbook_note": "несов. // сов. обра́довать 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "обра́довать",
+          "government": [
+            {
+              "pattern": "кого́-что чем",
+              "case": "acc",
+              "note_zh": "用某事使某人高兴"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p028",
+          "ru_stressed": "бо́лее и́ли ме́нее нас ра́дуют",
+          "zh": "多少使我们感到高兴",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_05",
+          "ru_stressed": "– Э́то ве́рно, иногда́ смотрю́ по телеви́зору коме́дии, они́ бо́лее и́ли ме́нее нас ра́дуют.",
+          "zh": "——这倒也是，有时我会在电视上看喜剧，它们多少能让我们开心一些。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_obradovat_verb",
+      "unit": 8,
+      "lemma": "обрадовать",
+      "lemma_stressed": "обра́довать",
+      "pos": "verb",
+      "meaning_zh": "使高兴，使喜悦",
+      "textbook_note": "сов. // несов. ра́довать 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "ра́довать",
+          "government": [
+            {
+              "pattern": "кого́-что чем",
+              "case": "acc",
+              "note_zh": "使某人高兴"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p029",
+          "ru_stressed": "обра́довать друзе́й но́востью",
+          "zh": "用消息使朋友们高兴",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_01",
+          "ru_stressed": "Э́та хоро́шая но́вость обра́довала всех друзе́й.",
+          "zh": "这个好消息使所有的朋友都感到非常高兴。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 160,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_vsyo_ravno_phrase",
+      "unit": 8,
+      "lemma": "всё равно",
+      "lemma_stressed": "всё равно́",
+      "pos": "phrase",
+      "meaning_zh": "无所谓，反正一样",
+      "textbook_note": "对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p030",
+          "ru_stressed": "всё равно́ нахо́дишь",
+          "zh": "反正总能找到",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_06",
+          "ru_stressed": "– Вот ви́дишь, всё равно́ нахо́дишь что́-нибу́дь интере́сное для себя́.",
+          "zh": "——你看吧，你反正总能找到对自己来说有意思的节目。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_sobytie_noun",
+      "unit": 8,
+      "lemma": "событие",
+      "lemma_stressed": "собы́тие",
+      "pos": "noun",
+      "meaning_zh": "事件，大事",
+      "textbook_note": "[中] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p031",
+          "ru_stressed": "обо́ всех собы́тиях",
+          "zh": "关于所有事件",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p032",
+          "ru_stressed": "истори́ческие собы́тия",
+          "zh": "历史事件",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_08",
+          "ru_stressed": "– Обы́чно по НТВ. Мне нра́вится, что они́ по́лно даю́т информа́цию обо́ всех собы́тиях. И ди́кторы у них симпати́чные.",
+          "zh": "——通常看独立电视台（НТВ）。我喜欢他们全面报道所有事件的信息，而且他们的播音员也很讨人喜欢。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        },
+        {
+          "id": "u08_d2_04",
+          "ru_stressed": "– Я не об э́том. Я зна́ю, что э́то интере́сный журна́л, там публику́ют статьи́ с оригина́льным взгля́дом на истори́ческие собы́тия. То́лько заче́м покупа́ть? Ра́зве в интерне́те нет его́ электро́нной ве́рсии?",
+          "zh": "——我不是说这个。我知道这是本很有意思的杂志，里面刊登以独特视角看待历史事件的文章。只是为什么要买呢？难道网上没有它的电子版吗？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 158,
+          "audio_path": null
+        },
+        {
+          "id": "u08_t1_19",
+          "ru_stressed": "Без СМИ челове́к бу́дет остава́ться в по́лном неве́дении о собы́тиях в ми́ре.",
+          "zh": "没有大众传媒，人对世界上发生的事件将会一无所知。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_diktor_noun",
+      "unit": 8,
+      "lemma": "диктор",
+      "lemma_stressed": "ди́ктор",
+      "pos": "noun",
+      "meaning_zh": "播音员，广播员",
+      "textbook_note": "[阳，动] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "animate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p033",
+          "ru_stressed": "симпати́чные ди́кторы",
+          "zh": "讨人喜欢的播音员",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_08",
+          "ru_stressed": "– Обы́чно по НТВ. Мне нра́вится, что они́ по́лно даю́т информа́цию обо́ всех собы́тиях. И ди́кторы у них симпати́чные.",
+          "zh": "——通常看独立电视台（НТВ）。我喜欢他们全面报道所有事件的信息，而且他们的播音员也很讨人喜欢。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_simpatichnyi_adj",
+      "unit": 8,
+      "lemma": "симпатичный",
+      "lemma_stressed": "симпати́чный",
+      "pos": "adj",
+      "meaning_zh": "可爱的；美好的，讨人喜欢的",
+      "textbook_note": "对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p034",
+          "ru_stressed": "симпати́чные ди́кторы",
+          "zh": "讨人喜欢的播音员",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_08",
+          "ru_stressed": "– Обы́чно по НТВ. Мне нра́вится, что они́ по́лно даю́т информа́цию обо́ всех собы́тиях. И ди́кторы у них симпати́чные.",
+          "zh": "——通常看独立电视台（НТВ）。我喜欢他们全面报道所有事件的信息，而且他们的播音员也很讨人喜欢。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_televidenie_noun",
+      "unit": 8,
+      "lemma": "телевидение",
+      "lemma_stressed": "телеви́дение",
+      "pos": "noun",
+      "meaning_zh": "电视；电视事业",
+      "textbook_note": "[中] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p035",
+          "ru_stressed": "по телеви́дению",
+          "zh": "通过电视，在电视上",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p036",
+          "ru_stressed": "исто́чник информа́ции — телеви́дение",
+          "zh": "作为信息来源的电视",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_09",
+          "ru_stressed": "– Но по телеви́дению пока́зывают сли́шком мно́го рекла́мы.",
+          "zh": "——可是电视上播的广告太多了。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        },
+        {
+          "id": "u08_t1_02",
+          "ru_stressed": "В о́бщих черта́х я понима́ла, что э́то и ра́дио, и телеви́дение, и интерне́т, и да́же кака́я-то печа́тная проду́кция (газе́ты, журна́лы).",
+          "zh": "大体上我明白，这既包括广播、电视、互联网，甚至还包括一些印刷出版物（报纸、杂志）。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_kommercheskii_adj",
+      "unit": 8,
+      "lemma": "коммерческий",
+      "lemma_stressed": "комме́рческий",
+      "pos": "adj",
+      "meaning_zh": "商业的，贸易的，商务的",
+      "textbook_note": "对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p037",
+          "ru_stressed": "комме́рческие кана́лы",
+          "zh": "商业频道",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_10",
+          "ru_stressed": "– Э́то и поня́тно, комме́рческие кана́лы живу́т за счёт рекла́мы. Но не́которые из них замеча́тельны, их смотре́ть да́же прия́тно.",
+          "zh": "——这也好理解，商业频道靠广告维持运营。不过其中有些广告做得很棒，看起来甚至让人觉得愉悦。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_za_schyot_phrase",
+      "unit": 8,
+      "lemma": "за счёт",
+      "lemma_stressed": "за счёт",
+      "pos": "phrase",
+      "meaning_zh": "由……出资；依靠",
+      "textbook_note": "对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p038",
+          "ru_stressed": "жить за счёт рекла́мы",
+          "zh": "靠广告维持",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_10",
+          "ru_stressed": "– Э́то и поня́тно, комме́рческие кана́лы живу́т за счёт рекла́мы. Но не́которые из них замеча́тельны, их смотре́ть да́же прия́тно.",
+          "zh": "——这也好理解，商业频道靠广告维持运营。不过其中有些广告做得很棒，看起来甚至让人觉得愉悦。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_boevik_noun",
+      "unit": 8,
+      "lemma": "боевик",
+      "lemma_stressed": "боеви́к",
+      "pos": "noun",
+      "meaning_zh": "动作片；情节精彩的影片",
+      "textbook_note": "[阳] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p039",
+          "ru_stressed": "смотре́ть боевики́",
+          "zh": "看动作片",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_24",
+          "ru_stressed": "Мой брат ча́сто смо́трит по телеви́зору боевики́, детекти́вы и приключе́ния.",
+          "zh": "我哥哥经常在电视上看动作片、侦探片和奇幻片。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_detektiv_noun",
+      "unit": 8,
+      "lemma": "детектив",
+      "lemma_stressed": "детекти́в",
+      "pos": "noun",
+      "meaning_zh": "侦探片",
+      "textbook_note": "[阳] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p040",
+          "ru_stressed": "смотре́ть детекти́вы",
+          "zh": "看侦探片",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_24",
+          "ru_stressed": "Мой брат ча́сто смо́трит по телеви́зору боевики́, детекти́вы и приключе́ния.",
+          "zh": "我哥哥经常在电视上看动作片、侦探片和奇幻片。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_priklyuchenie_noun",
+      "unit": 8,
+      "lemma": "приключение",
+      "lemma_stressed": "приключе́ние",
+      "pos": "noun",
+      "meaning_zh": "（常用复数）奇幻片；冒险，奇遇",
+      "textbook_note": "[中] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p041",
+          "ru_stressed": "смотре́ть приключе́ния",
+          "zh": "看奇幻冒险片",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_24",
+          "ru_stressed": "Мой брат ча́сто смо́трит по телеви́зору боевики́, детекти́вы и приключе́ния.",
+          "zh": "我哥哥经常在电视上看动作片、侦探片和奇幻片。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_dokumentalnyi_film_phrase",
+      "unit": 8,
+      "lemma": "документальный фильм",
+      "lemma_stressed": "документа́льный фильм",
+      "pos": "phrase",
+      "meaning_zh": "纪录片",
+      "textbook_note": "对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p042",
+          "ru_stressed": "просмо́тр документа́льных фи́льмов",
+          "zh": "观看纪录片",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_13",
+          "ru_stressed": "Пре́жде чем оцени́ть пробле́му, на неё необходи́мо посмотре́ть с ра́зных сторо́н. В э́том помога́ет чте́ние книг и просмо́тр документа́льных фи́льмов.",
+          "zh": "在评估问题之前，必须从不同角度看待它。阅读书籍和观看纪录片对此很有帮助。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 170,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_kiosk_noun",
+      "unit": 8,
+      "lemma": "киоск",
+      "lemma_stressed": "кио́ск",
+      "pos": "noun",
+      "meaning_zh": "售货亭",
+      "textbook_note": "[阳] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p043",
+          "ru_stressed": "купи́ть журна́л в кио́ске",
+          "zh": "在报刊亭买杂志",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_01",
+          "ru_stressed": "– Возьми́ для меня́, пожа́луйста, в кио́ске журна́л «Вокру́г све́та», но́вый вы́пуск изда́ли уже́ на про́шлой неде́ле.",
+          "zh": "——请帮我在报刊亭买一本《环球》杂志，新一期上周就已经出版了。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_svet_noun",
+      "unit": 8,
+      "lemma": "свет",
+      "lemma_stressed": "свет",
+      "pos": "noun",
+      "meaning_zh": "世界；光亮",
+      "textbook_note": "[阳] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p044",
+          "ru_stressed": "журна́л «Вокру́г све́та»",
+          "zh": "《环球》杂志",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p045",
+          "ru_stressed": "вы́пустить в свет",
+          "zh": "出版发行，问世",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_01",
+          "ru_stressed": "– Возьми́ для меня́, пожа́луйста, в кио́ске журна́л «Вокру́г све́та», но́вый вы́пуск изда́ли уже́ на про́шлой неде́ле.",
+          "zh": "——请帮我在报刊亭买一本《环球》杂志，新一期上周就已经出版了。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_vypusk_noun",
+      "unit": 8,
+      "lemma": "выпуск",
+      "lemma_stressed": "вы́пуск",
+      "pos": "noun",
+      "meaning_zh": "出版，发行；一辑，一卷；发射",
+      "textbook_note": "[阳] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p046",
+          "ru_stressed": "но́вый вы́пуск журна́ла",
+          "zh": "新一期杂志",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_01",
+          "ru_stressed": "– Возьми́ для меня́, пожа́луйста, в кио́ске журна́л «Вокру́г све́та», но́вый вы́пуск изда́ли уже́ на про́шлой неде́ле.",
+          "zh": "——请帮我在报刊亭买一本《环球》杂志，新一期上周就已经出版了。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_izdat_verb",
+      "unit": 8,
+      "lemma": "издать",
+      "lemma_stressed": "изда́ть",
+      "pos": "verb",
+      "meaning_zh": "出版，发行；颁布，公布",
+      "textbook_note": "сов. // несов. издава́ть (что) 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "издава́ть",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "出版/发行（书籍、报刊等）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p047",
+          "ru_stressed": "изда́ть но́вый вы́пуск",
+          "zh": "出版新一期",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p048",
+          "ru_stressed": "изда́ть кни́гу",
+          "zh": "出版一本书",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_01",
+          "ru_stressed": "– Возьми́ для меня́, пожа́луйста, в кио́ске журна́л «Вокру́г све́та», но́вый вы́пуск изда́ли уже́ на про́шлой неде́ле.",
+          "zh": "——请帮我在报刊亭买一本《环球》杂志，新一期上周就已经出版了。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_izdavat_verb",
+      "unit": 8,
+      "lemma": "издавать",
+      "lemma_stressed": "издава́ть",
+      "pos": "verb",
+      "meaning_zh": "出版，发行；颁布，公布",
+      "textbook_note": "несов. // сов. изда́ть (что) 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "изда́ть",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "出版/发行（书籍、报刊等）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p049",
+          "ru_stressed": "журна́л издаётся в Москве́",
+          "zh": "杂志在莫斯科出版",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u08_p050",
+          "ru_stressed": "издава́ть газе́ту",
+          "zh": "发行报纸",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_04",
+          "ru_stressed": "Журна́л «Столи́ца» издаётся в Москве́ оди́н раз в неде́лю.",
+          "zh": "《首都》杂志每周在莫斯科出版一次。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 162,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_zachem_adv",
+      "unit": 8,
+      "lemma": "зачем",
+      "lemma_stressed": "заче́м",
+      "pos": "adv",
+      "meaning_zh": "为什么",
+      "textbook_note": "[疑问副词] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p051",
+          "ru_stressed": "заче́м покупа́ть",
+          "zh": "干嘛要买呢",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_02",
+          "ru_stressed": "– Журна́л?! Заче́м?",
+          "zh": "——买杂志？！干嘛买它？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 158,
+          "audio_path": null
+        },
+        {
+          "id": "u08_d2_04",
+          "ru_stressed": "– Я не об э́том. Я зна́ю, что э́то интере́сный журна́л, там публику́ют статьи́ с оригина́льным взгля́дом на истори́ческие собы́тия. То́лько заче́м покупа́ть? Ра́зве в интерне́те нет его́ электро́нной ве́рсии?",
+          "zh": "——我不是说这个。我知道这是本很有意思的杂志，里面刊登以独特视角看待历史事件的文章。只是为什么要买呢？难道网上没有它的电子版吗？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 158,
+          "audio_path": null
+        },
+        {
+          "id": "u08_ex_33",
+          "ru_stressed": "Заче́м роди́тели заставля́ют ребёнка чита́ть сто́лько книг?",
+          "zh": "为什么父母要强迫孩子读这么多书呢？",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 165,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_stranovedcheskii_adj",
+      "unit": 8,
+      "lemma": "страноведческий",
+      "lemma_stressed": "странове́дческий",
+      "pos": "adj",
+      "meaning_zh": "国情学的",
+      "textbook_note": "对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p052",
+          "ru_stressed": "странове́дческий журна́л",
+          "zh": "国情学杂志",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_03",
+          "ru_stressed": "– Ты никогда́ не чита́ла э́тот журна́л? Э́то старе́йший росси́йский нау́чно-популя́рный и странове́дческий журна́л. О́чень сове́тую его́ чита́ть! Не пожале́ешь!",
+          "zh": "——你从来没读过这本杂志吗？这是俄罗斯历史最悠久的科普和国情类杂志。强烈建议你读一读，不会后悔的！",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_publikovat_verb",
+      "unit": 8,
+      "lemma": "публиковать",
+      "lemma_stressed": "публикова́ть",
+      "pos": "verb",
+      "meaning_zh": "刊登；公布，颁布",
+      "textbook_note": "несов. // сов. опубликова́ть (что) 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "опубликова́ть",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "在报刊上刊登、发表（文章、消息等）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p053",
+          "ru_stressed": "публикова́ть статьи́",
+          "zh": "刊登文章",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p054",
+          "ru_stressed": "публикова́ть расска́зы",
+          "zh": "刊登短篇小说",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_04",
+          "ru_stressed": "– Я не об э́том. Я зна́ю, что э́то интере́сный журна́л, там публику́ют статьи́ с оригина́льным взгля́дом на истори́ческие собы́тия. То́лько заче́м покупа́ть? Ра́зве в интерне́те нет его́ электро́нной ве́рсии?",
+          "zh": "——我不是说这个。我知道这是本很有意思的杂志，里面刊登以独特视角看待历史事件的文章。只是为什么要买呢？难道网上没有它的电子版吗？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 158,
+          "audio_path": null
+        },
+        {
+          "id": "u08_ex_02",
+          "ru_stressed": "В э́том журна́ле регуля́рно публику́ют расска́зы молоды́х а́второв.",
+          "zh": "这本杂志定期刊登年轻作家的短篇小说。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 162,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_opublikovat_verb",
+      "unit": 8,
+      "lemma": "опубликовать",
+      "lemma_stressed": "опубликова́ть",
+      "pos": "verb",
+      "meaning_zh": "刊登；公布，颁布",
+      "textbook_note": "сов. // несов. публикова́ть (что) 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "публикова́ть",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "发表/公布（文章、消息等）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p055",
+          "ru_stressed": "опубликова́ть статью́ в газе́те",
+          "zh": "在报纸上发表文章",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_03",
+          "ru_stressed": "Статью́ молодо́го журнали́ста напеча́тали и опубликова́ли в газе́те.",
+          "zh": "这位年轻记者的文章已经在报纸上印刷发表了。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 162,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_originalnyi_adj",
+      "unit": 8,
+      "lemma": "оригинальный",
+      "lemma_stressed": "оригина́льный",
+      "pos": "adj",
+      "meaning_zh": "独特的，奇特的；原文的，原稿的；独创的",
+      "textbook_note": "对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p056",
+          "ru_stressed": "с оригина́льным взгля́дом",
+          "zh": "带有独到见解的",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_04",
+          "ru_stressed": "– Я не об э́том. Я зна́ю, что э́то интере́сный журна́л, там публику́ют статьи́ с оригина́льным взгля́дом на истори́ческие собы́тия. То́лько заче́м покупа́ть? Ра́зве в интерне́те нет его́ электро́нной ве́рсии?",
+          "zh": "——我不是说这个。我知道这是本很有意思的杂志，里面刊登以独特视角看待历史事件的文章。只是为什么要买呢？难道网上没有它的电子版吗？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_versiya_noun",
+      "unit": 8,
+      "lemma": "версия",
+      "lemma_stressed": "ве́рсия",
+      "pos": "noun",
+      "meaning_zh": "样本，版本",
+      "textbook_note": "[阴] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p057",
+          "ru_stressed": "электро́нная ве́рсия",
+          "zh": "电子版",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_04",
+          "ru_stressed": "– Я не об э́том. Я зна́ю, что э́то интере́сный журна́л, там публику́ют статьи́ с оригина́льным взгля́дом на истори́ческие собы́тия. То́лько заче́м покупа́ть? Ра́зве в интерне́те нет его́ электро́нной ве́рсии?",
+          "zh": "——我不是说这个。我知道这是本很有意思的杂志，里面刊登以独特视角看待历史事件的文章。只是为什么要买呢？难道网上没有它的电子版吗？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_bumazhnyi_adj",
+      "unit": 8,
+      "lemma": "бумажный",
+      "lemma_stressed": "бума́жный",
+      "pos": "adj",
+      "meaning_zh": "纸质的",
+      "textbook_note": "对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p058",
+          "ru_stressed": "чте́ние бума́жных журна́лов",
+          "zh": "阅读纸质杂志",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_06",
+          "ru_stressed": "– Тем бо́лее чте́ние бума́жных журна́лов прино́сит совсе́м други́е эмо́ции. А како́й журна́л и́ли газе́ту ты лю́бишь чита́ть?",
+          "zh": "——何况读纸质杂志会带来完全不同的情感体验。你喜欢读什么杂志或报纸？",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 159,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_emotsiya_noun",
+      "unit": 8,
+      "lemma": "эмоция",
+      "lemma_stressed": "эмо́ция",
+      "pos": "noun",
+      "meaning_zh": "激情；情绪，情感",
+      "textbook_note": "[阴] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p059",
+          "ru_stressed": "прино́сит совсе́м други́е эмо́ции",
+          "zh": "带来完全不同的情感体验",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_06",
+          "ru_stressed": "– Тем бо́лее чте́ние бума́жных журна́лов прино́сит совсе́м други́е эмо́ции. А како́й журна́л и́ли газе́ту ты лю́бишь чита́ть?",
+          "zh": "——何况读纸质杂志会带来完全不同的情感体验。你喜欢读什么杂志或报纸？",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 159,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_argument_noun",
+      "unit": 8,
+      "lemma": "аргумент",
+      "lemma_stressed": "аргуме́нт",
+      "pos": "noun",
+      "meaning_zh": "论据，论点",
+      "textbook_note": "[阳] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p060",
+          "ru_stressed": "«Аргуме́нты и фа́кты»",
+          "zh": "《论据与事实》",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p061",
+          "ru_stressed": "приводи́ть аргуме́нты",
+          "zh": "举出论据",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_07",
+          "ru_stressed": "– У́тром, когда́ е́ду в университе́т, чита́ю «Аргуме́нты и фа́кты». Я скача́ла на моби́льник приложе́ние, кото́рое даёт возмо́жность составля́ть гла́вную страни́цу по свои́м предпочте́ниям.",
+          "zh": "——早上乘车去大学时，我会读《论据与事实》。我在手机上下载了一个应用程序，它可以让我按照自己的喜好定制主页。",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 159,
+          "audio_path": null
+        },
+        {
+          "id": "u08_ex_14",
+          "ru_stressed": "Необходи́мо поня́ть, каки́е аргуме́нты приво́дит а́втор в статье́.",
+          "zh": "有必要弄清楚作者在文章中提出了哪些论据。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 170,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_fakt_noun",
+      "unit": 8,
+      "lemma": "факт",
+      "lemma_stressed": "факт",
+      "pos": "noun",
+      "meaning_zh": "事实",
+      "textbook_note": "[阳] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p062",
+          "ru_stressed": "проверя́ть фа́кты",
+          "zh": "核实事实",
+          "audio_path": null,
+          "source": "wordlist"
+        },
+        {
+          "id": "u08_p063",
+          "ru_stressed": "«Аргуме́нты и фа́кты»",
+          "zh": "《论据与事实》",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_07",
+          "ru_stressed": "– У́тром, когда́ е́ду в университе́т, чита́ю «Аргуме́нты и фа́кты». Я скача́ла на моби́льник приложе́ние, кото́рое даёт возмо́жность составля́ть гла́вную страни́цу по свои́м предпочте́ниям.",
+          "zh": "——早上乘车去大学时，我会读《论据与事实》。我在手机上下载了一个应用程序，它可以让我按照自己的喜好定制主页。",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 159,
+          "audio_path": null
+        },
+        {
+          "id": "u08_ex_36",
+          "ru_stressed": "Она́ всегда́ привыка́ет проверя́ть фа́кты пе́ред публика́цией.",
+          "zh": "她一贯习惯在发表前核实事实。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 173,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_skachat_verb",
+      "unit": 8,
+      "lemma": "скачать",
+      "lemma_stressed": "скача́ть",
+      "pos": "verb",
+      "meaning_zh": "下载",
+      "textbook_note": "сов. 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": null,
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "下载（文件、软件等）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p064",
+          "ru_stressed": "скача́ть приложе́ние на моби́льник",
+          "zh": "在手机上下载应用",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_07",
+          "ru_stressed": "– У́тром, когда́ е́ду в университе́т, чита́ю «Аргуме́нты и фа́кты». Я скача́ла на моби́льник приложе́ние, кото́рое даёт возмо́жность составля́ть гла́вную страни́цу по свои́м предпочте́ниям.",
+          "zh": "——早上乘车去大学时，我会读《论据与事实》。我在手机上下载了一个应用程序，它可以让我按照自己的喜好定制主页。",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 159,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_prilozhenie_noun",
+      "unit": 8,
+      "lemma": "приложение",
+      "lemma_stressed": "приложе́ние",
+      "pos": "noun",
+      "meaning_zh": "应用程序；附录",
+      "textbook_note": "[中] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p065",
+          "ru_stressed": "скача́ть приложе́ние",
+          "zh": "下载应用程序",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p066",
+          "ru_stressed": "региона́льные приложе́ния",
+          "zh": "地方版块/增刊",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_07",
+          "ru_stressed": "– У́тром, когда́ е́ду в университе́т, чита́ю «Аргуме́нты и фа́кты». Я скача́ла на моби́льник приложе́ние, кото́рое даёт возмо́жность составля́ть гла́вную страни́цу по свои́м предпочте́ниям.",
+          "zh": "——早上乘车去大学时，我会读《论据与事实》。我在手机上下载了一个应用程序，它可以让我按照自己的喜好定制主页。",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 159,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_vozmozhnost_noun",
+      "unit": 8,
+      "lemma": "возможность",
+      "lemma_stressed": "возмо́жность",
+      "pos": "noun",
+      "meaning_zh": "可能性",
+      "textbook_note": "[阴] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p067",
+          "ru_stressed": "даёт возмо́жность",
+          "zh": "提供可能/机会",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_07",
+          "ru_stressed": "– У́тром, когда́ е́ду в университе́т, чита́ю «Аргуме́нты и фа́кты». Я скача́ла на моби́льник приложе́ние, кото́рое даёт возмо́жность составля́ть гла́вную страни́цу по свои́м предпочте́ниям.",
+          "zh": "——早上乘车去大学时，我会读《论据与事实》。我在手机上下载了一个应用程序，它可以让我按照自己的喜好定制主页。",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 159,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_stranitsa_noun",
+      "unit": 8,
+      "lemma": "страница",
+      "lemma_stressed": "страни́ца",
+      "pos": "noun",
+      "meaning_zh": "页，页面",
+      "textbook_note": "[阴] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p068",
+          "ru_stressed": "гла́вная страни́ца",
+          "zh": "主页",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p069",
+          "ru_stressed": "на после́дней страни́це",
+          "zh": "在最后一页",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_07",
+          "ru_stressed": "– У́тром, когда́ е́ду в университе́т, чита́ю «Аргуме́нты и фа́кты». Я скача́ла на моби́льник приложе́ние, кото́рое даёт возмо́жность составля́ть гла́вную страни́цу по свои́м предпочте́ниям.",
+          "zh": "——早上乘车去大学时，我会读《论据与事实》。我在手机上下载了一个应用程序，它可以让我按照自己的喜好定制主页。",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 159,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_predpochtenie_noun",
+      "unit": 8,
+      "lemma": "предпочтение",
+      "lemma_stressed": "предпочте́ние",
+      "pos": "noun",
+      "meaning_zh": "偏重；认为……比较好，宁愿",
+      "textbook_note": "[中] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p070",
+          "ru_stressed": "по свои́м предпочте́ниям",
+          "zh": "按照自己的偏好",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_07",
+          "ru_stressed": "– У́тром, когда́ е́ду в университе́т, чита́ю «Аргуме́нты и фа́кты». Я скача́ла на моби́льник приложе́ние, кото́рое даёт возмо́жность составля́ть гла́вную страни́цу по свои́м предпочте́ниям.",
+          "zh": "——早上乘车去大学时，我会读《论据与事实》。我在手机上下载了一个应用程序，它可以让我按照自己的喜好定制主页。",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 159,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_razvlekatelnyi_adj",
+      "unit": 8,
+      "lemma": "развлекательный",
+      "lemma_stressed": "развлека́тельный",
+      "pos": "adj",
+      "meaning_zh": "娱乐的，消遣的",
+      "textbook_note": "对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p071",
+          "ru_stressed": "развлека́тельный журна́л",
+          "zh": "娱乐杂志",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p072",
+          "ru_stressed": "развлека́тельная фу́нкция",
+          "zh": "娱乐功能",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_08",
+          "ru_stressed": "СМИ в мое́й жи́зни снача́ла выполня́ли развлека́тельную фу́нкцию, пото́м познава́тельную.",
+          "zh": "大众传媒在我的生活中起初发挥着娱乐功能，后来发挥着认知功能。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        },
+        {
+          "id": "u08_ex_26",
+          "ru_stressed": "В э́том году́ вы́шли но́вые информацио́нный, развлека́тельный, аналити́ческий и худо́жественный журна́лы.",
+          "zh": "今年新推出了信息类、娱乐类、分析类和文艺类杂志。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 159,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_analiticheskii_adj",
+      "unit": 8,
+      "lemma": "аналитический",
+      "lemma_stressed": "аналити́ческий",
+      "pos": "adj",
+      "meaning_zh": "分析的",
+      "textbook_note": "对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p073",
+          "ru_stressed": "аналити́ческий журна́л",
+          "zh": "分析类杂志",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p074",
+          "ru_stressed": "аналити́ческий обзо́р",
+          "zh": "分析综述",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_26",
+          "ru_stressed": "В э́том году́ вы́шли но́вые информацио́нный, развлека́тельный, аналити́ческий и худо́жественный журна́лы.",
+          "zh": "今年新推出了信息类、娱乐类、分析类和文艺类杂志。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 159,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_izvestie_noun",
+      "unit": 8,
+      "lemma": "известие",
+      "lemma_stressed": "изве́стие",
+      "pos": "noun",
+      "meaning_zh": "消息，新闻",
+      "textbook_note": "[中] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p075",
+          "ru_stressed": "ва́жное изве́стие",
+          "zh": "重要消息",
+          "audio_path": null,
+          "source": "wordlist"
+        },
+        {
+          "id": "u08_p076",
+          "ru_stressed": "газе́та «Изве́стия»",
+          "zh": "《消息报》",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_28",
+          "ru_stressed": "Газе́ты «Изве́стия», «Комсомо́льская пра́вда» и «Ве́домости» изве́стны во всей Росси́и.",
+          "zh": "《消息报》《共青团真理报》和《公报》在全俄罗斯都很有名。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 159,
+          "audio_path": null
+        },
+        {
+          "id": "u08_ex_29",
+          "ru_stressed": "По ра́дио ве́чером передава́ли ва́жное изве́стие.",
+          "zh": "傍晚广播里播报了一条重要消息。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 160,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_komsomolskii_adj",
+      "unit": 8,
+      "lemma": "комсомольский",
+      "lemma_stressed": "комсомо́льский",
+      "pos": "adj",
+      "meaning_zh": "共青团的",
+      "textbook_note": "对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p077",
+          "ru_stressed": "«Комсомо́льская пра́вда»",
+          "zh": "《共青团真理报》",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_28",
+          "ru_stressed": "Газе́ты «Изве́стия», «Комсомо́льская пра́вда» и «Ве́домости» изве́стны во всей Росси́и.",
+          "zh": "《消息报》《共青团真理报》和《公报》在全俄罗斯都很有名。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 159,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_vedomost_noun",
+      "unit": 8,
+      "lemma": "ведомость",
+      "lemma_stressed": "ве́домость",
+      "pos": "noun",
+      "meaning_zh": "公报（某些定期出版的刊物的名称）",
+      "textbook_note": "[阴] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p078",
+          "ru_stressed": "газе́та «Ве́домости»",
+          "zh": "《公报》",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_28",
+          "ru_stressed": "Газе́ты «Изве́стия», «Комсомо́льская пра́вда» и «Ве́домости» изве́стны во всей Росси́и.",
+          "zh": "《消息报》《共青团真理报》和《公报》在全俄罗斯都很有名。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 159,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_planshet_noun",
+      "unit": 8,
+      "lemma": "планшет",
+      "lemma_stressed": "планше́т",
+      "pos": "noun",
+      "meaning_zh": "平板电脑；平面图",
+      "textbook_note": "[阳] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p079",
+          "ru_stressed": "чита́ть на планше́те",
+          "zh": "在平板电脑上阅读",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_27",
+          "ru_stressed": "Каки́ми устро́йствами вы по́льзуетесь: планше́том, смартфо́ном и́ли со́товым телефо́ном?",
+          "zh": "您平时使用哪些设备：平板电脑、智能手机还是无线移动电话？",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 159,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_smartfon_noun",
+      "unit": 8,
+      "lemma": "смартфон",
+      "lemma_stressed": "смартфо́н",
+      "pos": "noun",
+      "meaning_zh": "智能手机",
+      "textbook_note": "[阳] 对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p080",
+          "ru_stressed": "скача́ть на смартфо́н",
+          "zh": "下载到智能手机上",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_27",
+          "ru_stressed": "Каки́ми устро́йствами вы по́льзуетесь: планше́том, смартфо́ном и́ли со́товым телефо́ном?",
+          "zh": "您平时使用哪些设备：平板电脑、智能手机还是无线移动电话？",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 159,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_sotovyi_adj",
+      "unit": 8,
+      "lemma": "сотовый",
+      "lemma_stressed": "со́товый",
+      "pos": "adj",
+      "meaning_zh": "蜂窝式移动通信的，无线的",
+      "textbook_note": "对话生词（Book p.160）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p081",
+          "ru_stressed": "со́товый телефо́н",
+          "zh": "移动电话，手机",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_27",
+          "ru_stressed": "Каки́ми устро́йствами вы по́льзуетесь: планше́том, смартфо́ном и́ли со́товым телефо́ном?",
+          "zh": "您平时使用哪些设备：平板电脑、智能手机还是无线移动电话？",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 159,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_serial_noun",
+      "unit": 8,
+      "lemma": "сериал",
+      "lemma_stressed": "сериа́л",
+      "pos": "noun",
+      "meaning_zh": "电视连续剧",
+      "textbook_note": "[阳] 对话及替换词（Book p.158）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p082",
+          "ru_stressed": "истори́ческий сериа́л",
+          "zh": "历史连续剧",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p083",
+          "ru_stressed": "сериа́л про любо́вь",
+          "zh": "爱情连续剧",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_01",
+          "ru_stressed": "– Ви́тя! Уже́ по́здно, чего́ ещё смо́тришь телеви́зор? Опя́ть э́ти бана́льные сериа́лы?",
+          "zh": "——维佳！都这么晚了，怎么还在看电视？又是那些老套的连续剧吗？",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        },
+        {
+          "id": "u08_d1_02",
+          "ru_stressed": "– Что ты! Э́то о́чень интере́сный истори́ческий сериа́л, экраниза́ция класси́ческого произведе́ния.",
+          "zh": "——哪有的事！这是一部非常有趣的历史剧，是根据经典作品改编的电影。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        },
+        {
+          "id": "u08_ex_25",
+          "ru_stressed": "Он лю́бит смотре́ть фантасти́ческий сериа́л и сериа́л про любо́вь.",
+          "zh": "他喜欢看科幻连续剧和爱情连续剧。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_fantasticheskii_adj",
+      "unit": 8,
+      "lemma": "фантастический",
+      "lemma_stressed": "фантасти́ческий",
+      "pos": "adj",
+      "meaning_zh": "科幻的，幻想的；神奇的",
+      "textbook_note": "对话替换词（Book p.158）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p084",
+          "ru_stressed": "фантасти́ческий сериа́л",
+          "zh": "科幻连续剧",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_25",
+          "ru_stressed": "Он лю́бит смотре́ть фантасти́ческий сериа́л и сериа́л про любо́вь.",
+          "zh": "他喜欢看科幻连续剧和爱情连续剧。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_lyubov_noun",
+      "unit": 8,
+      "lemma": "любовь",
+      "lemma_stressed": "любо́вь",
+      "pos": "noun",
+      "meaning_zh": "爱，爱情",
+      "textbook_note": "[阴] 对话替换词（Book p.158）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p085",
+          "ru_stressed": "сериа́л про любо́вь",
+          "zh": "爱情连续剧",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_25",
+          "ru_stressed": "Он лю́бит смотре́ть фантасти́ческий сериа́л и сериа́л про любо́вь.",
+          "zh": "他喜欢看科幻连续剧和爱情连续剧。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_reklama_noun",
+      "unit": 8,
+      "lemma": "реклама",
+      "lemma_stressed": "рекла́ма",
+      "pos": "noun",
+      "meaning_zh": "广告",
+      "textbook_note": "[阴] 对话高频词（Book p.158）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p086",
+          "ru_stressed": "сли́шком мно́го рекла́мы",
+          "zh": "广告太多",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p087",
+          "ru_stressed": "жить за счёт рекла́мы",
+          "zh": "靠广告生存",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d1_09",
+          "ru_stressed": "– Но по телеви́дению пока́зывают сли́шком мно́го рекла́мы.",
+          "zh": "——可是电视上播的广告太多了。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        },
+        {
+          "id": "u08_d1_10",
+          "ru_stressed": "– Э́то и поня́тно, комме́рческие кана́лы живу́т за счёт рекла́мы. Но не́которые из них замеча́тельны, их смотре́ть да́же прия́тно.",
+          "zh": "——这也好理解，商业频道靠广告维持运营。不过其中有些广告做得很棒，看起来甚至让人觉得愉悦。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_statya_noun",
+      "unit": 8,
+      "lemma": "статья",
+      "lemma_stressed": "статья́",
+      "pos": "noun",
+      "meaning_zh": "文章",
+      "textbook_note": "[阴] 对话与课文词（Book pp.158, 163）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p088",
+          "ru_stressed": "публикова́ть статьи́",
+          "zh": "刊登文章",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u08_p089",
+          "ru_stressed": "в не́которых статья́х",
+          "zh": "在一些文章中",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_04",
+          "ru_stressed": "– Я не об э́том. Я зна́ю, что э́то интере́сный журна́л, там публику́ют статьи́ с оригина́льным взгля́дом на истори́ческие собы́тия. То́лько заче́м покупа́ть? Ра́зве в интерне́те нет его́ электро́нной ве́рсии?",
+          "zh": "——我不是说这个。我知道这是本很有意思的杂志，里面刊登以独特视角看待历史事件的文章。只是为什么要买呢？难道网上没有它的电子版吗？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 158,
+          "audio_path": null
+        },
+        {
+          "id": "u08_t1_03",
+          "ru_stressed": "В не́которых статья́х на э́ту те́му я нашла́ заме́ну сло́ва «ме́диа» аббревиату́рой СМИ, и всё сра́зу ста́ло я́сно.",
+          "zh": "在关于这个主题的一些文章中，我看到用缩写词 СМИ（大众传媒）来代替“медиа”一词，一下子就全明白了。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_internet_noun",
+      "unit": 8,
+      "lemma": "интернет",
+      "lemma_stressed": "интерне́т",
+      "pos": "noun",
+      "meaning_zh": "互联网",
+      "textbook_note": "[阳] 对话与课文高频词（Book pp.158, 163）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p090",
+          "ru_stressed": "высокоскоростно́й интерне́т",
+          "zh": "高速互联网",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u08_p091",
+          "ru_stressed": "до́ступ к интерне́ту",
+          "zh": "互联网接入",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_04",
+          "ru_stressed": "– Я не об э́том. Я зна́ю, что э́то интере́сный журна́л, там публику́ют статьи́ с оригина́льным взгля́дом на истори́ческие собы́тия. То́лько заче́м покупа́ть? Ра́зве в интерне́те нет его́ электро́нной ве́рсии?",
+          "zh": "——我不是说这个。我知道这是本很有意思的杂志，里面刊登以独特视角看待历史事件的文章。只是为什么要买呢？难道网上没有它的电子版吗？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 158,
+          "audio_path": null
+        },
+        {
+          "id": "u08_t1_11",
+          "ru_stressed": "В мое́й жи́зни ещё появи́лся высокоскоростно́й интерне́т, он соединя́ет компью́теры по всему́ ми́ру.",
+          "zh": "我的生活中还出现了高速互联网，它把全世界的电脑连接在一起。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        },
+        {
+          "id": "u08_t1_14",
+          "ru_stressed": "До́ступ к интерне́ту позволя́ет мне сде́лать самостоя́тельный вы́бор, наприме́р, каку́ю му́зыку слу́шать и́ли како́е кино́ посмотре́ть пе́ред сном.",
+          "zh": "接入互联网使我能够独立做出选择，比如睡前听什么音乐或看什么电影。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_kollektsionirovat_verb",
+      "unit": 8,
+      "lemma": "коллекционировать",
+      "lemma_stressed": "коллекциони́ровать",
+      "pos": "verb",
+      "meaning_zh": "收藏，收集",
+      "textbook_note": "несов. (что) 对话高频词（Book p.158）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": null,
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "收藏（邮票、杂志等）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p092",
+          "ru_stressed": "коллекциони́ровать журна́лы",
+          "zh": "收藏杂志",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_05",
+          "ru_stressed": "– Есть, коне́чно. Но де́ло не в э́том. Я же их коллекциони́рую.",
+          "zh": "——当然有。但问题不在这里，我可是专门收藏这些杂志的。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 158,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_mobilnik_noun",
+      "unit": 8,
+      "lemma": "мобильник",
+      "lemma_stressed": "моби́льник",
+      "pos": "noun",
+      "meaning_zh": "〈口〉手机",
+      "textbook_note": "[阳] 对话高频词（Book p.159）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p093",
+          "ru_stressed": "скача́ть на моби́льник",
+          "zh": "下载到手机上",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_d2_07",
+          "ru_stressed": "– У́тром, когда́ е́ду в университе́т, чита́ю «Аргуме́нты и фа́кты». Я скача́ла на моби́льник приложе́ние, кото́рое даёт возмо́жность составля́ть гла́вную страни́цу по свои́м предпочте́ниям.",
+          "zh": "——早上乘车去大学时，我会读《论据与事实》。我在手机上下载了一个应用程序，它可以让我按照自己的喜好定制主页。",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 159,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_mobilnyi_adj",
+      "unit": 8,
+      "lemma": "мобильный",
+      "lemma_stressed": "моби́льный",
+      "pos": "adj",
+      "meaning_zh": "移动的，机动的",
+      "textbook_note": "对话替换词（Book p.159）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p094",
+          "ru_stressed": "моби́льный телефо́н",
+          "zh": "移动电话，手机",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_27",
+          "ru_stressed": "Каки́ми устро́йствами вы по́льзуетесь: планше́том, смартфо́ном и́ли со́товым телефо́ном?",
+          "zh": "您平时使用哪些设备：平板电脑、智能手机还是无线移动电话？",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 159,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_informatsionnyi_adj",
+      "unit": 8,
+      "lemma": "информационный",
+      "lemma_stressed": "информацио́нный",
+      "pos": "adj",
+      "meaning_zh": "信息的，新闻的",
+      "textbook_note": "对话替换词（Book p.159）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p095",
+          "ru_stressed": "информацио́нный журна́л",
+          "zh": "新闻资讯类杂志",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_26",
+          "ru_stressed": "В э́том году́ вы́шли но́вые информацио́нный, развлека́тельный, аналити́ческий и худо́жественный журна́лы.",
+          "zh": "今年新推出了信息类、娱乐类、分析类和文艺类杂志。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 159,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_khudozhestvennyi_adj",
+      "unit": 8,
+      "lemma": "художественный",
+      "lemma_stressed": "худо́жественный",
+      "pos": "adj",
+      "meaning_zh": "艺术的，文艺的",
+      "textbook_note": "对话替换词（Book p.159）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p096",
+          "ru_stressed": "худо́жественный журна́л",
+          "zh": "文艺杂志",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_26",
+          "ru_stressed": "В э́том году́ вы́шли но́вые информацио́нный, развлека́тельный, аналити́ческий и худо́жественный журна́лы.",
+          "zh": "今年新推出了信息类、娱乐类、分析类和文艺类杂志。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 159,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_v_obshchikh_chertakh_phrase",
+      "unit": 8,
+      "lemma": "в общих чертах",
+      "lemma_stressed": "в о́бщих черта́х",
+      "pos": "phrase",
+      "meaning_zh": "总体来说；概括地",
+      "textbook_note": "课文生词（Book p.164）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p097",
+          "ru_stressed": "понима́ть в о́бщих черта́х",
+          "zh": "大体上理解",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_02",
+          "ru_stressed": "В о́бщих черта́х я понима́ла, что э́то и ра́дио, и телеви́дение, и интерне́т, и да́же кака́я-то печа́тная проду́кция (газе́ты, журна́лы).",
+          "zh": "大体上我明白，这既包括广播、电视、互联网，甚至还包括一些印刷出版物（报纸、杂志）。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_pechatnyi_adj",
+      "unit": 8,
+      "lemma": "печатный",
+      "lemma_stressed": "печа́тный",
+      "pos": "adj",
+      "meaning_zh": "印刷的，印制的",
+      "textbook_note": "课文生词（Book p.164）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p098",
+          "ru_stressed": "печа́тная проду́кция",
+          "zh": "印刷品，纸质出版物",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_02",
+          "ru_stressed": "В о́бщих черта́х я понима́ла, что э́то и ра́дио, и телеви́дение, и интерне́т, и да́же кака́я-то печа́тная проду́кция (газе́ты, журна́лы).",
+          "zh": "大体上我明白，这既包括广播、电视、互联网，甚至还包括一些印刷出版物（报纸、杂志）。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_produktsiya_noun",
+      "unit": 8,
+      "lemma": "продукция",
+      "lemma_stressed": "проду́кция",
+      "pos": "noun",
+      "meaning_zh": "产品，作品",
+      "textbook_note": "[阴] 课文生词（Book p.164）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p099",
+          "ru_stressed": "печа́тная проду́кция",
+          "zh": "印刷出版物",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_02",
+          "ru_stressed": "В о́бщих черта́х я понима́ла, что э́то и ра́дио, и телеви́дение, и интерне́т, и да́же кака́я-то печа́тная проду́кция (газе́ты, журна́лы).",
+          "zh": "大体上我明白，这既包括广播、电视、互联网，甚至还包括一些印刷出版物（报纸、杂志）。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_zamena_noun",
+      "unit": 8,
+      "lemma": "замена",
+      "lemma_stressed": "заме́на",
+      "pos": "noun",
+      "meaning_zh": "代替，更换，取代",
+      "textbook_note": "[阴] 课文生词（Book p.164）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p100",
+          "ru_stressed": "найти́ заме́ну сло́ва",
+          "zh": "找到某词的替代词",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_03",
+          "ru_stressed": "В не́которых статья́х на э́ту те́му я нашла́ заме́ну сло́ва «ме́диа» аббревиату́рой СМИ, и всё сра́зу ста́ло я́сно.",
+          "zh": "在关于这个主题的一些文章中，我看到用缩写词 СМИ（大众传媒）来代替“медиа”一词，一下子就全明白了。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_abbreviatura_noun",
+      "unit": 8,
+      "lemma": "аббревиатура",
+      "lemma_stressed": "аббревиату́ра",
+      "pos": "noun",
+      "meaning_zh": "缩写词，略写词",
+      "textbook_note": "[阴] 课文生词（Book p.164）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p101",
+          "ru_stressed": "аббревиату́ра СМИ",
+          "zh": "缩写词 СМИ",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u08_p102",
+          "ru_stressed": "расшифро́вка аббревиату́р",
+          "zh": "缩写词释义",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_03",
+          "ru_stressed": "В не́которых статья́х на э́ту те́му я нашла́ заме́ну сло́ва «ме́диа» аббревиату́рой СМИ, и всё сра́зу ста́ло я́сно.",
+          "zh": "在关于这个主题的一些文章中，我看到用缩写词 СМИ（大众传媒）来代替“медиа”一词，一下子就全明白了。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_obshirnyi_adj",
+      "unit": 8,
+      "lemma": "обширный",
+      "lemma_stressed": "обши́рный",
+      "pos": "adj",
+      "meaning_zh": "广阔的，辽阔的；内容丰富的，渊博的；广泛的",
+      "textbook_note": "课文生词（Book p.164）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p103",
+          "ru_stressed": "обши́рное поня́тие",
+          "zh": "宽泛的概念",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_04",
+          "ru_stressed": "Ме́диа – э́то обши́рное поня́тие, кото́рое включа́ет в себя́ сре́дства коммуника́ции, спо́собы переда́чи информа́ции, а та́кже среду́, кото́рую образу́ют э́ти сре́дства и спо́собы.",
+          "zh": "媒体是一个非常宽泛的概念，它包括交际工具、信息传递方式，以及由这些工具和方式所构成的媒介环境。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_sredstvo_noun",
+      "unit": 8,
+      "lemma": "средство",
+      "lemma_stressed": "сре́дство",
+      "pos": "noun",
+      "meaning_zh": "方法，手段；工具",
+      "textbook_note": "[中] 课文生词（Book p.164）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p104",
+          "ru_stressed": "сре́дства коммуника́ции",
+          "zh": "交际工具",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u08_p105",
+          "ru_stressed": "сре́дства ма́ссовой информа́ции",
+          "zh": "大众传媒",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_04",
+          "ru_stressed": "Ме́диа – э́то обши́рное поня́тие, кото́рое включа́ет в себя́ сре́дства коммуника́ции, спо́собы переда́чи информа́ции, а та́кже среду́, кото́рую образу́ют э́ти сре́дства и спо́собы.",
+          "zh": "媒体是一个非常宽泛的概念，它包括交际工具、信息传递方式，以及由这些工具和方式所构成的媒介环境。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_kommunikatsiya_noun",
+      "unit": 8,
+      "lemma": "коммуникация",
+      "lemma_stressed": "коммуника́ция",
+      "pos": "noun",
+      "meaning_zh": "沟通，交际；交通，通信",
+      "textbook_note": "[阴] 课文生词（Book p.164）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p106",
+          "ru_stressed": "сре́дства коммуника́ции",
+          "zh": "通信与交际工具",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_04",
+          "ru_stressed": "Ме́диа – э́то обши́рное поня́тие, кото́рое включа́ет в себя́ сре́дства коммуника́ции, спо́собы переда́чи информа́ции, а та́кже среду́, кото́рую образу́ют э́ти сре́дства и спо́собы.",
+          "zh": "媒体是一个非常宽泛的概念，它包括交际工具、信息传递方式，以及由这些工具和方式所构成的媒介环境。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_sposob_noun",
+      "unit": 8,
+      "lemma": "способ",
+      "lemma_stressed": "спо́соб",
+      "pos": "noun",
+      "meaning_zh": "办法，方法，方式",
+      "textbook_note": "[阳] 课文生词（Book p.164）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p107",
+          "ru_stressed": "спо́собы переда́чи информа́ции",
+          "zh": "信息传递方式",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_04",
+          "ru_stressed": "Ме́диа – э́то обши́рное поня́тие, кото́рое включа́ет в себя́ сре́дства коммуника́ции, спо́собы переда́чи информа́ции, а та́кже среду́, кото́рую образу́ют э́ти сре́дства и спо́собы.",
+          "zh": "媒体是一个非常宽泛的概念，它包括交际工具、信息传递方式，以及由这些工具和方式所构成的媒介环境。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_sreda_noun",
+      "unit": 8,
+      "lemma": "среда",
+      "lemma_stressed": "среда́",
+      "pos": "noun",
+      "meaning_zh": "介质，媒介物；环境；气氛；星期三",
+      "textbook_note": "[阴] 课文生词（Book p.164）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p108",
+          "ru_stressed": "информацио́нная среда́",
+          "zh": "信息环境",
+          "audio_path": null,
+          "source": "wordlist"
+        },
+        {
+          "id": "u08_p109",
+          "ru_stressed": "образова́ть среду́",
+          "zh": "构成媒介环境",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_04",
+          "ru_stressed": "Ме́диа – э́то обши́рное поня́тие, кото́рое включа́ет в себя́ сре́дства коммуника́ции, спо́собы переда́чи информа́ции, а та́кже среду́, кото́рую образу́ют э́ти сре́дства и спо́собы.",
+          "zh": "媒体是一个非常宽泛的概念，它包括交际工具、信息传递方式，以及由这些工具和方式所构成的媒介环境。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_obrazovat_verb",
+      "unit": 8,
+      "lemma": "образовать",
+      "lemma_stressed": "образова́ть",
+      "pos": "verb",
+      "meaning_zh": "建立，构成",
+      "textbook_note": "несов. 课文生词（Book p.164）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": null,
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "构成，形成（环境、整体等）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p110",
+          "ru_stressed": "образу́ют э́ту среду́",
+          "zh": "构成这种环境",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_04",
+          "ru_stressed": "Ме́диа – э́то обши́рное поня́тие, кото́рое включа́ет в себя́ сре́дства коммуника́ции, спо́собы переда́чи информа́ции, а та́кже среду́, кото́рую образу́ют э́ти сре́дства и спо́собы.",
+          "zh": "媒体是一个非常宽泛的概念，它包括交际工具、信息传递方式，以及由这些工具和方式所构成的媒介环境。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_istochnik_noun",
+      "unit": 8,
+      "lemma": "источник",
+      "lemma_stressed": "исто́чник",
+      "pos": "noun",
+      "meaning_zh": "泉水；来源，根源；源泉",
+      "textbook_note": "[阳] 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p111",
+          "ru_stressed": "исто́чник информа́ции",
+          "zh": "信息来源",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u08_p112",
+          "ru_stressed": "обраща́ться к ра́зным исто́чникам",
+          "zh": "查阅不同的信息来源",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_05",
+          "ru_stressed": "Исто́чником информа́ции мо́гут быть газе́ты и журна́лы, радиопереда́чи, телепереда́чи, фи́льмы и др.",
+          "zh": "信息的来源可以是报纸和杂志、广播节目、电视节目、电影等等。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        },
+        {
+          "id": "u08_ex_12",
+          "ru_stressed": "Когда́ изуча́ют како́й-ли́бо вопро́с, ну́жно обраща́ться к ра́зным исто́чникам и сопоставля́ть информа́цию.",
+          "zh": "研究某个问题时，应当查阅不同信息来源并对信息进行比对。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 170,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_fon_noun",
+      "unit": 8,
+      "lemma": "фон",
+      "lemma_stressed": "фон",
+      "pos": "noun",
+      "meaning_zh": "背景",
+      "textbook_note": "[阳] 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p113",
+          "ru_stressed": "игра́ть фо́ном",
+          "zh": "作为背景音播放",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_06",
+          "ru_stressed": "Да́же в де́тстве фо́ном игра́л у де́душки в гараже́ «Мая́к», у па́пы в маши́не – люби́мая кассе́та Шаля́пина, у ма́мы на ку́хне рабо́тал телеви́зор, а ста́ршая сестра́ смотре́ла «Споко́йной но́чи, малыши́» и му́льтики на выходны́х.",
+          "zh": "甚至在童年时，爷爷车库里总是作为背景播放着“灯塔”广播电台，爸爸车里放着他最爱的夏里亚宾磁带，妈妈厨房里的电视开着，而姐姐周末会看《晚安，孩子们！》和动画片。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_mayak_noun",
+      "unit": 8,
+      "lemma": "маяк",
+      "lemma_stressed": "мая́к",
+      "pos": "noun",
+      "meaning_zh": "灯塔",
+      "textbook_note": "[阳] 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p114",
+          "ru_stressed": "радиоста́нция «Мая́к»",
+          "zh": "“灯塔”广播电台",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_06",
+          "ru_stressed": "Да́же в де́тстве фо́ном игра́л у де́душки в гараже́ «Мая́к», у па́пы в маши́не – люби́мая кассе́та Шаля́пина, у ма́мы на ку́хне рабо́тал телеви́зор, а ста́ршая сестра́ смотре́ла «Споко́йной но́чи, малыши́» и му́льтики на выходны́х.",
+          "zh": "甚至在童年时，爷爷车库里总是作为背景播放着“灯塔”广播电台，爸爸车里放着他最爱的夏里亚宾磁带，妈妈厨房里的电视开着，而姐姐周末会看《晚安，孩子们！》和动画片。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_kasseta_noun",
+      "unit": 8,
+      "lemma": "кассета",
+      "lemma_stressed": "кассе́та",
+      "pos": "noun",
+      "meaning_zh": "磁带",
+      "textbook_note": "[阴] 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p115",
+          "ru_stressed": "люби́мая кассе́та",
+          "zh": "喜爱的磁带",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_06",
+          "ru_stressed": "Да́же в де́тстве фо́ном игра́л у де́душки в гараже́ «Мая́к», у па́пы в маши́не – люби́мая кассе́та Шаля́пина, у ма́мы на ку́хне рабо́тал телеви́зор, а ста́ршая сестра́ смотре́ла «Споко́йной но́чи, малыши́» и му́льтики на выходны́х.",
+          "zh": "甚至在童年时，爷爷车库里总是作为背景播放着“灯塔”广播电台，爸爸车里放着他最爱的夏里亚宾磁带，妈妈厨房里的电视开着，而姐姐周末会看《晚安，孩子们！》和动画片。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_multik_noun",
+      "unit": 8,
+      "lemma": "мультик",
+      "lemma_stressed": "му́льтик",
+      "pos": "noun",
+      "meaning_zh": "〈口〉动画片",
+      "textbook_note": "[阳] 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p116",
+          "ru_stressed": "смотре́ть му́льтики на выходны́х",
+          "zh": "周末看动画片",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_06",
+          "ru_stressed": "Да́же в де́тстве фо́ном игра́л у де́душки в гараже́ «Мая́к», у па́пы в маши́не – люби́мая кассе́та Шаля́пина, у ма́мы на ку́хне рабо́тал телеви́зор, а ста́ршая сестра́ смотре́ла «Споко́йной но́чи, малыши́» и му́льтики на выходны́х.",
+          "zh": "甚至在童年时，爷爷车库里总是作为背景播放着“灯塔”广播电台，爸爸车里放着他最爱的夏里亚宾磁带，妈妈厨房里的电视开着，而姐姐周末会看《晚安，孩子们！》和动画片。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_vypisyvat_verb",
+      "unit": 8,
+      "lemma": "выписывать",
+      "lemma_stressed": "выпи́сывать",
+      "pos": "verb",
+      "meaning_zh": "订阅；摘录；开（证明、发票等）；把……开除；使出院",
+      "textbook_note": "несов. // сов. вы́писать (что; кого́-что из чего́) 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "вы́писать",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "订阅（报刊）；摘录；开具（发票、处方等）"
+            },
+            {
+              "pattern": "кого́-что из чего́",
+              "case": "acc",
+              "note_zh": "使某人出院；把……从……中除名"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p117",
+          "ru_stressed": "выпи́сывать газе́ту",
+          "zh": "订阅报纸",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u08_p118",
+          "ru_stressed": "выпи́сывать но́вые слова́",
+          "zh": "摘抄生词",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_07",
+          "ru_stressed": "Де́душка себе́ выпи́сывал газе́ту «Вече́рняя Москва́», а па́па с ма́мой подпи́сывались на «7 дней».",
+          "zh": "爷爷自己订阅《莫斯科晚报》，爸爸和妈妈则订阅了《七天》杂志。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_vypisat_verb",
+      "unit": 8,
+      "lemma": "выписать",
+      "lemma_stressed": "вы́писать",
+      "pos": "verb",
+      "meaning_zh": "订阅；摘录；开（证明、发票等）；把……开除；使出院",
+      "textbook_note": "сов. // несов. выпи́сывать (что; кого́-что из чего́) 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "выпи́сывать",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "订阅（报刊）；摘抄；开具（罚款单、账单等）"
+            },
+            {
+              "pattern": "кого́-что из чего́",
+              "case": "acc",
+              "note_zh": "准予出院；开除，注销"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p119",
+          "ru_stressed": "вы́писать газе́ту",
+          "zh": "订阅报纸",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u08_p120",
+          "ru_stressed": "вы́писать штраф",
+          "zh": "开具罚款单",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_05",
+          "ru_stressed": "Я уговори́л отца́ вы́писать газе́ту «Кра́сный спорт».",
+          "zh": "我说服了父亲订阅《红色体育报》。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 167,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_podpisyvatsya_verb",
+      "unit": 8,
+      "lemma": "подписываться",
+      "lemma_stressed": "подпи́сываться",
+      "pos": "verb",
+      "meaning_zh": "订阅，订购；签字，署名",
+      "textbook_note": "несов. // сов. подписа́ться (на что; под чем) 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "подписа́ться",
+          "government": [
+            {
+              "pattern": "на что",
+              "case": "acc",
+              "note_zh": "订阅，订购（报刊、杂志等）"
+            },
+            {
+              "pattern": "под чем",
+              "case": "ins",
+              "note_zh": "在……下签字，署名"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p121",
+          "ru_stressed": "подпи́сываться на журна́л",
+          "zh": "订阅杂志",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_07",
+          "ru_stressed": "Де́душка себе́ выпи́сывал газе́ту «Вече́рняя Москва́», а па́па с ма́мой подпи́сывались на «7 дней».",
+          "zh": "爷爷自己订阅《莫斯科晚报》，爸爸和妈妈则订阅了《七天》杂志。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_podpisatsya_verb",
+      "unit": 8,
+      "lemma": "подписаться",
+      "lemma_stressed": "подписа́ться",
+      "pos": "verb",
+      "meaning_zh": "订阅，订购；签字，署名",
+      "textbook_note": "сов. // несов. подпи́сываться (на что; под чем) 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "подпи́сываться",
+          "government": [
+            {
+              "pattern": "на что",
+              "case": "acc",
+              "note_zh": "订阅，订购（报刊等）"
+            },
+            {
+              "pattern": "под чем",
+              "case": "ins",
+              "note_zh": "在……下签字，署名"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p122",
+          "ru_stressed": "подписа́ться на газе́ту",
+          "zh": "订阅报纸",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_07",
+          "ru_stressed": "Де́душка себе́ выпи́сывал газе́ту «Вече́рняя Москва́», а па́па с ма́мой подпи́сывались на «7 дней».",
+          "zh": "爷爷自己订阅《莫斯科晚报》，爸爸和妈妈则订阅了《七天》杂志。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_vypolnyat_verb",
+      "unit": 8,
+      "lemma": "выполнять",
+      "lemma_stressed": "выполня́ть",
+      "pos": "verb",
+      "meaning_zh": "履行，实现",
+      "textbook_note": "несов. // сов. вы́полнить 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "вы́полнить",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "履行，执行，完成"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p123",
+          "ru_stressed": "выполня́ть развлека́тельную фу́нкцию",
+          "zh": "发挥娱乐功能",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_08",
+          "ru_stressed": "СМИ в мое́й жи́зни снача́ла выполня́ли развлека́тельную фу́нкцию, пото́м познава́тельную.",
+          "zh": "大众传媒在我的生活中起初发挥着娱乐功能，后来发挥着认知功能。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_vypolnit_verb",
+      "unit": 8,
+      "lemma": "выполнить",
+      "lemma_stressed": "вы́полнить",
+      "pos": "verb",
+      "meaning_zh": "履行，实现",
+      "textbook_note": "сов. // несов. выполня́ть 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "выполня́ть",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "完成，实现（任务、计划等）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p124",
+          "ru_stressed": "вы́полнить тру́дную зада́чу",
+          "zh": "完成艰巨任务",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_30",
+          "ru_stressed": "Вчера́ мы с колле́гами успе́ли выполни́ть э́ту тру́дную зада́чу.",
+          "zh": "昨天我和同事们及时完成了这项艰巨的任务。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 165,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_funktsiya_noun",
+      "unit": 8,
+      "lemma": "функция",
+      "lemma_stressed": "фу́нкция",
+      "pos": "noun",
+      "meaning_zh": "功能",
+      "textbook_note": "[阴] 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p125",
+          "ru_stressed": "развлека́тельная фу́нкция",
+          "zh": "娱乐功能",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u08_p126",
+          "ru_stressed": "познава́тельная фу́нкция",
+          "zh": "认知功能",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_08",
+          "ru_stressed": "СМИ в мое́й жи́зни снача́ла выполня́ли развлека́тельную фу́нкцию, пото́м познава́тельную.",
+          "zh": "大众传媒在我的生活中起初发挥着娱乐功能，后来发挥着认知功能。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_poznavatelnyi_adj",
+      "unit": 8,
+      "lemma": "познавательный",
+      "lemma_stressed": "познава́тельный",
+      "pos": "adj",
+      "meaning_zh": "认知的；提供知识的",
+      "textbook_note": "课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p127",
+          "ru_stressed": "познава́тельная фу́нкция",
+          "zh": "认知功能",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_08",
+          "ru_stressed": "СМИ в мое́й жи́зни снача́ла выполня́ли развлека́тельную фу́нкцию, пото́м познава́тельную.",
+          "zh": "大众传媒在我的生活中起初发挥着娱乐功能，后来发挥着认知功能。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_razdavat_verb",
+      "unit": 8,
+      "lemma": "раздавать",
+      "lemma_stressed": "раздава́ть",
+      "pos": "verb",
+      "meaning_zh": "分发，分给",
+      "textbook_note": "несов. // сов. разда́ть (что) 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "разда́ть",
+          "government": [
+            {
+              "pattern": "что (кому́)",
+              "case": "acc",
+              "note_zh": "分发，散发"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p128",
+          "ru_stressed": "раздава́ть рекла́мные листо́вки",
+          "zh": "分发广告宣传单",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_09",
+          "ru_stressed": "А вот в про́шлом году́ я раздава́ла рекла́мные листо́вки и получи́ла за э́ту рабо́ту настоя́щую зарпла́ту.",
+          "zh": "而去年我还发过广告宣传单，并因这份工作领到了真正的工资。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_razdat_verb",
+      "unit": 8,
+      "lemma": "раздать",
+      "lemma_stressed": "разда́ть",
+      "pos": "verb",
+      "meaning_zh": "分发，分给",
+      "textbook_note": "сов. // несов. раздава́ть (что) 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "раздава́ть",
+          "government": [
+            {
+              "pattern": "что (кому́)",
+              "case": "acc",
+              "note_zh": "发完，全部分发出去"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p129",
+          "ru_stressed": "разда́ть все листо́вки",
+          "zh": "发完所有宣传单",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_31",
+          "ru_stressed": "Волонтёры уже́ ра́здали все рекла́мные листо́вки прохо́жим.",
+          "zh": "志愿者们已经把所有广告宣传单分发给了路人。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 165,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_reklamnyi_adj",
+      "unit": 8,
+      "lemma": "рекламный",
+      "lemma_stressed": "рекла́мный",
+      "pos": "adj",
+      "meaning_zh": "广告的",
+      "textbook_note": "课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p130",
+          "ru_stressed": "рекла́мные листо́вки",
+          "zh": "广告宣传单",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_09",
+          "ru_stressed": "А вот в про́шлом году́ я раздава́ла рекла́мные листо́вки и получи́ла за э́ту рабо́ту настоя́щую зарпла́ту.",
+          "zh": "而去年我还发过广告宣传单，并因这份工作领到了真正的工资。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_listovka_noun",
+      "unit": 8,
+      "lemma": "листовка",
+      "lemma_stressed": "листо́вка",
+      "pos": "noun",
+      "meaning_zh": "宣传单，小广告",
+      "textbook_note": "[阴] 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p131",
+          "ru_stressed": "раздава́ть рекла́мные листо́вки",
+          "zh": "分发广告传单",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_09",
+          "ru_stressed": "А вот в про́шлом году́ я раздава́ла рекла́мные листо́вки и получи́ла за э́ту рабо́ту настоя́щую зарпла́ту.",
+          "zh": "而去年我还发过广告宣传单，并因这份工作领到了真正的工资。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        },
+        {
+          "id": "u08_ex_31",
+          "ru_stressed": "Волонтёры уже́ ра́здали все рекла́мные листо́вки прохо́жим.",
+          "zh": "志愿者们已经把所有广告宣传单分发给了路人。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 165,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_zarplata_noun",
+      "unit": 8,
+      "lemma": "зарплата",
+      "lemma_stressed": "зарпла́та",
+      "pos": "noun",
+      "meaning_zh": "工资",
+      "textbook_note": "[阴] 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p132",
+          "ru_stressed": "получи́ть настоя́щую зарпла́ту",
+          "zh": "领到真正的工资",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_09",
+          "ru_stressed": "А вот в про́шлом году́ я раздава́ла рекла́мные листо́вки и получи́ла за э́ту рабо́ту настоя́щую зарпла́ту.",
+          "zh": "而去年我还发过广告宣传单，并因这份工作领到了真正的工资。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_uchastnik_noun",
+      "unit": 8,
+      "lemma": "участник",
+      "lemma_stressed": "уча́стник",
+      "pos": "noun",
+      "meaning_zh": "参加者",
+      "textbook_note": "[阳，动] 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "animate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p133",
+          "ru_stressed": "уча́стник проце́сса",
+          "zh": "进程的参与者",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u08_p134",
+          "ru_stressed": "уча́стники опро́са",
+          "zh": "调查参与者",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_10",
+          "ru_stressed": "Так что тепе́рь сме́ло мо́жно счита́ть, что я была́ уча́стником всего́ э́того сло́жного проце́сса разви́тия ме́диа.",
+          "zh": "因此现在完全可以认为，我也曾是整个复杂的媒体发展进程的参与者。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_soedinyat_verb",
+      "unit": 8,
+      "lemma": "соединять",
+      "lemma_stressed": "соединя́ть",
+      "pos": "verb",
+      "meaning_zh": "使结合为一体，使连在一起；沟通；集结",
+      "textbook_note": "несов. // сов. соедини́ть (кого́-что с кем-чем) 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "соедини́ть",
+          "government": [
+            {
+              "pattern": "кого́-что с кем-чем",
+              "case": "acc",
+              "note_zh": "把……与……连接/结合在一起"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p135",
+          "ru_stressed": "соединя́ет компью́теры по всему́ ми́ру",
+          "zh": "把全世界的电脑连接起来",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_11",
+          "ru_stressed": "В мое́й жи́зни ещё появи́лся высокоскоростно́й интерне́т, он соединя́ет компью́теры по всему́ ми́ру.",
+          "zh": "我的生活中还出现了高速互联网，它把全世界的电脑连接在一起。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_soedinit_verb",
+      "unit": 8,
+      "lemma": "соединить",
+      "lemma_stressed": "соедини́ть",
+      "pos": "verb",
+      "meaning_zh": "使结合为一体，使连在一起；沟通；集结",
+      "textbook_note": "сов. // несов. соединя́ть (кого́-что с кем-чем) 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "соединя́ть",
+          "government": [
+            {
+              "pattern": "кого́-что с кем-чем",
+              "case": "acc",
+              "note_zh": "把……与……连接/结合起来；给……接通电话"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p136",
+          "ru_stressed": "соедини́ть судьбу́ с судьбо́й Ро́дины",
+          "zh": "把命运与祖国命运结合起来",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_06",
+          "ru_stressed": "Она́ чу́вствовала, что гото́ва соедини́ть свою́ судьбу́ с судьбо́й Ро́дины.",
+          "zh": "她感到自己已准备好把自己的命运与祖国的命运紧密结合在一起。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 167,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_tochka_zreniya_phrase",
+      "unit": 8,
+      "lemma": "точка зрения",
+      "lemma_stressed": "то́чка зре́ния",
+      "pos": "phrase",
+      "meaning_zh": "观点",
+      "textbook_note": "课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p137",
+          "ru_stressed": "не́сколько то́чек зре́ния",
+          "zh": "几种观点",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u08_p138",
+          "ru_stressed": "с то́чки зре́ния логи́чности",
+          "zh": "从逻辑性角度来看",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_12",
+          "ru_stressed": "С одно́й стороны́, хорошо́, что мо́жно бы́стро найти́ интересу́ющую тебя́ информа́цию, узна́ть сра́зу не́сколько то́чек зре́ния по интересу́ющему вопро́су.",
+          "zh": "一方面，好处是可以快速找到你感兴趣的信息，一下子了解到关于所关注问题的几种观点。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        },
+        {
+          "id": "u08_ex_37",
+          "ru_stressed": "Я не согла́сен с ва́шей то́чкой зре́ния.",
+          "zh": "我不同意您的观点。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 180,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_podgotovka_noun",
+      "unit": 8,
+      "lemma": "подготовка",
+      "lemma_stressed": "подгото́вка",
+      "pos": "noun",
+      "meaning_zh": "准备",
+      "textbook_note": "[阴] 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p139",
+          "ru_stressed": "подгото́вка к уро́кам",
+          "zh": "准备功课，备课",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_13",
+          "ru_stressed": "Подгото́вка к уро́кам ста́ла быстре́е, чем ра́ньше.",
+          "zh": "备课和准备功课比以前更快了。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_dostup_noun",
+      "unit": 8,
+      "lemma": "доступ",
+      "lemma_stressed": "до́ступ",
+      "pos": "noun",
+      "meaning_zh": "通路；入口",
+      "textbook_note": "[阳] 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p140",
+          "ru_stressed": "до́ступ к интерне́ту",
+          "zh": "网络接入，上网权限",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_14",
+          "ru_stressed": "До́ступ к интерне́ту позволя́ет мне сде́лать самостоя́тельный вы́бор, наприме́р, каку́ю му́зыку слу́шать и́ли како́е кино́ посмотре́ть пе́ред сном.",
+          "zh": "接入互联网使我能够独立做出选择，比如睡前听什么音乐或看什么电影。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_son_noun",
+      "unit": 8,
+      "lemma": "сон",
+      "lemma_stressed": "сон",
+      "pos": "noun",
+      "meaning_zh": "梦；睡眠",
+      "textbook_note": "[阳] 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p141",
+          "ru_stressed": "пе́ред сном",
+          "zh": "睡前",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_14",
+          "ru_stressed": "До́ступ к интерне́ту позволя́ет мне сде́лать самостоя́тельный вы́бор, наприме́р, каку́ю му́зыку слу́шать и́ли како́е кино́ посмотре́ть пе́ред сном.",
+          "zh": "接入互联网使我能够独立做出选择，比如睡前听什么音乐或看什么电影。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_noutbuk_noun",
+      "unit": 8,
+      "lemma": "ноутбук",
+      "lemma_stressed": "но́утбук",
+      "pos": "noun",
+      "meaning_zh": "笔记本电脑",
+      "textbook_note": "[阳] 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p142",
+          "ru_stressed": "на крова́ти с но́утбуком",
+          "zh": "拿着笔记本电脑在床上",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_15",
+          "ru_stressed": "По телеви́зору всё пока́зывают по програ́мме, а на крова́ти с но́утбуком я сама́ себе́ хозя́йка.",
+          "zh": "电视上的一切都按节目表播放，而抱着笔记本电脑躺在床上，我自己就是主人。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_vsemirnyi_adj",
+      "unit": 8,
+      "lemma": "всемирный",
+      "lemma_stressed": "всеми́рный",
+      "pos": "adj",
+      "meaning_zh": "世界的，全世界的",
+      "textbook_note": "课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p143",
+          "ru_stressed": "Всеми́рная паути́на",
+          "zh": "万维网",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_16",
+          "ru_stressed": "Но, с друго́й стороны́, Всеми́рная паути́на забира́ет ма́ссу вре́мени, наприме́р, я сама́ тра́чу у́йму вре́мени на соцсе́ти, виртуа́льное обще́ние по Ска́йпу, Ватса́пу.",
+          "zh": "但另一方面，万维网会占去大量时间，比如我自己就花大把时间在社交网络以及通过 Skype、WhatsApp 的虚拟交流上。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_pautina_noun",
+      "unit": 8,
+      "lemma": "паутина",
+      "lemma_stressed": "паути́на",
+      "pos": "noun",
+      "meaning_zh": "网状物；蜘蛛网",
+      "textbook_note": "[阴] 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p144",
+          "ru_stressed": "Всеми́рная паути́на",
+          "zh": "万维网",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_16",
+          "ru_stressed": "Но, с друго́й стороны́, Всеми́рная паути́на забира́ет ма́ссу вре́мени, наприме́р, я сама́ тра́чу у́йму вре́мени на соцсе́ти, виртуа́льное обще́ние по Ска́йпу, Ватса́пу.",
+          "zh": "但另一方面，万维网会占去大量时间，比如我自己就花大把时间在社交网络以及通过 Skype、WhatsApp 的虚拟交流上。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_tratit_verb",
+      "unit": 8,
+      "lemma": "тратить",
+      "lemma_stressed": "тра́тить",
+      "pos": "verb",
+      "meaning_zh": "花费，消耗",
+      "textbook_note": "несов. // сов. потра́тить (что на что) 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "потра́тить",
+          "government": [
+            {
+              "pattern": "что на что",
+              "case": "acc",
+              "note_zh": "把（时间、金钱等）花费在……上"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p145",
+          "ru_stressed": "тра́тить у́йму вре́мени на соцсе́ти",
+          "zh": "把大量时间花在社交网络上",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_16",
+          "ru_stressed": "Но, с друго́й стороны́, Всеми́рная паути́на забира́ет ма́ссу вре́мени, наприме́р, я сама́ тра́чу у́йму вре́мени на соцсе́ти, виртуа́льное обще́ние по Ска́йпу, Ватса́пу.",
+          "zh": "但另一方面，万维网会占去大量时间，比如我自己就花大把时间在社交网络以及通过 Skype、WhatsApp 的虚拟交流上。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_potratit_verb",
+      "unit": 8,
+      "lemma": "потратить",
+      "lemma_stressed": "потра́тить",
+      "pos": "verb",
+      "meaning_zh": "花费，消耗",
+      "textbook_note": "сов. // несов. тра́тить (что на что) 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "тра́тить",
+          "government": [
+            {
+              "pattern": "что на что",
+              "case": "acc",
+              "note_zh": "花费掉（时间、金钱等）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p146",
+          "ru_stressed": "потра́тить вре́мя на прое́кт",
+          "zh": "把时间花在项目上",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_32",
+          "ru_stressed": "Ско́лько вре́мени вы потра́тили на э́тот прое́кт?",
+          "zh": "您在这个项目上花了多少时间？",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 165,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_uima_noun",
+      "unit": 8,
+      "lemma": "уйма",
+      "lemma_stressed": "у́йма",
+      "pos": "noun",
+      "meaning_zh": "〈口〉非常多",
+      "textbook_note": "[阴] 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p147",
+          "ru_stressed": "у́йма вре́мени",
+          "zh": "大把时间",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_16",
+          "ru_stressed": "Но, с друго́й стороны́, Всеми́рная паути́на забира́ет ма́ссу вре́мени, наприме́р, я сама́ тра́чу у́йму вре́мени на соцсе́ти, виртуа́льное обще́ние по Ска́йпу, Ватса́пу.",
+          "zh": "但另一方面，万维网会占去大量时间，比如我自己就花大把时间在社交网络以及通过 Skype、WhatsApp 的虚拟交流上。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_obshchenie_noun",
+      "unit": 8,
+      "lemma": "общение",
+      "lemma_stressed": "обще́ние",
+      "pos": "noun",
+      "meaning_zh": "交流，交际；联系",
+      "textbook_note": "[中] 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p148",
+          "ru_stressed": "виртуа́льное обще́ние",
+          "zh": "虚拟交流",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_16",
+          "ru_stressed": "Но, с друго́й стороны́, Всеми́рная паути́на забира́ет ма́ссу вре́мени, наприме́р, я сама́ тра́чу у́йму вре́мени на соцсе́ти, виртуа́льное обще́ние по Ска́йпу, Ватса́пу.",
+          "zh": "但另一方面，万维网会占去大量时间，比如我自己就花大把时间在社交网络以及通过 Skype、WhatsApp 的虚拟交流上。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_vliyanie_noun",
+      "unit": 8,
+      "lemma": "влияние",
+      "lemma_stressed": "влия́ние",
+      "pos": "noun",
+      "meaning_zh": "影响",
+      "textbook_note": "[中] 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p149",
+          "ru_stressed": "ока́зывать влия́ние на что",
+          "zh": "对……产生影响",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_17",
+          "ru_stressed": "Они́ ока́зывают влия́ние на то, как лю́ди одева́ются, едя́т, обща́ются, и на мно́гие други́е сфе́ры на́шей жи́зни.",
+          "zh": "它们对人们的穿衣、饮食、交际以及我们生活的许多其他领域都产生着影响。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_sfera_noun",
+      "unit": 8,
+      "lemma": "сфера",
+      "lemma_stressed": "сфе́ра",
+      "pos": "noun",
+      "meaning_zh": "范围，环境",
+      "textbook_note": "[阴] 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p150",
+          "ru_stressed": "сфе́ры на́шей жи́зни",
+          "zh": "我们生活的各个领域",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_17",
+          "ru_stressed": "Они́ ока́зывают влия́ние на то, как лю́ди одева́ются, едя́т, обща́ются, и на мно́гие други́е сфе́ры на́шей жи́зни.",
+          "zh": "它们对人们的穿衣、饮食、交际以及我们生活的许多其他领域都产生着影响。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_zastavit_verb",
+      "unit": 8,
+      "lemma": "заставить",
+      "lemma_stressed": "заста́вить",
+      "pos": "verb",
+      "meaning_zh": "迫使",
+      "textbook_note": "сов. // несов. заставля́ть (кого́-что с инф.) 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "заставля́ть",
+          "government": [
+            {
+              "pattern": "кого́-что + инф.",
+              "case": "acc",
+              "note_zh": "迫使/促使某人做某事"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p151",
+          "ru_stressed": "заста́вить люде́й измени́ть взгля́ды",
+          "zh": "促使人们改变看法",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_18",
+          "ru_stressed": "Они́ ча́сто мо́гут заста́вить люде́й измени́ть свои́ взгля́ды на ра́зные ве́щи.",
+          "zh": "它们常常能促使人们改变对各种事物的看法。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_zastavlyat_verb",
+      "unit": 8,
+      "lemma": "заставлять",
+      "lemma_stressed": "заставля́ть",
+      "pos": "verb",
+      "meaning_zh": "迫使",
+      "textbook_note": "несов. // сов. заста́вить (кого́-что с инф.) 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "заста́вить",
+          "government": [
+            {
+              "pattern": "кого́-что + инф.",
+              "case": "acc",
+              "note_zh": "经常强迫/迫使某人做某事"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p152",
+          "ru_stressed": "заставля́ть ребёнка чита́ть",
+          "zh": "强迫孩子阅读",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_33",
+          "ru_stressed": "Заче́м роди́тели заставля́ют ребёнка чита́ть сто́лько книг?",
+          "zh": "为什么父母要强迫孩子读这么多书呢？",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 165,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_izmenit_verb",
+      "unit": 8,
+      "lemma": "изменить",
+      "lemma_stressed": "измени́ть",
+      "pos": "verb",
+      "meaning_zh": "改变，更改",
+      "textbook_note": "сов. // несов. изменя́ть 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "изменя́ть",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "改变（观点、计划、态度等）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p153",
+          "ru_stressed": "измени́ть свои́ взгля́ды",
+          "zh": "改变自己的看法",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_18",
+          "ru_stressed": "Они́ ча́сто мо́гут заста́вить люде́й измени́ть свои́ взгля́ды на ра́зные ве́щи.",
+          "zh": "它们常常能促使人们改变对各种事物的看法。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_izmenyat_verb",
+      "unit": 8,
+      "lemma": "изменять",
+      "lemma_stressed": "изменя́ть",
+      "pos": "verb",
+      "meaning_zh": "改变，更改",
+      "textbook_note": "несов. // сов. измени́ть 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "измени́ть",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "改变，更改"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p154",
+          "ru_stressed": "изменя́ть пра́вила рабо́ты",
+          "zh": "改变工作规则",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_34",
+          "ru_stressed": "Но́вый зако́н изменя́ет пра́вила рабо́ты СМИ.",
+          "zh": "新法律正在改变大众传媒的工作规则。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 165,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_nevedenie_noun",
+      "unit": 8,
+      "lemma": "неведение",
+      "lemma_stressed": "неве́дение",
+      "pos": "noun",
+      "meaning_zh": "不了解，不知道",
+      "textbook_note": "[中] 课文生词（Book p.165）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p155",
+          "ru_stressed": "остава́ться в по́лном неве́дении",
+          "zh": "完全蒙在鼓里，一无所知",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_19",
+          "ru_stressed": "Без СМИ челове́к бу́дет остава́ться в по́лном неве́дении о собы́тиях в ми́ре.",
+          "zh": "没有大众传媒，人对世界上发生的事件将会一无所知。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_skaip_noun",
+      "unit": 8,
+      "lemma": "Скайп",
+      "lemma_stressed": "Скайп",
+      "pos": "noun",
+      "meaning_zh": "Skype（一款即时通信软件）",
+      "textbook_note": "[专有名词] 课文专有名词（Book p.166）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate",
+          "indeclinable": false,
+          "singular": {
+            "nom": "Скайп",
+            "gen": "Скайпа",
+            "dat": "Скайпу",
+            "acc": "Скайп",
+            "ins": "Скайпом",
+            "pre": "Скайпе"
+          },
+          "plural": {
+            "nom": "Скайпы",
+            "gen": "Скайпов",
+            "dat": "Скайпам",
+            "acc": "Скайпы",
+            "ins": "Скайпами",
+            "pre": "Скайпах"
+          }
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p156",
+          "ru_stressed": "обще́ние по Ска́йпу",
+          "zh": "通过 Skype 交流",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_16",
+          "ru_stressed": "Но, с друго́й стороны́, Всеми́рная паути́на забира́ет ма́ссу вре́мени, наприме́р, я сама́ тра́чу у́йму вре́мени на соцсе́ти, виртуа́льное обще́ние по Ска́йпу, Ватса́пу.",
+          "zh": "但另一方面，万维网会占去大量时间，比如我自己就花大把时间在社交网络以及通过 Skype、WhatsApp 的虚拟交流上。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_vatsap_noun",
+      "unit": 8,
+      "lemma": "Ватсап",
+      "lemma_stressed": "Ватса́п",
+      "pos": "noun",
+      "meaning_zh": "WhatsApp（一款即时通信软件）",
+      "textbook_note": "[专有名词] 课文专有名词（Book p.166）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate",
+          "indeclinable": false,
+          "singular": {
+            "nom": "Ватса́п",
+            "gen": "Ватса́па",
+            "dat": "Ватса́пу",
+            "acc": "Ватса́п",
+            "ins": "Ватса́пом",
+            "pre": "Ватса́пе"
+          },
+          "plural": {
+            "nom": "Ватса́пы",
+            "gen": "Ватса́пов",
+            "dat": "Ватса́пам",
+            "acc": "Ватса́пы",
+            "ins": "Ватса́пами",
+            "pre": "Ватса́пах"
+          }
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p157",
+          "ru_stressed": "обще́ние по Ватса́пу",
+          "zh": "通过 WhatsApp 交流",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_16",
+          "ru_stressed": "Но, с друго́й стороны́, Всеми́рная паути́на забира́ет ма́ссу вре́мени, наприме́р, я сама́ тра́чу у́йму вре́мени на соцсе́ти, виртуа́льное обще́ние по Ска́йпу, Ватса́пу.",
+          "zh": "但另一方面，万维网会占去大量时间，比如我自己就花大把时间在社交网络以及通过 Skype、WhatsApp 的虚拟交流上。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_smi_noun",
+      "unit": 8,
+      "lemma": "СМИ",
+      "lemma_stressed": "СМИ",
+      "pos": "noun",
+      "meaning_zh": "大众传媒（сре́дства ма́ссовой информа́ции 的缩写）",
+      "textbook_note": "[复，不变] 课文及练习高频词（Book p.163）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "pl",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p158",
+          "ru_stressed": "аббревиату́ра СМИ",
+          "zh": "缩写词 СМИ",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u08_p159",
+          "ru_stressed": "без СМИ",
+          "zh": "没有大众传媒",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_03",
+          "ru_stressed": "В не́которых статья́х на э́ту те́му я нашла́ заме́ну сло́ва «ме́диа» аббревиату́рой СМИ, и всё сра́зу ста́ло я́сно.",
+          "zh": "在关于这个主题的一些文章中，我看到用缩写词 СМИ（大众传媒）来代替“медиа”一词，一下子就全明白了。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        },
+        {
+          "id": "u08_t1_08",
+          "ru_stressed": "СМИ в мое́й жи́зни снача́ла выполня́ли развлека́тельную фу́нкцию, пото́м познава́тельную.",
+          "zh": "大众传媒在我的生活中起初发挥着娱乐功能，后来发挥着认知功能。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        },
+        {
+          "id": "u08_t1_19",
+          "ru_stressed": "Без СМИ челове́к бу́дет остава́ться в по́лном неве́дении о собы́тиях в ми́ре.",
+          "zh": "没有大众传媒，人对世界上发生的事件将会一无所知。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_ezhenedielnik_noun",
+      "unit": 8,
+      "lemma": "еженедельник",
+      "lemma_stressed": "еженеде́льник",
+      "pos": "noun",
+      "meaning_zh": "周报，周刊",
+      "textbook_note": "[阳] 练习高频词（Book pp.161, 169）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p160",
+          "ru_stressed": "ве́дущий еженеде́льник",
+          "zh": "主流周报",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_08",
+          "ru_stressed": "Чита́тельская аудито́рия еженеде́льника включа́ет в себя́ представи́телей са́мых ра́зных возрасто́в.",
+          "zh": "这份周报的读者群涵盖各个年龄段的群体。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 169,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_teleperedacha_noun",
+      "unit": 8,
+      "lemma": "телепередача",
+      "lemma_stressed": "телепереда́ча",
+      "pos": "noun",
+      "meaning_zh": "电视节目",
+      "textbook_note": "[阴] 课文与练习词（Book pp.162, 163）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p161",
+          "ru_stressed": "интере́сная телепереда́ча",
+          "zh": "有趣的电视节目",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_05",
+          "ru_stressed": "Исто́чником информа́ции мо́гут быть газе́ты и журна́лы, радиопереда́чи, телепереда́чи, фи́льмы и др.",
+          "zh": "信息的来源可以是报纸和杂志、广播节目、电视节目、电影等等。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 163,
+          "audio_path": null
+        },
+        {
+          "id": "u08_ex_35",
+          "ru_stressed": "Кака́я телепереда́ча на кана́ле CCTV-ру́сский вас интересу́ет бо́льше всего́?",
+          "zh": "央视俄语频道的哪个电视节目最让您感兴趣？",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 162,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_sotsset_noun",
+      "unit": 8,
+      "lemma": "соцсеть",
+      "lemma_stressed": "соцсе́ть",
+      "pos": "noun",
+      "meaning_zh": "社交网络，社交媒体",
+      "textbook_note": "[阴] 课文与练习词（Book pp.164, 168）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p162",
+          "ru_stressed": "сиде́ть в соцсетя́х",
+          "zh": "泡在社交媒体上",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u08_p163",
+          "ru_stressed": "тра́тить вре́мя на соцсе́ти",
+          "zh": "把时间花在社交网络上",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_16",
+          "ru_stressed": "Но, с друго́й стороны́, Всеми́рная паути́на забира́ет ма́ссу вре́мени, наприме́р, я сама́ тра́чу у́йму вре́мени на соцсе́ти, виртуа́льное обще́ние по Ска́йпу, Ватса́пу.",
+          "zh": "但另一方面，万维网会占去大量时间，比如我自己就花大把时间在社交网络以及通过 Skype、WhatsApp 的虚拟交流上。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_tirazh_noun",
+      "unit": 8,
+      "lemma": "тираж",
+      "lemma_stressed": "тира́ж",
+      "pos": "noun",
+      "meaning_zh": "印数，发行量",
+      "textbook_note": "[阳] 综合练习高频词（Book p.169）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p164",
+          "ru_stressed": "ежедне́вный тира́ж газе́ты",
+          "zh": "报纸的日发行量",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_09",
+          "ru_stressed": "Ежедне́вный тира́ж газе́ты составля́ет бо́лее ста ты́сяч экземпля́ров.",
+          "zh": "该报纸的日发行量超过十万份。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 169,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_zarubezhe_noun",
+      "unit": 8,
+      "lemma": "зарубежье",
+      "lemma_stressed": "зарубе́жье",
+      "pos": "noun",
+      "meaning_zh": "国外，境外",
+      "textbook_note": "[中] 综合练习词（Book p.169）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p165",
+          "ru_stressed": "в бли́жнем и да́льнем зарубе́жье",
+          "zh": "在近邻及远方国外地区",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_10",
+          "ru_stressed": "Изда́ние распространя́ется в бли́жнем и да́льнем зарубе́жье.",
+          "zh": "该出版物在独联体及世界其他国家发行。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 169,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_kriticheskii_adj",
+      "unit": 8,
+      "lemma": "критический",
+      "lemma_stressed": "крити́ческий",
+      "pos": "adj",
+      "meaning_zh": "批判性的，批评的",
+      "textbook_note": "综合练习高频词（Book p.170）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p166",
+          "ru_stressed": "крити́ческое мышле́ние",
+          "zh": "批判性思维",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_11",
+          "ru_stressed": "Крити́ческое мышле́ние – оди́н из ва́жных на́выков два́дцать пе́рвого ве́ка.",
+          "zh": "批判性思维是21世纪的重要技能之一。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 170,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_myshlenie_noun",
+      "unit": 8,
+      "lemma": "мышление",
+      "lemma_stressed": "мышле́ние",
+      "pos": "noun",
+      "meaning_zh": "思维，思考",
+      "textbook_note": "[中] 综合练习高频词（Book p.170）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p167",
+          "ru_stressed": "развива́ть крити́ческое мышле́ние",
+          "zh": "培养批判性思维",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_11",
+          "ru_stressed": "Крити́ческое мышле́ние – оди́н из ва́жных на́выков два́дцать пе́рвого ве́ка.",
+          "zh": "批判性思维是21世纪的重要技能之一。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 170,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_zavisimost_noun",
+      "unit": 8,
+      "lemma": "зависимость",
+      "lemma_stressed": "зави́симость",
+      "pos": "noun",
+      "meaning_zh": "依赖，依存；成瘾",
+      "textbook_note": "[阴] 综合练习高频词（Book p.171）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p168",
+          "ru_stressed": "интерне́т-зави́симость",
+          "zh": "网络依赖症",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u08_p169",
+          "ru_stressed": "страда́ть от виртуа́льной зави́симости",
+          "zh": "患有网络依赖症",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_15",
+          "ru_stressed": "Прове́рьте, страда́ете ли вы от виртуа́льной зави́симости.",
+          "zh": "请检测一下您是否患有网络依赖症。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 171,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_virtualnyi_adj",
+      "unit": 8,
+      "lemma": "виртуальный",
+      "lemma_stressed": "виртуа́льный",
+      "pos": "adj",
+      "meaning_zh": "虚拟的",
+      "textbook_note": "课文与练习高频词（Book pp.164, 171）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p170",
+          "ru_stressed": "виртуа́льное обще́ние",
+          "zh": "虚拟交流",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u08_p171",
+          "ru_stressed": "виртуа́льная зави́симость",
+          "zh": "网络依赖症",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_t1_16",
+          "ru_stressed": "Но, с друго́й стороны́, Всеми́рная паути́на забира́ет ма́ссу вре́мени, наприме́р, я сама́ тра́чу у́йму вре́мени на соцсе́ти, виртуа́льное обще́ние по Ска́йпу, Ватса́пу.",
+          "zh": "但另一方面，万维网会占去大量时间，比如我自己就花大把时间在社交网络以及通过 Skype、WhatsApp 的虚拟交流上。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 164,
+          "audio_path": null
+        },
+        {
+          "id": "u08_ex_15",
+          "ru_stressed": "Прове́рьте, страда́ете ли вы от виртуа́льной зави́симости.",
+          "zh": "请检测一下您是否患有网络依赖症。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 171,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_perestavat_verb",
+      "unit": 8,
+      "lemma": "переставать",
+      "lemma_stressed": "перестава́ть",
+      "pos": "verb",
+      "meaning_zh": "停止，不再",
+      "textbook_note": "несов. // сов. переста́ть (+ инф. несов.) 语法核心动词（Book p.173）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "переста́ть",
+          "government": [
+            {
+              "pattern": "+ инф. несов.",
+              "case": "inf",
+              "note_zh": "停止做某事（后续不定式必用未完成体）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p172",
+          "ru_stressed": "перестава́ть боя́ться",
+          "zh": "不再害怕",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_18",
+          "ru_stressed": "Прошло́ немно́го вре́мени, и Ната́ша уже́ переста́ла боя́ться грамма́тики.",
+          "zh": "没过多久，娜塔莎就已经不再害怕语法了。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 175,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_perestat_verb",
+      "unit": 8,
+      "lemma": "перестать",
+      "lemma_stressed": "переста́ть",
+      "pos": "verb",
+      "meaning_zh": "停止，不再",
+      "textbook_note": "сов. // несов. перестава́ть (+ инф. несов.) 语法核心动词（Book pp.173, 175）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "перестава́ть",
+          "government": [
+            {
+              "pattern": "+ инф. несов.",
+              "case": "inf",
+              "note_zh": "停止做某事（后续不定式必用未完成体）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p173",
+          "ru_stressed": "переста́ла боя́ться грамма́тики",
+          "zh": "不再害怕语法了",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_18",
+          "ru_stressed": "Прошло́ немно́го вре́мени, и Ната́ша уже́ переста́ла боя́ться грамма́тики.",
+          "zh": "没过多久，娜塔莎就已经不再害怕语法了。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 175,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_privykat_verb",
+      "unit": 8,
+      "lemma": "привыкать",
+      "lemma_stressed": "привыка́ть",
+      "pos": "verb",
+      "meaning_zh": "习惯于",
+      "textbook_note": "несов. // сов. привы́кнуть (к кому́-чему́; + инф. несов.) 语法核心动词（Book p.173）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "привы́кнуть",
+          "government": [
+            {
+              "pattern": "+ инф. несов.",
+              "case": "inf",
+              "note_zh": "逐渐习惯做某事（后续不定式必用未完成体）"
+            },
+            {
+              "pattern": "к кому́-чему́",
+              "case": "dat",
+              "note_zh": "习惯于某人/某事"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p174",
+          "ru_stressed": "привыка́ет проверя́ть фа́кты",
+          "zh": "习惯于核实事实",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_36",
+          "ru_stressed": "Она́ всегда́ привыка́ет проверя́ть фа́кты пе́ред публика́цией.",
+          "zh": "她一贯习惯在发表前核实事实。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 173,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_privyknut_verb",
+      "unit": 8,
+      "lemma": "привыкнуть",
+      "lemma_stressed": "привы́кнуть",
+      "pos": "verb",
+      "meaning_zh": "习惯于",
+      "textbook_note": "сов. // несов. привыка́ть (к кому́-чему́; + инф. несов.) 语法核心动词（Book pp.173, 175）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "привыка́ть",
+          "government": [
+            {
+              "pattern": "+ инф. несов.",
+              "case": "inf",
+              "note_zh": "养成习惯做某事（后续不定式必用未完成体）"
+            },
+            {
+              "pattern": "к кому́-чему́",
+              "case": "dat",
+              "note_zh": "习惯于某人/某事"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p175",
+          "ru_stressed": "привы́кла по́здно ложи́ться спать",
+          "zh": "习惯于晚睡",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_17",
+          "ru_stressed": "Моя́ ма́ма привы́кла по́здно ложи́ться спать.",
+          "zh": "我妈妈习惯于晚睡。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 173,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_soderzhatelnyi_adj",
+      "unit": 8,
+      "lemma": "содержательный",
+      "lemma_stressed": "содержа́тельный",
+      "pos": "adj",
+      "meaning_zh": "内容丰富的，有实质内容的",
+      "textbook_note": "语法短尾形容词（Book p.178）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p176",
+          "ru_stressed": "докла́д содержа́телен",
+          "zh": "报告内容丰富",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_19",
+          "ru_stressed": "Докла́д бу́дет содержа́телен.",
+          "zh": "报告的内容将会非常丰富充实。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 178,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_blagodarnyi_adj",
+      "unit": 8,
+      "lemma": "благодарный",
+      "lemma_stressed": "благода́рный",
+      "pos": "adj",
+      "meaning_zh": "感激的，感谢的",
+      "textbook_note": "语法短尾形容词（Book p.180）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p177",
+          "ru_stressed": "благода́рны вам за по́мощь",
+          "zh": "感谢您的帮助",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_20",
+          "ru_stressed": "Мы благода́рны вам за по́мощь.",
+          "zh": "我们非常感谢您的帮助。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 180,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_glukhoi_adj",
+      "unit": 8,
+      "lemma": "глухой",
+      "lemma_stressed": "глухо́й",
+      "pos": "adj",
+      "meaning_zh": "聋的；冷漠的，无动于衷的",
+      "textbook_note": "语法短尾形容词（Book p.180）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p178",
+          "ru_stressed": "глух к на́шим про́сьбам",
+          "zh": "对我们的请求充耳不闻",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_21",
+          "ru_stressed": "Он был глух к на́шим про́сьбам.",
+          "zh": "他对我们的请求充耳不闻。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 180,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_tesnyi_adj",
+      "unit": 8,
+      "lemma": "тесный",
+      "lemma_stressed": "те́сный",
+      "pos": "adj",
+      "meaning_zh": "狭窄的，挤的；过紧的",
+      "textbook_note": "语法短尾形容词（Book p.179）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u08_p179",
+          "ru_stressed": "ту́фли мне тесны́",
+          "zh": "鞋对我来说太紧了",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_22",
+          "ru_stressed": "Я не беру́ э́ти ту́фли, потому́ что они́ мне тесны́.",
+          "zh": "我没有买这双鞋，因为对我来说太紧了。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 179,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u08_fason_noun",
+      "unit": 8,
+      "lemma": "фасон",
+      "lemma_stressed": "фасо́н",
+      "pos": "noun",
+      "meaning_zh": "样式，款式",
+      "textbook_note": "[阳] 语法练习词（Book p.180）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u08_p180",
+          "ru_stressed": "э́тот фасо́н в мо́де",
+          "zh": "这个款式正流行",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u08_ex_23",
+          "ru_stressed": "Э́тот фасо́н сейча́с в мо́де, сове́тую тебе́ купи́ть э́то пальто́.",
+          "zh": "这种款式现在正流行，我建议你买这件大衣。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 180,
+          "audio_path": null
+        }
+      ]
+    }
+  ]
+}

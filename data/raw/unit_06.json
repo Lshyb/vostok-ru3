@@ -1,0 +1,6091 @@
+{
+  "unit_number": 6,
+  "unit_title_ru": "ГДЕ МЫ ЖИВЁМ?",
+  "unit_title_zh": "我们住在哪里？",
+  "source_pdf_pages": [
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143
+  ],
+  "words": [
+    {
+      "id": "u06_chemodan_noun",
+      "unit": 6,
+      "lemma": "чемодан",
+      "lemma_stressed": "чемода́н",
+      "pos": "noun",
+      "meaning_zh": "皮箱",
+      "textbook_note": "[阳] 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p001",
+          "ru_stressed": "с таки́м чемода́ном",
+          "zh": "拎着这么大个皮箱",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u06_p002",
+          "ru_stressed": "собра́ть чемода́н",
+          "zh": "收拾行李箱",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_01",
+          "ru_stressed": "– Андре́й, приве́т! Куда́ э́то ты с таки́м чемода́ном?",
+          "zh": "——安德烈，你好！你拎着这么大个箱子这是要去哪儿？",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_syomnyi_adj",
+      "unit": 6,
+      "lemma": "съёмный",
+      "lemma_stressed": "съёмный",
+      "pos": "adj",
+      "meaning_zh": "租赁的；可摘下的",
+      "textbook_note": "[形] 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p003",
+          "ru_stressed": "съёмная одну́шка",
+          "zh": "租来的一居室",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u06_p004",
+          "ru_stressed": "съёмная кварти́ра",
+          "zh": "租来的公寓",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_02",
+          "ru_stressed": "– Я переезжа́ю в съёмную одну́шку.",
+          "zh": "——我要搬到租来的一居室里去。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_odnushka_noun",
+      "unit": 6,
+      "lemma": "однушка",
+      "lemma_stressed": "одну́шка",
+      "pos": "noun",
+      "meaning_zh": "〈口，俚〉只有一间房的住宅（一居室）",
+      "textbook_note": "[阴] 〈口，俚〉 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate",
+          "indeclinable": false,
+          "singular": {
+            "nom": "одну́шка",
+            "gen": "одну́шки",
+            "dat": "одну́шке",
+            "acc": "одну́шку",
+            "ins": "одну́шкой",
+            "pre": "одну́шке"
+          },
+          "plural": {
+            "nom": "одну́шки",
+            "gen": "одну́шек",
+            "dat": "одну́шкам",
+            "acc": "одну́шки",
+            "ins": "одну́шками",
+            "pre": "одну́шках"
+          }
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p005",
+          "ru_stressed": "перее́хать в съёмную одну́шку",
+          "zh": "搬进租来的一居室",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_02",
+          "ru_stressed": "– Я переезжа́ю в съёмную одну́шку.",
+          "zh": "——我要搬到租来的一居室里去。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_pokidat_verb",
+      "unit": 6,
+      "lemma": "покидать",
+      "lemma_stressed": "покида́ть",
+      "pos": "verb",
+      "meaning_zh": "遗弃，抛弃；离开，离别",
+      "textbook_note": "[未] // сов. поки́нуть (кого́-что) 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "поки́нуть",
+          "government": [
+            {
+              "pattern": "кого-что",
+              "case": "acc",
+              "note_zh": "离开，抛下（某人/某地）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p006",
+          "ru_stressed": "покида́ть друзе́й",
+          "zh": "离开朋友们",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u06_p007",
+          "ru_stressed": "покида́ть родно́й го́род",
+          "zh": "离开故乡",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_03",
+          "ru_stressed": "– Как?! Ты нас покида́ешь, что ли?",
+          "zh": "——什么？！难道你要离开我们了吗？",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_pokinut_verb",
+      "unit": 6,
+      "lemma": "покинуть",
+      "lemma_stressed": "поки́нуть",
+      "pos": "verb",
+      "meaning_zh": "遗弃，抛弃；离开，离别（完成体）",
+      "textbook_note": "[完] // несов. покида́ть (кого́-что) 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "покида́ть",
+          "government": [
+            {
+              "pattern": "кого-что",
+              "case": "acc",
+              "note_zh": "离开，抛弃（某人/某物）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p008",
+          "ru_stressed": "поки́нуть общежи́тие",
+          "zh": "搬离宿舍",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_03",
+          "ru_stressed": "– Как?! Ты нас покида́ешь, что ли?",
+          "zh": "——什么？！难道你要离开我们了吗？",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_tishina_noun",
+      "unit": 6,
+      "lemma": "тишина",
+      "lemma_stressed": "тишина́",
+      "pos": "noun",
+      "meaning_zh": "安静，寂静",
+      "textbook_note": "[阴] 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p009",
+          "ru_stressed": "соблюда́ть тишину́",
+          "zh": "保持安静",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u06_p010",
+          "ru_stressed": "мне нужна́ тишина́",
+          "zh": "我需要安静",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_04",
+          "ru_stressed": "– Нет, коне́чно. Де́ло в том, что э́то мой после́дний год в аспиранту́ре, диссерта́ция – моя́ гла́вная зада́ча! Мне нужна́ тишина́.",
+          "zh": "——当然不是。事情是这样的，今年是我读博的最后一年，学位论文是我的主要任务！我需要安静。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_doiti_verb",
+      "unit": 6,
+      "lemma": "дойти",
+      "lemma_stressed": "дойти́",
+      "pos": "verb",
+      "meaning_zh": "走到，到达",
+      "textbook_note": "[完] // несов. доходи́ть (до кого́-чего́) 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "доходи́ть",
+          "government": [
+            {
+              "pattern": "до кого-чего",
+              "case": "gen",
+              "note_zh": "走到（某人/某地）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p011",
+          "ru_stressed": "дойти́ за пятна́дцать мину́т",
+          "zh": "步行十五分钟走到",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u06_p012",
+          "ru_stressed": "дойти́ до ближа́йшего магази́на",
+          "zh": "走到最近的商店",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_06",
+          "ru_stressed": "– Она́ совсе́м недалеко́ от институ́та, на ста́нции метро́ «Беля́ево», за пятна́дцать мину́т мо́жно дойти́. Тем бо́лее, э́то ую́тная кварти́ра со все́ми удо́бствами.",
+          "zh": "——离学院非常近，就在“别利亚耶沃”地铁站，走十五分钟就能到。何况，那是一套设施齐全的舒适公寓。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_dokhodit_verb",
+      "unit": 6,
+      "lemma": "доходить",
+      "lemma_stressed": "доходи́ть",
+      "pos": "verb",
+      "meaning_zh": "走到，到达（未完成体）",
+      "textbook_note": "[未] // сов. дойти́ (до кого́-чего́) 配套词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "дойти́",
+          "government": [
+            {
+              "pattern": "до кого-чего",
+              "case": "gen",
+              "note_zh": "走到，到达"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p013",
+          "ru_stressed": "доходи́ть до метро́ пешко́м",
+          "zh": "步行走到地铁站",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_06",
+          "ru_stressed": "– Она́ совсе́м недалеко́ от институ́та, на ста́нции метро́ «Беля́ево», за пятна́дцать мину́т мо́жно дойти́. Тем бо́лее, э́то ую́тная кварти́ра со все́ми удо́бствами.",
+          "zh": "——离学院非常近，就在“别利亚耶沃”地铁站，走十五分钟就能到。何况，那是一套设施齐全的舒适公寓。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_tem_bolee_phrase",
+      "unit": 6,
+      "lemma": "тем более",
+      "lemma_stressed": "тем бо́лее",
+      "pos": "phrase",
+      "meaning_zh": "况且；何况；尤其",
+      "textbook_note": "固定搭配 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p014",
+          "ru_stressed": "тем бо́лее, э́то ую́тная кварти́ра",
+          "zh": "况且，这是一套舒适的公寓",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_06",
+          "ru_stressed": "– Она́ совсе́м недалеко́ от институ́та, на ста́нции метро́ «Беля́ево», за пятна́дцать мину́т мо́жно дойти́. Тем бо́лее, э́то ую́тная кварти́ра со все́ми удо́бствами.",
+          "zh": "——离学院非常近，就在“别利亚耶沃”地铁站，走十五分钟就能到。何况，那是一套设施齐全的舒适公寓。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_udobstvo_noun",
+      "unit": 6,
+      "lemma": "удобство",
+      "lemma_stressed": "удо́бство",
+      "pos": "noun",
+      "meaning_zh": "方便，舒适；方便的条件（常用复数）",
+      "textbook_note": "[中] 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p015",
+          "ru_stressed": "кварти́ра со все́ми удо́бствами",
+          "zh": "设施齐全的公寓",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u06_p016",
+          "ru_stressed": "удо́бство местонахожде́ния",
+          "zh": "地理位置的便利性",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_06",
+          "ru_stressed": "– Она́ совсе́м недалеко́ от институ́та, на ста́нции метро́ «Беля́ево», за пятна́дцать мину́т мо́жно дойти́. Тем бо́лее, э́то ую́тная кварти́ра со все́ми удо́бствами.",
+          "zh": "——离学院非常近，就在“别利亚耶沃”地铁站，走十五分钟就能到。何况，那是一套设施齐全的舒适公寓。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_agentstvo_noun",
+      "unit": 6,
+      "lemma": "агентство",
+      "lemma_stressed": "аге́нтство",
+      "pos": "noun",
+      "meaning_zh": "代办处，中介机构；通讯社",
+      "textbook_note": "[中] 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p017",
+          "ru_stressed": "найти́ кварти́ру че́рез аге́нтство",
+          "zh": "通过中介找房子",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u06_p018",
+          "ru_stressed": "обрати́ться к аге́нту",
+          "zh": "找中介咨询",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_10",
+          "ru_stressed": "– Че́рез аге́нтство.",
+          "zh": "——通过中介找的。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_dvushka_noun",
+      "unit": 6,
+      "lemma": "двушка",
+      "lemma_stressed": "дву́шка",
+      "pos": "noun",
+      "meaning_zh": "〈口〉两间房的住宅（两居室）",
+      "textbook_note": "[阴] 〈口〉 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p019",
+          "ru_stressed": "снять дву́шку",
+          "zh": "租一套两居室",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_02",
+          "ru_stressed": "– Я переезжа́ю в съёмную одну́шку.",
+          "zh": "——我要搬到租来的一居室里去。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_apartamenty_noun",
+      "unit": 6,
+      "lemma": "апартаменты",
+      "lemma_stressed": "апартаме́нты",
+      "pos": "noun",
+      "meaning_zh": "〈复〉公寓房间，套房",
+      "textbook_note": "[复] 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "pl",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p020",
+          "ru_stressed": "посели́ться в апартаме́нтах",
+          "zh": "住进公寓套房",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u06_p021",
+          "ru_stressed": "снима́ть апартаме́нты",
+          "zh": "租用公寓套房",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_02",
+          "ru_stressed": "– Я переезжа́ю в съёмную одну́шку.",
+          "zh": "——我要搬到租来的一居室里去。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_shag_noun",
+      "unit": 6,
+      "lemma": "шаг",
+      "lemma_stressed": "шаг",
+      "pos": "noun",
+      "meaning_zh": "脚步；（常用复数）步骤",
+      "textbook_note": "[阳] 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p022",
+          "ru_stressed": "в двух шага́х от институ́та",
+          "zh": "离学院只有两步路",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_06",
+          "ru_stressed": "– Она́ совсе́м недалеко́ от институ́та, на ста́нции метро́ «Беля́ево», за пятна́дцать мину́т мо́жно дойти́. Тем бо́лее, э́то ую́тная кварти́ра со все́ми удо́бствами.",
+          "zh": "——离学院非常近，就在“别利亚耶沃”地铁站，走十五分钟就能到。何况，那是一套设施齐全的舒适公寓。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_zabronirovat_verb",
+      "unit": 6,
+      "lemma": "забронировать",
+      "lemma_stressed": "заброни́ровать",
+      "pos": "verb",
+      "meaning_zh": "保留，预订（座位、房间等）",
+      "textbook_note": "[完] // несов. брони́ровать (что) 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "брони́ровать",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "预订（房间、机票、座位等）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p023",
+          "ru_stressed": "заброни́ровать двухме́стный но́мер",
+          "zh": "预订双人房",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u06_p024",
+          "ru_stressed": "заброни́ровать станда́ртный но́мер на неде́лю",
+          "zh": "预订一周的标准间",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_02",
+          "ru_stressed": "– До́брый ве́чер! Я заброни́ровал на ва́шем официа́льном са́йте двухме́стный но́мер.",
+          "zh": "——晚上好！我在你们官网上预订了一间双人房。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        },
+        {
+          "id": "u06_d2_05",
+          "ru_stressed": "– Вы заброни́ровали станда́ртный но́мер на неде́лю, ве́рно?",
+          "zh": "——您预订的是一周的标准间，对吗？",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_bronirovat_verb",
+      "unit": 6,
+      "lemma": "бронировать",
+      "lemma_stressed": "брони́ровать",
+      "pos": "verb",
+      "meaning_zh": "保留，预订（座位、房间等）",
+      "textbook_note": "[未] // сов. заброни́ровать (что) 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "заброни́ровать",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "预订（房间、座位等）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p025",
+          "ru_stressed": "брони́ровать но́мер на са́йте",
+          "zh": "在网站上预订房间",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_02",
+          "ru_stressed": "– До́брый ве́чер! Я заброни́ровал на ва́шем официа́льном са́йте двухме́стный но́мер.",
+          "zh": "——晚上好！我在你们官网上预订了一间双人房。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_sait_noun",
+      "unit": 6,
+      "lemma": "сайт",
+      "lemma_stressed": "сайт",
+      "pos": "noun",
+      "meaning_zh": "网站，网页",
+      "textbook_note": "[阳] 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p026",
+          "ru_stressed": "на официа́льном са́йте",
+          "zh": "在官方网站上",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u06_p027",
+          "ru_stressed": "сайт университе́та",
+          "zh": "大学官网",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_02",
+          "ru_stressed": "– До́брый ве́чер! Я заброни́ровал на ва́шем официа́льном са́йте двухме́стный но́мер.",
+          "zh": "——晚上好！我在你们官网上预订了一间双人房。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        },
+        {
+          "id": "u06_t_06",
+          "ru_stressed": "Так что при пода́че заявле́ния о поступле́нии в университе́т лу́чше подро́бно ознако́миться с усло́виями прожива́ния, кото́рые мо́жно найти́ на официа́льном са́йте университе́та.",
+          "zh": "因此，在提交大学入学申请时，最好在学校官网上详细了解一下住宿条件。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_migratsionnyi_adj",
+      "unit": 6,
+      "lemma": "миграционный",
+      "lemma_stressed": "миграцио́нный",
+      "pos": "adj",
+      "meaning_zh": "移民的，出入境的",
+      "textbook_note": "[形] 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p028",
+          "ru_stressed": "миграцио́нная ка́рточка",
+          "zh": "出入境卡（移民卡）",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u06_p029",
+          "ru_stressed": "миграцио́нная ка́рта",
+          "zh": "出入境卡",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_03",
+          "ru_stressed": "– Мо́жно ваш па́спорт и миграцио́нную ка́рточку?",
+          "zh": "——请出示您的护照和出入境卡好吗？",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_kartochka_noun",
+      "unit": 6,
+      "lemma": "карточка",
+      "lemma_stressed": "ка́рточка",
+      "pos": "noun",
+      "meaning_zh": "卡片",
+      "textbook_note": "[阴] 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p030",
+          "ru_stressed": "миграцио́нная ка́рточка",
+          "zh": "出入境卡",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u06_p031",
+          "ru_stressed": "ба́нковская ка́рточка",
+          "zh": "银行卡",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_03",
+          "ru_stressed": "– Мо́жно ваш па́спорт и миграцио́нную ка́рточку?",
+          "zh": "——请出示您的护照和出入境卡好吗？",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_standartnyi_adj",
+      "unit": 6,
+      "lemma": "стандартный",
+      "lemma_stressed": "станда́ртный",
+      "pos": "adj",
+      "meaning_zh": "标准的",
+      "textbook_note": "[形] 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p032",
+          "ru_stressed": "станда́ртный но́мер",
+          "zh": "标准间",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_05",
+          "ru_stressed": "– Вы заброни́ровали станда́ртный но́мер на неде́лю, ве́рно?",
+          "zh": "——您预订的是一周的标准间，对吗？",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_verno_adv",
+      "unit": 6,
+      "lemma": "верно",
+      "lemma_stressed": "ве́рно",
+      "pos": "adv",
+      "meaning_zh": "准确地；恰当地；对，是的",
+      "textbook_note": "[副] 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p033",
+          "ru_stressed": "всё ве́рно",
+          "zh": "全都对，完全正确",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_05",
+          "ru_stressed": "– Вы заброни́ровали станда́ртный но́мер на неде́лю, ве́рно?",
+          "zh": "——您预订的是一周的标准间，对吗？",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 114,
+          "audio_path": null
+        },
+        {
+          "id": "u06_d2_06",
+          "ru_stressed": "– Да, всё ве́рно. Е́сли мо́жно, да́йте мне, пожа́луйста, но́мер на ве́рхних этажа́х, отку́да краси́вый вид на го́род.",
+          "zh": "——是的，全对。如果可以的话，请给我一间高楼层的房间，从那儿能看到漂亮的城市风景。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_verkhnii_adj",
+      "unit": 6,
+      "lemma": "верхний",
+      "lemma_stressed": "ве́рхний",
+      "pos": "adj",
+      "meaning_zh": "上层的；上面的",
+      "textbook_note": "[形] 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p034",
+          "ru_stressed": "на ве́рхних этажа́х",
+          "zh": "在高楼层",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_06",
+          "ru_stressed": "– Да, всё ве́рно. Е́сли мо́жно, да́йте мне, пожа́луйста, но́мер на ве́рхних этажа́х, отку́да краси́вый вид на го́род.",
+          "zh": "——是的，全对。如果可以的话，请给我一间高楼层的房间，从那儿能看到漂亮的城市风景。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_vpolne_adv",
+      "unit": 6,
+      "lemma": "вполне",
+      "lemma_stressed": "вполне́",
+      "pos": "adv",
+      "meaning_zh": "完全地，充分地",
+      "textbook_note": "[副] 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p035",
+          "ru_stressed": "вполне́ устра́ивает",
+          "zh": "完全满意",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_08",
+          "ru_stressed": "– Вполне́! Скажи́те, пожа́луйста, когда́ мо́жно забра́ть регистра́цию?",
+          "zh": "——非常满意！请问什么时候可以来领居留登记单？",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_zabrat_verb",
+      "unit": 6,
+      "lemma": "забрать",
+      "lemma_stressed": "забра́ть",
+      "pos": "verb",
+      "meaning_zh": "取，拿，领走",
+      "textbook_note": "[完] // несов. забира́ть 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "забира́ть",
+          "government": [
+            {
+              "pattern": "кого-что",
+              "case": "acc",
+              "note_zh": "取走，领回（证件、物品等）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p036",
+          "ru_stressed": "забра́ть регистра́цию",
+          "zh": "领取居留登记单",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_08",
+          "ru_stressed": "– Вполне́! Скажи́те, пожа́луйста, когда́ мо́жно забра́ть регистра́цию?",
+          "zh": "——非常满意！请问什么时候可以来领居留登记单？",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_zabirat_verb",
+      "unit": 6,
+      "lemma": "забирать",
+      "lemma_stressed": "забира́ть",
+      "pos": "verb",
+      "meaning_zh": "取，拿，领走（未完成体）",
+      "textbook_note": "[未] // сов. забра́ть 对话生词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "забра́ть",
+          "government": [
+            {
+              "pattern": "кого-что",
+              "case": "acc",
+              "note_zh": "取走，拿走"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p037",
+          "ru_stressed": "забира́ть докуме́нты",
+          "zh": "领取证件",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_08",
+          "ru_stressed": "– Вполне́! Скажи́те, пожа́луйста, когда́ мо́жно забра́ть регистра́цию?",
+          "zh": "——非常满意！请问什么时候可以来领居留登记单？",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_nalichnye_noun",
+      "unit": 6,
+      "lemma": "наличные",
+      "lemma_stressed": "нали́чные",
+      "pos": "noun",
+      "meaning_zh": "现金，现款",
+      "textbook_note": "[名，复] 对话生词（Book p.116）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "pl",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p038",
+          "ru_stressed": "плати́ть нали́чными",
+          "zh": "用现金支付",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_09",
+          "ru_stressed": "– Она́ бу́дет гото́ва за́втра у́тром, по́сле восьми́. Как вы бу́дете плати́ть? Нали́чными и́ли ка́ртой?",
+          "zh": "——明天早上八点以后就可以取。您怎么付款？现金还是刷卡？",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 115,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_pin_kod_noun",
+      "unit": 6,
+      "lemma": "пин-код",
+      "lemma_stressed": "пин-ко́д",
+      "pos": "noun",
+      "meaning_zh": "密码（银行卡 PIN 码）",
+      "textbook_note": "[阳] 对话生词（Book p.116）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate",
+          "indeclinable": false,
+          "singular": {
+            "nom": "пин-ко́д",
+            "gen": "пин-ко́да",
+            "dat": "пин-ко́ду",
+            "acc": "пин-ко́д",
+            "ins": "пин-ко́дом",
+            "pre": "пин-ко́де"
+          },
+          "plural": {
+            "nom": "пин-ко́ды",
+            "gen": "пин-ко́дов",
+            "dat": "пин-ко́дам",
+            "acc": "пин-ко́ды",
+            "ins": "пин-ко́дами",
+            "pre": "пин-ко́дах"
+          }
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p039",
+          "ru_stressed": "ка́рта без пин-ко́да",
+          "zh": "免密银行卡",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_10",
+          "ru_stressed": "– Ка́ртой. Она́ без пин-ко́да.",
+          "zh": "——刷卡。这张卡没有密码。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 115,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_kvitantsiya_noun",
+      "unit": 6,
+      "lemma": "квитанция",
+      "lemma_stressed": "квита́нция",
+      "pos": "noun",
+      "meaning_zh": "收据，票据",
+      "textbook_note": "[阴] 对话生词（Book p.116）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p040",
+          "ru_stressed": "вот вам квита́нция",
+          "zh": "这是您的收据",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_11",
+          "ru_stressed": "– Вот вам квита́нция. В сто́имость ва́шего но́мера вхо́дит за́втрак, рестора́н нахо́дится на второ́м этаже́. А э́то паро́ль от вай-фа́я. Прия́тного вам пребыва́ния в Москве́!",
+          "zh": "——这是您的收据。您的房费包含早餐，餐厅在二楼。这是无线网络的密码。祝您在莫斯科住得愉快！",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 115,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_stoimost_noun",
+      "unit": 6,
+      "lemma": "стоимость",
+      "lemma_stressed": "сто́имость",
+      "pos": "noun",
+      "meaning_zh": "价格，价钱，费用；价值",
+      "textbook_note": "[阴] 对话生词（Book p.116）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p041",
+          "ru_stressed": "в сто́имость но́мера вхо́дит за́втрак",
+          "zh": "房费里包含早餐",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_11",
+          "ru_stressed": "– Вот вам квита́нция. В сто́имость ва́шего но́мера вхо́дит за́втрак, рестора́н нахо́дится на второ́м этаже́. А э́то паро́ль от вай-фа́я. Прия́тного вам пребыва́ния в Москве́!",
+          "zh": "——这是您的收据。您的房费包含早餐，餐厅在二楼。这是无线网络的密码。祝您在莫斯科住得愉快！",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 115,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_parol_noun",
+      "unit": 6,
+      "lemma": "пароль",
+      "lemma_stressed": "паро́ль",
+      "pos": "noun",
+      "meaning_zh": "口令，密码",
+      "textbook_note": "[阳] 对话生词（Book p.116）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p042",
+          "ru_stressed": "паро́ль от вай-фа́я",
+          "zh": "无线网络密码",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_11",
+          "ru_stressed": "– Вот вам квита́нция. В сто́имость ва́шего но́мера вхо́дит за́втрак, рестора́н нахо́дится на второ́м этаже́. А э́то паро́ль от вай-фа́я. Прия́тного вам пребыва́ния в Москве́!",
+          "zh": "——这是您的收据。您的房费包含早餐，餐厅在二楼。这是无线网络的密码。祝您在莫斯科住得愉快！",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 115,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_vai_fai_noun",
+      "unit": 6,
+      "lemma": "вай-фай",
+      "lemma_stressed": "вай-фа́й",
+      "pos": "noun",
+      "meaning_zh": "无线网络（Wi-Fi）",
+      "textbook_note": "[阳] 对话生词（Book p.116）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate",
+          "indeclinable": false,
+          "singular": {
+            "nom": "вай-фа́й",
+            "gen": "вай-фа́я",
+            "dat": "вай-фа́ю",
+            "acc": "вай-фа́й",
+            "ins": "вай-фа́ем",
+            "pre": "вай-фа́е"
+          },
+          "plural": null
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p043",
+          "ru_stressed": "паро́ль от вай-фа́я",
+          "zh": "Wi-Fi 密码",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_11",
+          "ru_stressed": "– Вот вам квита́нция. В сто́имость ва́шего но́мера вхо́дит за́втрак, рестора́н нахо́дится на второ́м этаже́. А э́то паро́ль от вай-фа́я. Прия́тного вам пребыва́ния в Москве́!",
+          "zh": "——这是您的收据。您的房费包含早餐，餐厅在二楼。这是无线网络的密码。祝您在莫斯科住得愉快！",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 115,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_prebyvanie_noun",
+      "unit": 6,
+      "lemma": "пребывание",
+      "lemma_stressed": "пребыва́ние",
+      "pos": "noun",
+      "meaning_zh": "逗留，居住，停留",
+      "textbook_note": "[中] 对话生词（Book p.116）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p044",
+          "ru_stressed": "прия́тного вам пребыва́ния в Москве́",
+          "zh": "祝您在莫斯科停留愉快",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_11",
+          "ru_stressed": "– Вот вам квита́нция. В сто́имость ва́шего но́мера вхо́дит за́втрак, рестора́н нахо́дится на второ́м этаже́. А э́то паро́ль от вай-фа́я. Прия́тного вам пребыва́ния в Москве́!",
+          "zh": "——这是您的收据。您的房费包含早餐，餐厅在二楼。这是无线网络的密码。祝您在莫斯科住得愉快！",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 115,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_plyazh_noun",
+      "unit": 6,
+      "lemma": "пляж",
+      "lemma_stressed": "пляж",
+      "pos": "noun",
+      "meaning_zh": "海滩",
+      "textbook_note": "[阳] 对话生词（Book p.116）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p045",
+          "ru_stressed": "вид на пляж",
+          "zh": "海滩景观",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_06",
+          "ru_stressed": "– Да, всё ве́рно. Е́сли мо́жно, да́йте мне, пожа́луйста, но́мер на ве́рхних этажа́х, отку́да краси́вый вид на го́род.",
+          "zh": "——是的，全对。如果可以的话，请给我一间高楼层的房间，从那儿能看到漂亮的城市风景。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_krylo_noun",
+      "unit": 6,
+      "lemma": "крыло",
+      "lemma_stressed": "крыло́",
+      "pos": "noun",
+      "meaning_zh": "翅膀；楼房侧翼",
+      "textbook_note": "[中] 对话生词（Book p.116）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p046",
+          "ru_stressed": "в пра́вом крыле́ ко́мплекса",
+          "zh": "在建筑群的右侧翼楼",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_08",
+          "ru_stressed": "– Вполне́! Скажи́те, пожа́луйста, когда́ мо́жно забра́ть регистра́цию?",
+          "zh": "——非常满意！请问什么时候可以来领居留登记单？",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_kompleks_noun",
+      "unit": 6,
+      "lemma": "комплекс",
+      "lemma_stressed": "ко́мплекс",
+      "pos": "noun",
+      "meaning_zh": "复合体，综合体（建筑群）",
+      "textbook_note": "[阳] 对话生词（Book p.116）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p047",
+          "ru_stressed": "в пра́вом крыле́ ко́мплекса",
+          "zh": "在综合建筑群的右侧翼",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_08",
+          "ru_stressed": "– Вполне́! Скажи́те, пожа́луйста, когда́ мо́жно забра́ть регистра́цию?",
+          "zh": "——非常满意！请问什么时候可以来领居留登记单？",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_konferents_zal_noun",
+      "unit": 6,
+      "lemma": "конференц-зал",
+      "lemma_stressed": "конфере́нц-зал",
+      "pos": "noun",
+      "meaning_zh": "会议厅",
+      "textbook_note": "[阳] 对话生词（Book p.116）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p048",
+          "ru_stressed": "ря́дом с конфере́нц-за́лом",
+          "zh": "在会议厅旁边",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_08",
+          "ru_stressed": "– Вполне́! Скажи́те, пожа́луйста, когда́ мо́жно забра́ть регистра́цию?",
+          "zh": "——非常满意！请问什么时候可以来领居留登记单？",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_pereyezzhat_verb",
+      "unit": 6,
+      "lemma": "переезжать",
+      "lemma_stressed": "переезжа́ть",
+      "pos": "verb",
+      "meaning_zh": "搬家，迁往",
+      "textbook_note": "[未] // сов. перее́хать 对话核心词（Book p.114）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "перее́хать",
+          "government": [
+            {
+              "pattern": "куда / во что",
+              "case": "acc",
+              "note_zh": "搬往某处/搬进某住所"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p049",
+          "ru_stressed": "переезжа́ть в съёмную одну́шку",
+          "zh": "搬进租来的一居室",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_02",
+          "ru_stressed": "– Я переезжа́ю в съёмную одну́шку.",
+          "zh": "——我要搬到租来的一居室里去。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_pereyekhat_verb",
+      "unit": 6,
+      "lemma": "переехать",
+      "lemma_stressed": "перее́хать",
+      "pos": "verb",
+      "meaning_zh": "搬家，迁往（完成体）",
+      "textbook_note": "[完] // несов. переезжа́ть 对话配套词（Book p.114）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "переезжа́ть",
+          "government": [
+            {
+              "pattern": "куда / во что",
+              "case": "acc",
+              "note_zh": "搬进，迁往"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p050",
+          "ru_stressed": "перее́хать в но́вую кварти́ру",
+          "zh": "搬进新公寓",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_02",
+          "ru_stressed": "– Я переезжа́ю в съёмную одну́шку.",
+          "zh": "——我要搬到租来的一居室里去。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_aspirantura_noun",
+      "unit": 6,
+      "lemma": "аспирантура",
+      "lemma_stressed": "аспиранту́ра",
+      "pos": "noun",
+      "meaning_zh": "博士研究生阶段，研究生院",
+      "textbook_note": "[阴] 对话核心词（Book p.114）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p051",
+          "ru_stressed": "после́дний год в аспиранту́ре",
+          "zh": "读博的最后一年",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_04",
+          "ru_stressed": "– Нет, коне́чно. Де́ло в том, что э́то мой после́дний год в аспиранту́ре, диссерта́ция – моя́ гла́вная зада́ча! Мне нужна́ тишина́.",
+          "zh": "——当然不是。事情是这样的，今年是我读博的最后一年，学位论文是我的主要任务！我需要安静。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_dissertatsiya_noun",
+      "unit": 6,
+      "lemma": "диссертация",
+      "lemma_stressed": "диссерта́ция",
+      "pos": "noun",
+      "meaning_zh": "学位论文",
+      "textbook_note": "[阴] 对话核心词（Book p.114）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p052",
+          "ru_stressed": "писа́ть диссерта́цию",
+          "zh": "撰写学位论文",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_04",
+          "ru_stressed": "– Нет, коне́чно. Де́ло в том, что э́то мой после́дний год в аспиранту́ре, диссерта́ция – моя́ гла́вная зада́ча! Мне нужна́ тишина́.",
+          "zh": "——当然不是。事情是这样的，今年是我读博的最后一年，学位论文是我的主要任务！我需要安静。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_odnokomnatnyi_adj",
+      "unit": 6,
+      "lemma": "однокомнатный",
+      "lemma_stressed": "одноко́мнатный",
+      "pos": "adj",
+      "meaning_zh": "单间房的，一居室的",
+      "textbook_note": "[形] 对话核心词（Book p.114）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p053",
+          "ru_stressed": "одноко́мнатная кварти́ра",
+          "zh": "一居室公寓",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_05",
+          "ru_stressed": "– Ах, вот в чём де́ло! А где нахо́дится твоя́ одноко́мнатная кварти́ра?",
+          "zh": "——哦，原来是这么回事！那你的一居室公寓在哪里？",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_dvukhkomnatnyi_adj",
+      "unit": 6,
+      "lemma": "двухкомнатный",
+      "lemma_stressed": "двухко́мнатный",
+      "pos": "adj",
+      "meaning_zh": "两间房的，两居室的",
+      "textbook_note": "[形] 对话替换词（Book p.114）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p054",
+          "ru_stressed": "двухко́мнатная кварти́ра",
+          "zh": "两居室公寓",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_02",
+          "ru_stressed": "– Я переезжа́ю в съёмную одну́шку.",
+          "zh": "——我要搬到租来的一居室里去。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_uyutnyi_adj",
+      "unit": 6,
+      "lemma": "уютный",
+      "lemma_stressed": "ую́тный",
+      "pos": "adj",
+      "meaning_zh": "舒适的，温馨的",
+      "textbook_note": "[形] 对话核心词（Book p.114）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p055",
+          "ru_stressed": "ую́тная кварти́ра",
+          "zh": "温馨舒适的公寓",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u06_p056",
+          "ru_stressed": "создава́ть ую́т",
+          "zh": "营造温馨氛围",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_06",
+          "ru_stressed": "– Она́ совсе́м недалеко́ от институ́та, на ста́нции метро́ «Беля́ево», за пятна́дцать мину́т мо́жно дойти́. Тем бо́лее, э́то ую́тная кварти́ра со все́ми удо́бствами.",
+          "zh": "——离学院非常近，就在“别利亚耶沃”地铁站，走十五分钟就能到。何况，那是一套设施齐全的舒适公寓。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        },
+        {
+          "id": "u06_ex_04",
+          "ru_stressed": "Когда́ вы хоти́те перейти́ в но́мер, где споко́йнее и ую́тнее.",
+          "zh": "当您想换到更安静、更舒适的房间时。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_mikroraion_noun",
+      "unit": 6,
+      "lemma": "микрорайон",
+      "lemma_stressed": "микрорайо́н",
+      "pos": "noun",
+      "meaning_zh": "居住小区",
+      "textbook_note": "[阳] 对话核心词（Book p.114）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p057",
+          "ru_stressed": "о́чень удо́бный микрорайо́н",
+          "zh": "非常方便的居住小区",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_08",
+          "ru_stressed": "– Да, о́чень удо́бный микрорайо́н! Суперма́ркет, продукто́вые магази́ны, кафе́ и рестора́ны, всё ря́дом.",
+          "zh": "——是的，非常方便的居住小区！超市、食品店、咖啡馆和餐厅，都在附近。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_novosele_noun",
+      "unit": 6,
+      "lemma": "новоселье",
+      "lemma_stressed": "новосе́лье",
+      "pos": "noun",
+      "meaning_zh": "乔迁，新居",
+      "textbook_note": "[中] 对话核心词（Book p.114）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p058",
+          "ru_stressed": "С новосе́льем!",
+          "zh": "祝贺乔迁之喜！",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_11",
+          "ru_stressed": "– Всё поня́тно! Тогда́ тебя́ с новосе́льем!",
+          "zh": "——全明白了！那就祝贺你乔迁之喜！",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_rasstavatsya_verb",
+      "unit": 6,
+      "lemma": "расставаться",
+      "lemma_stressed": "расстава́ться",
+      "pos": "verb",
+      "meaning_zh": "分别，分手，告别",
+      "textbook_note": "[未] // сов. расста́ться (с кем-чем) 对话替换词（Book p.114）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "расста́ться",
+          "government": [
+            {
+              "pattern": "с кем-чем",
+              "case": "ins",
+              "note_zh": "与……告别/分手"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p059",
+          "ru_stressed": "расстава́ться с друзья́ми",
+          "zh": "与朋友告别",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_03",
+          "ru_stressed": "– Как?! Ты нас покида́ешь, что ли?",
+          "zh": "——什么？！难道你要离开我们了吗？",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_rasstatsya_verb",
+      "unit": 6,
+      "lemma": "расстаться",
+      "lemma_stressed": "расста́ться",
+      "pos": "verb",
+      "meaning_zh": "分别，分手，告别（完成体）",
+      "textbook_note": "[完] // несов. расстава́ться (с кем-чем) 对话配套词（Book p.114）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "расстава́ться",
+          "government": [
+            {
+              "pattern": "с кем-чем",
+              "case": "ins",
+              "note_zh": "与……告别/分手"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p060",
+          "ru_stressed": "расста́ться на вре́мя",
+          "zh": "暂时分别",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d1_03",
+          "ru_stressed": "– Как?! Ты нас покида́ешь, что ли?",
+          "zh": "——什么？！难道你要离开我们了吗？",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_dvukhmestnyi_adj",
+      "unit": 6,
+      "lemma": "двухместный",
+      "lemma_stressed": "двухме́стный",
+      "pos": "adj",
+      "meaning_zh": "双人的，两张床位的",
+      "textbook_note": "[形] 对话核心词（Book p.114）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p061",
+          "ru_stressed": "двухме́стный но́мер",
+          "zh": "双人间",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_02",
+          "ru_stressed": "– До́брый ве́чер! Я заброни́ровал на ва́шем официа́льном са́йте двухме́стный но́мер.",
+          "zh": "——晚上好！我在你们官网上预订了一间双人房。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_odnomestnyi_adj",
+      "unit": 6,
+      "lemma": "одноместный",
+      "lemma_stressed": "одноме́стный",
+      "pos": "adj",
+      "meaning_zh": "单人的，一张床位的",
+      "textbook_note": "[形] 对话替换词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p062",
+          "ru_stressed": "одноме́стный но́мер",
+          "zh": "单人间",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_02",
+          "ru_stressed": "– До́брый ве́чер! Я заброни́ровал на ва́шем официа́льном са́йте двухме́стный но́мер.",
+          "zh": "——晚上好！我在你们官网上预订了一间双人房。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_semeinyi_adj",
+      "unit": 6,
+      "lemma": "семейный",
+      "lemma_stressed": "семе́йный",
+      "pos": "adj",
+      "meaning_zh": "家庭的，全家用的",
+      "textbook_note": "[形] 对话替换词（Book p.115）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p063",
+          "ru_stressed": "семе́йный но́мер",
+          "zh": "家庭房",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_02",
+          "ru_stressed": "– До́брый ве́чер! Я заброни́ровал на ва́шем официа́льном са́йте двухме́стный но́мер.",
+          "zh": "——晚上好！我在你们官网上预订了一间双人房。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_ustraivat_verb",
+      "unit": 6,
+      "lemma": "устраивать",
+      "lemma_stressed": "устра́ивать",
+      "pos": "verb",
+      "meaning_zh": "使满意，适合；安排，举办",
+      "textbook_note": "[未] // сов. устро́ить 对话核心词（Book p.114）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "устро́ить",
+          "government": [
+            {
+              "pattern": "кого-что",
+              "case": "acc",
+              "note_zh": "使……满意/适合；筹办"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p064",
+          "ru_stressed": "но́мер на 22 этаже́ вас устра́ивает?",
+          "zh": "22层的房间您满意吗？",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u06_p065",
+          "ru_stressed": "устра́ивать вечера́",
+          "zh": "举办联欢晚会",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_07",
+          "ru_stressed": "– Сейча́с я посмотрю́. Но́мер на 22 этаже́ вас устра́ивает?",
+          "zh": "——我这就查一下。22层的房间您满意吗？",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_ustroit_verb",
+      "unit": 6,
+      "lemma": "устроить",
+      "lemma_stressed": "устро́ить",
+      "pos": "verb",
+      "meaning_zh": "使满意，适合；安排，举办（完成体）",
+      "textbook_note": "[完] // несов. устра́ивать 对话配套词（Book p.114）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "устра́ивать",
+          "government": [
+            {
+              "pattern": "кого-что",
+              "case": "acc",
+              "note_zh": "使满意；安排"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p066",
+          "ru_stressed": "устро́ить пра́здник",
+          "zh": "安排庆祝活动",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_07",
+          "ru_stressed": "– Сейча́с я посмотрю́. Но́мер на 22 этаже́ вас устра́ивает?",
+          "zh": "——我这就查一下。22层的房间您满意吗？",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_registratsiya_noun",
+      "unit": 6,
+      "lemma": "регистрация",
+      "lemma_stressed": "регистра́ция",
+      "pos": "noun",
+      "meaning_zh": "居留登记，落地签；注册",
+      "textbook_note": "[阴] 对话核心词（Book p.114, 116）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p067",
+          "ru_stressed": "забра́ть регистра́цию",
+          "zh": "领取居留登记单",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u06_p068",
+          "ru_stressed": "офо́рмить регистра́цию",
+          "zh": "办理落地签",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_08",
+          "ru_stressed": "– Вполне́! Скажи́те, пожа́луйста, когда́ мо́жно забра́ть регистра́цию?",
+          "zh": "——非常满意！请问什么时候可以来领居留登记单？",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 114,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_korpus_noun",
+      "unit": 6,
+      "lemma": "корпус",
+      "lemma_stressed": "ко́рпус",
+      "pos": "noun",
+      "meaning_zh": "建筑物，大楼，教学楼/宿舍楼",
+      "textbook_note": "[阳] 对话替换词及课文核心词（Book p.115, 120）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p069",
+          "ru_stressed": "на пе́рвом этаже́ в ко́рпусе",
+          "zh": "在楼内一层",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u06_p070",
+          "ru_stressed": "основны́е уче́бные корпуса́",
+          "zh": "主要教学楼",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_14",
+          "ru_stressed": "Иностра́нных студе́нтов се́лят как вме́сте с росси́йскими уча́щимися, так и в ко́рпусах, кото́рые специа́льно выделя́ют для гра́ждан други́х стран.",
+          "zh": "外国学生既可能和俄罗斯学生住在一起，也可能住在专门为其他国家公民划出的宿舍楼里。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        },
+        {
+          "id": "u06_t_21",
+          "ru_stressed": "Большинство́ общежи́тий росси́йских ву́зов нахо́дится в ша́говой досту́пности от основны́х уче́бных корпусо́в.",
+          "zh": "大多数俄罗斯高校的宿舍都位于距主要教学楼步行可达的范围内。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_magistratura_noun",
+      "unit": 6,
+      "lemma": "магистратура",
+      "lemma_stressed": "магистрату́ра",
+      "pos": "noun",
+      "meaning_zh": "硕士研究生部；硕士研究生学制",
+      "textbook_note": "[阴] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p071",
+          "ru_stressed": "учи́ться в магистрату́ре",
+          "zh": "攻读硕士学位",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_02",
+          "ru_stressed": "Сейча́с я учу́сь в магистрату́ре в одно́м из моско́вских университе́тов.",
+          "zh": "现在我在莫斯科的一所大学攻读硕士学位。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_tusovatsya_verb",
+      "unit": 6,
+      "lemma": "тусоваться",
+      "lemma_stressed": "тусова́ться",
+      "pos": "verb",
+      "meaning_zh": "〈俗〉聚会，碰头",
+      "textbook_note": "[未] 〈俗〉 (с кем) 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "conjugation_type": "I",
+          "present_or_future": {
+            "sg1": "тусу́юсь",
+            "sg2": "тусу́ешься",
+            "sg3": "тусу́ется",
+            "pl1": "тусу́емся",
+            "pl2": "тусу́етесь",
+            "pl3": "тусу́ются"
+          },
+          "past": {
+            "m": "тусова́лся",
+            "f": "тусова́лась",
+            "n": "тусова́лось",
+            "pl": "тусова́лись"
+          },
+          "imperative": {
+            "sg": "тусу́йся",
+            "pl": "тусу́йтесь"
+          },
+          "participles": {
+            "active_present": "тусу́ющийся",
+            "active_past": "тусова́вшийся",
+            "passive_present": null,
+            "passive_past": null,
+            "passive_past_short": null
+          },
+          "gerunds": {
+            "impf": "тусу́ясь",
+            "pf": null
+          },
+          "aspect": "impf",
+          "aspect_pair": null,
+          "government": [
+            {
+              "pattern": "с кем",
+              "case": "ins",
+              "note_zh": "和……聚会、混在一起"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p072",
+          "ru_stressed": "тусова́ться с друзья́ми",
+          "zh": "和朋友们聚会",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_04",
+          "ru_stressed": "Жизнь в общежи́тии никогда́ не ка́жется ску́чной: хо́чешь не хо́чешь, всё вре́мя обща́ешься, знако́мишься, встреча́ешься, тусу́ешься...",
+          "zh": "宿舍生活从来不会显得枯燥：不管愿不愿意，你总是在交流、结交朋友、见面、聚会……",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_osobennost_noun",
+      "unit": 6,
+      "lemma": "особенность",
+      "lemma_stressed": "осо́бенность",
+      "pos": "noun",
+      "meaning_zh": "特点，特征；特殊性",
+      "textbook_note": "[阴] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p073",
+          "ru_stressed": "име́ть свои́ осо́бенности",
+          "zh": "有自己的特点",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_05",
+          "ru_stressed": "Общежи́тия росси́йских ву́зов име́ют свои́ осо́бенности по сравне́нию с кита́йскими.",
+          "zh": "与中国高校相比，俄罗斯高校的宿舍有自己的特点。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_sravnenie_noun",
+      "unit": 6,
+      "lemma": "сравнение",
+      "lemma_stressed": "сравне́ние",
+      "pos": "noun",
+      "meaning_zh": "比较，对照",
+      "textbook_note": "[中] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p074",
+          "ru_stressed": "по сравне́нию с кем-чем",
+          "zh": "与……相比",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_05",
+          "ru_stressed": "Общежи́тия росси́йских ву́зов име́ют свои́ осо́бенности по сравне́нию с кита́йскими.",
+          "zh": "与中国高校相比，俄罗斯高校的宿舍有自己的特点。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_podacha_noun",
+      "unit": 6,
+      "lemma": "подача",
+      "lemma_stressed": "пода́ча",
+      "pos": "noun",
+      "meaning_zh": "提交；供给",
+      "textbook_note": "[阴] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p075",
+          "ru_stressed": "пода́ча заявле́ния о чём",
+          "zh": "提交关于……的申请",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_06",
+          "ru_stressed": "Так что при пода́че заявле́ния о поступле́нии в университе́т лу́чше подро́бно ознако́миться с усло́виями прожива́ния, кото́рые мо́жно найти́ на официа́льном са́йте университе́та.",
+          "zh": "因此，在提交大学入学申请时，最好在学校官网上详细了解一下住宿条件。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_zayavlenie_noun",
+      "unit": 6,
+      "lemma": "заявление",
+      "lemma_stressed": "заявле́ние",
+      "pos": "noun",
+      "meaning_zh": "申请书；声明",
+      "textbook_note": "[中] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p076",
+          "ru_stressed": "пода́ча заявле́ния о поступле́нии",
+          "zh": "提交入学申请",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_06",
+          "ru_stressed": "Так что при пода́че заявле́ния о поступле́нии в университе́т лу́чше подро́бно ознако́миться с усло́виями прожива́ния, кото́рые мо́жно найти́ на официа́льном са́йте университе́та.",
+          "zh": "因此，在提交大学入学申请时，最好在学校官网上详细了解一下住宿条件。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_postuplenie_noun",
+      "unit": 6,
+      "lemma": "поступление",
+      "lemma_stressed": "поступле́ние",
+      "pos": "noun",
+      "meaning_zh": "进入；到达（入学）",
+      "textbook_note": "[中] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p077",
+          "ru_stressed": "поступле́ние в университе́т",
+          "zh": "考入/进入大学",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_06",
+          "ru_stressed": "Так что при пода́че заявле́ния о поступле́нии в университе́т лу́чше подро́бно ознако́миться с усло́виями прожива́ния, кото́рые мо́жно найти́ на официа́льном са́йте университе́та.",
+          "zh": "因此，在提交大学入学申请时，最好在学校官网上详细了解一下住宿条件。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_oznakomitsya_verb",
+      "unit": 6,
+      "lemma": "ознакомиться",
+      "lemma_stressed": "ознако́миться",
+      "pos": "verb",
+      "meaning_zh": "熟悉；得知，了解",
+      "textbook_note": "[完] // несов. ознакомля́ться (с чем) 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "ознакомля́ться",
+          "government": [
+            {
+              "pattern": "с чем",
+              "case": "ins",
+              "note_zh": "了解、熟悉（条件、情况等）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p078",
+          "ru_stressed": "ознако́миться с усло́виями прожива́ния",
+          "zh": "了解住宿条件",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_06",
+          "ru_stressed": "Так что при пода́че заявле́ния о поступле́нии в университе́т лу́чше подро́бно ознако́миться с усло́виями прожива́ния, кото́рые мо́жно найти́ на официа́льном са́йте университе́та.",
+          "zh": "因此，在提交大学入学申请时，最好在学校官网上详细了解一下住宿条件。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_oznakomlyatsya_verb",
+      "unit": 6,
+      "lemma": "ознакомляться",
+      "lemma_stressed": "ознакомля́ться",
+      "pos": "verb",
+      "meaning_zh": "熟悉；得知，了解（未完成体）",
+      "textbook_note": "[未] // сов. ознако́миться (с чем) 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "ознако́миться",
+          "government": [
+            {
+              "pattern": "с чем",
+              "case": "ins",
+              "note_zh": "了解、熟悉"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p079",
+          "ru_stressed": "ознакомля́ться с пра́вилами",
+          "zh": "熟悉规定",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_06",
+          "ru_stressed": "Так что при пода́че заявле́ния о поступле́нии в университе́т лу́чше подро́бно ознако́миться с усло́виями прожива́ния, кото́рые мо́жно найти́ на официа́льном са́йте университе́та.",
+          "zh": "因此，在提交大学入学申请时，最好在学校官网上详细了解一下住宿条件。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_uslovie_noun",
+      "unit": 6,
+      "lemma": "условие",
+      "lemma_stressed": "усло́вие",
+      "pos": "noun",
+      "meaning_zh": "情况，环境，条件；（契约中约定的）条款，条件",
+      "textbook_note": "[中] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p080",
+          "ru_stressed": "усло́вия прожива́ния",
+          "zh": "居住/住宿条件",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u06_p081",
+          "ru_stressed": "приня́ть усло́вия",
+          "zh": "接受条件",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_06",
+          "ru_stressed": "Так что при пода́че заявле́ния о поступле́нии в университе́т лу́чше подро́бно ознако́миться с усло́виями прожива́ния, кото́рые мо́жно найти́ на официа́льном са́йте университе́та.",
+          "zh": "因此，在提交大学入学申请时，最好在学校官网上详细了解一下住宿条件。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_prozhivanie_noun",
+      "unit": 6,
+      "lemma": "проживание",
+      "lemma_stressed": "прожива́ние",
+      "pos": "noun",
+      "meaning_zh": "居住",
+      "textbook_note": "[中] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p082",
+          "ru_stressed": "усло́вия прожива́ния в общежи́тии",
+          "zh": "宿舍住宿条件",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u06_p083",
+          "ru_stressed": "прожива́ние в студе́нческом общежи́тии",
+          "zh": "在大学生宿舍居住",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_06",
+          "ru_stressed": "Так что при пода́че заявле́ния о поступле́нии в университе́т лу́чше подро́бно ознако́миться с усло́виями прожива́ния, кото́рые мо́жно найти́ на официа́льном са́йте университе́та.",
+          "zh": "因此，在提交大学入学申请时，最好在学校官网上详细了解一下住宿条件。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_kratko_adv",
+      "unit": 6,
+      "lemma": "кратко",
+      "lemma_stressed": "кра́тко",
+      "pos": "adv",
+      "meaning_zh": "简短地",
+      "textbook_note": "[副] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p084",
+          "ru_stressed": "кра́тко рассказа́ть о чём",
+          "zh": "简短地介绍一下……",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_07",
+          "ru_stressed": "Мне бы хоте́лось кра́тко рассказа́ть об общежи́тиях росси́йских университе́тов, что́бы у вас бы́ло пе́рвое представле́ние о них: э́то актуа́льно для иностра́нных студе́нтов при вы́боре бу́дущего ме́ста обуче́ния.",
+          "zh": "我想简要介绍一下俄罗斯大学的宿舍，好让大家对它们有个初步印象：这对外国学生在选择未来留学地点时非常切合实际需求。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_aktualnyi_adj",
+      "unit": 6,
+      "lemma": "актуальный",
+      "lemma_stressed": "актуа́льный",
+      "pos": "adj",
+      "meaning_zh": "迫切的，切合现实的",
+      "textbook_note": "[形] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p085",
+          "ru_stressed": "актуа́льно для иностра́нных студе́нтов",
+          "zh": "对外国学生具有现实意义",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_07",
+          "ru_stressed": "Мне бы хоте́лось кра́тко рассказа́ть об общежи́тиях росси́йских университе́тов, что́бы у вас бы́ло пе́рвое представле́ние о них: э́то актуа́льно для иностра́нных студе́нтов при вы́боре бу́дущего ме́ста обуче́ния.",
+          "zh": "我想简要介绍一下俄罗斯大学的宿舍，好让大家对它们有个初步印象：这对外国学生在选择未来留学地点时非常切合实际需求。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_obuchenie_noun",
+      "unit": 6,
+      "lemma": "обучение",
+      "lemma_stressed": "обуче́ние",
+      "pos": "noun",
+      "meaning_zh": "教学，培训，学习",
+      "textbook_note": "[中] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p086",
+          "ru_stressed": "ме́сто обуче́ния",
+          "zh": "求学/学习地点",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_07",
+          "ru_stressed": "Мне бы хоте́лось кра́тко рассказа́ть об общежи́тиях росси́йских университе́тов, что́бы у вас бы́ло пе́рвое представле́ние о них: э́то актуа́льно для иностра́нных студе́нтов при вы́боре бу́дущего ме́ста обуче́ния.",
+          "zh": "我想简要介绍一下俄罗斯大学的宿舍，好让大家对它们有个初步印象：这对外国学生在选择未来留学地点时非常切合实际需求。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_tip_noun",
+      "unit": 6,
+      "lemma": "тип",
+      "lemma_stressed": "тип",
+      "pos": "noun",
+      "meaning_zh": "类型，样式",
+      "textbook_note": "[阳] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p087",
+          "ru_stressed": "общежи́тия всех трёх ти́пов",
+          "zh": "三种类型的宿舍",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u06_p088",
+          "ru_stressed": "общежи́тия кварти́рного ти́па",
+          "zh": "公寓式宿舍",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_08",
+          "ru_stressed": "Общежи́тия в росси́йских ву́зах быва́ют не́скольких ти́пов: коридо́рного, бло́чного и кварти́рного.",
+          "zh": "俄罗斯高校的宿舍有几种类型：走廊式、单元式和公寓式。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        },
+        {
+          "id": "u06_t_10",
+          "ru_stressed": "В общежи́тиях кварти́рного ти́па ва́нная и ку́хня нахо́дятся пря́мо в кварти́ре.",
+          "zh": "在公寓式宿舍里，浴室和厨房直接设在套房里面。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        },
+        {
+          "id": "u06_t_11",
+          "ru_stressed": "У мно́гих ву́зов есть общежи́тия всех трёх ти́пов, и иностра́нных студе́нтов мо́гут посели́ть в любо́е из них.",
+          "zh": "许多高校同时拥有这三种类型的宿舍，外国学生可以被安排住进其中任何一种。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_koridornyi_adj",
+      "unit": 6,
+      "lemma": "коридорный",
+      "lemma_stressed": "коридо́рный",
+      "pos": "adj",
+      "meaning_zh": "走廊的",
+      "textbook_note": "[形] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p089",
+          "ru_stressed": "общежи́тия коридо́рного ти́па",
+          "zh": "走廊式宿舍",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_08",
+          "ru_stressed": "Общежи́тия в росси́йских ву́зах быва́ют не́скольких ти́пов: коридо́рного, бло́чного и кварти́рного.",
+          "zh": "俄罗斯高校的宿舍有几种类型：走廊式、单元式和公寓式。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        },
+        {
+          "id": "u06_t_09",
+          "ru_stressed": "В коридо́рных душевы́е, туале́тные ко́мнаты и о́бщие ку́хни нахо́дятся на этаже́, в бло́чных – в ка́ждой се́кции.",
+          "zh": "在走廊式宿舍里，淋浴室、洗手间和公共厨房在楼层里；在单元式宿舍里，则在每个单元套间内。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_blochnyi_adj",
+      "unit": 6,
+      "lemma": "блочный",
+      "lemma_stressed": "бло́чный",
+      "pos": "adj",
+      "meaning_zh": "单元的，联合的，成组的",
+      "textbook_note": "[形] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p090",
+          "ru_stressed": "общежи́тия бло́чного ти́па",
+          "zh": "单元式宿舍",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_08",
+          "ru_stressed": "Общежи́тия в росси́йских ву́зах быва́ют не́скольких ти́пов: коридо́рного, бло́чного и кварти́рного.",
+          "zh": "俄罗斯高校的宿舍有几种类型：走廊式、单元式和公寓式。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        },
+        {
+          "id": "u06_t_09",
+          "ru_stressed": "В коридо́рных душевы́е, туале́тные ко́мнаты и о́бщие ку́хни нахо́дятся на этаже́, в бло́чных – в ка́ждой се́кции.",
+          "zh": "在走廊式宿舍里，淋浴室、洗手间和公共厨房在楼层里；在单元式宿舍里，则在每个单元套间内。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_dushevaya_noun",
+      "unit": 6,
+      "lemma": "душевая",
+      "lemma_stressed": "душева́я",
+      "pos": "noun",
+      "meaning_zh": "淋浴室",
+      "textbook_note": "[阴] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p091",
+          "ru_stressed": "душевы́е на этаже́",
+          "zh": "楼层上的淋浴室",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_09",
+          "ru_stressed": "В коридо́рных душевы́е, туале́тные ко́мнаты и о́бщие ку́хни нахо́дятся на этаже́, в бло́чных – в ка́ждой се́кции.",
+          "zh": "在走廊式宿舍里，淋浴室、洗手间和公共厨房在楼层里；在单元式宿舍里，则在每个单元套间内。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_tualetnyi_adj",
+      "unit": 6,
+      "lemma": "туалетный",
+      "lemma_stressed": "туале́тный",
+      "pos": "adj",
+      "meaning_zh": "盥洗室的；梳妆的，打扮的",
+      "textbook_note": "[形] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p092",
+          "ru_stressed": "туале́тная ко́мната",
+          "zh": "洗手间，盥洗室",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_09",
+          "ru_stressed": "В коридо́рных душевы́е, туале́тные ко́мнаты и о́бщие ку́хни нахо́дятся на этаже́, в бло́чных – в ка́ждой се́кции.",
+          "zh": "在走廊式宿舍里，淋浴室、洗手间和公共厨房在楼层里；在单元式宿舍里，则在每个单元套间内。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_poselit_verb",
+      "unit": 6,
+      "lemma": "поселить",
+      "lemma_stressed": "посели́ть",
+      "pos": "verb",
+      "meaning_zh": "使迁入，使搬入，使住入",
+      "textbook_note": "[完] // несов. поселя́ть (кого́-что) 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "поселя́ть",
+          "government": [
+            {
+              "pattern": "кого-что",
+              "case": "acc",
+              "note_zh": "安排某人入住"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p093",
+          "ru_stressed": "посели́ть студе́нтов в общежи́тие",
+          "zh": "安排学生住进宿舍",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_11",
+          "ru_stressed": "У мно́гих ву́зов есть общежи́тия всех трёх ти́пов, и иностра́нных студе́нтов мо́гут посели́ть в любо́е из них.",
+          "zh": "许多高校同时拥有这三种类型的宿舍，外国学生可以被安排住进其中任何一种。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_poselyat_verb",
+      "unit": 6,
+      "lemma": "поселять",
+      "lemma_stressed": "поселя́ть",
+      "pos": "verb",
+      "meaning_zh": "使迁入，使搬入，使住入（未完成体）",
+      "textbook_note": "[未] // сов. посели́ть (кого́-что) 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "посели́ть",
+          "government": [
+            {
+              "pattern": "кого-что",
+              "case": "acc",
+              "note_zh": "安排入住"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p094",
+          "ru_stressed": "поселя́ть госте́й в гости́нице",
+          "zh": "安排客人住进宾馆",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_11",
+          "ru_stressed": "У мно́гих ву́зов есть общежи́тия всех трёх ти́пов, и иностра́нных студе́нтов мо́гут посели́ть в любо́е из них.",
+          "zh": "许多高校同时拥有这三种类型的宿舍，外国学生可以被安排住进其中任何一种。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_selit_verb",
+      "unit": 6,
+      "lemma": "селить",
+      "lemma_stressed": "сели́ть",
+      "pos": "verb",
+      "meaning_zh": "使定居，使落户（安排住宿）",
+      "textbook_note": "[未] // сов. посели́ть 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "посели́ть",
+          "government": [
+            {
+              "pattern": "кого-что",
+              "case": "acc",
+              "note_zh": "安排某人住下"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p095",
+          "ru_stressed": "сели́ть магистра́нтов по дво́е",
+          "zh": "安排硕士生两人住一间",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_13",
+          "ru_stressed": "Как пра́вило, студе́нты бакалавриа́та живу́т по два-три, ре́же – по четы́ре челове́ка в ко́мнате, магистра́нтов ча́ще всего́ се́лят по дво́е, а вот аспира́нтов в не́которых ву́зах заселя́ют по одному́.",
+          "zh": "一般来说，本科生两三人、少数四个人住一间房，硕士生最常被安排两人一间，而博士生在一些高校则是一人一间。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        },
+        {
+          "id": "u06_t_14",
+          "ru_stressed": "Иностра́нных студе́нтов се́лят как вме́сте с росси́йскими уча́щимися, так и в ко́рпусах, кото́рые специа́льно выделя́ют для гра́ждан други́х стран.",
+          "zh": "外国学生既可能和俄罗斯学生住在一起，也可能住在专门为其他国家公民划出的宿舍楼里。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_prozhivat_verb",
+      "unit": 6,
+      "lemma": "проживать",
+      "lemma_stressed": "прожива́ть",
+      "pos": "verb",
+      "meaning_zh": "居住，生活；度过；维持生活",
+      "textbook_note": "[未] // сов. прожи́ть 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "прожи́ть",
+          "government": [
+            {
+              "pattern": "где",
+              "case": "pre",
+              "note_zh": "居住在某处"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p096",
+          "ru_stressed": "прожива́ть в общежи́тии",
+          "zh": "居住在宿舍里",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_12",
+          "ru_stressed": "Обы́чно в ка́ждой ко́мнате прожива́ют от одного́ до четырёх челове́к.",
+          "zh": "通常每间房住一到四个人。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_prozhit_verb",
+      "unit": 6,
+      "lemma": "прожить",
+      "lemma_stressed": "прожи́ть",
+      "pos": "verb",
+      "meaning_zh": "居住，生活；度过；维持生活（完成体）",
+      "textbook_note": "[完] // несов. прожива́ть 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "прожива́ть",
+          "government": [
+            {
+              "pattern": "сколько времени",
+              "case": "acc",
+              "note_zh": "居住/度过（一段时间）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p097",
+          "ru_stressed": "прожи́ть в Москве́ четы́ре го́да",
+          "zh": "在莫斯科生活四年",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_12",
+          "ru_stressed": "Обы́чно в ка́ждой ко́мнате прожива́ют от одного́ до четырёх челове́к.",
+          "zh": "通常每间房住一到四个人。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_bakalavriat_noun",
+      "unit": 6,
+      "lemma": "бакалавриат",
+      "lemma_stressed": "бакалавриа́т",
+      "pos": "noun",
+      "meaning_zh": "本科学制",
+      "textbook_note": "[阳] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p098",
+          "ru_stressed": "студе́нты бакалавриа́та",
+          "zh": "本科生",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_13",
+          "ru_stressed": "Как пра́вило, студе́нты бакалавриа́та живу́т по два-три, ре́же – по четы́ре челове́ка в ко́мнате, магистра́нтов ча́ще всего́ се́лят по дво́е, а вот аспира́нтов в не́которых ву́зах заселя́ют по одному́.",
+          "zh": "一般来说，本科生两三人、少数四个人住一间房，硕士生最常被安排两人一间，而博士生在一些高校则是一人一间。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_zaselyat_verb",
+      "unit": 6,
+      "lemma": "заселять",
+      "lemma_stressed": "заселя́ть",
+      "pos": "verb",
+      "meaning_zh": "让……定居于，把（地方、房屋）住满",
+      "textbook_note": "[未] // сов. засели́ть (что кем) 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "засели́ть",
+          "government": [
+            {
+              "pattern": "кого-что",
+              "case": "acc",
+              "note_zh": "把……住满；安排入住"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p099",
+          "ru_stressed": "заселя́ть аспира́нтов по одному́",
+          "zh": "安排博士生单人住一间",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_13",
+          "ru_stressed": "Как пра́вило, студе́нты бакалавриа́та живу́т по два-три, ре́же – по четы́ре челове́ка в ко́мнате, магистра́нтов ча́ще всего́ се́лят по дво́е, а вот аспира́нтов в не́которых ву́зах заселя́ют по одному́.",
+          "zh": "一般来说，本科生两三人、少数四个人住一间房，硕士生最常被安排两人一间，而博士生在一些高校则是一人一间。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_zaselit_verb",
+      "unit": 6,
+      "lemma": "заселить",
+      "lemma_stressed": "засели́ть",
+      "pos": "verb",
+      "meaning_zh": "让……定居于，把（地方、房屋）住满（完成体）",
+      "textbook_note": "[完] // несов. заселя́ть (что кем) 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "заселя́ть",
+          "government": [
+            {
+              "pattern": "кого-что",
+              "case": "acc",
+              "note_zh": "使住满，安排入住"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p100",
+          "ru_stressed": "засели́ть но́вый ко́рпус",
+          "zh": "让新宿舍楼住满学生",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_13",
+          "ru_stressed": "Как пра́вило, студе́нты бакалавриа́та живу́т по два-три, ре́же – по четы́ре челове́ка в ко́мнате, магистра́нтов ча́ще всего́ се́лят по дво́е, а вот аспира́нтов в не́которых ву́зах заселя́ют по одному́.",
+          "zh": "一般来说，本科生两三人、少数四个人住一间房，硕士生最常被安排两人一间，而博士生在一些高校则是一人一间。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_uchashchiisya_noun",
+      "unit": 6,
+      "lemma": "учащийся",
+      "lemma_stressed": "уча́щийся",
+      "pos": "noun",
+      "meaning_zh": "学习者，学生",
+      "textbook_note": "[名，阳] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "animate",
+          "indeclinable": false,
+          "singular": {
+            "nom": "уча́щийся",
+            "gen": "уча́щегося",
+            "dat": "уча́щемуся",
+            "acc": "уча́щегося",
+            "ins": "уча́щимся",
+            "pre": "уча́щемся"
+          },
+          "plural": {
+            "nom": "уча́щиеся",
+            "gen": "уча́щихся",
+            "dat": "уча́щимся",
+            "acc": "уча́щихся",
+            "ins": "уча́щимися",
+            "pre": "уча́щихся"
+          }
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p101",
+          "ru_stressed": "росси́йские уча́щиеся",
+          "zh": "俄罗斯学生",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u06_p102",
+          "ru_stressed": "иностра́нные уча́щиеся",
+          "zh": "外国学生",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_14",
+          "ru_stressed": "Иностра́нных студе́нтов се́лят как вме́сте с росси́йскими уча́щимися, так и в ко́рпусах, кото́рые специа́льно выделя́ют для гра́ждан други́х стран.",
+          "zh": "外国学生既可能和俄罗斯学生住在一起，也可能住在专门为其他国家公民划出的宿舍楼里。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        },
+        {
+          "id": "u06_t_27",
+          "ru_stressed": "Одни́м сло́вом, администра́ция общежи́тий стара́ется сде́лать всё, что́бы иностра́нные уча́щиеся жи́ли комфо́ртно и споко́йно.",
+          "zh": "总之，宿舍管理处尽一切努力让外国学生住得舒适、安心。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        },
+        {
+          "id": "u06_t_28",
+          "ru_stressed": "Не́которые ву́зы да́же отправля́ют сотру́дников общежи́тий на ку́рсы иностра́нных языко́в, что́бы им про́ще бы́ло обща́ться с уча́щимися из други́х стран и помога́ть им.",
+          "zh": "一些高校甚至派宿舍工作人员去上外语培训班，以便他们更轻松地与外国学生交流并提供帮助。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        },
+        {
+          "id": "u06_t_29",
+          "ru_stressed": "Жизнь в общежи́тии рассма́тривается как часть студе́нческой культу́ры, она́ помога́ет иностра́нным уча́щимся лу́чше узна́ть культу́ру страны́ изуча́емого языка́.",
+          "zh": "宿舍生活被视为大学校园文化的一部分，它帮助外国学生更好地了解所学语言国家的文化。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_vydelyat_verb",
+      "unit": 6,
+      "lemma": "выделять",
+      "lemma_stressed": "выделя́ть",
+      "pos": "verb",
+      "meaning_zh": "分出，划分",
+      "textbook_note": "[未] // сов. вы́делить 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "вы́делить",
+          "government": [
+            {
+              "pattern": "что для кого",
+              "case": "acc",
+              "note_zh": "为……划出，拨出"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p103",
+          "ru_stressed": "выделя́ть корпуса́ для гра́ждан други́х стран",
+          "zh": "为外国公民划出宿舍楼",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_14",
+          "ru_stressed": "Иностра́нных студе́нтов се́лят как вме́сте с росси́йскими уча́щимися, так и в ко́рпусах, кото́рые специа́льно выделя́ют для гра́ждан други́х стран.",
+          "zh": "外国学生既可能和俄罗斯学生住在一起，也可能住在专门为其他国家公民划出的宿舍楼里。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_vydelit_verb",
+      "unit": 6,
+      "lemma": "выделить",
+      "lemma_stressed": "вы́делить",
+      "pos": "verb",
+      "meaning_zh": "分出，划分（完成体）",
+      "textbook_note": "[完] // несов. выделя́ть 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "выделя́ть",
+          "government": [
+            {
+              "pattern": "что кому/для кого",
+              "case": "acc",
+              "note_zh": "划出，分配出"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p104",
+          "ru_stressed": "вы́делить ко́мнату",
+          "zh": "分配出一间房",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_14",
+          "ru_stressed": "Иностра́нных студе́нтов се́лят как вме́сте с росси́йскими уча́щимися, так и в ко́рпусах, кото́рые специа́льно выделя́ют для гра́ждан други́х стран.",
+          "zh": "外国学生既可能和俄罗斯学生住在一起，也可能住在专门为其他国家公民划出的宿舍楼里。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_grazhdanin_noun",
+      "unit": 6,
+      "lemma": "гражданин",
+      "lemma_stressed": "граждани́н",
+      "pos": "noun",
+      "meaning_zh": "公民",
+      "textbook_note": "[阳，动] 复数 гра́ждане 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "animate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p105",
+          "ru_stressed": "гра́ждане други́х стран",
+          "zh": "其他国家的公民",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_14",
+          "ru_stressed": "Иностра́нных студе́нтов се́лят как вме́сте с росси́йскими уча́щимися, так и в ко́рпусах, кото́рые специа́льно выделя́ют для гра́ждан други́х стран.",
+          "zh": "外国学生既可能和俄罗斯学生住在一起，也可能住在专门为其他国家公民划出的宿舍楼里。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_variant_noun",
+      "unit": 6,
+      "lemma": "вариант",
+      "lemma_stressed": "вариа́нт",
+      "pos": "noun",
+      "meaning_zh": "方法，方案",
+      "textbook_note": "[阳] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p106",
+          "ru_stressed": "популя́рный вариа́нт культу́рного обме́на",
+          "zh": "受欢迎的文化交流方式",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_16",
+          "ru_stressed": "Оди́н из популя́рных вариа́нтов «культу́рного обме́на» – приготовле́ние национа́льных блюд.",
+          "zh": "“文化交流”最受欢迎的方式之一就是制作民族菜肴。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_obmen_noun",
+      "unit": 6,
+      "lemma": "обмен",
+      "lemma_stressed": "обме́н",
+      "pos": "noun",
+      "meaning_zh": "交换；交流；交易",
+      "textbook_note": "[阳] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p107",
+          "ru_stressed": "культу́рный обме́н",
+          "zh": "文化交流",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_16",
+          "ru_stressed": "Оди́н из популя́рных вариа́нтов «культу́рного обме́на» – приготовле́ние национа́льных блюд.",
+          "zh": "“文化交流”最受欢迎的方式之一就是制作民族菜肴。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_prigotovlenie_noun",
+      "unit": 6,
+      "lemma": "приготовление",
+      "lemma_stressed": "приготовле́ние",
+      "pos": "noun",
+      "meaning_zh": "准备好（制作，烹饪）",
+      "textbook_note": "[中] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p108",
+          "ru_stressed": "приготовле́ние национа́льных блюд",
+          "zh": "制作民族菜肴",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_16",
+          "ru_stressed": "Оди́н из популя́рных вариа́нтов «культу́рного обме́на» – приготовле́ние национа́льных блюд.",
+          "zh": "“文化交流”最受欢迎的方式之一就是制作民族菜肴。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_natsionalnyi_adj",
+      "unit": 6,
+      "lemma": "национальный",
+      "lemma_stressed": "национа́льный",
+      "pos": "adj",
+      "meaning_zh": "民族的，国家的",
+      "textbook_note": "[形] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p109",
+          "ru_stressed": "национа́льные блю́да",
+          "zh": "民族菜肴",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u06_p110",
+          "ru_stressed": "национа́льная ку́хня",
+          "zh": "民族风味菜系",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_16",
+          "ru_stressed": "Оди́н из популя́рных вариа́нтов «культу́рного обме́на» – приготовле́ние национа́льных блюд.",
+          "zh": "“文化交流”最受欢迎的方式之一就是制作民族菜肴。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        },
+        {
+          "id": "u06_ex_02",
+          "ru_stressed": "Ра́зные ви́ды сыро́в вхо́дят в соста́в национа́льной ку́хни мно́гих наро́дов.",
+          "zh": "各种奶酪是许多民族传统美食的组成部分。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 118,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_privychnyi_adj",
+      "unit": 6,
+      "lemma": "привычный",
+      "lemma_stressed": "привы́чный",
+      "pos": "adj",
+      "meaning_zh": "常见的，习以为常的",
+      "textbook_note": "[形] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p111",
+          "ru_stressed": "привы́чная еда́",
+          "zh": "习惯吃的饭菜",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_17",
+          "ru_stressed": "Ребя́та гото́вят привы́чную для них еду́ и угоща́ют сосе́дей.",
+          "zh": "同学们做自己习惯吃的饭菜并请室友品尝。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_elektricheskii_adj",
+      "unit": 6,
+      "lemma": "электрический",
+      "lemma_stressed": "электри́ческий",
+      "pos": "adj",
+      "meaning_zh": "电的",
+      "textbook_note": "[形] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p112",
+          "ru_stressed": "электри́ческая пли́тка",
+          "zh": "电炉灶",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_18",
+          "ru_stressed": "На ку́хне, в большинстве́ общежи́тий есть электри́ческие пли́тки, микроволно́вые пе́чи, иногда́ есть и посу́да.",
+          "zh": "在大多数宿舍的厨房里，有电炉灶、微波炉，有时还有餐具。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_plitka_noun",
+      "unit": 6,
+      "lemma": "плитка",
+      "lemma_stressed": "пли́тка",
+      "pos": "noun",
+      "meaning_zh": "炉灶；平板",
+      "textbook_note": "[阴] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p113",
+          "ru_stressed": "электри́ческие пли́тки",
+          "zh": "电炉灶",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_18",
+          "ru_stressed": "На ку́хне, в большинстве́ общежи́тий есть электри́ческие пли́тки, микроволно́вые пе́чи, иногда́ есть и посу́да.",
+          "zh": "在大多数宿舍的厨房里，有电炉灶、微波炉，有时还有餐具。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_mikrovolnovaya_pech_phrase",
+      "unit": 6,
+      "lemma": "микроволновая печь",
+      "lemma_stressed": "микроволно́вая печь",
+      "pos": "phrase",
+      "meaning_zh": "微波炉",
+      "textbook_note": "固定搭配 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p114",
+          "ru_stressed": "микроволно́вые пе́чи на ку́хне",
+          "zh": "厨房里的微波炉",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_18",
+          "ru_stressed": "На ку́хне, в большинстве́ общежи́тий есть электри́ческие пли́тки, микроволно́вые пе́чи, иногда́ есть и посу́да.",
+          "zh": "在大多数宿舍的厨房里，有电炉灶、微波炉，有时还有餐具。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_kampus_noun",
+      "unit": 6,
+      "lemma": "кампус",
+      "lemma_stressed": "ка́мпус",
+      "pos": "noun",
+      "meaning_zh": "校园，校区",
+      "textbook_note": "[阳] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p115",
+          "ru_stressed": "студе́нческие ка́мпусы",
+          "zh": "大学校园",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_20",
+          "ru_stressed": "Студе́нческие ка́мпусы росси́йских ву́зов ча́сто представля́ют собо́й «го́род в го́роде»: ря́дом с общежи́тиями рабо́тают магази́ны, кафе́ и столо́вые, апте́ки, отделе́ния ба́нков и так да́лее.",
+          "zh": "俄罗斯高校的大学校园往往宛如“城中城”：宿舍旁边就有商店、咖啡馆、食堂、药店、银行网点等等。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_otdelenie_noun",
+      "unit": 6,
+      "lemma": "отделение",
+      "lemma_stressed": "отделе́ние",
+      "pos": "noun",
+      "meaning_zh": "分支机构；处，科，部，所",
+      "textbook_note": "[中] 课文生词（Book p.121）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p116",
+          "ru_stressed": "отделе́ния ба́нков",
+          "zh": "银行网点",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_20",
+          "ru_stressed": "Студе́нческие ка́мпусы росси́йских ву́зов ча́сто представля́ют собо́й «го́род в го́роде»: ря́дом с общежи́тиями рабо́тают магази́ны, кафе́ и столо́вые, апте́ки, отделе́ния ба́нков и так да́лее.",
+          "zh": "俄罗斯高校的大学校园往往宛如“城中城”：宿舍旁边就有商店、咖啡馆、食堂、药店、银行网点等等。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_shagovyi_adj",
+      "unit": 6,
+      "lemma": "шаговый",
+      "lemma_stressed": "ша́говый",
+      "pos": "adj",
+      "meaning_zh": "几步之遥的",
+      "textbook_note": "[形] 课文生词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p117",
+          "ru_stressed": "в ша́говой досту́пности от чего́",
+          "zh": "在距……步行可达的范围内",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_21",
+          "ru_stressed": "Большинство́ общежи́тий росси́йских ву́зов нахо́дится в ша́говой досту́пности от основны́х уче́бных корпусо́в.",
+          "zh": "大多数俄罗斯高校的宿舍都位于距主要教学楼步行可达的范围内。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_dostupnost_noun",
+      "unit": 6,
+      "lemma": "доступность",
+      "lemma_stressed": "досту́пность",
+      "pos": "noun",
+      "meaning_zh": "可通行，可达到；通俗，易懂",
+      "textbook_note": "[阴] 课文生词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p118",
+          "ru_stressed": "в ша́говой досту́пности от метро́",
+          "zh": "在步行可达地铁的距离内",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_21",
+          "ru_stressed": "Большинство́ общежи́тий росси́йских ву́зов нахо́дится в ша́говой досту́пности от основны́х уче́бных корпусо́в.",
+          "zh": "大多数俄罗斯高校的宿舍都位于距主要教学楼步行可达的范围内。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_udelyatsya_verb",
+      "unit": 6,
+      "lemma": "уделяться",
+      "lemma_stressed": "уделя́ться",
+      "pos": "verb",
+      "meaning_zh": "被分出，分给（给予重视等）",
+      "textbook_note": "[未] // сов. удели́ться 课文生词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "удели́ться",
+          "government": [
+            {
+              "pattern": "чему",
+              "case": "dat",
+              "note_zh": "（精力、关注等）被给予……"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p119",
+          "ru_stressed": "большо́е внима́ние уделя́ется безопа́сности",
+          "zh": "高度重视安全性",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_23",
+          "ru_stressed": "Большо́е внима́ние уделя́ется безопа́сности студе́нтов.",
+          "zh": "学生的安全问题备受重视。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_udelitsya_verb",
+      "unit": 6,
+      "lemma": "уделиться",
+      "lemma_stressed": "удели́ться",
+      "pos": "verb",
+      "meaning_zh": "被分出，分给（完成体）",
+      "textbook_note": "[完] // несов. уделя́ться 课文生词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "conjugation_type": "II",
+          "present_or_future": {
+            "sg1": "уделю́сь",
+            "sg2": "удели́шься",
+            "sg3": "удели́тся",
+            "pl1": "удели́мся",
+            "pl2": "удели́тесь",
+            "pl3": "уделя́тся"
+          },
+          "past": {
+            "m": "удели́лся",
+            "f": "удели́лась",
+            "n": "удели́лось",
+            "pl": "удели́лись"
+          },
+          "imperative": {
+            "sg": "удели́сь",
+            "pl": "удели́тесь"
+          },
+          "participles": {
+            "active_present": null,
+            "active_past": "удели́вшийся",
+            "passive_present": null,
+            "passive_past": null,
+            "passive_past_short": null
+          },
+          "gerunds": {
+            "impf": "уделя́ясь",
+            "pf": "удели́вшись"
+          },
+          "aspect": "pf",
+          "aspect_pair": "уделя́ться",
+          "government": [
+            {
+              "pattern": "чему",
+              "case": "dat",
+              "note_zh": "被分配给，被给予"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p120",
+          "ru_stressed": "внима́ние удели́лось вопро́су",
+          "zh": "该问题得到了关注",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_23",
+          "ru_stressed": "Большо́е внима́ние уделя́ется безопа́сности студе́нтов.",
+          "zh": "学生的安全问题备受重视。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_bezopasnost_noun",
+      "unit": 6,
+      "lemma": "безопасность",
+      "lemma_stressed": "безопа́сность",
+      "pos": "noun",
+      "meaning_zh": "安全性",
+      "textbook_note": "[阴] 课文生词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p121",
+          "ru_stressed": "противопожа́рная безопа́сность",
+          "zh": "消防安全",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u06_p122",
+          "ru_stressed": "обеспе́чить безопа́сность жи́телей",
+          "zh": "保障居民安全",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_23",
+          "ru_stressed": "Большо́е внима́ние уделя́ется безопа́сности студе́нтов.",
+          "zh": "学生的安全问题备受重视。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        },
+        {
+          "id": "u06_t_26",
+          "ru_stressed": "Кро́ме того́, в ка́ждом зда́нии устано́влена систе́ма противопожа́рной безопа́сности.",
+          "zh": "此外，每栋楼里都安装了消防安全系统。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        },
+        {
+          "id": "u06_ex_11",
+          "ru_stressed": "В э́том слу́чае властя́м э́тих областе́й прихо́дится серьёзно рабо́тать, что́бы обеспе́чить безопа́сность жи́телей.",
+          "zh": "在这种情况下，这些地区的政府不得不认真工作，以保障居民的安全。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 124,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_funktsionirovat_verb",
+      "unit": 6,
+      "lemma": "функционировать",
+      "lemma_stressed": "функциони́ровать",
+      "pos": "verb",
+      "meaning_zh": "工作，起作用，发挥职能",
+      "textbook_note": "[未] 课文生词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": null,
+          "government": []
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p123",
+          "ru_stressed": "функциони́руют систе́мы видеонаблюде́ния",
+          "zh": "视频监控系统正在运行",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_24",
+          "ru_stressed": "Для э́того во мно́гих общежи́тиях функциони́руют систе́мы видеонаблюде́ния, круглосу́точно рабо́тают сотру́дники охра́ны.",
+          "zh": "为此，许多宿舍都运行着视频监控系统，保安人员24小时值班。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_videonablyudenie_noun",
+      "unit": 6,
+      "lemma": "видеонаблюдение",
+      "lemma_stressed": "видеонаблюде́ние",
+      "pos": "noun",
+      "meaning_zh": "视频监控",
+      "textbook_note": "[中] 课文生词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p124",
+          "ru_stressed": "систе́мы видеонаблюде́ния",
+          "zh": "视频监控系统",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_24",
+          "ru_stressed": "Для э́того во мно́гих общежи́тиях функциони́руют систе́мы видеонаблюде́ния, круглосу́точно рабо́тают сотру́дники охра́ны.",
+          "zh": "为此，许多宿舍都运行着视频监控系统，保安人员24小时值班。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_kruglosutochno_adv",
+      "unit": 6,
+      "lemma": "круглосуточно",
+      "lemma_stressed": "круглосу́точно",
+      "pos": "adv",
+      "meaning_zh": "昼夜地，24小时不间断地",
+      "textbook_note": "[副] 课文生词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p125",
+          "ru_stressed": "круглосу́точно рабо́тать",
+          "zh": "24小时昼夜值班/运转",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_24",
+          "ru_stressed": "Для э́того во мно́гих общежи́тиях функциони́руют систе́мы видеонаблюде́ния, круглосу́точно рабо́тают сотру́дники охра́ны.",
+          "zh": "为此，许多宿舍都运行着视频监控系统，保安人员24小时值班。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_okhrana_noun",
+      "unit": 6,
+      "lemma": "охрана",
+      "lemma_stressed": "охра́на",
+      "pos": "noun",
+      "meaning_zh": "保安，保卫",
+      "textbook_note": "[阴] 课文生词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p126",
+          "ru_stressed": "сотру́дники охра́ны",
+          "zh": "保安人员",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_24",
+          "ru_stressed": "Для э́того во мно́гих общежи́тиях функциони́руют систе́мы видеонаблюде́ния, круглосу́точно рабо́тают сотру́дники охра́ны.",
+          "zh": "为此，许多宿舍都运行着视频监控系统，保安人员24小时值班。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_propusk_noun",
+      "unit": 6,
+      "lemma": "пропуск",
+      "lemma_stressed": "про́пуск",
+      "pos": "noun",
+      "meaning_zh": "通行证",
+      "textbook_note": "[阳] 复数 пропуска́ 课文生词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p127",
+          "ru_stressed": "входи́ть в зда́ние по пропуска́м",
+          "zh": "凭通行证进入大楼",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_25",
+          "ru_stressed": "Обы́чно студе́нты вхо́дят в зда́ние по пропуска́м, а в не́которых общежи́тиях – да́же по отпеча́ткам па́льцев и́ли по распознава́нию лица́.",
+          "zh": "通常学生凭通行证进入大楼，而在某些宿舍甚至刷指纹或人脸识别进入。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_otpechatki_paltsev_phrase",
+      "unit": 6,
+      "lemma": "отпечатки пальцев",
+      "lemma_stressed": "отпеча́тки па́льцев",
+      "pos": "phrase",
+      "meaning_zh": "指纹",
+      "textbook_note": "固定搭配 课文生词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p128",
+          "ru_stressed": "входи́ть по отпеча́ткам па́льцев",
+          "zh": "通过指纹识别进入",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_25",
+          "ru_stressed": "Обы́чно студе́нты вхо́дят в зда́ние по пропуска́м, а в не́которых общежи́тиях – да́же по отпеча́ткам па́льцев и́ли по распознава́нию лица́.",
+          "zh": "通常学生凭通行证进入大楼，而在某些宿舍甚至刷指纹或人脸识别进入。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_raspoznavanie_noun",
+      "unit": 6,
+      "lemma": "распознавание",
+      "lemma_stressed": "распознава́ние",
+      "pos": "noun",
+      "meaning_zh": "识别",
+      "textbook_note": "[中] 课文生词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p129",
+          "ru_stressed": "по распознава́нию лица́",
+          "zh": "通过人脸识别",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_25",
+          "ru_stressed": "Обы́чно студе́нты вхо́дят в зда́ние по пропуска́м, а в не́которых общежи́тиях – да́же по отпеча́ткам па́льцев и́ли по распознава́нию лица́.",
+          "zh": "通常学生凭通行证进入大楼，而在某些宿舍甚至刷指纹或人脸识别进入。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_ustanovit_verb",
+      "unit": 6,
+      "lemma": "установить",
+      "lemma_stressed": "установи́ть",
+      "pos": "verb",
+      "meaning_zh": "建立，实行；规定；安装",
+      "textbook_note": "[完] // несов. устана́вливать 课文生词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "устана́вливать",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "安装（设备）；确立（制度）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p130",
+          "ru_stressed": "установи́ть систе́му безопа́сности",
+          "zh": "安装安全系统",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_26",
+          "ru_stressed": "Кро́ме того́, в ка́ждом зда́нии устано́влена систе́ма противопожа́рной безопа́сности.",
+          "zh": "此外，每栋楼里都安装了消防安全系统。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_ustanavlivat_verb",
+      "unit": 6,
+      "lemma": "устанавливать",
+      "lemma_stressed": "устана́вливать",
+      "pos": "verb",
+      "meaning_zh": "建立，实行；规定；安装（未完成体）",
+      "textbook_note": "[未] // сов. установи́ть 课文生词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "установи́ть",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "安装；规定"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p131",
+          "ru_stressed": "устана́вливать пра́вила прожива́ния",
+          "zh": "制定住宿规定",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_26",
+          "ru_stressed": "Кро́ме того́, в ка́ждом зда́нии устано́влена систе́ма противопожа́рной безопа́сности.",
+          "zh": "此外，每栋楼里都安装了消防安全系统。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_protivopozharnyi_adj",
+      "unit": 6,
+      "lemma": "противопожарный",
+      "lemma_stressed": "противопожа́рный",
+      "pos": "adj",
+      "meaning_zh": "消防的，防火的",
+      "textbook_note": "[形] 课文生词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p132",
+          "ru_stressed": "систе́ма противопожа́рной безопа́сности",
+          "zh": "消防安全系统",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_26",
+          "ru_stressed": "Кро́ме того́, в ка́ждом зда́нии устано́влена систе́ма противопожа́рной безопа́сности.",
+          "zh": "此外，每栋楼里都安装了消防安全系统。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_administratsiya_noun",
+      "unit": 6,
+      "lemma": "администрация",
+      "lemma_stressed": "администра́ция",
+      "pos": "noun",
+      "meaning_zh": "管理机构；行政机关",
+      "textbook_note": "[阴] 课文生词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p133",
+          "ru_stressed": "администра́ция общежи́тий",
+          "zh": "宿舍管理处",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_27",
+          "ru_stressed": "Одни́м сло́вом, администра́ция общежи́тий стара́ется сде́лать всё, что́бы иностра́нные уча́щиеся жи́ли комфо́ртно и споко́йно.",
+          "zh": "总之，宿舍管理处尽一切努力让外国学生住得舒适、安心。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_komfortno_adv",
+      "unit": 6,
+      "lemma": "комфортно",
+      "lemma_stressed": "комфо́ртно",
+      "pos": "adv",
+      "meaning_zh": "舒适地",
+      "textbook_note": "[副] 课文生词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p134",
+          "ru_stressed": "жить комфо́ртно и споко́йно",
+          "zh": "住得舒适又安心",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_27",
+          "ru_stressed": "Одни́м сло́вом, администра́ция общежи́тий стара́ется сде́лать всё, что́бы иностра́нные уча́щиеся жи́ли комфо́ртно и споко́йно.",
+          "zh": "总之，宿舍管理处尽一切努力让外国学生住得舒适、安心。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_rassmatrivatsya_verb",
+      "unit": 6,
+      "lemma": "рассматриваться",
+      "lemma_stressed": "рассма́триваться",
+      "pos": "verb",
+      "meaning_zh": "被看作；被观察；被审查",
+      "textbook_note": "[未] // сов. рассмотре́ться 课文生词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "рассмотре́ться",
+          "government": [
+            {
+              "pattern": "как что",
+              "case": "nom",
+              "note_zh": "被视为……"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p135",
+          "ru_stressed": "рассма́триваться как часть культу́ры",
+          "zh": "被视为文化的一部分",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_29",
+          "ru_stressed": "Жизнь в общежи́тии рассма́тривается как часть студе́нческой культу́ры, она́ помога́ет иностра́нным уча́щимся лу́чше узна́ть культу́ру страны́ изуча́емого языка́.",
+          "zh": "宿舍生活被视为大学校园文化的一部分，它帮助外国学生更好地了解所学语言国家的文化。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_rassmotretsya_verb",
+      "unit": 6,
+      "lemma": "рассмотреться",
+      "lemma_stressed": "рассмотре́ться",
+      "pos": "verb",
+      "meaning_zh": "被看作；被观察；被审查（完成体）",
+      "textbook_note": "[完] // несов. рассма́триваться 课文生词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "рассма́триваться",
+          "government": []
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p136",
+          "ru_stressed": "вопро́с рассмотре́лся на собра́нии",
+          "zh": "问题在会议上得到了审议",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_29",
+          "ru_stressed": "Жизнь в общежи́тии рассма́тривается как часть студе́нческой культу́ры, она́ помога́ет иностра́нным уча́щимся лу́чше узна́ть культу́ру страны́ изуча́емого языка́.",
+          "zh": "宿舍生活被视为大学校园文化的一部分，它帮助外国学生更好地了解所学语言国家的文化。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_sdavat_verb",
+      "unit": 6,
+      "lemma": "сдавать",
+      "lemma_stressed": "сдава́ть",
+      "pos": "verb",
+      "meaning_zh": "出租；交出，送交；参加（考试）",
+      "textbook_note": "[未] // сов. сдать 词汇练习2重点动词（Book p.117）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "сдать",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "出租；交出；送修；考试"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p137",
+          "ru_stressed": "сдава́ть ко́мнату / зе́млю в аре́нду",
+          "zh": "出租房间/土地",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u06_p138",
+          "ru_stressed": "сдава́ть экза́мен",
+          "zh": "参加考试",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_ex_17",
+          "ru_stressed": "Он мо́жет сдать комна́ту, а мы хоти́м снять кварти́ру ря́дом с университе́том.",
+          "zh": "他可以出租房间，而我们想在大学附近租一套公寓。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 117,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_sdat_verb",
+      "unit": 6,
+      "lemma": "сдать",
+      "lemma_stressed": "сдать",
+      "pos": "verb",
+      "meaning_zh": "出租；交出，送交；通过（考试）",
+      "textbook_note": "[完] // несов. сдава́ть 词汇练习2重点动词（Book p.117）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "сдава́ть",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "租出；交出；考过"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p139",
+          "ru_stressed": "сдать помеще́ние под магази́н",
+          "zh": "把房屋租出去作商店",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u06_p140",
+          "ru_stressed": "сдать кровь на ана́лиз",
+          "zh": "抽血化验",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_ex_17",
+          "ru_stressed": "Он мо́жет сдать комна́ту, а мы хоти́м снять кварти́ру ря́дом с университе́том.",
+          "zh": "他可以出租房间，而我们想在大学附近租一套公寓。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 117,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_snimat_verb",
+      "unit": 6,
+      "lemma": "снимать",
+      "lemma_stressed": "снима́ть",
+      "pos": "verb",
+      "meaning_zh": "租用；取下，脱下；拍摄；取（钱）",
+      "textbook_note": "[未] // сов. снять 词汇练习2重点动词（Book p.117）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "снять",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "租用；取下；拍摄；取款"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p141",
+          "ru_stressed": "снима́ть ко́мнату / апартаме́нты",
+          "zh": "租房间/公寓",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u06_p142",
+          "ru_stressed": "снима́ть де́ньги с банкома́та",
+          "zh": "从取款机取钱",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_ex_13",
+          "ru_stressed": "Молода́я па́ра сни́мет кварти́ру на дли́тельный срок.",
+          "zh": "一对年轻夫妇求长期租住一套公寓。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 118,
+          "audio_path": null
+        },
+        {
+          "id": "u06_ex_17",
+          "ru_stressed": "Он мо́жет сдать комна́ту, а мы хоти́м снять кварти́ру ря́дом с университе́том.",
+          "zh": "他可以出租房间，而我们想在大学附近租一套公寓。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 117,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_snyat_verb",
+      "unit": 6,
+      "lemma": "снять",
+      "lemma_stressed": "снять",
+      "pos": "verb",
+      "meaning_zh": "租用；取下，脱下；拍摄；取（钱）",
+      "textbook_note": "[完] // несов. снима́ть 词汇练习2重点动词（Book p.117）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "снима́ть",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "租下；脱下；拍下；取出"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p143",
+          "ru_stressed": "снять кварти́ру на дли́тельный срок",
+          "zh": "长期租下一套公寓",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u06_p144",
+          "ru_stressed": "снять вопро́с с обсужде́ния",
+          "zh": "取消讨论某问题",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_ex_13",
+          "ru_stressed": "Молода́я па́ра сни́мет кварти́ру на дли́тельный срок.",
+          "zh": "一对年轻夫妇求长期租住一套公寓。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 118,
+          "audio_path": null
+        },
+        {
+          "id": "u06_ex_17",
+          "ru_stressed": "Он мо́жет сдать комна́ту, а мы хоти́м снять кварти́ру ря́дом с университе́том.",
+          "zh": "他可以出租房间，而我们想在大学附近租一套公寓。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 117,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_vkhodit_verb",
+      "unit": 6,
+      "lemma": "входить",
+      "lemma_stressed": "входи́ть",
+      "pos": "verb",
+      "meaning_zh": "进入；包含在……之中，列入",
+      "textbook_note": "[未] // сов. войти́ 词汇练习4重点动词（Book p.118）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "войти́",
+          "government": [
+            {
+              "pattern": "во что",
+              "case": "acc",
+              "note_zh": "进入；包括在……之中"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p145",
+          "ru_stressed": "входи́ть в сто́имость но́мера",
+          "zh": "包含在房费中",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u06_p146",
+          "ru_stressed": "входи́ть в соста́в чего́",
+          "zh": "成为……的组成部分",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_d2_11",
+          "ru_stressed": "– Вот вам квита́нция. В сто́имость ва́шего но́мера вхо́дит за́втрак, рестора́н нахо́дится на второ́м этаже́. А э́то паро́ль от вай-фа́я. Прия́тного вам пребыва́ния в Москве́!",
+          "zh": "——这是您的收据。您的房费包含早餐，餐厅在二楼。这是无线网络的密码。祝您在莫斯科住得愉快！",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 115,
+          "audio_path": null
+        },
+        {
+          "id": "u06_t_25",
+          "ru_stressed": "Обы́чно студе́нты вхо́дят в зда́ние по пропуска́м, а в не́которых общежи́тиях – да́же по отпеча́ткам па́льцев и́ли по распознава́нию лица́.",
+          "zh": "通常学生凭通行证进入大楼，而在某些宿舍甚至刷指纹或人脸识别进入。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        },
+        {
+          "id": "u06_ex_01",
+          "ru_stressed": "Ты то́же вхо́дишь в число́ тех, кто всё вре́мя наруша́ет пра́вила.",
+          "zh": "你也属于那些总是违反规定的人之列。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 118,
+          "audio_path": null
+        },
+        {
+          "id": "u06_ex_02",
+          "ru_stressed": "Ра́зные ви́ды сыро́в вхо́дят в соста́в национа́льной ку́хни мно́гих наро́дов.",
+          "zh": "各种奶酪是许多民族传统美食的组成部分。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 118,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_voiti_verb",
+      "unit": 6,
+      "lemma": "войти",
+      "lemma_stressed": "войти́",
+      "pos": "verb",
+      "meaning_zh": "进入；包含在……之中，列入（完成体）",
+      "textbook_note": "[完] // несов. входи́ть 词汇练习4配套动词（Book p.118）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "входи́ть",
+          "government": [
+            {
+              "pattern": "во что",
+              "case": "acc",
+              "note_zh": "进入；被列入"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p147",
+          "ru_stressed": "войти́ в зда́ние по про́пуску",
+          "zh": "凭通行证走进大楼",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_25",
+          "ru_stressed": "Обы́чно студе́нты вхо́дят в зда́ние по пропуска́м, а в не́которых общежи́тиях – да́же по отпеча́ткам па́льцев и́ли по распознава́нию лица́.",
+          "zh": "通常学生凭通行证进入大楼，而在某些宿舍甚至刷指纹或人脸识别进入。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_podavat_verb",
+      "unit": 6,
+      "lemma": "подавать",
+      "lemma_stressed": "подава́ть",
+      "pos": "verb",
+      "meaning_zh": "递给；上菜；传球；递交，提出",
+      "textbook_note": "[未] // сов. пода́ть 词汇练习10重点动词（Book pp.123-124）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "пода́ть",
+          "government": [
+            {
+              "pattern": "что кому",
+              "case": "acc",
+              "note_zh": "递给/上菜/递交（第四格+第三格）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p148",
+          "ru_stressed": "подава́ть зая́вку на ко́нкурс",
+          "zh": "提交比赛申请",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u06_p149",
+          "ru_stressed": "подава́ть к за́втраку",
+          "zh": "作为早餐端上来",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_ex_10",
+          "ru_stressed": "Вы бу́дете подава́ть зая́вку на ко́нкурс?",
+          "zh": "您要提交比赛申请吗？",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 124,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_podat_verb",
+      "unit": 6,
+      "lemma": "подать",
+      "lemma_stressed": "пода́ть",
+      "pos": "verb",
+      "meaning_zh": "递给；上菜；传球；递交，提出（完成体）",
+      "textbook_note": "[完] // несов. подава́ть 词汇练习10重点动词（Book pp.123-124）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "подава́ть",
+          "government": [
+            {
+              "pattern": "что кому",
+              "case": "acc",
+              "note_zh": "递给/上菜/提交"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p150",
+          "ru_stressed": "пода́ть докуме́нты по по́чте",
+          "zh": "通过邮寄递交材料",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u06_p151",
+          "ru_stressed": "пода́ть гостя́м сту́лья",
+          "zh": "给客人递上椅子",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_ex_09",
+          "ru_stressed": "Прошу́ вас пода́ть на́шим гостя́м сту́лья.",
+          "zh": "请您给我们的客人递一下椅子。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 123,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_prikhoditsya_verb",
+      "unit": 6,
+      "lemma": "приходиться",
+      "lemma_stressed": "приходи́ться",
+      "pos": "verb",
+      "meaning_zh": "恰好是；适合；不得不，只好；有机会",
+      "textbook_note": "[未] // сов. прийти́сь 词汇练习10重点动词（Book p.124）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "прийти́сь",
+          "government": [
+            {
+              "pattern": "на что",
+              "case": "acc",
+              "note_zh": "（时间/地点）恰好落在"
+            },
+            {
+              "pattern": "кому",
+              "case": "dat",
+              "note_zh": "适合某人；某人不得不"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p152",
+          "ru_stressed": "прихо́дится серьёзно рабо́тать",
+          "zh": "不得不认真工作",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u06_p153",
+          "ru_stressed": "прихо́дится е́здить на тра́нспорте",
+          "zh": "不得不乘车去",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_22",
+          "ru_stressed": "Одна́ко студе́нтам не́которых университе́тов прихо́дится е́здить на ле́кции на тра́нспорте.",
+          "zh": "不过，有些大学的学生不得不乘交通工具去上课。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        },
+        {
+          "id": "u06_ex_11",
+          "ru_stressed": "В э́том слу́чае властя́м э́тих областе́й прихо́дится серьёзно рабо́тать, что́бы обеспе́чить безопа́сность жи́телей.",
+          "zh": "在这种情况下，这些地区的政府不得不认真工作，以保障居民的安全。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 124,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_priitis_verb",
+      "unit": 6,
+      "lemma": "прийтись",
+      "lemma_stressed": "прийти́сь",
+      "pos": "verb",
+      "meaning_zh": "恰好是；适合；不得不，只好；有机会（完成体）",
+      "textbook_note": "[完] // несов. приходи́ться 词汇练习10重点动词（Book p.124）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "приходи́ться",
+          "government": [
+            {
+              "pattern": "на что",
+              "case": "acc",
+              "note_zh": "恰逢"
+            },
+            {
+              "pattern": "кому",
+              "case": "dat",
+              "note_zh": "适合某人；某人只好/有机会"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p154",
+          "ru_stressed": "прийти́сь по ро́сту",
+          "zh": "穿起来合身",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u06_p155",
+          "ru_stressed": "мне пришло́сь уви́деться с ним",
+          "zh": "我有机会见到了他",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_ex_12",
+          "ru_stressed": "Неда́вно мне пришло́сь уви́деться с ним в Шанха́е.",
+          "zh": "前不久我有机会在上海见到了他。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 124,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_zhilyo_noun",
+      "unit": 6,
+      "lemma": "жильё",
+      "lemma_stressed": "жильё",
+      "pos": "noun",
+      "meaning_zh": "住房，住所",
+      "textbook_note": "[中] 练习核心词（Book pp.118, 123）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p156",
+          "ru_stressed": "аре́нда жилья́",
+          "zh": "房屋租赁",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u06_p157",
+          "ru_stressed": "опла́та жилья́",
+          "zh": "支付房费",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_ex_08",
+          "ru_stressed": "Благода́ря общежи́тию, я сэконо́мил де́ньги роди́телей, у кото́рых я не сиде́л все 4 го́да на ше́е в пла́не опла́ты жилья́.",
+          "zh": "多亏了住校，我省下了父母的钱，在住房开销方面这四年我没有啃老。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 123,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_arenda_noun",
+      "unit": 6,
+      "lemma": "аренда",
+      "lemma_stressed": "аре́нда",
+      "pos": "noun",
+      "meaning_zh": "租赁，租借",
+      "textbook_note": "[阴] 练习核心词（Book pp.117-118）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p158",
+          "ru_stressed": "объявле́ние об аре́нде жилья́",
+          "zh": "租房启事",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u06_p159",
+          "ru_stressed": "сдава́ть в аре́нду",
+          "zh": "出租",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_ex_13",
+          "ru_stressed": "Молода́я па́ра сни́мет кварти́ру на дли́тельный срок.",
+          "zh": "一对年轻夫妇求长期租住一套公寓。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 118,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_obshchezhitie_noun",
+      "unit": 6,
+      "lemma": "общежитие",
+      "lemma_stressed": "общежи́тие",
+      "pos": "noun",
+      "meaning_zh": "宿舍",
+      "textbook_note": "[中] 课文核心词（Book p.119）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p160",
+          "ru_stressed": "жизнь в общежи́тии",
+          "zh": "宿舍生活",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u06_p161",
+          "ru_stressed": "студе́нческое общежи́тие",
+          "zh": "大学生宿舍",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_03",
+          "ru_stressed": "Я живу́ в общежи́тии университе́та.",
+          "zh": "我住在学校的宿舍里。",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 119,
+          "audio_path": null
+        },
+        {
+          "id": "u06_t_04",
+          "ru_stressed": "Жизнь в общежи́тии никогда́ не ка́жется ску́чной: хо́чешь не хо́чешь, всё вре́мя обща́ешься, знако́мишься, встреча́ешься, тусу́ешься...",
+          "zh": "宿舍生活从来不会显得枯燥：不管愿不愿意，你总是在交流、结交朋友、见面、聚会……",
+          "source": "text",
+          "speaker_gender": "f",
+          "page_num": 119,
+          "audio_path": null
+        },
+        {
+          "id": "u06_t_08",
+          "ru_stressed": "Общежи́тия в росси́йских ву́зах быва́ют не́скольких ти́пов: коридо́рного, бло́чного и кварти́рного.",
+          "zh": "俄罗斯高校的宿舍有几种类型：走廊式、单元式和公寓式。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_vuz_noun",
+      "unit": 6,
+      "lemma": "вуз",
+      "lemma_stressed": "вуз",
+      "pos": "noun",
+      "meaning_zh": "高等院校",
+      "textbook_note": "[阳] 课文核心词（Book p.119）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p162",
+          "ru_stressed": "росси́йские ву́зы",
+          "zh": "俄罗斯高校",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_05",
+          "ru_stressed": "Общежи́тия росси́йских ву́зов име́ют свои́ осо́бенности по сравне́нию с кита́йскими.",
+          "zh": "与中国高校相比，俄罗斯高校的宿舍有自己的特点。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        },
+        {
+          "id": "u06_t_08",
+          "ru_stressed": "Общежи́тия в росси́йских ву́зах быва́ют не́скольких ти́пов: коридо́рного, бло́чного и кварти́рного.",
+          "zh": "俄罗斯高校的宿舍有几种类型：走廊式、单元式和公寓式。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        },
+        {
+          "id": "u06_t_11",
+          "ru_stressed": "У мно́гих ву́зов есть общежи́тия всех трёх ти́пов, и иностра́нных студе́нтов мо́гут посели́ть в любо́е из них.",
+          "zh": "许多高校同时拥有这三种类型的宿舍，外国学生可以被安排住进其中任何一种。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_ugoshchat_verb",
+      "unit": 6,
+      "lemma": "угощать",
+      "lemma_stressed": "угоща́ть",
+      "pos": "verb",
+      "meaning_zh": "款待，招待，请吃",
+      "textbook_note": "[未] // сов. угости́ть 课文核心词（Book p.120）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "угости́ть",
+          "government": [
+            {
+              "pattern": "кого чем",
+              "case": "acc",
+              "note_zh": "用……招待某人"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p163",
+          "ru_stressed": "угоща́ть сосе́дей",
+          "zh": "请室友/邻居品尝",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_17",
+          "ru_stressed": "Ребя́та гото́вят привы́чную для них еду́ и угоща́ют сосе́дей.",
+          "zh": "同学们做自己习惯吃的饭菜并请室友品尝。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_ugostit_verb",
+      "unit": 6,
+      "lemma": "угостить",
+      "lemma_stressed": "угости́ть",
+      "pos": "verb",
+      "meaning_zh": "款待，招待，请吃（完成体）",
+      "textbook_note": "[完] // несов. угоща́ть 课文配套词（Book p.120）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "угоща́ть",
+          "government": [
+            {
+              "pattern": "кого чем",
+              "case": "acc",
+              "note_zh": "款待某人吃某物"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p164",
+          "ru_stressed": "угости́ть госте́й ча́ем",
+          "zh": "请客人们喝茶",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_17",
+          "ru_stressed": "Ребя́та гото́вят привы́чную для них еду́ и угоща́ют сосе́дей.",
+          "zh": "同学们做自己习惯吃的饭菜并请室友品尝。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_posuda_noun",
+      "unit": 6,
+      "lemma": "посуда",
+      "lemma_stressed": "посу́да",
+      "pos": "noun",
+      "meaning_zh": "餐具，器皿",
+      "textbook_note": "[阴] 课文核心词（Book p.120）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p165",
+          "ru_stressed": "ку́хонная посу́да",
+          "zh": "厨房餐具",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_18",
+          "ru_stressed": "На ку́хне, в большинстве́ общежи́тий есть электри́ческие пли́тки, микроволно́вые пе́чи, иногда́ есть и посу́да.",
+          "zh": "在大多数宿舍的厨房里，有电炉灶、微波炉，有时还有餐具。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_sotrudnik_noun",
+      "unit": 6,
+      "lemma": "сотрудник",
+      "lemma_stressed": "сотру́дник",
+      "pos": "noun",
+      "meaning_zh": "工作人员，员工",
+      "textbook_note": "[阳，动] 课文核心词（Book p.120）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "animate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p166",
+          "ru_stressed": "сотру́дники охра́ны",
+          "zh": "保安人员",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u06_p167",
+          "ru_stressed": "сотру́дники общежи́тий",
+          "zh": "宿舍工作人员",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_24",
+          "ru_stressed": "Для э́того во мно́гих общежи́тиях функциони́руют систе́мы видеонаблюде́ния, круглосу́точно рабо́тают сотру́дники охра́ны.",
+          "zh": "为此，许多宿舍都运行着视频监控系统，保安人员24小时值班。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        },
+        {
+          "id": "u06_t_28",
+          "ru_stressed": "Не́которые ву́зы да́же отправля́ют сотру́дников общежи́тий на ку́рсы иностра́нных языко́в, что́бы им про́ще бы́ло обща́ться с уча́щимися из други́х стран и помога́ть им.",
+          "zh": "一些高校甚至派宿舍工作人员去上外语培训班，以便他们更轻松地与外国学生交流并提供帮助。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 120,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_zavisimost_noun",
+      "unit": 6,
+      "lemma": "зависимость",
+      "lemma_stressed": "зави́симость",
+      "pos": "noun",
+      "meaning_zh": "依赖，取决于",
+      "textbook_note": "[阴] 练习8短语核心词（Book p.122）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p168",
+          "ru_stressed": "в зави́симости от кого́-чего́",
+          "zh": "视……而定，取决于……",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_t_08",
+          "ru_stressed": "Общежи́тия в росси́йских ву́зах быва́ют не́скольких ти́пов: коридо́рного, бло́чного и кварти́рного.",
+          "zh": "俄罗斯高校的宿舍有几种类型：走廊式、单元式和公寓式。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_kompromiss_noun",
+      "unit": 6,
+      "lemma": "компромисс",
+      "lemma_stressed": "компроми́сс",
+      "pos": "noun",
+      "meaning_zh": "妥协，折中",
+      "textbook_note": "[阳] 练习9核心词（Book p.123）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p169",
+          "ru_stressed": "находи́ть компроми́ссы",
+          "zh": "学会妥协，达成折中",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_ex_07",
+          "ru_stressed": "При э́том лю́ди не всегда́ бы́ли идеа́льными, и э́то позво́лило мне поня́ть, что ну́жно учи́ться находи́ть компроми́ссы.",
+          "zh": "而且大家并不总是完美的，这让我明白必须学会寻找妥协折中。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 123,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_prodlit_verb",
+      "unit": 6,
+      "lemma": "продлить",
+      "lemma_stressed": "продли́ть",
+      "pos": "verb",
+      "meaning_zh": "延长，续期",
+      "textbook_note": "[完] // несов. продлева́ть 练习6核心词（Book p.119）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "продлева́ть",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "延长（期限、房期、签证等）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p170",
+          "ru_stressed": "продли́ть но́мер",
+          "zh": "续订房间",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_ex_03",
+          "ru_stressed": "Когда́ вы хоти́те узна́ть, как мо́жно продли́ть но́мер.",
+          "zh": "当您想了解如何续订房间时。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_prodlevat_verb",
+      "unit": 6,
+      "lemma": "продлевать",
+      "lemma_stressed": "продлева́ть",
+      "pos": "verb",
+      "meaning_zh": "延长，续期（未完成体）",
+      "textbook_note": "[未] // сов. продли́ть 练习6配套词（Book p.119）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "продли́ть",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "延长，续期"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p171",
+          "ru_stressed": "продлева́ть срок прожива́ния",
+          "zh": "延长居住期限",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_ex_03",
+          "ru_stressed": "Когда́ вы хоти́те узна́ть, как мо́жно продли́ть но́мер.",
+          "zh": "当您想了解如何续订房间时。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_khranenie_noun",
+      "unit": 6,
+      "lemma": "хранение",
+      "lemma_stressed": "хране́ние",
+      "pos": "noun",
+      "meaning_zh": "保管，存放",
+      "textbook_note": "[中] 练习6核心词（Book p.119）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p172",
+          "ru_stressed": "услу́ги для хране́ния багажа́",
+          "zh": "行李寄存服务",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_ex_05",
+          "ru_stressed": "Когда́ вы хоти́те узна́ть, каки́е услу́ги предлага́ются для хране́ния багажа́.",
+          "zh": "当您想了解提供哪些行李寄存服务时。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 119,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_uslovnyi_adj",
+      "unit": 6,
+      "lemma": "условный",
+      "lemma_stressed": "усло́вный",
+      "pos": "adj",
+      "meaning_zh": "条件的；假定的",
+      "textbook_note": "[形] 语法核心词（Book p.129）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p173",
+          "ru_stressed": "усло́вное наклоне́ние глаго́ла",
+          "zh": "动词假定式",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_ex_14",
+          "ru_stressed": "На её ме́сте я бы так не поступи́л.",
+          "zh": "要是我站在她的立场上，我就不会那样做。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 129,
+          "audio_path": null
+        },
+        {
+          "id": "u06_ex_16",
+          "ru_stressed": "Е́сли бы ты пришёл ра́ньше, мы пошли́ бы в кино́.",
+          "zh": "要是你早点来，我们就去看电影了。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 132,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_naklonenie_noun",
+      "unit": 6,
+      "lemma": "наклонение",
+      "lemma_stressed": "наклоне́ние",
+      "pos": "noun",
+      "meaning_zh": "[语] 语气",
+      "textbook_note": "[中] 语法核心词（Book p.129）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u06_p174",
+          "ru_stressed": "усло́вное наклоне́ние",
+          "zh": "假定式",
+          "audio_path": null,
+          "source": "grammar"
+        },
+        {
+          "id": "u06_p175",
+          "ru_stressed": "повели́тельное наклоне́ние",
+          "zh": "命令式",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_ex_14",
+          "ru_stressed": "На её ме́сте я бы так не поступи́л.",
+          "zh": "要是我站在她的立场上，我就不会那样做。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 129,
+          "audio_path": null
+        },
+        {
+          "id": "u06_ex_16",
+          "ru_stressed": "Е́сли бы ты пришёл ра́ньше, мы пошли́ бы в кино́.",
+          "zh": "要是你早点来，我们就去看电影了。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 132,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_by_other",
+      "unit": 6,
+      "lemma": "бы",
+      "lemma_stressed": "бы",
+      "pos": "other",
+      "meaning_zh": "[语气词]（与动词过去时连用构成假定式）",
+      "textbook_note": "[语气词] 语法2核心词（Book p.129）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p176",
+          "ru_stressed": "я бы так не поступи́л",
+          "zh": "我不会那样做",
+          "audio_path": null,
+          "source": "grammar"
+        },
+        {
+          "id": "u06_p177",
+          "ru_stressed": "е́сли бы ты пришёл ра́ньше",
+          "zh": "要是你早点来",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_ex_14",
+          "ru_stressed": "На её ме́сте я бы так не поступи́л.",
+          "zh": "要是我站在她的立场上，我就不会那样做。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 129,
+          "audio_path": null
+        },
+        {
+          "id": "u06_ex_16",
+          "ru_stressed": "Е́сли бы ты пришёл ра́ньше, мы пошли́ бы в кино́.",
+          "zh": "要是你早点来，我们就去看电影了。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 132,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u06_esli_conj",
+      "unit": 6,
+      "lemma": "если",
+      "lemma_stressed": "е́сли",
+      "pos": "conj",
+      "meaning_zh": "如果，要是（引导条件从句）",
+      "textbook_note": "[连] 语法3核心词（Book p.132）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u06_p178",
+          "ru_stressed": "е́сли бу́дет хоро́шая пого́да",
+          "zh": "如果天气好",
+          "audio_path": null,
+          "source": "grammar"
+        },
+        {
+          "id": "u06_p179",
+          "ru_stressed": "е́сли бы у меня́ был телефо́н",
+          "zh": "要是我有电话号码的话",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u06_ex_15",
+          "ru_stressed": "Е́сли бу́дет хоро́шая пого́да, то мы пое́дем за го́род.",
+          "zh": "如果天气好，我们就去郊外。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 132,
+          "audio_path": null
+        },
+        {
+          "id": "u06_ex_16",
+          "ru_stressed": "Е́сли бы ты пришёл ра́ньше, мы пошли́ бы в кино́.",
+          "zh": "要是你早点来，我们就去看电影了。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 132,
+          "audio_path": null
+        }
+      ]
+    }
+  ]
+}

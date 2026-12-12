@@ -1,0 +1,5173 @@
+{
+  "unit_number": 7,
+  "unit_title_ru": "РУССКИЙ ЯЗЫК – НЕ ПРОБЛЕМА!",
+  "unit_title_zh": "俄语不是问题！",
+  "source_pdf_pages": [
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165
+  ],
+  "words": [
+    {
+      "id": "u07_zapomnit_verb",
+      "unit": 7,
+      "lemma": "запомнить",
+      "lemma_stressed": "запо́мнить",
+      "pos": "verb",
+      "meaning_zh": "记住，记牢",
+      "textbook_note": "сов. // несов. запомина́ть；对话生词（Book p.137）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "запомина́ть",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "记住某事"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p001",
+          "ru_stressed": "запо́мнить все пра́вила",
+          "zh": "记住所有规则",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u07_p002",
+          "ru_stressed": "запо́мнить гото́вые фра́зы",
+          "zh": "记住现成的短语",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_03",
+          "ru_stressed": "– В о́бщем, норма́льно. Хотя́ не могу́ запо́мнить все граммати́ческие пра́вила. Но мне нра́вится э́тот язы́к. Изуча́ю с удово́льствием.",
+          "zh": "——总的来说还不错。虽然记不住所有的语法规则，但我很喜欢这门语言，学得很开心。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 136,
+          "audio_path": null
+        },
+        {
+          "id": "u07_t1_14",
+          "ru_stressed": "Та́кже рекоменду́ется учи́ть наизу́сть диало́ги и стихи́, они́ помо́гут нам запо́мнить уже́ гото́вые фра́зы, а не стро́ить их пото́м с нуля́.",
+          "zh": "同样建议背诵对话和诗歌，它们能帮我们记住现成的短语，而不必之后从零开始生造。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_zapominat_verb",
+      "unit": 7,
+      "lemma": "запоминать",
+      "lemma_stressed": "запомина́ть",
+      "pos": "verb",
+      "meaning_zh": "记住，记牢",
+      "textbook_note": "несов. // сов. запо́мнить；对话生词（Book p.137）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "запо́мнить",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "记忆某事"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p003",
+          "ru_stressed": "быстре́е запомина́ть слова́",
+          "zh": "更快地记住单词",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_alt_03",
+          "ru_stressed": "Все вокру́г говоря́т то́лько по-ру́сски: о́чень поле́зно обща́ться с ру́сскими на их родно́м языке́, в живо́й ре́чи слова́ запомина́ешь быстре́е и ле́гче.",
+          "zh": "周围所有人只说俄语：用俄语与俄罗斯人用他们的母语交流非常有益，在鲜活的言语中单词记得更快更轻松。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_grammaticheskii_adj",
+      "unit": 7,
+      "lemma": "грамматический",
+      "lemma_stressed": "граммати́ческий",
+      "pos": "adj",
+      "meaning_zh": "语法的",
+      "textbook_note": "对话生词（Book p.137）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p004",
+          "ru_stressed": "граммати́ческие пра́вила",
+          "zh": "语法规则",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u07_p005",
+          "ru_stressed": "граммати́ческая оши́бка",
+          "zh": "语法错误",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_03",
+          "ru_stressed": "– В о́бщем, норма́льно. Хотя́ не могу́ запо́мнить все граммати́ческие пра́вила. Но мне нра́вится э́тот язы́к. Изуча́ю с удово́льствием.",
+          "zh": "——总的来说还不错。虽然记不住所有的语法规则，但我很喜欢这门语言，学得很开心。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_progress_noun",
+      "unit": 7,
+      "lemma": "прогресс",
+      "lemma_stressed": "прогре́сс",
+      "pos": "noun",
+      "meaning_zh": "进步，进展",
+      "textbook_note": "[阳] 对话生词（Book p.137）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p006",
+          "ru_stressed": "большо́й прогре́сс",
+          "zh": "很大的进步",
+          "audio_path": null,
+          "source": "wordlist"
+        },
+        {
+          "id": "u07_p007",
+          "ru_stressed": "како́й-то прогре́сс",
+          "zh": "某种进展",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_04",
+          "ru_stressed": "– Есть ли како́й-то прогре́сс?",
+          "zh": "——有什么进步吗？",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_nositel_noun",
+      "unit": 7,
+      "lemma": "носитель",
+      "lemma_stressed": "носи́тель",
+      "pos": "noun",
+      "meaning_zh": "体现者，代表者；（语言）母语者",
+      "textbook_note": "[阳] 对话生词（Book p.137）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "animate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p008",
+          "ru_stressed": "носи́тель языка́",
+          "zh": "母语者",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u07_p009",
+          "ru_stressed": "обща́ться с носи́телями языка́",
+          "zh": "与母语者交流",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_05",
+          "ru_stressed": "– Ну да. Уже́ непло́хо понима́ю, но говорю́ пока́ пло́хо. Ду́маю, бу́ду хорошо́ говори́ть по-ру́сски, е́сли побыва́ю в Росси́и и пообща́юсь с носи́телями языка́.",
+          "zh": "——嗯，有的。现在已经能听懂不少了，但说得还不好。我想如果去俄罗斯待一段时间，和母语者交流，我就能把俄语说好。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 136,
+          "audio_path": null
+        },
+        {
+          "id": "u07_t1_16",
+          "ru_stressed": "Тако́й ме́тод помо́жет вам привы́кнуть к мело́дике языка́, пасси́вно вы́учить ряд слов и выраже́ний из живо́й ре́чи носи́телей.",
+          "zh": "这种方法能帮助你习惯语言的旋律感，被动地学会一系列来自母语者鲜活口语的词汇和表达。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_reklama_noun",
+      "unit": 7,
+      "lemma": "реклама",
+      "lemma_stressed": "рекла́ма",
+      "pos": "noun",
+      "meaning_zh": "广告",
+      "textbook_note": "[阴] 对话生词（Book p.137）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p010",
+          "ru_stressed": "ви́деть рекла́му о чём",
+          "zh": "看到关于……的广告",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_06",
+          "ru_stressed": "– Я то́лько вчера́ ви́дела рекла́му об образова́тельном ту́ре в Москву́ ле́том. Ты не хо́чешь присоедини́ться?",
+          "zh": "——我昨天刚看到一个夏天去莫斯科教育游学的广告。你想不想一起参加？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_obrazovatelnyi_adj",
+      "unit": 7,
+      "lemma": "образовательный",
+      "lemma_stressed": "образова́тельный",
+      "pos": "adj",
+      "meaning_zh": "教育的",
+      "textbook_note": "对话生词（Book p.137）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p011",
+          "ru_stressed": "образова́тельный тур",
+          "zh": "教育游学团",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u07_p012",
+          "ru_stressed": "образова́тельная програ́мма",
+          "zh": "教育项目",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_06",
+          "ru_stressed": "– Я то́лько вчера́ ви́дела рекла́му об образова́тельном ту́ре в Москву́ ле́том. Ты не хо́чешь присоедини́ться?",
+          "zh": "——我昨天刚看到一个夏天去莫斯科教育游学的广告。你想不想一起参加？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_prisoedinitsya_verb",
+      "unit": 7,
+      "lemma": "присоединиться",
+      "lemma_stressed": "присоедини́ться",
+      "pos": "verb",
+      "meaning_zh": "参加，加入；同意，附和，支持",
+      "textbook_note": "сов. // несов. присоединя́ться (к кому́-чему́)；对话生词（Book p.137）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "присоединя́ться",
+          "government": [
+            {
+              "pattern": "к кому́-чему́",
+              "case": "dat",
+              "note_zh": "加入某人/某团体；附和某意见"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p013",
+          "ru_stressed": "присоедини́ться к ту́ру",
+          "zh": "参加游学团",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u07_p014",
+          "ru_stressed": "присоедини́ться к мне́нию",
+          "zh": "赞同某种意见",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_06",
+          "ru_stressed": "– Я то́лько вчера́ ви́дела рекла́му об образова́тельном ту́ре в Москву́ ле́том. Ты не хо́чешь присоедини́ться?",
+          "zh": "——我昨天刚看到一个夏天去莫斯科教育游学的广告。你想不想一起参加？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_prisoedinyatsya_verb",
+      "unit": 7,
+      "lemma": "присоединяться",
+      "lemma_stressed": "присоединя́ться",
+      "pos": "verb",
+      "meaning_zh": "参加，加入；同意，附和，支持",
+      "textbook_note": "несов. // сов. присоедини́ться (к кому́-чему́)；对话生词（Book p.137）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "присоедини́ться",
+          "government": [
+            {
+              "pattern": "к кому́-чему́",
+              "case": "dat",
+              "note_zh": "加入某人/某事；支持"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p015",
+          "ru_stressed": "присоединя́ться к поздравле́ниям",
+          "zh": "一同表示祝贺",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_06",
+          "ru_stressed": "– Я то́лько вчера́ ви́дела рекла́му об образова́тельном ту́ре в Москву́ ле́том. Ты не хо́чешь присоедини́ться?",
+          "zh": "——我昨天刚看到一个夏天去莫斯科教育游学的广告。你想不想一起参加？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_razgovornyi_adj",
+      "unit": 7,
+      "lemma": "разговорный",
+      "lemma_stressed": "разгово́рный",
+      "pos": "adj",
+      "meaning_zh": "口语的",
+      "textbook_note": "对话生词（Book p.137）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p016",
+          "ru_stressed": "разгово́рная пра́ктика",
+          "zh": "口语练习",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u07_p017",
+          "ru_stressed": "разгово́рный ру́сский",
+          "zh": "俄语口语",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_08",
+          "ru_stressed": "– Да, бу́дет мно́го разгово́рной пра́ктики. Э́то хоро́ший шанс для тебя́.",
+          "zh": "——是的，会有很多口语练习机会。这对你来说是个好机会。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 136,
+          "audio_path": null
+        },
+        {
+          "id": "u07_ex_11",
+          "ru_stressed": "Я уже́ зна́ю осно́вы, но мне нужна́ пра́ктика в разгово́рном ру́сском и улучше́ние произноше́ния.",
+          "zh": "我已经掌握了基础，但我需要口语俄语的练习并改善发音。",
+          "source": "exercise",
+          "speaker_gender": "f",
+          "page_num": 146,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_shans_noun",
+      "unit": 7,
+      "lemma": "шанс",
+      "lemma_stressed": "шанс",
+      "pos": "noun",
+      "meaning_zh": "机会",
+      "textbook_note": "[阳] 对话生词（Book p.137）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p018",
+          "ru_stressed": "хоро́ший шанс",
+          "zh": "好机会",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u07_p019",
+          "ru_stressed": "испо́льзовать шанс",
+          "zh": "抓住机会",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_08",
+          "ru_stressed": "– Да, бу́дет мно́го разгово́рной пра́ктики. Э́то хоро́ший шанс для тебя́.",
+          "zh": "——是的，会有很多口语练习机会。这对你来说是个好机会。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_bogatyi_adj",
+      "unit": 7,
+      "lemma": "богатый",
+      "lemma_stressed": "бога́тый",
+      "pos": "adj",
+      "meaning_zh": "丰富的；富裕的",
+      "textbook_note": "对话生词（Book p.137）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p020",
+          "ru_stressed": "бога́тая культу́рная програ́мма",
+          "zh": "丰富的文化日程",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u07_p021",
+          "ru_stressed": "бога́тый слова́рный запа́с",
+          "zh": "丰富的词汇量",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_09",
+          "ru_stressed": "– Кро́ме того́, бу́дет и бога́тая культу́рная програ́мма: мо́жно посмотре́ть достопримеча́тельности Москвы́, посети́ть музе́и, теа́тры...",
+          "zh": "——此外，还有丰富的文化日程：可以游览莫斯科的名胜古迹，参观博物馆、剧院……",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_proiznoshenie_noun",
+      "unit": 7,
+      "lemma": "произношение",
+      "lemma_stressed": "произноше́ние",
+      "pos": "noun",
+      "meaning_zh": "发音",
+      "textbook_note": "[中] 对话生词（Book p.137）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p022",
+          "ru_stressed": "пробле́ма с произноше́нием",
+          "zh": "发音方面的问题",
+          "audio_path": null,
+          "source": "dialogue"
+        },
+        {
+          "id": "u07_p023",
+          "ru_stressed": "улучше́ние произноше́ния",
+          "zh": "改善发音",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_alt_01",
+          "ru_stressed": "У меня́ пробле́ма с произноше́нием: для меня́ падежи́ – э́то про́сто у́жас, а са́мое тру́дное – вы́учить склоне́ние и спряже́ние.",
+          "zh": "我发音有问题：对我来说格变化简直太可怕了，最难的是背会变格和变位。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 136,
+          "audio_path": null
+        },
+        {
+          "id": "u07_d2_07",
+          "ru_stressed": "– О́чень тру́дный язы́к! Иеро́глифы, произноше́ние, четы́ре то́на, совсе́м друга́я грамма́тика...",
+          "zh": "——非常难的语言！汉字、发音、四个声调、完全不同的语法……",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 137,
+          "audio_path": null
+        },
+        {
+          "id": "u07_ex_11",
+          "ru_stressed": "Я уже́ зна́ю осно́вы, но мне нужна́ пра́ктика в разгово́рном ру́сском и улучше́ние произноше́ния.",
+          "zh": "我已经掌握了基础，但我需要口语俄语的练习并改善发音。",
+          "source": "exercise",
+          "speaker_gender": "f",
+          "page_num": 146,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_padezh_noun",
+      "unit": 7,
+      "lemma": "падеж",
+      "lemma_stressed": "паде́ж",
+      "pos": "noun",
+      "meaning_zh": "名词的格",
+      "textbook_note": "[阳] 对话生词（Book p.138）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p024",
+          "ru_stressed": "ру́сские падежи́",
+          "zh": "俄语的格",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_alt_01",
+          "ru_stressed": "У меня́ пробле́ма с произноше́нием: для меня́ падежи́ – э́то про́сто у́жас, а са́мое тру́дное – вы́учить склоне́ние и спряже́ние.",
+          "zh": "我发音有问题：对我来说格变化简直太可怕了，最难的是背会变格和变位。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 136,
+          "audio_path": null
+        },
+        {
+          "id": "u07_d2_02",
+          "ru_stressed": "– Уже́ второ́й год. Но мне всё ещё тру́дно: падежи́, глаго́лы движе́ния, соверше́нный и несоверше́нный вид... О́чень сло́жный язы́к!",
+          "zh": "——已经第二年了。但对我来说还是很难：格变化、运动动词、完成体和未完成体……非常复杂的语言！",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 137,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_uzhas_noun",
+      "unit": 7,
+      "lemma": "ужас",
+      "lemma_stressed": "у́жас",
+      "pos": "noun",
+      "meaning_zh": "恐惧，恐怖；〈口〉极其，不得了",
+      "textbook_note": "[阳] 用作谓语表“极其，不得了”；对话生词（Book p.138）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p025",
+          "ru_stressed": "про́сто у́жас",
+          "zh": "简直太可怕了",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_alt_01",
+          "ru_stressed": "У меня́ пробле́ма с произноше́нием: для меня́ падежи́ – э́то про́сто у́жас, а са́мое тру́дное – вы́учить склоне́ние и спряже́ние.",
+          "zh": "我发音有问题：对我来说格变化简直太可怕了，最难的是背会变格和变位。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_sklonenie_noun",
+      "unit": 7,
+      "lemma": "склонение",
+      "lemma_stressed": "склоне́ние",
+      "pos": "noun",
+      "meaning_zh": "变格（法）；俯身，弯腰",
+      "textbook_note": "[中] 对话生词（Book p.138）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p026",
+          "ru_stressed": "вы́учить склоне́ние и спряже́ние",
+          "zh": "学会变格和变位",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_alt_01",
+          "ru_stressed": "У меня́ пробле́ма с произноше́нием: для меня́ падежи́ – э́то про́сто у́жас, а са́мое тру́дное – вы́учить склоне́ние и спряже́ние.",
+          "zh": "我发音有问题：对我来说格变化简直太可怕了，最难的是背会变格和变位。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_spryazhenie_noun",
+      "unit": 7,
+      "lemma": "спряжение",
+      "lemma_stressed": "спряже́ние",
+      "pos": "noun",
+      "meaning_zh": "变位（法）",
+      "textbook_note": "[中] 对话生词（Book p.138）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p027",
+          "ru_stressed": "спряже́ние глаго́ла",
+          "zh": "动词变位",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_alt_01",
+          "ru_stressed": "У меня́ пробле́ма с произноше́нием: для меня́ падежи́ – э́то про́сто у́жас, а са́мое тру́дное – вы́учить склоне́ние и спряже́ние.",
+          "zh": "我发音有问题：对我来说格变化简直太可怕了，最难的是背会变格和变位。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_rezultat_noun",
+      "unit": 7,
+      "lemma": "результат",
+      "lemma_stressed": "результа́т",
+      "pos": "noun",
+      "meaning_zh": "成果，成绩；结果",
+      "textbook_note": "[阳] 对话生词（Book p.138）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p028",
+          "ru_stressed": "дости́гнуть результа́тов",
+          "zh": "取得成果",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_alt_02",
+          "ru_stressed": "Есть ли каки́е-то успе́хи? Чего́-нибу́дь успе́ла доби́ться? Каки́х результа́тов удало́сь дости́гнуть?",
+          "zh": "有什么收获吗？取得什么进展了吗？取得了哪些成果？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_vokrug_adv",
+      "unit": 7,
+      "lemma": "вокруг",
+      "lemma_stressed": "вокру́г",
+      "pos": "adv",
+      "meaning_zh": "周围；在……周围",
+      "textbook_note": "[副/前] 对话生词（Book p.138）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p029",
+          "ru_stressed": "все вокру́г",
+          "zh": "周围所有人",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_alt_03",
+          "ru_stressed": "Все вокру́г говоря́т то́лько по-ру́сски: о́чень поле́зно обща́ться с ру́сскими на их родно́м языке́, в живо́й ре́чи слова́ запомина́ешь быстре́е и ле́гче.",
+          "zh": "周围所有人只说俄语：用俄语与俄罗斯人用他们的母语交流非常有益，在鲜活的言语中单词记得更快更轻松。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_polezno_adv",
+      "unit": 7,
+      "lemma": "полезно",
+      "lemma_stressed": "поле́зно",
+      "pos": "adv",
+      "meaning_zh": "有益，有好处",
+      "textbook_note": "[用作无人称谓语]（接不定式）；对话生词（Book p.138）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p030",
+          "ru_stressed": "о́чень поле́зно обща́ться",
+          "zh": "交流非常有益",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_alt_03",
+          "ru_stressed": "Все вокру́г говоря́т то́лько по-ру́сски: о́чень поле́зно обща́ться с ру́сскими на их родно́м языке́, в живо́й ре́чи слова́ запомина́ешь быстре́е и ле́гче.",
+          "zh": "周围所有人只说俄语：用俄语与俄罗斯人用他们的母语交流非常有益，在鲜活的言语中单词记得更快更轻松。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_glagol_noun",
+      "unit": 7,
+      "lemma": "глагол",
+      "lemma_stressed": "глаго́л",
+      "pos": "noun",
+      "meaning_zh": "动词",
+      "textbook_note": "[阳] 对话生词（Book p.138）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p031",
+          "ru_stressed": "глаго́лы движе́ния",
+          "zh": "运动动词",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d2_02",
+          "ru_stressed": "– Уже́ второ́й год. Но мне всё ещё тру́дно: падежи́, глаго́лы движе́ния, соверше́нный и несоверше́нный вид... О́чень сло́жный язы́к!",
+          "zh": "——已经第二年了。但对我来说还是很难：格变化、运动动词、完成体和未完成体……非常复杂的语言！",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 137,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_glagol_dvizheniya_phrase",
+      "unit": 7,
+      "lemma": "глагол движения",
+      "lemma_stressed": "глаго́л движе́ния",
+      "pos": "phrase",
+      "meaning_zh": "运动动词",
+      "textbook_note": "固定词组；对话生词（Book p.138）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p032",
+          "ru_stressed": "изуча́ть глаго́лы движе́ния",
+          "zh": "学习运动动词",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d2_02",
+          "ru_stressed": "– Уже́ второ́й год. Но мне всё ещё тру́дно: падежи́, глаго́лы движе́ния, соверше́нный и несоверше́нный вид... О́чень сло́жный язы́к!",
+          "zh": "——已经第二年了。但对我来说还是很难：格变化、运动动词、完成体和未完成体……非常复杂的语言！",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 137,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_sovershennyi_vid_phrase",
+      "unit": 7,
+      "lemma": "совершенный вид",
+      "lemma_stressed": "соверше́нный вид",
+      "pos": "phrase",
+      "meaning_zh": "（俄语动词的）完成体",
+      "textbook_note": "固定词组；对话生词（Book p.138）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p033",
+          "ru_stressed": "глаго́лы соверше́нного ви́да",
+          "zh": "完成体动词",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d2_02",
+          "ru_stressed": "– Уже́ второ́й год. Но мне всё ещё тру́дно: падежи́, глаго́лы движе́ния, соверше́нный и несоверше́нный вид... О́чень сло́жный язы́к!",
+          "zh": "——已经第二年了。但对我来说还是很难：格变化、运动动词、完成体和未完成体……非常复杂的语言！",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 137,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_nesovershennyi_vid_phrase",
+      "unit": 7,
+      "lemma": "несовершенный вид",
+      "lemma_stressed": "несоверше́нный вид",
+      "pos": "phrase",
+      "meaning_zh": "（俄语动词的）未完成体",
+      "textbook_note": "对话与语法核心术语（Book p.137, p.148）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p034",
+          "ru_stressed": "соверше́нный и несоверше́нный вид",
+          "zh": "完成体和未完成体",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d2_02",
+          "ru_stressed": "– Уже́ второ́й год. Но мне всё ещё тру́дно: падежи́, глаго́лы движе́ния, соверше́нный и несоверше́нный вид... О́чень сло́жный язы́к!",
+          "zh": "——已经第二年了。但对我来说还是很难：格变化、运动动词、完成体和未完成体……非常复杂的语言！",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 137,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_ieroglif_noun",
+      "unit": 7,
+      "lemma": "иероглиф",
+      "lemma_stressed": "иеро́глиф",
+      "pos": "noun",
+      "meaning_zh": "象形字，汉字",
+      "textbook_note": "[阳] 对话生词（Book p.138）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p035",
+          "ru_stressed": "кита́йские иеро́глифы",
+          "zh": "汉字",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d2_07",
+          "ru_stressed": "– О́чень тру́дный язы́к! Иеро́глифы, произноше́ние, четы́ре то́на, совсе́м друга́я грамма́тика...",
+          "zh": "——非常难的语言！汉字、发音、四个声调、完全不同的语法……",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 137,
+          "audio_path": null
+        },
+        {
+          "id": "u07_t1_11",
+          "ru_stressed": "Коне́чно, существу́ет мно́го осо́бенностей, сло́жностей в изуче́нии кита́йского: иеро́глиф, произноше́ние... но кита́йская грамма́тика проста́, она́ обхо́дится без чи́сел и родо́в.",
+          "zh": "当然，学习汉语有许多特点和难点：汉字、发音……但汉语语法很简单，它不需要数和性的变化。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_ton_noun",
+      "unit": 7,
+      "lemma": "тон",
+      "lemma_stressed": "тон",
+      "pos": "noun",
+      "meaning_zh": "音；音调，声调；色调",
+      "textbook_note": "[阳] 对话生词（Book p.138）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p036",
+          "ru_stressed": "четы́ре то́на",
+          "zh": "四个声调",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d2_07",
+          "ru_stressed": "– О́чень тру́дный язы́к! Иеро́глифы, произноше́ние, четы́ре то́на, совсе́м друга́я грамма́тика...",
+          "zh": "——非常难的语言！汉字、发音、四个声调、完全不同的语法……",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 137,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_vyvod_noun",
+      "unit": 7,
+      "lemma": "вывод",
+      "lemma_stressed": "вы́вод",
+      "pos": "noun",
+      "meaning_zh": "结论",
+      "textbook_note": "[阳] 对话生词（Book p.138）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p037",
+          "ru_stressed": "сде́лать просто́й вы́вод",
+          "zh": "得出简单的结论",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d2_09",
+          "ru_stressed": "– Ты права́. Мы мо́жем сде́лать просто́й вы́вод: са́мый лёгкий язы́к – родно́й!",
+          "zh": "——你说得对。我们可以得出一个简单的结论：最容易的语言是母语！",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 137,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_obychai_noun",
+      "unit": 7,
+      "lemma": "обычай",
+      "lemma_stressed": "обы́чай",
+      "pos": "noun",
+      "meaning_zh": "风俗；习惯",
+      "textbook_note": "[阳] 对话生词（Book p.138）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p038",
+          "ru_stressed": "тради́ции и обы́чаи",
+          "zh": "传统和风俗习惯",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d2_alt_01",
+          "ru_stressed": "Когда́ у́чишь язы́к, узнаёшь литерату́ру, тради́ции и обы́чаи страны́, открыва́ешь глаза́ на но́вый мир и знако́мишься с но́выми друзья́ми.",
+          "zh": "学习一门语言时，你会了解该国的文学、传统和风俗习惯，开阔眼界看见新世界，并结识新朋友。",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 137,
+          "audio_path": null
+        },
+        {
+          "id": "u07_t1_18",
+          "ru_stressed": "Оказа́лось, ка́ждый язы́к – э́то уника́льный и увлека́тельный мир. Поэ́тому вы мо́жете мно́гое узна́ть из о́бласти культу́ры, исто́рии, тради́ций и обы́чаев. Без зна́ний о культу́ре про́сто невозмо́жно!",
+          "zh": "事实证明，每门语言都是一个独特而迷人的世界。因此你可以了解许多文化、历史、传统与风俗领域的知识。没有文化知识简直不行！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_kommertsiya_noun",
+      "unit": 7,
+      "lemma": "коммерция",
+      "lemma_stressed": "комме́рция",
+      "pos": "noun",
+      "meaning_zh": "商业，贸易，生意",
+      "textbook_note": "[阴] 主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p039",
+          "ru_stressed": "язы́к комме́рции",
+          "zh": "商业语言",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_02",
+          "ru_stressed": "Не́которые изуча́ют англи́йский язы́к, так как э́то междунаро́дный язы́к комме́рции, путеше́ствий, медици́ны, совреме́нных техноло́гий и нау́ки.",
+          "zh": "有些人学习英语，因为它是商业、旅行、医学、现代科技与科学的国际语言。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_tekhnologiya_noun",
+      "unit": 7,
+      "lemma": "технология",
+      "lemma_stressed": "техноло́гия",
+      "pos": "noun",
+      "meaning_zh": "技术；工艺学；操作法",
+      "textbook_note": "[阴] 主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p040",
+          "ru_stressed": "совреме́нные техноло́гии",
+          "zh": "现代科技",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_02",
+          "ru_stressed": "Не́которые изуча́ют англи́йский язы́к, так как э́то междунаро́дный язы́к комме́рции, путеше́ствий, медици́ны, совреме́нных техноло́гий и нау́ки.",
+          "zh": "有些人学习英语，因为它是商业、旅行、医学、现代科技与科学的国际语言。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_smysl_noun",
+      "unit": 7,
+      "lemma": "смысл",
+      "lemma_stressed": "смысл",
+      "pos": "noun",
+      "meaning_zh": "含义，意义",
+      "textbook_note": "[阳] 主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p041",
+          "ru_stressed": "во всех смы́слах",
+          "zh": "在所有意义上",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_04",
+          "ru_stressed": "Мо́жете, наприме́р, вы́учить кита́йский, ведь Кита́й – страна́, удиви́тельная во всех смы́слах. Экономи́ческое чу́до, бу́рное разви́тие промы́шленности и нау́ки Кита́я удивля́ют весь мир.",
+          "zh": "例如，你们可以学习中文，因为中国是一个在所有意义上都令人惊叹的国家。中国的经济奇迹以及工业和科学的迅猛发展令全世界惊叹。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_chudo_noun",
+      "unit": 7,
+      "lemma": "чудо",
+      "lemma_stressed": "чу́до",
+      "pos": "noun",
+      "meaning_zh": "神奇的事，神秘的奇事，奇迹",
+      "textbook_note": "[中] 复 чудеса́；主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p042",
+          "ru_stressed": "экономи́ческое чу́до",
+          "zh": "经济奇迹",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_04",
+          "ru_stressed": "Мо́жете, наприме́р, вы́учить кита́йский, ведь Кита́й – страна́, удиви́тельная во всех смы́слах. Экономи́ческое чу́до, бу́рное разви́тие промы́шленности и нау́ки Кита́я удивля́ют весь мир.",
+          "zh": "例如，你们可以学习中文，因为中国是一个在所有意义上都令人惊叹的国家。中国的经济奇迹以及工业和科学的迅猛发展令全世界惊叹。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_burnyi_adj",
+      "unit": 7,
+      "lemma": "бурный",
+      "lemma_stressed": "бу́рный",
+      "pos": "adj",
+      "meaning_zh": "激烈的，猛烈的，迅猛的",
+      "textbook_note": "主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p043",
+          "ru_stressed": "бу́рное разви́тие",
+          "zh": "迅猛发展",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_04",
+          "ru_stressed": "Мо́жете, наприме́р, вы́учить кита́йский, ведь Кита́й – страна́, удиви́тельная во всех смы́слах. Экономи́ческое чу́до, бу́рное разви́тие промы́шленности и нау́ки Кита́я удивля́ют весь мир.",
+          "zh": "例如，你们可以学习中文，因为中国是一个在所有意义上都令人惊叹的国家。中国的经济奇迹以及工业和科学的迅猛发展令全世界惊叹。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_promyshlennost_noun",
+      "unit": 7,
+      "lemma": "промышленность",
+      "lemma_stressed": "промы́шленность",
+      "pos": "noun",
+      "meaning_zh": "工业",
+      "textbook_note": "[阴] 主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p044",
+          "ru_stressed": "разви́тие промы́шленности",
+          "zh": "工业的发展",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_04",
+          "ru_stressed": "Мо́жете, наприме́р, вы́учить кита́йский, ведь Кита́й – страна́, удиви́тельная во всех смы́слах. Экономи́ческое чу́до, бу́рное разви́тие промы́шленности и нау́ки Кита́я удивля́ют весь мир.",
+          "zh": "例如，你们可以学习中文，因为中国是一个在所有意义上都令人惊叹的国家。中国的经济奇迹以及工业和科学的迅猛发展令全世界惊叹。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_ispanskii_adj",
+      "unit": 7,
+      "lemma": "испанский",
+      "lemma_stressed": "испа́нский",
+      "pos": "adj",
+      "meaning_zh": "西班牙的",
+      "textbook_note": "主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p045",
+          "ru_stressed": "испа́нский язы́к",
+          "zh": "西班牙语",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u07_p046",
+          "ru_stressed": "на испа́нском языке́",
+          "zh": "用西班牙语",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_05",
+          "ru_stressed": "И́ли испа́нский. Всё-та́ки на нём говори́т бо́лее полумиллиа́рда челове́к.",
+          "zh": "或者西班牙语。毕竟说西班牙语的人超过五亿。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_polmilliarda_num",
+      "unit": 7,
+      "lemma": "полмиллиарда",
+      "lemma_stressed": "полмиллиа́рда",
+      "pos": "num",
+      "meaning_zh": "5亿",
+      "textbook_note": "主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p047",
+          "ru_stressed": "бо́лее полумиллиа́рда челове́к",
+          "zh": "五亿多人",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_05",
+          "ru_stressed": "И́ли испа́нский. Всё-та́ки на нём говори́т бо́лее полумиллиа́рда челове́к.",
+          "zh": "或者西班牙语。毕竟说西班牙语的人超过五亿。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_italyanskii_adj",
+      "unit": 7,
+      "lemma": "итальянский",
+      "lemma_stressed": "италья́нский",
+      "pos": "adj",
+      "meaning_zh": "意大利的",
+      "textbook_note": "主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p048",
+          "ru_stressed": "италья́нский язы́к",
+          "zh": "意大利语",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_06",
+          "ru_stressed": "А мо́жет, италья́нский и́ли францу́зский, ведь они́ звуча́т так романти́чно!",
+          "zh": "又或者意大利语或法语，因为它们听起来是那样富有浪漫色彩！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_zvuchat_verb",
+      "unit": 7,
+      "lemma": "звучать",
+      "lemma_stressed": "звуча́ть",
+      "pos": "verb",
+      "meaning_zh": "发出声音，听起来",
+      "textbook_note": "несов.；主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": null,
+          "government": []
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p049",
+          "ru_stressed": "звуча́ть романти́чно",
+          "zh": "听起来很浪漫",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u07_p050",
+          "ru_stressed": "звуча́ть одина́ково",
+          "zh": "听起来一样",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_06",
+          "ru_stressed": "А мо́жет, италья́нский и́ли францу́зский, ведь они́ звуча́т так романти́чно!",
+          "zh": "又或者意大利语或法语，因为它们听起来是那样富有浪漫色彩！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        },
+        {
+          "id": "u07_t1_09",
+          "ru_stressed": "Да, языки́ быва́ют ра́зные, и в ка́ждом из них своя́ ло́гика. Одна́ко о́чень мно́гие слова́ пришли́ в европе́йские языки́ из латы́ни и гре́ческого, поэ́тому на не́которых языка́х они́ звуча́т приме́рно одина́ково, а иногда́ и совсе́м оди́н в оди́н.",
+          "zh": "是的，语言各不相同，每种语言都有自己的逻辑。然而，许多词是从拉丁语和希腊语进入欧洲语言的，因此它们在几种语言里听起来大致相同，有时甚至一模一样。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_romantichno_adv",
+      "unit": 7,
+      "lemma": "романтично",
+      "lemma_stressed": "романти́чно",
+      "pos": "adv",
+      "meaning_zh": "富有浪漫色彩地；富于幻想地",
+      "textbook_note": "[副] 主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p051",
+          "ru_stressed": "звуча́т так романти́чно",
+          "zh": "听起来如此浪漫",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_06",
+          "ru_stressed": "А мо́жет, италья́нский и́ли францу́зский, ведь они́ звуча́т так романти́чно!",
+          "zh": "又或者意大利语或法语，因为它们听起来是那样富有浪漫色彩！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_vozrazit_verb",
+      "unit": 7,
+      "lemma": "возразить",
+      "lemma_stressed": "возрази́ть",
+      "pos": "verb",
+      "meaning_zh": "反对，反驳；（在对话中）回答，反问",
+      "textbook_note": "сов. // несов. возража́ть (кому́-чему́, на что, про́тив кого́-чего́)；主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "возража́ть",
+          "government": [
+            {
+              "pattern": "кому́-чему́",
+              "case": "dat",
+              "note_zh": "反驳某人"
+            },
+            {
+              "pattern": "на что",
+              "case": "acc",
+              "note_zh": "针对某事反驳"
+            },
+            {
+              "pattern": "про́тив кого́-чего́",
+              "case": "gen",
+              "note_zh": "反对某人/某事"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p052",
+          "ru_stressed": "возрази́ть кому́-ли́бо",
+          "zh": "反驳某人",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_07",
+          "ru_stressed": "И тут ка́ждый из вас возрази́т: – Позво́льте, что́бы хорошо́ говори́ть на одно́м иностра́нном языке́ необходи́мо два, а то и три го́да! Ско́лько же вре́мени займёт изуче́ние второ́го языка́?",
+          "zh": "这时你们每个人都会反驳说：“请等一下，要说好一门外语就需要两三年！那学习第二门外语又得花多少时间呢？”",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_vozrazhat_verb",
+      "unit": 7,
+      "lemma": "возражать",
+      "lemma_stressed": "возража́ть",
+      "pos": "verb",
+      "meaning_zh": "反对，反驳；（在对话中）回答，反问",
+      "textbook_note": "несов. // сов. возрази́ть (кому́-чему́, на что, про́тив кого́-чего́)；主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "возрази́ть",
+          "government": [
+            {
+              "pattern": "кому́-чему́",
+              "case": "dat",
+              "note_zh": "反驳某人"
+            },
+            {
+              "pattern": "про́тив чего́",
+              "case": "gen",
+              "note_zh": "反对某事"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p053",
+          "ru_stressed": "не возража́ть про́тив чего́",
+          "zh": "不反对某事",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_07",
+          "ru_stressed": "И тут ка́ждый из вас возрази́т: – Позво́льте, что́бы хорошо́ говори́ть на одно́м иностра́нном языке́ необходи́мо два, а то и три го́да! Ско́лько же вре́мени займёт изуче́ние второ́го языка́?",
+          "zh": "这时你们每个人都会反驳说：“请等一下，要说好一门外语就需要两三年！那学习第二门外语又得花多少时间呢？”",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_odnovremenno_adv",
+      "unit": 7,
+      "lemma": "одновременно",
+      "lemma_stressed": "одновре́менно",
+      "pos": "adv",
+      "meaning_zh": "同时",
+      "textbook_note": "[副] 主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p054",
+          "ru_stressed": "учи́ть два языка́ одновре́менно",
+          "zh": "同时学两门语言",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_08",
+          "ru_stressed": "Как мо́жно учи́ть францу́зский и англи́йский одновре́менно? А вдруг возни́кнет пу́таница, ка́ша в голове́, тогда́ и пе́рвый язы́к забу́дется!",
+          "zh": "怎么可能同时学法语和英语呢？万一产生混乱、脑子里乱成一锅粥，到头来连第一门语言也会忘掉！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_vozniknut_verb",
+      "unit": 7,
+      "lemma": "возникнуть",
+      "lemma_stressed": "возни́кнуть",
+      "pos": "verb",
+      "meaning_zh": "发生，产生；兴起；出现",
+      "textbook_note": "сов. // несов. возника́ть；主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "возника́ть",
+          "government": []
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p055",
+          "ru_stressed": "возни́кнет пу́таница",
+          "zh": "会产生混乱",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_08",
+          "ru_stressed": "Как мо́жно учи́ть францу́зский и англи́йский одновре́менно? А вдруг возни́кнет пу́таница, ка́ша в голове́, тогда́ и пе́рвый язы́к забу́дется!",
+          "zh": "怎么可能同时学法语和英语呢？万一产生混乱、脑子里乱成一锅粥，到头来连第一门语言也会忘掉！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_voznikat_verb",
+      "unit": 7,
+      "lemma": "возникать",
+      "lemma_stressed": "возника́ть",
+      "pos": "verb",
+      "meaning_zh": "发生，产生；兴起；出现",
+      "textbook_note": "несов. // сов. возни́кнуть；主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "возни́кнуть",
+          "government": []
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p056",
+          "ru_stressed": "возника́ют вопро́сы",
+          "zh": "出现问题",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_08",
+          "ru_stressed": "Как мо́жно учи́ть францу́зский и англи́йский одновре́менно? А вдруг возни́кнет пу́таница, ка́ша в голове́, тогда́ и пе́рвый язы́к забу́дется!",
+          "zh": "怎么可能同时学法语和英语呢？万一产生混乱、脑子里乱成一锅粥，到头来连第一门语言也会忘掉！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_putanitsa_noun",
+      "unit": 7,
+      "lemma": "путаница",
+      "lemma_stressed": "пу́таница",
+      "pos": "noun",
+      "meaning_zh": "杂乱无章，混乱",
+      "textbook_note": "[阴] 主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p057",
+          "ru_stressed": "возни́кнет пу́таница",
+          "zh": "产生混乱",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_08",
+          "ru_stressed": "Как мо́жно учи́ть францу́зский и англи́йский одновре́менно? А вдруг возни́кнет пу́таница, ка́ша в голове́, тогда́ и пе́рвый язы́к забу́дется!",
+          "zh": "怎么可能同时学法语和英语呢？万一产生混乱、脑子里乱成一锅粥，到头来连第一门语言也会忘掉！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_kasha_noun",
+      "unit": 7,
+      "lemma": "каша",
+      "lemma_stressed": "ка́ша",
+      "pos": "noun",
+      "meaning_zh": "粥，稀饭",
+      "textbook_note": "[阴] 主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p058",
+          "ru_stressed": "ка́ша в голове́",
+          "zh": "脑子里一锅粥，思路混乱",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_08",
+          "ru_stressed": "Как мо́жно учи́ть францу́зский и англи́йский одновре́менно? А вдруг возни́кнет пу́таница, ка́ша в голове́, тогда́ и пе́рвый язы́к забу́дется!",
+          "zh": "怎么可能同时学法语和英语呢？万一产生混乱、脑子里乱成一锅粥，到头来连第一门语言也会忘掉！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_zabytsya_verb",
+      "unit": 7,
+      "lemma": "забыться",
+      "lemma_stressed": "забы́ться",
+      "pos": "verb",
+      "meaning_zh": "被忘记；进入昏昏欲睡的状态；陷入沉思",
+      "textbook_note": "сов. // несов. забыва́ться；主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "забыва́ться",
+          "government": []
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p059",
+          "ru_stressed": "язы́к забу́дется",
+          "zh": "语言会被遗忘",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_08",
+          "ru_stressed": "Как мо́жно учи́ть францу́зский и англи́йский одновре́менно? А вдруг возни́кнет пу́таница, ка́ша в голове́, тогда́ и пе́рвый язы́к забу́дется!",
+          "zh": "怎么可能同时学法语和英语呢？万一产生混乱、脑子里乱成一锅粥，到头来连第一门语言也会忘掉！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_zabyvatsya_verb",
+      "unit": 7,
+      "lemma": "забываться",
+      "lemma_stressed": "забыва́ться",
+      "pos": "verb",
+      "meaning_zh": "被忘记；进入昏昏欲睡的状态；陷入沉思",
+      "textbook_note": "несов. // сов. забы́ться；主课文生词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "забы́ться",
+          "government": []
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p060",
+          "ru_stressed": "бы́стро забыва́ться",
+          "zh": "很快被遗忘",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_08",
+          "ru_stressed": "Как мо́жно учи́ть францу́зский и англи́йский одновре́менно? А вдруг возни́кнет пу́таница, ка́ша в голове́, тогда́ и пе́рвый язы́к забу́дется!",
+          "zh": "怎么可能同时学法语和英语呢？万一产生混乱、脑子里乱成一锅粥，到头来连第一门语言也会忘掉！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_logika_noun",
+      "unit": 7,
+      "lemma": "логика",
+      "lemma_stressed": "ло́гика",
+      "pos": "noun",
+      "meaning_zh": "逻辑；逻辑学",
+      "textbook_note": "[阴] 主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p061",
+          "ru_stressed": "своя́ ло́гика",
+          "zh": "自身的逻辑",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_09",
+          "ru_stressed": "Да, языки́ быва́ют ра́зные, и в ка́ждом из них своя́ ло́гика. Одна́ко о́чень мно́гие слова́ пришли́ в европе́йские языки́ из латы́ни и гре́ческого, поэ́тому на не́которых языка́х они́ звуча́т приме́рно одина́ково, а иногда́ и совсе́м оди́н в оди́н.",
+          "zh": "是的，语言各不相同，每种语言都有自己的逻辑。然而，许多词是从拉丁语和希腊语进入欧洲语言的，因此它们在几种语言里听起来大致相同，有时甚至一模一样。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_latyn_noun",
+      "unit": 7,
+      "lemma": "латынь",
+      "lemma_stressed": "латы́нь",
+      "pos": "noun",
+      "meaning_zh": "拉丁语",
+      "textbook_note": "[阴]〈口〉主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p062",
+          "ru_stressed": "прийти́ из латы́ни",
+          "zh": "源自拉丁语",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_09",
+          "ru_stressed": "Да, языки́ быва́ют ра́зные, и в ка́ждом из них своя́ ло́гика. Одна́ко о́чень мно́гие слова́ пришли́ в европе́йские языки́ из латы́ни и гре́ческого, поэ́тому на не́которых языка́х они́ звуча́т приме́рно одина́ково, а иногда́ и совсе́м оди́н в оди́н.",
+          "zh": "是的，语言各不相同，每种语言都有自己的逻辑。然而，许多词是从拉丁语和希腊语进入欧洲语言的，因此它们在几种语言里听起来大致相同，有时甚至一模一样。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_grecheskii_adj",
+      "unit": 7,
+      "lemma": "греческий",
+      "lemma_stressed": "гре́ческий",
+      "pos": "adj",
+      "meaning_zh": "希腊的，希腊人的",
+      "textbook_note": "主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p063",
+          "ru_stressed": "гре́ческий язы́к",
+          "zh": "希腊语",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_09",
+          "ru_stressed": "Да, языки́ быва́ют ра́зные, и в ка́ждом из них своя́ ло́гика. Одна́ко о́чень мно́гие слова́ пришли́ в европе́йские языки́ из латы́ни и гре́ческого, поэ́тому на не́которых языка́х они́ звуча́т приме́рно одина́ково, а иногда́ и совсе́м оди́н в оди́н.",
+          "zh": "是的，语言各不相同，每种语言都有自己的逻辑。然而，许多词是从拉丁语和希腊语进入欧洲语言的，因此它们在几种语言里听起来大致相同，有时甚至一模一样。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_odinakovo_adv",
+      "unit": 7,
+      "lemma": "одинаково",
+      "lemma_stressed": "одина́ково",
+      "pos": "adv",
+      "meaning_zh": "一样地，同样地",
+      "textbook_note": "[副] 主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p064",
+          "ru_stressed": "звуча́т приме́рно одина́ково",
+          "zh": "听起来大致相同",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_09",
+          "ru_stressed": "Да, языки́ быва́ют ра́зные, и в ка́ждом из них своя́ ло́гика. Одна́ко о́чень мно́гие слова́ пришли́ в европе́йские языки́ из латы́ни и гре́ческого, поэ́тому на не́которых языка́х они́ звуча́т приме́рно одина́ково, а иногда́ и совсе́м оди́н в оди́н.",
+          "zh": "是的，语言各不相同，每种语言都有自己的逻辑。然而，许多词是从拉丁语和希腊语进入欧洲语言的，因此它们在几种语言里听起来大致相同，有时甚至一模一样。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_obkhoditsya_verb",
+      "unit": 7,
+      "lemma": "обходиться",
+      "lemma_stressed": "обходи́ться",
+      "pos": "verb",
+      "meaning_zh": "（与 не 连用）没……就不能顺利进行；省去，不用",
+      "textbook_note": "несов. // сов. обойти́сь (без чего́)；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "обойти́сь",
+          "government": [
+            {
+              "pattern": "без чего́",
+              "case": "gen",
+              "note_zh": "不用……，离得开/离不开……"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p065",
+          "ru_stressed": "обходи́ться без чи́сел и родо́в",
+          "zh": "不需要数和性的变化",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_11",
+          "ru_stressed": "Коне́чно, существу́ет мно́го осо́бенностей, сло́жностей в изуче́нии кита́йского: иеро́глиф, произноше́ние... но кита́йская грамма́тика проста́, она́ обхо́дится без чи́сел и родо́в.",
+          "zh": "当然，学习汉语有许多特点和难点：汉字、发音……但汉语语法很简单，它不需要数和性的变化。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_oboitis_verb",
+      "unit": 7,
+      "lemma": "обойтись",
+      "lemma_stressed": "обойти́сь",
+      "pos": "verb",
+      "meaning_zh": "（与 не 连用）没……就不能顺利进行；省去，不用",
+      "textbook_note": "сов. // несов. обходи́ться (без чего́)；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "обходи́ться",
+          "government": [
+            {
+              "pattern": "без чего́",
+              "case": "gen",
+              "note_zh": "不用……，没有……也行"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p066",
+          "ru_stressed": "обойти́сь без словаря́",
+          "zh": "不用词典也行",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_11",
+          "ru_stressed": "Коне́чно, существу́ет мно́го осо́бенностей, сло́жностей в изуче́нии кита́йского: иеро́глиф, произноше́ние... но кита́йская грамма́тика проста́, она́ обхо́дится без чи́сел и родо́в.",
+          "zh": "当然，学习汉语有许多特点和难点：汉字、发音……但汉语语法很简单，它不需要数和性的变化。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_osvoit_verb",
+      "unit": 7,
+      "lemma": "освоить",
+      "lemma_stressed": "осво́ить",
+      "pos": "verb",
+      "meaning_zh": "学会，掌握；开发",
+      "textbook_note": "сов. // несов. осва́ивать；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "осва́ивать",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "掌握某事/某语言"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p067",
+          "ru_stressed": "осво́ить язы́к",
+          "zh": "掌握语言",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_12",
+          "ru_stressed": "Осво́ить его́ мо́жно, ведь с э́тим языко́м ежего́дно справля́ются миллио́ны люде́й.",
+          "zh": "掌握它是完全可能的，因为每年都有数百万人学好这门语言。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_osvaivat_verb",
+      "unit": 7,
+      "lemma": "осваивать",
+      "lemma_stressed": "осва́ивать",
+      "pos": "verb",
+      "meaning_zh": "学会，掌握；开发",
+      "textbook_note": "несов. // сов. осво́ить；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "осво́ить",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "掌握某事/开发"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p068",
+          "ru_stressed": "осва́ивать но́вый материа́л",
+          "zh": "掌握新材料",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_12",
+          "ru_stressed": "Осво́ить его́ мо́жно, ведь с э́тим языко́м ежего́дно справля́ются миллио́ны люде́й.",
+          "zh": "掌握它是完全可能的，因为每年都有数百万人学好这门语言。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_spravlyatsya_verb",
+      "unit": 7,
+      "lemma": "справляться",
+      "lemma_stressed": "справля́ться",
+      "pos": "verb",
+      "meaning_zh": "能完成，能胜任，应付得了",
+      "textbook_note": "несов. // сов. спра́виться (с чем или без доп.)；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "спра́виться",
+          "government": [
+            {
+              "pattern": "с чем",
+              "case": "ins",
+              "note_zh": "应付/胜任……"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p069",
+          "ru_stressed": "справля́ться с языко́м",
+          "zh": "应付/学好这门语言",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_12",
+          "ru_stressed": "Осво́ить его́ мо́жно, ведь с э́тим языко́м ежего́дно справля́ются миллио́ны люде́й.",
+          "zh": "掌握它是完全可能的，因为每年都有数百万人学好这门语言。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_spravitsya_verb",
+      "unit": 7,
+      "lemma": "справиться",
+      "lemma_stressed": "спра́виться",
+      "pos": "verb",
+      "meaning_zh": "能完成，能胜任，应付得了",
+      "textbook_note": "сов. // несов. справля́ться (с чем или без доп.)；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "справля́ться",
+          "government": [
+            {
+              "pattern": "с чем",
+              "case": "ins",
+              "note_zh": "胜任/克服……"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p070",
+          "ru_stressed": "спра́виться с тру́дностями",
+          "zh": "克服困难",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_12",
+          "ru_stressed": "Осво́ить его́ мо́жно, ведь с э́тим языко́м ежего́дно справля́ются миллио́ны люде́й.",
+          "zh": "掌握它是完全可能的，因为每年都有数百万人学好这门语言。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_million_noun",
+      "unit": 7,
+      "lemma": "миллион",
+      "lemma_stressed": "миллио́н",
+      "pos": "noun",
+      "meaning_zh": "百万",
+      "textbook_note": "[阳] 主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p071",
+          "ru_stressed": "миллио́ны люде́й",
+          "zh": "数百万人",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_12",
+          "ru_stressed": "Осво́ить его́ мо́жно, ведь с э́тим языко́м ежего́дно справля́ются миллио́ны люде́й.",
+          "zh": "掌握它是完全可能的，因为每年都有数百万人学好这门语言。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_ezhednevno_adv",
+      "unit": 7,
+      "lemma": "ежедневно",
+      "lemma_stressed": "ежедне́вно",
+      "pos": "adv",
+      "meaning_zh": "每天",
+      "textbook_note": "[副] 主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p072",
+          "ru_stressed": "занима́ться ежедне́вно",
+          "zh": "每天学习/练习",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_13",
+          "ru_stressed": "Языка́ми ну́жно занима́ться ежедне́вно. Ну́жно ка́ждый день повторя́ть пра́вила и учи́ть слова́, смотре́ть что́-то на изуча́емом языке́ и́ли слу́шать на нём пе́сни, чита́ть.",
+          "zh": "语言必须每天学习。要每天复习规则和背单词，用所学语言看点东西，或者听歌、阅读。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_rekomendovatsya_verb",
+      "unit": 7,
+      "lemma": "рекомендоваться",
+      "lemma_stressed": "рекомендова́ться",
+      "pos": "verb",
+      "meaning_zh": "被推荐；自我介绍",
+      "textbook_note": "несов. и сов.；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "biaspectual",
+          "aspect_pair": null,
+          "government": []
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p073",
+          "ru_stressed": "рекоменду́ется смотре́ть фи́льмы",
+          "zh": "建议看电影",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u07_p074",
+          "ru_stressed": "рекоменду́ется учи́ть наизу́сть",
+          "zh": "建议背诵",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_14",
+          "ru_stressed": "Та́кже рекоменду́ется учи́ть наизу́сть диало́ги и стихи́, они́ помо́гут нам запо́мнить уже́ гото́вые фра́зы, а не стро́ить их пото́м с нуля́.",
+          "zh": "同样建议背诵对话和诗歌，它们能帮我们记住现成的短语，而不必之后从零开始生造。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        },
+        {
+          "id": "u07_t1_15",
+          "ru_stressed": "Как и любо́й живо́й органи́зм, язы́к меня́ется и́зо дня в день. Что́бы идти́ в но́гу со вре́менем и не отстава́ть от совреме́нного языка́, рекоменду́ется смотре́ть фи́льмы, сериа́лы, чита́ть журна́лы и соцсе́ти.",
+          "zh": "像任何有生命的有机体一样，语言日新月异地变化着。为了与时俱进、不落后于现代语言，建议看电影、电视剧，阅读杂志和社交媒体。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_naizust_adv",
+      "unit": 7,
+      "lemma": "наизусть",
+      "lemma_stressed": "наизу́сть",
+      "pos": "adv",
+      "meaning_zh": "背，背诵",
+      "textbook_note": "[副] 主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p075",
+          "ru_stressed": "учи́ть наизу́сть диало́ги и стихи́",
+          "zh": "背诵对话和诗歌",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_14",
+          "ru_stressed": "Та́кже рекоменду́ется учи́ть наизу́сть диало́ги и стихи́, они́ помо́гут нам запо́мнить уже́ гото́вые фра́зы, а не стро́ить их пото́м с нуля́.",
+          "zh": "同样建议背诵对话和诗歌，它们能帮我们记住现成的短语，而不必之后从零开始生造。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_stroit_verb",
+      "unit": 7,
+      "lemma": "строить",
+      "lemma_stressed": "стро́ить",
+      "pos": "verb",
+      "meaning_zh": "建造；做出，构建",
+      "textbook_note": "несов.；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": null,
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "建造；构建（句子/短语）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p076",
+          "ru_stressed": "стро́ить фра́зы с нуля́",
+          "zh": "从零构建句子/短语",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_14",
+          "ru_stressed": "Та́кже рекоменду́ется учи́ть наизу́сть диало́ги и стихи́, они́ помо́гут нам запо́мнить уже́ гото́вые фра́зы, а не стро́ить их пото́м с нуля́.",
+          "zh": "同样建议背诵对话和诗歌，它们能帮我们记住现成的短语，而不必之后从零开始生造。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_organizm_noun",
+      "unit": 7,
+      "lemma": "организм",
+      "lemma_stressed": "органи́зм",
+      "pos": "noun",
+      "meaning_zh": "有机体，生物（体）；整个组织机构",
+      "textbook_note": "[阳] 主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p077",
+          "ru_stressed": "живо́й органи́зм",
+          "zh": "活的有机体",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_15",
+          "ru_stressed": "Как и любо́й живо́й органи́зм, язы́к меня́ется и́зо дня в день. Что́бы идти́ в но́гу со вре́менем и не отстава́ть от совреме́нного языка́, рекоменду́ется смотре́ть фи́льмы, сериа́лы, чита́ть журна́лы и соцсе́ти.",
+          "zh": "像任何有生命的有机体一样，语言日新月异地变化着。为了与时俱进、不落后于现代语言，建议看电影、电视剧，阅读杂志和社交媒体。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_menyatsya_verb",
+      "unit": 7,
+      "lemma": "меняться",
+      "lemma_stressed": "меня́ться",
+      "pos": "verb",
+      "meaning_zh": "改变，变更，变化",
+      "textbook_note": "несов. // сов. измени́ться и перемени́ться；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "измени́ться",
+          "government": []
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p078",
+          "ru_stressed": "язы́к меня́ется и́зо дня в день",
+          "zh": "语言日新月异地变化着",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_15",
+          "ru_stressed": "Как и любо́й живо́й органи́зм, язы́к меня́ется и́зо дня в день. Что́бы идти́ в но́гу со вре́менем и не отстава́ть от совреме́нного языка́, рекоменду́ется смотре́ть фи́льмы, сериа́лы, чита́ть журна́лы и соцсе́ти.",
+          "zh": "像任何有生命的有机体一样，语言日新月异地变化着。为了与时俱进、不落后于现代语言，建议看电影、电视剧，阅读杂志和社交媒体。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_izmenitsya_verb",
+      "unit": 7,
+      "lemma": "измениться",
+      "lemma_stressed": "измени́ться",
+      "pos": "verb",
+      "meaning_zh": "改变，变化",
+      "textbook_note": "сов. // несов. меня́ться；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "меня́ться",
+          "government": []
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p079",
+          "ru_stressed": "жизнь измени́лась",
+          "zh": "生活发生了变化",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_15",
+          "ru_stressed": "Как и любо́й живо́й органи́зм, язы́к меня́ется и́зо дня в день. Что́бы идти́ в но́гу со вре́менем и не отстава́ть от совреме́нного языка́, рекоменду́ется смотре́ть фи́льмы, сериа́лы, чита́ть журна́лы и соцсе́ти.",
+          "zh": "像任何有生命的有机体一样，语言日新月异地变化着。为了与时俱进、不落后于现代语言，建议看电影、电视剧，阅读杂志和社交媒体。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_peremenitsya_verb",
+      "unit": 7,
+      "lemma": "перемениться",
+      "lemma_stressed": "перемени́ться",
+      "pos": "verb",
+      "meaning_zh": "改变，变更，转变",
+      "textbook_note": "сов. // несов. меня́ться；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "меня́ться",
+          "government": []
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p080",
+          "ru_stressed": "пого́да перемени́лась",
+          "zh": "天气变了",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_15",
+          "ru_stressed": "Как и любо́й живо́й органи́зм, язы́к меня́ется и́зо дня в день. Что́бы идти́ в но́гу со вре́менем и не отстава́ть от совреме́нного языка́, рекоменду́ется смотре́ть фи́льмы, сериа́лы, чита́ть журна́лы и соцсе́ти.",
+          "zh": "像任何有生命的有机体一样，语言日新月异地变化着。为了与时俱进、不落后于现代语言，建议看电影、电视剧，阅读杂志和社交媒体。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_izo_dnya_v_den_phrase",
+      "unit": 7,
+      "lemma": "изо дня в день",
+      "lemma_stressed": "и́зо дня в день",
+      "pos": "phrase",
+      "meaning_zh": "逐日；连日，日复一日",
+      "textbook_note": "固定词组；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p081",
+          "ru_stressed": "меня́ется и́зо дня в день",
+          "zh": "日复一日地变化",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_15",
+          "ru_stressed": "Как и любо́й живо́й органи́зм, язы́к меня́ется и́зо дня в день. Что́бы идти́ в но́гу со вре́менем и не отстава́ть от совреме́нного языка́, рекоменду́ется смотре́ть фи́льмы, сериа́лы, чита́ть журна́лы и соцсе́ти.",
+          "zh": "像任何有生命的有机体一样，语言日新月异地变化着。为了与时俱进、不落后于现代语言，建议看电影、电视剧，阅读杂志和社交媒体。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_otstavat_verb",
+      "unit": 7,
+      "lemma": "отставать",
+      "lemma_stressed": "отстава́ть",
+      "pos": "verb",
+      "meaning_zh": "落在……后面；掉队；（钟表）走慢",
+      "textbook_note": "несов. // сов. отста́ть (от кого́-чего́)；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "отста́ть",
+          "government": [
+            {
+              "pattern": "от кого́-чего́",
+              "case": "gen",
+              "note_zh": "落后于某人/某事"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p082",
+          "ru_stressed": "не отстава́ть от совреме́нного языка́",
+          "zh": "不落后于现代语言",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_15",
+          "ru_stressed": "Как и любо́й живо́й органи́зм, язы́к меня́ется и́зо дня в день. Что́бы идти́ в но́гу со вре́менем и не отстава́ть от совреме́нного языка́, рекоменду́ется смотре́ть фи́льмы, сериа́лы, чита́ть журна́лы и соцсе́ти.",
+          "zh": "像任何有生命的有机体一样，语言日新月异地变化着。为了与时俱进、不落后于现代语言，建议看电影、电视剧，阅读杂志和社交媒体。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        },
+        {
+          "id": "u07_ex_01",
+          "ru_stressed": "Что́бы не отста́ть от подру́ги, Альбе́рт стал са́мым акти́вным чита́телем университе́тской библиоте́ки.",
+          "zh": "为了不落后于女友，阿尔伯特成了大学图书馆最活跃的读者。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 143,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_otstat_verb",
+      "unit": 7,
+      "lemma": "отстать",
+      "lemma_stressed": "отста́ть",
+      "pos": "verb",
+      "meaning_zh": "落在……后面；掉队；不再纠缠",
+      "textbook_note": "сов. // несов. отстава́ть (от кого́-чего́)；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "отстава́ть",
+          "government": [
+            {
+              "pattern": "от кого́-чего́",
+              "case": "gen",
+              "note_zh": "落后于某人/某事"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p083",
+          "ru_stressed": "отста́ть от подру́ги",
+          "zh": "落后于女友",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u07_p084",
+          "ru_stressed": "отста́ть от това́рищей",
+          "zh": "落后于同伴",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_01",
+          "ru_stressed": "Что́бы не отста́ть от подру́ги, Альбе́рт стал са́мым акти́вным чита́телем университе́тской библиоте́ки.",
+          "zh": "为了不落后于女友，阿尔伯特成了大学图书馆最活跃的读者。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 143,
+          "audio_path": null
+        },
+        {
+          "id": "u07_ex_02",
+          "ru_stressed": "В иску́сстве отста́нешь – не дого́нишь.",
+          "zh": "在艺术领域一旦掉队就追不上了。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 143,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_melodika_noun",
+      "unit": 7,
+      "lemma": "мелодика",
+      "lemma_stressed": "мело́дика",
+      "pos": "noun",
+      "meaning_zh": "旋律；旋律学；语调起伏",
+      "textbook_note": "[阴] 主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p085",
+          "ru_stressed": "привы́кнуть к мело́дике языка́",
+          "zh": "习惯语言的旋律感",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_16",
+          "ru_stressed": "Тако́й ме́тод помо́жет вам привы́кнуть к мело́дике языка́, пасси́вно вы́учить ряд слов и выраже́ний из живо́й ре́чи носи́телей.",
+          "zh": "这种方法能帮助你习惯语言的旋律感，被动地学会一系列来自母语者鲜活口语的词汇和表达。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_passivno_adv",
+      "unit": 7,
+      "lemma": "пассивно",
+      "lemma_stressed": "пасси́вно",
+      "pos": "adv",
+      "meaning_zh": "消极地，被动地",
+      "textbook_note": "[副] 主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p086",
+          "ru_stressed": "пасси́вно вы́учить ряд слов",
+          "zh": "被动地学会一系列单词",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_16",
+          "ru_stressed": "Тако́й ме́тод помо́жет вам привы́кнуть к мело́дике языка́, пасси́вно вы́учить ряд слов и выраже́ний из живо́й ре́чи носи́телей.",
+          "zh": "这种方法能帮助你习惯语言的旋律感，被动地学会一系列来自母语者鲜活口语的词汇和表达。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_ryad_noun",
+      "unit": 7,
+      "lemma": "ряд",
+      "lemma_stressed": "ряд",
+      "pos": "noun",
+      "meaning_zh": "一系列；许多；一排",
+      "textbook_note": "[阳] 主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p087",
+          "ru_stressed": "ряд слов и выраже́ний",
+          "zh": "一系列词语和表达",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_16",
+          "ru_stressed": "Тако́й ме́тод помо́жет вам привы́кнуть к мело́дике языка́, пасси́вно вы́учить ряд слов и выраже́ний из живо́й ре́чи носи́телей.",
+          "zh": "这种方法能帮助你习惯语言的旋律感，被动地学会一系列来自母语者鲜活口语的词汇和表达。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_vyrazhenie_noun",
+      "unit": 7,
+      "lemma": "выражение",
+      "lemma_stressed": "выраже́ние",
+      "pos": "noun",
+      "meaning_zh": "表达，表示；话语，说法；表情",
+      "textbook_note": "[中] 主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p088",
+          "ru_stressed": "ряд слов и выраже́ний",
+          "zh": "一系列词汇和表达",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_16",
+          "ru_stressed": "Тако́й ме́тод помо́жет вам привы́кнуть к мело́дике языка́, пасси́вно вы́учить ряд слов и выраже́ний из живо́й ре́чи носи́телей.",
+          "zh": "这种方法能帮助你习惯语言的旋律感，被动地学会一系列来自母语者鲜活口语的词汇和表达。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_ispravit_verb",
+      "unit": 7,
+      "lemma": "исправить",
+      "lemma_stressed": "испра́вить",
+      "pos": "verb",
+      "meaning_zh": "修理好，修复；修正，改正",
+      "textbook_note": "сов. // несов. исправля́ть (что)；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "исправля́ть",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "纠正/改正某事"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p089",
+          "ru_stressed": "испра́вить акце́нт",
+          "zh": "纠正口音",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u07_p090",
+          "ru_stressed": "испра́вить оши́бку",
+          "zh": "改正错误",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_17",
+          "ru_stressed": "Кро́ме того́, ме́тод помо́жет вам с фоне́тикой и испра́вит акце́нт.",
+          "zh": "此外，这种方法还有助于你的语音并纠正口音。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_ispravlyat_verb",
+      "unit": 7,
+      "lemma": "исправлять",
+      "lemma_stressed": "исправля́ть",
+      "pos": "verb",
+      "meaning_zh": "修理，修复；修正，改正",
+      "textbook_note": "несов. // сов. испра́вить (что)；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "испра́вить",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "纠正/改正某事"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p091",
+          "ru_stressed": "исправля́ть произноше́ние",
+          "zh": "纠正发音",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_17",
+          "ru_stressed": "Кро́ме того́, ме́тод помо́жет вам с фоне́тикой и испра́вит акце́нт.",
+          "zh": "此外，这种方法还有助于你的语音并纠正口音。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_aktsent_noun",
+      "unit": 7,
+      "lemma": "акцент",
+      "lemma_stressed": "акце́нт",
+      "pos": "noun",
+      "meaning_zh": "口音；重音",
+      "textbook_note": "[阳] 主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p092",
+          "ru_stressed": "испра́вить акце́нт",
+          "zh": "纠正口音",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u07_p093",
+          "ru_stressed": "говори́ть без акце́нта",
+          "zh": "说话没有口音",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_17",
+          "ru_stressed": "Кро́ме того́, ме́тод помо́жет вам с фоне́тикой и испра́вит акце́нт.",
+          "zh": "此外，这种方法还有助于你的语音并纠正口音。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_oblast_noun",
+      "unit": 7,
+      "lemma": "область",
+      "lemma_stressed": "о́бласть",
+      "pos": "noun",
+      "meaning_zh": "领域；部门；州",
+      "textbook_note": "[阴] 主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p094",
+          "ru_stressed": "из о́бласти культу́ры",
+          "zh": "文化领域",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u07_p095",
+          "ru_stressed": "в како́й о́бласти",
+          "zh": "在哪个领域",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_18",
+          "ru_stressed": "Оказа́лось, ка́ждый язы́к – э́то уника́льный и увлека́тельный мир. Поэ́тому вы мо́жете мно́гое узна́ть из о́бласти культу́ры, исто́рии, тради́ций и обы́чаев. Без зна́ний о культу́ре про́сто невозмо́жно!",
+          "zh": "事实证明，每门语言都是一个独特而迷人的世界。因此你可以了解许多文化、历史、传统与风俗领域的知识。没有文化知识简直不行！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        },
+        {
+          "id": "u07_ex_10",
+          "ru_stressed": "В како́й о́бласти вы бы хоте́ли сосредото́читься: грамма́тика, слова́рный запа́с, произноше́ние и́ли у́стная речь?",
+          "zh": "您想重点强化哪个领域：语法、词汇量、发音还是口语？",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 146,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_parallelnyi_adj",
+      "unit": 7,
+      "lemma": "параллельный",
+      "lemma_stressed": "паралле́льный",
+      "pos": "adj",
+      "meaning_zh": "〈数〉平行的；〈转〉并行的，同时的",
+      "textbook_note": "主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p096",
+          "ru_stressed": "паралле́льное увлече́ние",
+          "zh": "同时的兴趣爱好",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_19",
+          "ru_stressed": "Паралле́льное увлече́ние иску́сством, ку́хней и́ли исто́рией страны́ пока́жет вам хара́ктер языка́. Други́ми слова́ми, э́то позво́лит вам не то́лько лу́чше знать язы́к, но и мы́слить широко́ и быть бо́лее ги́бкими.",
+          "zh": "同时对一个国家的艺术、饮食或历史产生兴趣，会向你展现这门语言的性格。换句话说，这不仅能让你更好地掌握语言，还能让你思维开阔、更加灵活。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_myslit_verb",
+      "unit": 7,
+      "lemma": "мыслить",
+      "lemma_stressed": "мы́слить",
+      "pos": "verb",
+      "meaning_zh": "思维；思考",
+      "textbook_note": "несов.；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": null,
+          "government": []
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p097",
+          "ru_stressed": "мы́слить широко́",
+          "zh": "思维开阔",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_19",
+          "ru_stressed": "Паралле́льное увлече́ние иску́сством, ку́хней и́ли исто́рией страны́ пока́жет вам хара́ктер языка́. Други́ми слова́ми, э́то позво́лит вам не то́лько лу́чше знать язы́к, но и мы́слить широко́ и быть бо́лее ги́бкими.",
+          "zh": "同时对一个国家的艺术、饮食或历史产生兴趣，会向你展现这门语言的性格。换句话说，这不仅能让你更好地掌握语言，还能让你思维开阔、更加灵活。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_gibkii_adj",
+      "unit": 7,
+      "lemma": "гибкий",
+      "lemma_stressed": "ги́бкий",
+      "pos": "adj",
+      "meaning_zh": "柔软的；灵活的",
+      "textbook_note": "主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p098",
+          "ru_stressed": "быть бо́лее ги́бкими",
+          "zh": "变得更灵活",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_19",
+          "ru_stressed": "Паралле́льное увлече́ние иску́сством, ку́хней и́ли исто́рией страны́ пока́жет вам хара́ктер языка́. Други́ми слова́ми, э́то позво́лит вам не то́лько лу́чше знать язы́к, но и мы́слить широко́ и быть бо́лее ги́бкими.",
+          "zh": "同时对一个国家的艺术、饮食或历史产生兴趣，会向你展现这门语言的性格。换句话说，这不仅能让你更好地掌握语言，还能让你思维开阔、更加灵活。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_protsess_noun",
+      "unit": 7,
+      "lemma": "процесс",
+      "lemma_stressed": "проце́сс",
+      "pos": "noun",
+      "meaning_zh": "过程；程序",
+      "textbook_note": "[阳] 主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p099",
+          "ru_stressed": "дли́тельный и нелёгкий проце́сс",
+          "zh": "漫长而艰难的过程",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_20",
+          "ru_stressed": "В изуче́нии любо́го языка́, а уже́ тем бо́лее не́скольких сра́зу, гла́вное – терпе́ние. На́до поня́ть, что э́то проце́сс дли́тельный и нелёгкий.",
+          "zh": "在学习任何语言、尤其是同时学几门语言时，最重要的是耐心。必须明白这是一个漫长且不容易的过程。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_dlitelnyi_adj",
+      "unit": 7,
+      "lemma": "длительный",
+      "lemma_stressed": "дли́тельный",
+      "pos": "adj",
+      "meaning_zh": "长期的；持久的",
+      "textbook_note": "主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p100",
+          "ru_stressed": "дли́тельный проце́сс",
+          "zh": "长期的过程",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_20",
+          "ru_stressed": "В изуче́нии любо́го языка́, а уже́ тем бо́лее не́скольких сра́зу, гла́вное – терпе́ние. На́до поня́ть, что э́то проце́сс дли́тельный и нелёгкий.",
+          "zh": "在学习任何语言、尤其是同时学几门语言时，最重要的是耐心。必须明白这是一个漫长且不容易的过程。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_sdatsya_verb",
+      "unit": 7,
+      "lemma": "сдаться",
+      "lemma_stressed": "сда́ться",
+      "pos": "verb",
+      "meaning_zh": "投降，认输；（在困难面前）屈服",
+      "textbook_note": "сов. // несов. сдава́ться；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "сдава́ться",
+          "government": []
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p101",
+          "ru_stressed": "не сда́ться пе́ред тру́дностями",
+          "zh": "不在困难面前屈服",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_21",
+          "ru_stressed": "Са́мое гла́вное – не сдава́ться. Ка́ждый мо́жет стать полигло́том, и всем э́то по си́лам. По́мните: терпе́ние и труд всё перетру́т!",
+          "zh": "最重要的是不要放弃。每个人都可以成为通晓多国语言的人，这在所有人能力范围之内。记住：只要功夫深，铁杵磨成针！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_sdavatsya_verb",
+      "unit": 7,
+      "lemma": "сдаваться",
+      "lemma_stressed": "сдава́ться",
+      "pos": "verb",
+      "meaning_zh": "投降，认输；（在困难面前）屈服",
+      "textbook_note": "несов. // сов. сда́ться；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "сда́ться",
+          "government": []
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p102",
+          "ru_stressed": "не сдава́ться",
+          "zh": "不要放弃/不屈服",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_21",
+          "ru_stressed": "Са́мое гла́вное – не сдава́ться. Ка́ждый мо́жет стать полигло́том, и всем э́то по си́лам. По́мните: терпе́ние и труд всё перетру́т!",
+          "zh": "最重要的是不要放弃。每个人都可以成为通晓多国语言的人，这在所有人能力范围之内。记住：只要功夫深，铁杵磨成针！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_poliglot_noun",
+      "unit": 7,
+      "lemma": "полиглот",
+      "lemma_stressed": "полигло́т",
+      "pos": "noun",
+      "meaning_zh": "通晓多种语言的人",
+      "textbook_note": "[阳] 主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "animate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p103",
+          "ru_stressed": "стать полигло́том",
+          "zh": "成为通晓多门语言的人",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_21",
+          "ru_stressed": "Са́мое гла́вное – не сдава́ться. Ка́ждый мо́жет стать полигло́том, и всем э́то по си́лам. По́мните: терпе́ние и труд всё перетру́т!",
+          "zh": "最重要的是不要放弃。每个人都可以成为通晓多国语言的人，这在所有人能力范围之内。记住：只要功夫深，铁杵磨成针！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_pereteret_verb",
+      "unit": 7,
+      "lemma": "перетереть",
+      "lemma_stressed": "перетере́ть",
+      "pos": "verb",
+      "meaning_zh": "磨断，磨碎",
+      "textbook_note": "сов. // несов. перетира́ть (что)；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "перетира́ть",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "磨断/磨碎某物"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p104",
+          "ru_stressed": "терпе́ние и труд всё перетру́т",
+          "zh": "只要功夫深，铁杵磨成针",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_21",
+          "ru_stressed": "Са́мое гла́вное – не сдава́ться. Ка́ждый мо́жет стать полигло́том, и всем э́то по си́лам. По́мните: терпе́ние и труд всё перетру́т!",
+          "zh": "最重要的是不要放弃。每个人都可以成为通晓多国语言的人，这在所有人能力范围之内。记住：只要功夫深，铁杵磨成针！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_peretirat_verb",
+      "unit": 7,
+      "lemma": "перетирать",
+      "lemma_stressed": "перетира́ть",
+      "pos": "verb",
+      "meaning_zh": "磨断，磨碎",
+      "textbook_note": "несов. // сов. перетере́ть (что)；主课文生词（Book p.142）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "перетере́ть",
+          "government": [
+            {
+              "pattern": "что",
+              "case": "acc",
+              "note_zh": "磨断/磨碎某物"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p105",
+          "ru_stressed": "перетира́ть зерно́",
+          "zh": "磨碎谷物",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_21",
+          "ru_stressed": "Са́мое гла́вное – не сдава́ться. Ка́ждый мо́жет стать полигло́том, и всем э́то по си́лам. По́мните: терпе́ние и труд всё перетру́т!",
+          "zh": "最重要的是不要放弃。每个人都可以成为通晓多国语言的人，这在所有人能力范围之内。记住：只要功夫深，铁杵磨成针！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_davatsya_verb",
+      "unit": 7,
+      "lemma": "даваться",
+      "lemma_stressed": "дава́ться",
+      "pos": "verb",
+      "meaning_zh": "（某门学科/技能）学起来（容易/困难）；被掌握",
+      "textbook_note": "несов.；对话高频表达（Book p.136）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": null,
+          "government": [
+            {
+              "pattern": "кому́ как",
+              "case": "dat",
+              "note_zh": "对某人而言学起来怎么样"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p106",
+          "ru_stressed": "как тебе́ даётся ру́сский язы́к?",
+          "zh": "你的俄语学得怎么样？",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_02",
+          "ru_stressed": "– Приве́т, Ван Ся́о. У меня́ всё хорошо́, спаси́бо. Ну, как тебе́ даётся твой ру́сский язы́к?",
+          "zh": "——你好，王晓。我一切都好，谢谢。对了，你的俄语学得怎么样了？",
+          "source": "dialogue",
+          "speaker_gender": null,
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_dobitsya_verb",
+      "unit": 7,
+      "lemma": "добиться",
+      "lemma_stressed": "доби́ться",
+      "pos": "verb",
+      "meaning_zh": "取得，达到，争得",
+      "textbook_note": "сов. // несов. добива́ться (чего́)；对话替换词（Book p.136）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "добива́ться",
+          "government": [
+            {
+              "pattern": "чего́",
+              "case": "gen",
+              "note_zh": "取得某种成果/成功"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p107",
+          "ru_stressed": "доби́ться успе́ха",
+          "zh": "取得成功",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_alt_02",
+          "ru_stressed": "Есть ли каки́е-то успе́хи? Чего́-нибу́дь успе́ла доби́ться? Каки́х результа́тов удало́сь дости́гнуть?",
+          "zh": "有什么收获吗？取得什么进展了吗？取得了哪些成果？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_dobivatsya_verb",
+      "unit": 7,
+      "lemma": "добиваться",
+      "lemma_stressed": "добива́ться",
+      "pos": "verb",
+      "meaning_zh": "争取，力求达到",
+      "textbook_note": "несов. // сов. доби́ться (чего́)；对话替换词（Book p.136）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "доби́ться",
+          "government": [
+            {
+              "pattern": "чего́",
+              "case": "gen",
+              "note_zh": "争取/力求取得……"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p108",
+          "ru_stressed": "добива́ться высо́ких результа́тов",
+          "zh": "力求取得优异成绩",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_alt_02",
+          "ru_stressed": "Есть ли каки́е-то успе́хи? Чего́-нибу́дь успе́ла доби́ться? Каки́х результа́тов удало́сь дости́гнуть?",
+          "zh": "有什么收获吗？取得什么进展了吗？取得了哪些成果？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_dostignut_verb",
+      "unit": 7,
+      "lemma": "достигнуть",
+      "lemma_stressed": "дости́гнуть",
+      "pos": "verb",
+      "meaning_zh": "达到，取得（成就、结果）",
+      "textbook_note": "сов. // несов. достига́ть (чего́)；对话替换词（Book p.136）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "достига́ть",
+          "government": [
+            {
+              "pattern": "чего́",
+              "case": "gen",
+              "note_zh": "达到/取得……"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p109",
+          "ru_stressed": "дости́гнуть результа́тов",
+          "zh": "取得成果",
+          "audio_path": null,
+          "source": "dialogue"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_alt_02",
+          "ru_stressed": "Есть ли каки́е-то успе́хи? Чего́-нибу́дь успе́ла доби́ться? Каки́х результа́тов удало́сь дости́гнуть?",
+          "zh": "有什么收获吗？取得什么进展了吗？取得了哪些成果？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_dostigat_verb",
+      "unit": 7,
+      "lemma": "достигать",
+      "lemma_stressed": "достига́ть",
+      "pos": "verb",
+      "meaning_zh": "达到，取得",
+      "textbook_note": "несов. // сов. дости́гнуть (чего́)；对话替换词（Book p.136）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "дости́гнуть",
+          "government": [
+            {
+              "pattern": "чего́",
+              "case": "gen",
+              "note_zh": "达到/取得……"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p110",
+          "ru_stressed": "достига́ть це́ли",
+          "zh": "达到目标",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d1_alt_02",
+          "ru_stressed": "Есть ли каки́е-то успе́хи? Чего́-нибу́дь успе́ла доби́ться? Каки́х результа́тов удало́сь дости́гнуть?",
+          "zh": "有什么收获吗？取得什么进展了吗？取得了哪些成果？",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 136,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_tem_ne_menee_phrase",
+      "unit": 7,
+      "lemma": "тем не менее",
+      "lemma_stressed": "тем не ме́нее",
+      "pos": "phrase",
+      "meaning_zh": "然而，尽管如此",
+      "textbook_note": "Зада́ние 8 核心词组（Book p.140, p.143）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p111",
+          "ru_stressed": "тем не ме́нее, есть и други́е языки́",
+          "zh": "尽管如此，还有其他语言",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_03",
+          "ru_stressed": "Тем не ме́нее, в ми́ре есть и мно́го други́х интере́сных языко́в. Гора́здо лу́чше, когда́ лю́ди мо́гут изуча́ть ра́зные иностра́нные языки́.",
+          "zh": "尽管如此，世界上还有许多其他有趣的语言。如果人们能够学习不同的外语，那就更好了。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_kasha_v_golove_phrase",
+      "unit": 7,
+      "lemma": "каша в голове",
+      "lemma_stressed": "ка́ша в голове́",
+      "pos": "phrase",
+      "meaning_zh": "脑子里乱成一锅粥，思路混乱",
+      "textbook_note": "Зада́ние 8 核心词组（Book p.140, p.143）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p112",
+          "ru_stressed": "возни́кнет ка́ша в голове́",
+          "zh": "脑子里会乱成一锅粥",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_08",
+          "ru_stressed": "Как мо́жно учи́ть францу́зский и англи́йский одновре́менно? А вдруг возни́кнет пу́таница, ка́ша в голове́, тогда́ и пе́рвый язы́к забу́дется!",
+          "zh": "怎么可能同时学法语和英语呢？万一产生混乱、脑子里乱成一锅粥，到头来连第一门语言也会忘掉！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_odin_v_odin_phrase",
+      "unit": 7,
+      "lemma": "один в один",
+      "lemma_stressed": "оди́н в оди́н",
+      "pos": "phrase",
+      "meaning_zh": "一模一样，完全一样",
+      "textbook_note": "Зада́ние 8 核心词组（Book p.140, p.143）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p113",
+          "ru_stressed": "звуча́т совсе́м оди́н в оди́н",
+          "zh": "听起来完全一模一样",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_09",
+          "ru_stressed": "Да, языки́ быва́ют ра́зные, и в ка́ждом из них своя́ ло́гика. Одна́ко о́чень мно́гие слова́ пришли́ в европе́йские языки́ из латы́ни и гре́ческого, поэ́тому на не́которых языка́х они́ звуча́т приме́рно одина́ково, а иногда́ и совсе́м оди́н в оди́н.",
+          "zh": "是的，语言各不相同，每种语言都有自己的逻辑。然而，许多词是从拉丁语和希腊语进入欧洲语言的，因此它们在几种语言里听起来大致相同，有时甚至一模一样。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_idti_v_nogu_so_vremenem_phrase",
+      "unit": 7,
+      "lemma": "идти в ногу со временем",
+      "lemma_stressed": "идти́ в но́гу со вре́менем",
+      "pos": "phrase",
+      "meaning_zh": "与时俱进",
+      "textbook_note": "Зада́ние 8 核心词组（Book p.141, p.143）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p114",
+          "ru_stressed": "что́бы идти́ в но́гу со вре́менем",
+          "zh": "为了与时俱进",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_15",
+          "ru_stressed": "Как и любо́й живо́й органи́зм, язы́к меня́ется и́зо дня в день. Что́бы идти́ в но́гу со вре́менем и не отстава́ть от совреме́нного языка́, рекоменду́ется смотре́ть фи́льмы, сериа́лы, чита́ть журна́лы и соцсе́ти.",
+          "zh": "像任何有生命的有机体一样，语言日新月异地变化着。为了与时俱进、不落后于现代语言，建议看电影、电视剧，阅读杂志和社交媒体。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_po_silam_phrase",
+      "unit": 7,
+      "lemma": "по силам",
+      "lemma_stressed": "по си́лам",
+      "pos": "phrase",
+      "meaning_zh": "力所能及（кому́ (не) по си́лам）",
+      "textbook_note": "Зада́ние 8 核心词组（Book p.141, p.143）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p115",
+          "ru_stressed": "всем э́то по си́лам",
+          "zh": "这对大家来说都是力所能及的",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_21",
+          "ru_stressed": "Са́мое гла́вное – не сдава́ться. Ка́ждый мо́жет стать полигло́том, и всем э́то по си́лам. По́мните: терпе́ние и труд всё перетру́т!",
+          "zh": "最重要的是不要放弃。每个人都可以成为通晓多国语言的人，这在所有人能力范围之内。记住：只要功夫深，铁杵磨成针！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_s_nulya_phrase",
+      "unit": 7,
+      "lemma": "с нуля",
+      "lemma_stressed": "с нуля́",
+      "pos": "phrase",
+      "meaning_zh": "从零开始",
+      "textbook_note": "主课文与词义精讲高频表达（Book p.141, p.144）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p116",
+          "ru_stressed": "стро́ить с нуля́",
+          "zh": "从零构建",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u07_p117",
+          "ru_stressed": "начина́ть с нуля́",
+          "zh": "从零开始",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_14",
+          "ru_stressed": "Та́кже рекоменду́ется учи́ть наизу́сть диало́ги и стихи́, они́ помо́гут нам запо́мнить уже́ гото́вые фра́зы, а не стро́ить их пото́м с нуля́.",
+          "zh": "同样建议背诵对话和诗歌，它们能帮我们记住现成的短语，而不必之后从零开始生造。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        },
+        {
+          "id": "u07_ex_07",
+          "ru_stressed": "Они́ оказа́лись в тру́дной ситуа́ции, им пришло́сь всё начина́ть с нуля́.",
+          "zh": "他们陷入了困境，不得不一切从零开始。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 144,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_terpenie_noun",
+      "unit": 7,
+      "lemma": "терпение",
+      "lemma_stressed": "терпе́ние",
+      "pos": "noun",
+      "meaning_zh": "耐心，忍耐",
+      "textbook_note": "[中] 主课文重点词（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "n",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p118",
+          "ru_stressed": "гла́вное – терпе́ние",
+          "zh": "最重要的是耐心",
+          "audio_path": null,
+          "source": "text"
+        },
+        {
+          "id": "u07_p119",
+          "ru_stressed": "терпе́ние и труд всё перетру́т",
+          "zh": "只要功夫深，铁杵磨成针",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_20",
+          "ru_stressed": "В изуче́нии любо́го языка́, а уже́ тем бо́лее не́скольких сра́зу, гла́вное – терпе́ние. На́до поня́ть, что э́то проце́сс дли́тельный и нелёгкий.",
+          "zh": "在学习任何语言、尤其是同时学几门语言时，最重要的是耐心。必须明白这是一个漫长且不容易的过程。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        },
+        {
+          "id": "u07_t1_21",
+          "ru_stressed": "Са́мое гла́вное – не сдава́ться. Ка́ждый мо́жет стать полигло́том, и всем э́то по си́лам. По́мните: терпе́ние и труд всё перетру́т!",
+          "zh": "最重要的是不要放弃。每个人都可以成为通晓多国语言的人，这在所有人能力范围之内。记住：只要功夫深，铁杵磨成针！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_kazatsya_verb",
+      "unit": 7,
+      "lemma": "казаться",
+      "lemma_stressed": "каза́ться",
+      "pos": "verb",
+      "meaning_zh": "看起来，显得；似乎，好像；觉得，以为",
+      "textbook_note": "несов. // сов. показа́ться；Зада́ние 10 重点精讲动词（Book p.144）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "показа́ться",
+          "government": [
+            {
+              "pattern": "кем-чем / каки́м",
+              "case": "ins",
+              "note_zh": "看起来像……/显得……"
+            },
+            {
+              "pattern": "кому́",
+              "case": "dat",
+              "note_zh": "某人觉得/似乎（无人称）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p120",
+          "ru_stressed": "зада́ча каза́лась просто́й",
+          "zh": "任务看起来很简单",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u07_p121",
+          "ru_stressed": "мне ка́жется, что...",
+          "zh": "我觉得……",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_d2_05",
+          "ru_stressed": "– А мне ка́жется, что ру́сский язы́к не так тру́ден, как об э́том говоря́т.",
+          "zh": "——而我觉得，俄语并不像人们说的那么难。",
+          "source": "dialogue",
+          "speaker_gender": "m",
+          "page_num": 137,
+          "audio_path": null
+        },
+        {
+          "id": "u07_d2_08",
+          "ru_stressed": "– Ну вот ви́дишь, а мне ка́жется, что кита́йский язы́к не так тру́ден, как об э́том говоря́т.",
+          "zh": "——你看吧，而我觉得汉语并不像人们说的那么难。",
+          "source": "dialogue",
+          "speaker_gender": "f",
+          "page_num": 137,
+          "audio_path": null
+        },
+        {
+          "id": "u07_ex_03",
+          "ru_stressed": "Зада́ча каза́лась просто́й, а сего́дня она́ показа́лась мне гру́стной.",
+          "zh": "这道题看起来很简单；而今天她显得有些忧伤。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 144,
+          "audio_path": null
+        },
+        {
+          "id": "u07_ex_04",
+          "ru_stressed": "Мне ка́жется, что всё идёт хорошо́.",
+          "zh": "我觉得一切进展顺利。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 144,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_pokazatsya_verb",
+      "unit": 7,
+      "lemma": "показаться",
+      "lemma_stressed": "показа́ться",
+      "pos": "verb",
+      "meaning_zh": "看起来，显得；似乎，觉得；出现",
+      "textbook_note": "сов. // несов. каза́ться；Зада́ние 10 重点精讲动词（Book p.144）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "каза́ться",
+          "government": [
+            {
+              "pattern": "кому́ каки́м",
+              "case": "ins",
+              "note_zh": "在某人看来显得……"
+            },
+            {
+              "pattern": "кому́",
+              "case": "dat",
+              "note_zh": "某人突然觉得（无人称）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p122",
+          "ru_stressed": "показа́лась мне гру́стной",
+          "zh": "在我看来显得很难过",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u07_p123",
+          "ru_stressed": "ей снача́ла показа́лось",
+          "zh": "她起初觉得",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_03",
+          "ru_stressed": "Зада́ча каза́лась просто́й, а сего́дня она́ показа́лась мне гру́стной.",
+          "zh": "这道题看起来很简单；而今天她显得有些忧伤。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 144,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_okazyvatsya_verb",
+      "unit": 7,
+      "lemma": "оказываться",
+      "lemma_stressed": "ока́зываться",
+      "pos": "verb",
+      "meaning_zh": "原来是；结果是；发现有；来到，处于",
+      "textbook_note": "несов. // сов. оказа́ться；Зада́ние 10 重点精讲动词（Book p.144）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "оказа́ться",
+          "government": [
+            {
+              "pattern": "кем-чем / каки́м",
+              "case": "ins",
+              "note_zh": "原来是……"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p124",
+          "ru_stressed": "вы, ока́зывается, давно́ знако́мы",
+          "zh": "原来你们早就认识",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_06",
+          "ru_stressed": "Вы с ним, ока́зывается, давно́ знако́мы.",
+          "zh": "原来您和他早就认识啊。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 144,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_okazatsya_verb",
+      "unit": 7,
+      "lemma": "оказаться",
+      "lemma_stressed": "оказа́ться",
+      "pos": "verb",
+      "meaning_zh": "原来是；结果是；发现有；来到，处于",
+      "textbook_note": "сов. // несов. ока́зываться；Зада́ние 10 重点精讲动词（Book p.144）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "ока́зываться",
+          "government": [
+            {
+              "pattern": "кем-чем / каки́м",
+              "case": "ins",
+              "note_zh": "原来是/结果是……"
+            },
+            {
+              "pattern": "где",
+              "case": "pre",
+              "note_zh": "来到某处/处于某种境地"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p125",
+          "ru_stressed": "оказа́лся лётчиком",
+          "zh": "原来是个飞行员",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u07_p126",
+          "ru_stressed": "оказа́лись в тру́дной ситуа́ции",
+          "zh": "陷入了困境",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_18",
+          "ru_stressed": "Оказа́лось, ка́ждый язы́к – э́то уника́льный и увлека́тельный мир. Поэ́тому вы мо́жете мно́гое узна́ть из о́бласти культу́ры, исто́рии, тради́ций и обы́чаев. Без зна́ний о культу́ре про́сто невозмо́жно!",
+          "zh": "事实证明，每门语言都是一个独特而迷人的世界。因此你可以了解许多文化、历史、传统与风俗领域的知识。没有文化知识简直不行！",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        },
+        {
+          "id": "u07_ex_05",
+          "ru_stressed": "Он оказа́лся лётчиком, а вся э́та исто́рия оказа́лась глу́пым вздо́ром!",
+          "zh": "结果他原来是个飞行员，而整件事纯属一派胡言！",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 144,
+          "audio_path": null
+        },
+        {
+          "id": "u07_ex_07",
+          "ru_stressed": "Они́ оказа́лись в тру́дной ситуа́ции, им пришло́сь всё начина́ть с нуля́.",
+          "zh": "他们陷入了困境，不得不一切从零开始。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 144,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_sotsset_noun",
+      "unit": 7,
+      "lemma": "соцсеть",
+      "lemma_stressed": "соцсе́ть",
+      "pos": "noun",
+      "meaning_zh": "社交网络，社交媒体",
+      "textbook_note": "[阴] 主课文词汇（Book p.141）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "f",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p127",
+          "ru_stressed": "чита́ть журна́лы и соцсе́ти",
+          "zh": "看杂志和社交媒体",
+          "audio_path": null,
+          "source": "text"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_15",
+          "ru_stressed": "Как и любо́й живо́й органи́зм, язы́к меня́ется и́зо дня в день. Что́бы идти́ в но́гу со вре́менем и не отстава́ть от совреме́нного языка́, рекоменду́ется смотре́ть фи́льмы, сериа́лы, чита́ть журна́лы и соцсе́ти.",
+          "zh": "像任何有生命的有机体一样，语言日新月异地变化着。为了与时俱进、不落后于现代语言，建议看电影、电视剧，阅读杂志和社交媒体。",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 141,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_vladet_verb",
+      "unit": 7,
+      "lemma": "владеть",
+      "lemma_stressed": "владе́ть",
+      "pos": "verb",
+      "meaning_zh": "掌握，精通；拥有",
+      "textbook_note": "несов. (чем)；文化专栏重点动词（Book p.147）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": null,
+          "government": [
+            {
+              "pattern": "чем",
+              "case": "ins",
+              "note_zh": "精通/掌握（某种语言）"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p128",
+          "ru_stressed": "владе́ть други́м языко́м",
+          "zh": "掌握另一门语言",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_13",
+          "ru_stressed": "Владе́ть други́м языко́м – э́то как име́ть втору́ю ду́шу.",
+          "zh": "掌握另一门语言，就如同拥有第二个灵魂。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 147,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_iskusstvennyi_intellekt_phrase",
+      "unit": 7,
+      "lemma": "искусственный интеллект",
+      "lemma_stressed": "иску́сственный интелле́кт",
+      "pos": "phrase",
+      "meaning_zh": "人工智能",
+      "textbook_note": "Зада́ние 15 核心词组（Book p.146）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p129",
+          "ru_stressed": "с по́мощью иску́сственного интелле́кта",
+          "zh": "借助人工智能",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_09",
+          "ru_stressed": "Я изуча́ю ру́сский язы́к и ищу́ спо́собы улу́чшить свои́ зна́ния. Как иску́сственный интелле́кт мо́жет мне помо́чь?",
+          "zh": "我正在学俄语，并寻找提高自己知识水平的方法。人工智能能如何帮我？",
+          "source": "exercise",
+          "speaker_gender": "f",
+          "page_num": 146,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_slovarnyi_zapas_phrase",
+      "unit": 7,
+      "lemma": "словарный запас",
+      "lemma_stressed": "слова́рный запа́с",
+      "pos": "phrase",
+      "meaning_zh": "词汇量",
+      "textbook_note": "Зада́ние 15 核心词组（Book p.146）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p130",
+          "ru_stressed": "бога́тый слова́рный запа́с",
+          "zh": "丰富的词汇量",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_10",
+          "ru_stressed": "В како́й о́бласти вы бы хоте́ли сосредото́читься: грамма́тика, слова́рный запа́с, произноше́ние и́ли у́стная речь?",
+          "zh": "您想重点强化哪个领域：语法、词汇量、发音还是口语？",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 146,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_ustnaya_rech_phrase",
+      "unit": 7,
+      "lemma": "устная речь",
+      "lemma_stressed": "у́стная речь",
+      "pos": "phrase",
+      "meaning_zh": "口头语，口语",
+      "textbook_note": "Зада́ние 15 核心词组（Book p.146）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p131",
+          "ru_stressed": "развива́ть у́стную речь",
+          "zh": "提高口语表达",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_10",
+          "ru_stressed": "В како́й о́бласти вы бы хоте́ли сосредото́читься: грамма́тика, слова́рный запа́с, произноше́ние и́ли у́стная речь?",
+          "zh": "您想重点强化哪个领域：语法、词汇量、发音还是口语？",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 146,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_navyk_noun",
+      "unit": 7,
+      "lemma": "навык",
+      "lemma_stressed": "на́вык",
+      "pos": "noun",
+      "meaning_zh": "技能，技巧，熟练习惯",
+      "textbook_note": "[阳] Зада́ние 15 重点词（Book p.146）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "noun": {
+          "gender": "m",
+          "animacy": "inanimate"
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p132",
+          "ru_stressed": "улу́чшить свои́ на́выки",
+          "zh": "提高自己的技能",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_12",
+          "ru_stressed": "Я бу́ду изуча́ть ру́сский язы́к с по́мощью ИИ́ и наде́юсь бы́стро улу́чшить свои́ на́выки.",
+          "zh": "我将借助人工智能学习俄语，希望能迅速提高自己的技能。",
+          "source": "exercise",
+          "speaker_gender": "f",
+          "page_num": 146,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_povelitelnoe_naklonenie_phrase",
+      "unit": 7,
+      "lemma": "повелительное наклонение",
+      "lemma_stressed": "повели́тельное наклоне́ние",
+      "pos": "phrase",
+      "meaning_zh": "命令式",
+      "textbook_note": "语法核心术语（Book pp.148-152）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p133",
+          "ru_stressed": "глаго́л в повели́тельном наклоне́нии",
+          "zh": "命令式动词",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": "u07_pridatochnoe_izyasnitelnoe_phrase",
+      "unit": 7,
+      "lemma": "придаточное изъяснительное",
+      "lemma_stressed": "прида́точное изъясни́тельное",
+      "pos": "phrase",
+      "meaning_zh": "说明从句",
+      "textbook_note": "语法核心术语（Book pp.152-156）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p134",
+          "ru_stressed": "прида́точное изъясни́тельное с сою́зом что",
+          "zh": "带连接词 что 的说明从句",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_14",
+          "ru_stressed": "Преподава́тель сказа́л, что́бы все бы́ли на собра́нии.",
+          "zh": "老师说要所有人都到会。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 153,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_zhelatelno_adv",
+      "unit": 7,
+      "lemma": "желательно",
+      "lemma_stressed": "жела́тельно",
+      "pos": "adv",
+      "meaning_zh": "最好，希望",
+      "textbook_note": "说明从句谓语副词（Book p.153, p.155）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p135",
+          "ru_stressed": "жела́тельно, что́бы...",
+          "zh": "最好……",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_17",
+          "ru_stressed": "Жела́тельно, что́бы все студе́нты хорошо́ вы́учили э́ти стихи́.",
+          "zh": "希望所有学生都能把这些诗背熟。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 155,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_neobkhodimo_adv",
+      "unit": 7,
+      "lemma": "необходимо",
+      "lemma_stressed": "необходи́мо",
+      "pos": "adv",
+      "meaning_zh": "必须，必要",
+      "textbook_note": "说明从句谓语副词（Book p.153, p.155）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p136",
+          "ru_stressed": "необходи́мо, что́бы...",
+          "zh": "必须……",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_t1_07",
+          "ru_stressed": "И тут ка́ждый из вас возрази́т: – Позво́льте, что́бы хорошо́ говори́ть на одно́м иностра́нном языке́ необходи́мо два, а то и три го́да! Ско́лько же вре́мени займёт изуче́ние второ́го языка́?",
+          "zh": "这时你们每个人都会反驳说：“请等一下，要说好一门外语就需要两三年！那学习第二门外语又得花多少时间呢？”",
+          "source": "text",
+          "speaker_gender": null,
+          "page_num": 140,
+          "audio_path": null
+        },
+        {
+          "id": "u07_ex_18",
+          "ru_stressed": "Необходи́мо, что́бы врач прие́хал сейча́с же.",
+          "zh": "必须让医生马上过来。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 155,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_prisutstvovat_verb",
+      "unit": 7,
+      "lemma": "присутствовать",
+      "lemma_stressed": "прису́тствовать",
+      "pos": "verb",
+      "meaning_zh": "出席，在场",
+      "textbook_note": "несов. (на чём)；语法练习高频动词（Book pp.154-155）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": null,
+          "government": [
+            {
+              "pattern": "на чём",
+              "case": "pre",
+              "note_zh": "出席某会议/活动"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p137",
+          "ru_stressed": "прису́тствовать на собра́нии",
+          "zh": "出席会议",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_19",
+          "ru_stressed": "Нам сообщи́ли, что́бы за́втра мы прису́тствовали на институ́тском собра́нии.",
+          "zh": "通知我们明天要出席学院大会。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 155,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_predupredit_verb",
+      "unit": 7,
+      "lemma": "предупредить",
+      "lemma_stressed": "предупреди́ть",
+      "pos": "verb",
+      "meaning_zh": "警告，提醒；预先通知",
+      "textbook_note": "сов. // несов. предупрежда́ть (кого́ о чём)；语法重点动词（Book pp.152-155）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "предупрежда́ть",
+          "government": [
+            {
+              "pattern": "кого́ о чём",
+              "case": "acc",
+              "note_zh": "预先通知/提醒某人"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p138",
+          "ru_stressed": "предупреди́ть кого́-ли́бо",
+          "zh": "预先通知某人",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_20",
+          "ru_stressed": "По́сле у́жина Ни́на позвони́ла мне и напо́мнила, что у нас на за́втра биле́ты в консервато́рию. Я предупреди́л её, что не смогу́ пойти́ на конце́рт.",
+          "zh": "晚饭后妮娜给我打来电话，提醒我明天我们有音乐学院的门票。我提前告诉她我去不了音乐会了。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 155,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_preduprezhdat_verb",
+      "unit": 7,
+      "lemma": "предупреждать",
+      "lemma_stressed": "предупрежда́ть",
+      "pos": "verb",
+      "meaning_zh": "警告，提醒；预先通知",
+      "textbook_note": "несов. // сов. предупреди́ть (кого́ о чём)；语法重点动词（Book p.152）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "предупреди́ть",
+          "government": [
+            {
+              "pattern": "кого́ о чём",
+              "case": "acc",
+              "note_zh": "警告/提醒某人"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p139",
+          "ru_stressed": "предупрежда́ть об опа́сности",
+          "zh": "警告有危险",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_20",
+          "ru_stressed": "По́сле у́жина Ни́на позвони́ла мне и напо́мнила, что у нас на за́втра биле́ты в консервато́рию. Я предупреди́л её, что не смогу́ пойти́ на конце́рт.",
+          "zh": "晚饭后妮娜给我打来电话，提醒我明天我们有音乐学院的门票。我提前告诉她我去不了音乐会了。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 155,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_napomnit_verb",
+      "unit": 7,
+      "lemma": "напомнить",
+      "lemma_stressed": "напо́мнить",
+      "pos": "verb",
+      "meaning_zh": "提醒；使想起",
+      "textbook_note": "сов. // несов. напомина́ть (кому́ о чём)；语法重点动词（Book pp.154-155）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "напомина́ть",
+          "government": [
+            {
+              "pattern": "кому́ о чём",
+              "case": "dat",
+              "note_zh": "提醒某人某事"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p140",
+          "ru_stressed": "напо́мнить о биле́тах",
+          "zh": "提醒有关门票的事",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_20",
+          "ru_stressed": "По́сле у́жина Ни́на позвони́ла мне и напо́мнила, что у нас на за́втра биле́ты в консервато́рию. Я предупреди́л её, что не смогу́ пойти́ на конце́рт.",
+          "zh": "晚饭后妮娜给我打来电话，提醒我明天我们有音乐学院的门票。我提前告诉她我去不了音乐会了。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 155,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_napominat_verb",
+      "unit": 7,
+      "lemma": "напоминать",
+      "lemma_stressed": "напомина́ть",
+      "pos": "verb",
+      "meaning_zh": "提醒；使想起",
+      "textbook_note": "несов. // сов. напо́мнить (кому́ о чём)；语法重点动词（Book p.152）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "напо́мнить",
+          "government": [
+            {
+              "pattern": "кому́ о чём",
+              "case": "dat",
+              "note_zh": "提醒某人某事"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p141",
+          "ru_stressed": "напомина́ть, что́бы...",
+          "zh": "提醒以便……",
+          "audio_path": null,
+          "source": "grammar"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_20",
+          "ru_stressed": "По́сле у́жина Ни́на позвони́ла мне и напо́мнила, что у нас на за́втра биле́ты в консервато́рию. Я предупреди́л её, что не смогу́ пойти́ на конце́рт.",
+          "zh": "晚饭后妮娜给我打来电话，提醒我明天我们有音乐学院的门票。我提前告诉她我去不了音乐会了。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 155,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_nameknut_verb",
+      "unit": 7,
+      "lemma": "намекнуть",
+      "lemma_stressed": "намекну́ть",
+      "pos": "verb",
+      "meaning_zh": "暗示，示意",
+      "textbook_note": "сов. // несов. намека́ть (кому́ на что)；语法练习动词（Book p.155）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "намека́ть",
+          "government": [
+            {
+              "pattern": "кому́ на что",
+              "case": "dat",
+              "note_zh": "向某人暗示……"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p142",
+          "ru_stressed": "намекну́ла мне, что́бы я верну́л слова́рь",
+          "zh": "暗示我把词典还回去",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_21",
+          "ru_stressed": "Све́та намекну́ла мне, что́бы я верну́л ей слова́рь.",
+          "zh": "斯维塔暗示我把词典还给她。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 155,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_namekat_verb",
+      "unit": 7,
+      "lemma": "намекать",
+      "lemma_stressed": "намека́ть",
+      "pos": "verb",
+      "meaning_zh": "暗示，示意",
+      "textbook_note": "несов. // сов. намекну́ть (кому́ на что)；语法练习动词（Book p.155）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "намекну́ть",
+          "government": [
+            {
+              "pattern": "кому́ на что",
+              "case": "dat",
+              "note_zh": "向某人暗示……"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p143",
+          "ru_stressed": "намека́ть на что́-ли́бо",
+          "zh": "暗示某事",
+          "audio_path": null,
+          "source": "wordlist"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_21",
+          "ru_stressed": "Све́та намекну́ла мне, что́бы я верну́л ей слова́рь.",
+          "zh": "斯维塔暗示我把词典还给她。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 155,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_poobeshchat_verb",
+      "unit": 7,
+      "lemma": "пообещать",
+      "lemma_stressed": "пообеща́ть",
+      "pos": "verb",
+      "meaning_zh": "答应，承诺，保证",
+      "textbook_note": "сов. // несов. обеща́ть (кому́ что / сде́лать что)；语法练习动词（Book pp.154-155）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "pf",
+          "aspect_pair": "обеща́ть",
+          "government": [
+            {
+              "pattern": "кому́ что",
+              "case": "dat",
+              "note_zh": "向某人承诺"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p144",
+          "ru_stressed": "пообеща́ла вы́полнить про́сьбу",
+          "zh": "承诺履行请求",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_22",
+          "ru_stressed": "Она́ пообеща́ла мне, что вы́полнит мою́ про́сьбу.",
+          "zh": "她向我承诺会满足我的请求。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 155,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_obeshchat_verb",
+      "unit": 7,
+      "lemma": "обещать",
+      "lemma_stressed": "обеща́ть",
+      "pos": "verb",
+      "meaning_zh": "答应，承诺，保证",
+      "textbook_note": "несов. и сов. // сов. пообеща́ть；语法练习动词（Book p.154）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": {
+        "verb": {
+          "aspect": "impf",
+          "aspect_pair": "пообеща́ть",
+          "government": [
+            {
+              "pattern": "кому́ что",
+              "case": "dat",
+              "note_zh": "答应某人"
+            }
+          ]
+        }
+      },
+      "phrases": [
+        {
+          "id": "u07_p145",
+          "ru_stressed": "обеща́ла зайти́ ко мне",
+          "zh": "答应来找我",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_22",
+          "ru_stressed": "Она́ пообеща́ла мне, что вы́полнит мою́ про́сьбу.",
+          "zh": "她向我承诺会满足我的请求。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 155,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_uverennyi_adj",
+      "unit": 7,
+      "lemma": "уверенный",
+      "lemma_stressed": "уве́ренный",
+      "pos": "adj",
+      "meaning_zh": "确信的，有把握的，自信的",
+      "textbook_note": "短尾 уве́рен + что；语法重点词（Book p.153, p.156）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p146",
+          "ru_stressed": "абсолю́тно уве́рен, что...",
+          "zh": "绝对确信……",
+          "audio_path": null,
+          "source": "exercise"
+        },
+        {
+          "id": "u07_p147",
+          "ru_stressed": "быть уве́ренной в произноше́нии",
+          "zh": "对发音有把握",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_23",
+          "ru_stressed": "По-ви́димому, вы не о́чень дово́льны, что так получи́лось. Но я абсолю́тно уве́рен, что всё нала́дится.",
+          "zh": "看来你们对事情变成这样不太满意。但我绝对相信一切都会好起来的。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 156,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_dovolnyi_adj",
+      "unit": 7,
+      "lemma": "довольный",
+      "lemma_stressed": "дово́льный",
+      "pos": "adj",
+      "meaning_zh": "满意的，高兴的",
+      "textbook_note": "短尾 дово́лен (чем / что)；语法重点词（Book p.153, p.156）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p148",
+          "ru_stressed": "не о́чень дово́льны, что...",
+          "zh": "不太满意……",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_23",
+          "ru_stressed": "По-ви́димому, вы не о́чень дово́льны, что так получи́лось. Но я абсолю́тно уве́рен, что всё нала́дится.",
+          "zh": "看来你们对事情变成这样不太满意。但我绝对相信一切都会好起来的。",
+          "source": "exercise",
+          "speaker_gender": null,
+          "page_num": 156,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_vinovatyi_adj",
+      "unit": 7,
+      "lemma": "виноватый",
+      "lemma_stressed": "винова́тый",
+      "pos": "adj",
+      "meaning_zh": "有过错的，内疚的，负有责任的",
+      "textbook_note": "短尾 винова́т + что；语法重点词（Book p.153, p.156）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p149",
+          "ru_stressed": "я винова́т, что...",
+          "zh": "我有错，因为……",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_24",
+          "ru_stressed": "Прости́те, э́то я винова́т, что опозда́л; и я о́чень благода́рен вам за по́мощь.",
+          "zh": "对不起，迟到是我的错；我也非常感谢您的帮助。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 156,
+          "audio_path": null
+        }
+      ]
+    },
+    {
+      "id": "u07_blagodarnyi_adj",
+      "unit": 7,
+      "lemma": "благодарный",
+      "lemma_stressed": "благода́рный",
+      "pos": "adj",
+      "meaning_zh": "感激的，感谢的",
+      "textbook_note": "短尾 благода́рен (кому́ за что / что)；语法重点词（Book p.153）",
+      "audio_path": null,
+      "morphology_verified": false,
+      "morphology": null,
+      "phrases": [
+        {
+          "id": "u07_p150",
+          "ru_stressed": "благода́рен вам за по́мощь",
+          "zh": "感谢您的帮助",
+          "audio_path": null,
+          "source": "exercise"
+        }
+      ],
+      "examples": [
+        {
+          "id": "u07_ex_24",
+          "ru_stressed": "Прости́те, э́то я винова́т, что опозда́л; и я о́чень благода́рен вам за по́мощь.",
+          "zh": "对不起，迟到是我的错；我也非常感谢您的帮助。",
+          "source": "exercise",
+          "speaker_gender": "m",
+          "page_num": 156,
+          "audio_path": null
+        }
+      ]
+    }
+  ]
+}
