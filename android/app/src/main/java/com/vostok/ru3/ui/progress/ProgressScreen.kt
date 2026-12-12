@@ -1,5 +1,11 @@
 package com.vostok.ru3.ui.progress
 
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -14,15 +20,24 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.VolumeUp
+import androidx.compose.material.icons.automirrored.outlined.ArrowForward
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontFamily
@@ -33,10 +48,14 @@ import androidx.compose.ui.unit.sp
 import com.vostok.ru3.BuildConfig
 import com.vostok.ru3.ui.ProgressUiState
 import com.vostok.ru3.ui.VostokUiCallbacks
+import com.vostok.ru3.ui.WordMasteryLevel
+import com.vostok.ru3.ui.components.EditorialMotion
 import com.vostok.ru3.ui.components.EditorialProgressBar
 import com.vostok.ru3.ui.components.EditorialSectionHeader
 import com.vostok.ru3.ui.components.PageHeading
+import com.vostok.ru3.ui.components.SectionTabs
 import com.vostok.ru3.ui.components.StressedRussianText
+import com.vostok.ru3.ui.components.editorialPressScale
 import com.vostok.ru3.ui.components.posLabelZh
 
 @Composable
@@ -103,6 +122,113 @@ fun ProgressScreen(
                     }
                 }
             }
+
+        EditorialSectionHeader(
+            title = "各掌握水平词表",
+            trailing = "点击词条查详情"
+        )
+
+        val levels = WordMasteryLevel.entries
+        var selectedLevelIdx by rememberSaveable { mutableIntStateOf(0) }
+        var showAllForLevel by remember(selectedLevelIdx) { mutableStateOf(false) }
+        val activeLevel = levels[selectedLevelIdx.coerceIn(levels.indices)]
+        val activeItems = state.wordsByLevel[activeLevel].orEmpty()
+
+        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            SectionTabs(
+                labels = levels.map { lvl -> "${lvl.labelZh}(${state.wordsByLevel[lvl]?.size ?: 0})" },
+                selected = selectedLevelIdx,
+                onSelect = { selectedLevelIdx = it }
+            )
+
+            AnimatedContent(
+                targetState = activeLevel,
+                transitionSpec = {
+                    fadeIn(tween(180, easing = EditorialMotion.EditorialEasing)) togetherWith fadeOut(tween(120))
+                },
+                label = "masteryLevelTab"
+            ) { level ->
+                val list = state.wordsByLevel[level].orEmpty()
+                if (list.isEmpty()) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .background(colors.surfaceVariant)
+                            .padding(horizontal = 14.dp, vertical = 12.dp)
+                    ) {
+                        Text(
+                            text = level.emptyHintZh,
+                            style = MaterialTheme.typography.bodySmall,
+                            color = colors.onSurfaceVariant
+                        )
+                    }
+                } else {
+                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        OutlinedButton(
+                            onClick = { callbacks.onPracticeLevel(level) },
+                            modifier = Modifier.fillMaxWidth().editorialPressScale(0.97f),
+                            shape = RoundedCornerShape(3.dp),
+                            border = BorderStroke(1.dp, colors.primary.copy(alpha = 0.45f))
+                        ) {
+                            Text("到今日学习复习「${level.labelZh}」(${list.size} 词)")
+                            Spacer(Modifier.width(6.dp))
+                            Icon(Icons.AutoMirrored.Outlined.ArrowForward, contentDescription = null)
+                        }
+
+                        val visibleList = if (showAllForLevel) list else list.take(20)
+                        Column {
+                            visibleList.forEachIndexed { idx, item ->
+                                if (idx > 0) HorizontalDivider(color = colors.outlineVariant)
+                                Row(
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .clickable { callbacks.onOpenWordById(item.word.id) }
+                                        .padding(vertical = 10.dp),
+                                    verticalAlignment = Alignment.CenterVertically
+                                ) {
+                                    Column(modifier = Modifier.weight(1f)) {
+                                        Text(
+                                            text = "УРОК ${item.word.unit.toString().padStart(2, '0')} · ${posLabelZh(item.word.pos)} · ${item.nextDueLabelZh} · 已学${item.reps}次",
+                                            style = MaterialTheme.typography.labelSmall,
+                                            fontFamily = FontFamily.Serif,
+                                            color = colors.primary
+                                        )
+                                        StressedRussianText(
+                                            text = item.word.lemmaStressed,
+                                            style = MaterialTheme.typography.headlineSmall.copy(fontSize = 21.sp),
+                                            showStress = showStress
+                                        )
+                                        Text(
+                                            text = item.word.meaningZh,
+                                            style = MaterialTheme.typography.bodySmall,
+                                            color = colors.onSurfaceVariant
+                                        )
+                                    }
+                                    IconButton(onClick = { callbacks.onPlayAudio(item.word.audioPath) }) {
+                                        Icon(
+                                            Icons.AutoMirrored.Filled.VolumeUp,
+                                            contentDescription = "播放发音",
+                                            tint = colors.primary
+                                        )
+                                    }
+                                }
+                            }
+                        }
+
+                        if (list.size > 20) {
+                            OutlinedButton(
+                                onClick = { showAllForLevel = !showAllForLevel },
+                                modifier = Modifier.fillMaxWidth(),
+                                shape = RoundedCornerShape(3.dp),
+                                border = BorderStroke(1.dp, colors.outlineVariant)
+                            ) {
+                                Text(if (showAllForLevel) "收起列表" else "展开全部 (${list.size} 词)")
+                            }
+                        }
+                    }
+                }
+            }
+        }
 
         EditorialSectionHeader(
             title = "各单元掌握进度",

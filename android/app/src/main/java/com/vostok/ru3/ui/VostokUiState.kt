@@ -19,10 +19,31 @@ enum class FsrsRating(
     EASY(4, "简单", "很熟练")
 }
 
+enum class WordMasteryLevel(
+    val labelZh: String,
+    val emptyHintZh: String
+) {
+    AGAIN("重来", "暂无标记为「重来」的词。学习中点击「重来」的词会在此汇集，并在今日学习中高频再现巩固。"),
+    HARD("困难", "暂无标记为「困难」的词。学习中点击「困难」的词会在此汇集，并在今日学习中间隔再现。"),
+    GOOD("良好", "暂无「良好」巩固中的词。标记「良好」的词会按 FSRS 记忆曲线逐步拉长间隔，直至熟练掌握。"),
+    MASTERED("熟练", "暂无已熟练掌握的词。标记「简单」或经多次复习稳定度达到 21 天以上的词会进入此列。")
+}
+
+data class LevelWordItem(
+    val word: Word,
+    val level: WordMasteryLevel,
+    val reps: Int,
+    val lapses: Int,
+    val stabilityDays: Double,
+    val nextDueLabelZh: String
+)
+
 data class StudyCardItem(
     val word: Word,
     val options: List<String>,
-    val correctOptionIndex: Int
+    val correctOptionIndex: Int,
+    val reviewTag: String? = null,
+    val ratingHints: Map<FsrsRating, String> = emptyMap()
 )
 
 data class StudyUiState(
@@ -107,7 +128,8 @@ data class ProgressUiState(
     val dueCount: Int = 0,
     val streakDays: Int = 1,
     val unitMasteries: List<UnitMastery> = emptyList(),
-    val bookmarkedWords: List<Word> = emptyList()
+    val bookmarkedWords: List<Word> = emptyList(),
+    val wordsByLevel: Map<WordMasteryLevel, List<LevelWordItem>> = emptyMap()
 )
 
 data class VostokUiCallbacks(
@@ -125,5 +147,6 @@ data class VostokUiCallbacks(
     val onSelectQuizOption: (Int) -> Unit,
     val onNextQuizQuestion: () -> Unit,
     val onSelectExamDrillType: (ExamDrillType) -> Unit = {},
-    val onOpenWordById: (String) -> Unit = {}
+    val onOpenWordById: (String) -> Unit = {},
+    val onPracticeLevel: (WordMasteryLevel) -> Unit = {}
 )

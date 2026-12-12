@@ -29,6 +29,20 @@
 
 ## 3. 最近一次交接记录
 
+### 2026-12-12 · Antigravity · FSRS 记忆调度闭环：重来/困难同轮按频次复现 + 学习进度分水平词表浏览与专项复习
+
+- **完成方**：Antigravity (Pro)
+- **完成内容**：
+  1. **“重来 / 困难”同轮按节奏再现与动态 FSRS 间隔提示**（[StudySessionQueue.kt](../android/app/src/main/java/com/vostok/ru3/core/review/StudySessionQueue.kt)、[UiMapping.kt](../android/app/src/main/java/com/vostok/ru3/core/UiMapping.kt)、[VostokMainViewModel.kt](../android/app/src/main/java/com/vostok/ru3/core/VostokMainViewModel.kt)）：
+     - **重来（AGAIN）**：单轮内最多复现 **4 次**（仅剩最后 1 词时封顶 2 次）；首次点重来插入后续 **第 3 词后**，再次点重来间隔 **2 词**再现，并刷新打乱四个选项，卡片左上角显示 `重来巩固 · 第N次` 标签；
+     - **困难（HARD）**：单轮内最多复现 **2 次**（仅剩最后 1 词时封顶 1 次）；首次点困难间隔 **7 词**、第二次间隔 **5 词**再现，标记 `困难复习`；
+     - **良好 / 简单**：立刻毕业移出本轮后续复现；同时 `studyDeck` 启动时支持 20 分钟短时学习回望窗口（`LEARNING_LOOKAHEAD_MS`），把未巩固完成的 `LEARNING/RELEARNING` 词以 **每 3 个新词穿插 1 个旧词** 的节奏自然穿插进今日学习；
+     - **按钮动态间隔提示**（[StudyScreen.kt](../android/app/src/main/java/com/vostok/ru3/ui/study/StudyScreen.kt)）：评分按钮实时通过 `computeRatingHints` 展示下次再现词距/天数（如 `3词后再现`、`7词后再现`、`10分钟后`、`1天后`、`8天后`）。
+  2. **学习进度分掌握水平查看与一键复习**（[ProgressScreen.kt](../android/app/src/main/java/com/vostok/ru3/ui/progress/ProgressScreen.kt)、[MainActivity.kt](../android/app/src/main/java/com/vostok/ru3/MainActivity.kt)）：
+     - `progressSnapshot` 按最新评分与 FSRS 稳定度将所有学过词条划入 **重来 / 困难 / 良好 / 熟练**（`WordMasteryLevel`）四档清单并按紧迫度排序；
+     - 在 **学习进度** 页新增“各掌握水平词表”4 栏切换列表（显示单元、词性、下次复习时间与已学次数，点击可弹出词形详情或听发音），支持一键点击 **“到今日学习复习「…」”** 直接跳转到今日学习开展专项巩固。
+  3. **测试与 APK 验证**：新增 [StudySessionQueueTest.kt](../android/app/src/test/java/com/vostok/ru3/core/review/StudySessionQueueTest.kt) 4 项单测；`.\gradlew.bat testDebugUnitTest compileDebugAndroidTestKotlin assembleDebug` 通过（`BUILD SUCCESSFUL in 7s`，**27 项** Android Debug 单元测试全部通过，0 失败 0 跳过），输出 [app-debug.apk](../android/app/build/outputs/apk/debug/app-debug.apk)（**174.42 MB**）。
+
 ### 2026-12-12 · Antigravity · 高刷新率适配（一加 13T 120Hz / 小米 7S Pro 144Hz）、冷启动及全界面动效与平板布局
 
 - **完成方**：Antigravity (Pro)

@@ -117,6 +117,14 @@ fun VostokAppShell(
     val detailWord by vm.activeDetailWord.collectAsState()
     val errorMessage by vm.errorMessage.collectAsState()
     val callbacks = vm.callbacks
+    val shellCallbacks = remember(callbacks) {
+        callbacks.copy(
+            onPracticeLevel = { level ->
+                callbacks.onPracticeLevel(level)
+                selectedTab = 0
+            }
+        )
+    }
 
     LaunchedEffect(errorMessage) {
         val msg = errorMessage ?: return@LaunchedEffect
@@ -169,13 +177,13 @@ fun VostokAppShell(
                                 unitTitle = progress.unitMasteries.firstOrNull {
                                     it.unitNumber == study.currentCard?.word?.unit
                                 }?.titleZh.orEmpty(),
-                                callbacks = callbacks,
+                                callbacks = shellCallbacks,
                                 modifier = contentModifier
                             )
                             1 -> UnitVocabScreen(
                                 state = vocab,
                                 showStress = study.showStress,
-                                callbacks = callbacks,
+                                callbacks = shellCallbacks,
                                 modifier = contentModifier
                             )
                             2 -> GrammarQuizScreen(
@@ -183,14 +191,14 @@ fun VostokAppShell(
                                 examState = examDrills,
                                 grammarGuides = grammarGuides,
                                 showStress = study.showStress,
-                                callbacks = callbacks,
+                                callbacks = shellCallbacks,
                                 modifier = contentModifier
                             )
                             else -> ProgressScreen(
                                 state = progress,
                                 showStress = study.showStress,
                                 refreshRateHz = refreshRateHz,
-                                callbacks = callbacks,
+                                callbacks = shellCallbacks,
                                 modifier = contentModifier
                             )
                         }

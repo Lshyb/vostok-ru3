@@ -56,7 +56,7 @@ fun StudyScreen(
     val card = state.currentCard
     val colors = MaterialTheme.colorScheme
     val scroll = rememberScrollState()
-    LaunchedEffect(card?.word?.id, state.unitNumber, state.isRevealed) { scroll.scrollTo(0) }
+    LaunchedEffect(card?.word?.id, state.currentIndex, state.unitNumber, state.isRevealed) { scroll.scrollTo(0) }
     BoxWithConstraints(modifier, contentAlignment = Alignment.TopCenter) {
         val compact = maxHeight < 650.dp
         val gap = ((maxHeight - 572.dp) / 3.5f).coerceIn(4.dp, 66.dp)
@@ -110,6 +110,13 @@ fun StudyScreen(
             )
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                 StudyOptions(state, callbacks)
+                card.reviewTag?.let { tag ->
+                    Spacer(Modifier.width(10.dp))
+                    EditorialPill(
+                        text = tag,
+                        selected = tag.startsWith("重来") || tag.contains("重来")
+                    )
+                }
                 Spacer(Modifier.weight(1f))
                 IconButton(
                     onClick = { callbacks.onToggleBookmark(word.id) },
@@ -125,7 +132,7 @@ fun StudyScreen(
 
             Spacer(Modifier.height(gap / 2))
             AnimatedContent(
-                targetState = word.id,
+                targetState = state.currentIndex to word.id,
                 transitionSpec = {
                     (fadeIn(tween(EditorialMotion.CARD_DURATION_MS, easing = EditorialMotion.EditorialEasing)) +
                         slideInHorizontally(
@@ -188,7 +195,7 @@ fun StudyScreen(
                                     card.correctOptionIndex -> "回答正确"
                                     else -> "正确释义"
                                 }, color = colors.primary, fontSize = 14.sp)
-                                AnswerDetails(word, state.showStress, callbacks)
+                                AnswerDetails(word, card.ratingHints, state.showStress, callbacks)
                             } else {
                                 Text("选择正确释义", style = MaterialTheme.typography.titleMedium,
                                     fontSize = 19.sp, fontWeight = FontWeight.Bold)
@@ -294,7 +301,12 @@ private fun Headword(stressed: String, showStress: Boolean) {
 }
 
 @Composable
-private fun AnswerDetails(word: Word, showStress: Boolean, callbacks: VostokUiCallbacks) {
+private fun AnswerDetails(
+    word: Word,
+    ratingHints: Map<FsrsRating, String>,
+    showStress: Boolean,
+    callbacks: VostokUiCallbacks
+) {
     val phrase = word.phrases.firstOrNull()
     val example = word.examples.firstOrNull()
     Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -319,7 +331,7 @@ private fun AnswerDetails(word: Word, showStress: Boolean, callbacks: VostokUiCa
                 ) {
                     Column(Modifier.padding(vertical = 10.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                         Text(rating.labelZh, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
-                        Text(rating.hintZh, style = MaterialTheme.typography.labelSmall)
+                        Text(ratingHints[rating] ?: rating.hintZh, style = MaterialTheme.typography.labelSmall)
                     }
                 }
             }

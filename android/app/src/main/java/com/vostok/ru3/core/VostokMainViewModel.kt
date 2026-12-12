@@ -16,16 +16,19 @@ import com.vostok.ru3.core.model.Word
 import com.vostok.ru3.core.quiz.QuizEngine
 import com.vostok.ru3.core.review.QuizMode
 import com.vostok.ru3.core.review.Rating
+import com.vostok.ru3.core.review.advanceStudyQueue
 import com.vostok.ru3.ui.ExamDrillType
 import com.vostok.ru3.ui.ExamDrillsUiState
 import com.vostok.ru3.ui.FsrsRating
 import com.vostok.ru3.ui.GrammarCategory
 import com.vostok.ru3.ui.GrammarQuizUiState
 import com.vostok.ru3.ui.ProgressUiState
+import com.vostok.ru3.ui.StudyCardItem
 import com.vostok.ru3.ui.StudyMode
 import com.vostok.ru3.ui.StudyUiState
 import com.vostok.ru3.ui.VocabUiState
 import com.vostok.ru3.ui.VostokUiCallbacks
+import com.vostok.ru3.ui.WordMasteryLevel
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -72,7 +75,8 @@ class VostokMainViewModel(application: Application) : AndroidViewModel(applicati
         onSelectQuizOption = ::onSelectQuizOption,
         onNextQuizQuestion = ::onNextQuizQuestion,
         onSelectExamDrillType = ::onSelectExamDrillType,
-        onOpenWordById = ::onOpenWordById
+        onOpenWordById = ::onOpenWordById,
+        onPracticeLevel = ::onPracticeLevel
     )
 
     private val database = ProgressDatabase.open(application)
@@ -84,6 +88,8 @@ class VostokMainViewModel(application: Application) : AndroidViewModel(applicati
     private var allGrammarGuides = emptyList<GrammarGuide>()
     private var loadedUnitNumbers = listOf(1)
     private var cards = emptyMap<String, ReviewCard>()
+    private var latestRatings = emptyMap<String, Int>()
+    private val sessionRepeatCounts = mutableMapOf<String, Int>()
     private var searchJob: Job? = null
     private var sessionJob: Job? = null
     private var grammarJob: Job? = null
@@ -129,12 +135,17 @@ class VostokMainViewModel(application: Application) : AndroidViewModel(applicati
         combine(dao.observeCards(), dao.observeLogs(0), dao.observeBookmarks(), clock) {
                 rows, logs, bookmarks, _ ->
             val ids = bookmarks.map { it.wordId }
+            val ratingsMap = buildMap<String, Int> {
+                logs.forEach { putIfAbsent(it.wordId, it.rating) }
+            }
             val snapshot = withContext(Dispatchers.Default) {
                 progressSnapshot(info, allWords, rows, logs, ids, System.currentTimeMillis())
             }
-            Triple(rows.associateBy { it.wordId }, ids.toSet(), snapshot)
-        }.collect { (current, saved, snapshot) ->
+            Triple(rows.associateBy { it.wordId }, ratingsMap to ids.toSet(), snapshot)
+        }.collect { (current, meta, snapshot) ->
+            val (ratingsMap, saved) = meta
             cards = current
+            latestRatings = ratingsMap
             progress.value = snapshot
             study.update { it.copy(bookmarkedIds = saved) }
             vocab.update { it.copy(bookmarkedIds = saved) }
@@ -155,15 +166,40 @@ class VostokMainViewModel(application: Application) : AndroidViewModel(applicati
 
     private fun refreshDeck() {
         sessionJob?.cancel()
+        sessionRepeatCounts.clear()
         val words = pool()
         val current = cards
+        val ratings = latestRatings
         val remaining = progress.value.dailyGoal - progress.value.studiedToday
         sessionJob = runTask {
             val deck = withContext(Dispatchers.Default) {
-                quiz.studyDeck(words, current, System.currentTimeMillis(), remaining)
+                quiz.studyDeck(words, current, System.currentTimeMillis(), remaining, ratings)
             }
             shownAt = System.currentTimeMillis()
             study.update { it.copy(cards = deck, currentIndex = 0, selectedOptionIndex = null, isRevealed = false) }
+        }
+    }
+
+    fun onPracticeLevel(level: WordMasteryLevel) {
+        val levelWords = progress.value.wordsByLevel[level].orEmpty().map { it.word }
+        if (levelWords.isEmpty()) return
+        sessionJob?.cancel()
+        sessionRepeatCounts.clear()
+        val distractors = allWords.values.toList()
+        val current = cards
+        sessionJob = runTask {
+            val deck = withContext(Dispatchers.Default) {
+                quiz.focusedLevelDeck(levelWords, distractors, current, level, System.currentTimeMillis())
+            }
+            shownAt = System.currentTimeMillis()
+            study.update {
+                it.copy(
+                    cards = deck,
+                    currentIndex = 0,
+                    selectedOptionIndex = null,
+                    isRevealed = false
+                )
+            }
         }
     }
 
@@ -274,10 +310,31 @@ class VostokMainViewModel(application: Application) : AndroidViewModel(applicati
                 val grade = Rating.entries.first { it.code == rating.value }
                 val result = database.recordReview(wordId, grade, mode, (now - shownAt).coerceAtLeast(0), now)
                 cards = cards + (wordId to result)
-                if (study.value.currentCard?.word?.id == wordId) {
+                latestRatings = latestRatings + (wordId to rating.value)
+                val activeState = study.value
+                if (activeState.currentCard?.word?.id == wordId) {
+                    val distractorPool = pool().ifEmpty { allWords.values.toList() }
+                    val advanced = withContext(Dispatchers.Default) {
+                        advanceStudyQueue(
+                            cards = activeState.cards,
+                            currentIndex = activeState.currentIndex,
+                            rating = rating,
+                            repeatCounts = sessionRepeatCounts.toMap(),
+                            updatedCard = result,
+                            now = now,
+                            rebuildCard = { w, tag, hints ->
+                                val choice = quiz.audioChoice(w, distractorPool)
+                                    ?: return@advanceStudyQueue null
+                                StudyCardItem(w, choice.options, choice.correctIndex, tag, hints)
+                            }
+                        )
+                    }
+                    sessionRepeatCounts.clear()
+                    sessionRepeatCounts.putAll(advanced.repeatCounts)
                     study.update {
                         it.copy(
-                            currentIndex = it.currentIndex + 1,
+                            cards = advanced.cards,
+                            currentIndex = advanced.nextIndex,
                             selectedOptionIndex = null,
                             isRevealed = false
                         )
@@ -309,6 +366,7 @@ class VostokMainViewModel(application: Application) : AndroidViewModel(applicati
         val grade = if (question.correctIndex == index) Rating.GOOD else Rating.AGAIN
         runTask {
             database.recordReview(question.id.substringBefore('/'), grade, QuizMode.INFLECTION_CLOZE)
+            latestRatings = latestRatings + (question.id.substringBefore('/') to grade.code)
         }
     }
 
