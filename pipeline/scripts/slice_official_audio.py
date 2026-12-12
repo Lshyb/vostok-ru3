@@ -4,16 +4,16 @@ from __future__ import annotations
 
 import argparse
 import json
-import math
 import re
 import shutil
-import struct
 import wave
 from difflib import SequenceMatcher
+from functools import cache
 from pathlib import Path
 
 import lameenc
 import numpy as np
+import pymorphy3
 from faster_whisper import WhisperModel
 
 if __package__:
@@ -38,6 +38,26 @@ UNIT_FOLDERS = {
 
 CYR_RE = re.compile(r"[а-яё]+")
 
+HEADER_PHRASES = (
+    "новые слова",
+    "нобые слова",
+    "новые слаба",
+    "новые словы",
+)
+
+
+@cache
+def _morph() -> pymorphy3.MorphAnalyzer:
+    return pymorphy3.MorphAnalyzer(lang="ru")
+
+
+@cache
+def _normal_forms(token: str) -> set[str]:
+    forms = {token}
+    for p in _morph().parse(token)[:3]:
+        forms.add(p.normal_form.replace("ё", "е"))
+    return forms
+
 
 def clean_tokens(text: str) -> list[str]:
     plain = text.replace(units.ACUTE, "").lower().replace("ё", "е")
@@ -46,6 +66,69 @@ def clean_tokens(text: str) -> list[str]:
 
 def clean_str(text: str) -> str:
     return " ".join(clean_tokens(text))
+
+
+def is_header_announcement(toks: list[str]) -> bool:
+    if not toks:
+        return True
+    joined = " ".join(toks)
+    if any(SequenceMatcher(None, joined, h).ratio() >= 0.58 for h in HEADER_PHRASES):
+        return True
+    if "новые" in toks and any(t in toks for t in ("слова", "слаба", "словы")):
+        return True
+    if toks[0] in ("урок", "диалог", "текст") and len(toks) <= 3:
+        return True
+    return False
+
+
+def match_vocab_segment(
+    transcript: str,
+    lesson_words: list[dict],
+    already_matched: set[str],
+    *,
+    is_first_segment: bool = False,
+) -> tuple[dict | None, float]:
+    """Match a single Whisper-transcribed vocab WAV segment against unmatched unit words."""
+    toks = clean_tokens(transcript)
+    if not toks or is_header_announcement(toks):
+        return None, 0.0
+    if is_first_segment and len(toks) == 2 and SequenceMatcher(None, " ".join(toks), "новые слова").ratio() >= 0.50:
+        return None, 0.0
+
+    spoken_joined = " ".join(toks)
+    spoken_candidates: list[str] = [spoken_joined]
+    for n in (1, 2, 3):
+        if len(toks) >= n:
+            for i in range(len(toks) - n + 1):
+                spoken_candidates.append(" ".join(toks[i : i + n]))
+    spoken_candidates = list(dict.fromkeys(spoken_candidates))
+    spoken_normals = set()
+    for t in toks:
+        if len(t) >= 3:
+            spoken_normals.update(_normal_forms(t))
+
+    best_score = 0.0
+    best_word = None
+
+    for word in lesson_words:
+        if word["id"] in already_matched:
+            continue
+        cand = clean_str(word["lemma"])
+        if not cand:
+            continue
+        if cand == spoken_joined or (len(cand) >= 3 and " " not in cand and cand in toks):
+            score = 1.0
+        elif " " not in cand and len(cand) >= 3 and cand in spoken_normals:
+            score = 0.95
+        else:
+            score = max(SequenceMatcher(None, cand, s).ratio() for s in spoken_candidates)
+        if score > best_score:
+            best_score = score
+            best_word = word
+
+    if best_word and best_score >= 0.78:
+        return best_word, best_score
+    return None, best_score
 
 
 def load_wav_pcm16(path: Path) -> tuple[int, int, bytes]:
@@ -205,30 +288,11 @@ def align_vocab_wav(
             condition_on_previous_text=False,
         )
         transcript = " ".join(seg.text for seg in segments_iter).strip()
-        toks = clean_tokens(transcript)
-        if not toks:
-            continue
+        best_word, best_score = match_vocab_segment(
+            transcript, lesson_words, already_matched, is_first_segment=(idx == 0)
+        )
 
-        # Score against unmatched words in this unit
-        best_score = 0.0
-        best_word = None
-        spoken_joined = " ".join(toks)
-        for word in lesson_words:
-            if word["id"] in already_matched:
-                continue
-            cand = clean_str(word["lemma"])
-            # Exact word or first token match (studio may read "переживать, пережить" or "при ком-чём")
-            candidates_to_check = [cand]
-            if len(toks) >= 1 and " " not in cand:
-                candidates_to_check.extend(toks)
-            score = max(SequenceMatcher(None, cand, c).ratio() for c in candidates_to_check)
-            if cand == spoken_joined or cand in toks:
-                score = 1.0
-            if score > best_score:
-                best_score = score
-                best_word = word
-
-        if best_word and best_score >= 0.84:
+        if best_word is not None:
             rel = units.audio_path("words", best_word)
             mp3_bytes = encode_mp3_slice(raw, ch, sr, s_sec, e_sec)
             save_official_clip(
@@ -248,7 +312,9 @@ def align_vocab_wav(
             already_matched.add(best_word["id"])
             matched_count += 1
         else:
-            unmatched_notes.append(f"{wav_path.name}#{idx+1} [{s_sec:.2f}-{e_sec:.2f}s]: {transcript!r} (best={best_word['lemma'] if best_word else None}:{best_score:.2f})")
+            unmatched_notes.append(
+                f"{wav_path.name}#{idx+1} [{s_sec:.2f}-{e_sec:.2f}s]: {transcript!r} (best_score={best_score:.2f})"
+            )
 
     return matched_count, unmatched_notes
 
@@ -292,7 +358,6 @@ def align_passage_wav(
         best_span = None
         max_start = max(1, len(stream_toks) - max(1, win // 2))
         for start_i in range(max_start):
-            # Quick anchor check on first or second token to keep alignment fast
             if stream_toks[start_i] != target_toks[0] and (
                 start_i + 1 >= len(stream_toks) or stream_toks[start_i + 1] != target_toks[0]
             ):
@@ -337,6 +402,8 @@ def process_units(
     assets_dir: Path,
     model_size: str,
     report_path: Path | None,
+    *,
+    words_only: bool = False,
 ) -> None:
     model = WhisperModel(model_size, device="cpu", compute_type="int8")
     report_lines = ["# 官方原版录音切分对齐报告", ""]
@@ -356,7 +423,7 @@ def process_units(
 
         for key in ("dlg_vocab", "txt_vocab"):
             if wavs[key]:
-                cnt, notes = align_vocab_wav(
+                _, notes = align_vocab_wav(
                     model, wavs[key], lesson["words"], audio_dir, assets_dir, matched_words
                 )
                 unmatched_all.extend(notes)
@@ -371,11 +438,16 @@ def process_units(
 
         dlg_examples = [e for e in unique_examples if e["source"] == "dialogue"]
         txt_examples = [e for e in unique_examples if e["source"] == "text"]
-        for key in ("dlg_1", "dlg_2"):
-            if wavs[key] and dlg_examples:
-                align_passage_wav(model, wavs[key], dlg_examples, audio_dir, assets_dir, matched_examples)
-        if wavs["text"] and txt_examples:
-            align_passage_wav(model, wavs["text"], txt_examples, audio_dir, assets_dir, matched_examples)
+        if not words_only:
+            for key in ("dlg_1", "dlg_2"):
+                if wavs[key] and dlg_examples:
+                    align_passage_wav(model, wavs[key], dlg_examples, audio_dir, assets_dir, matched_examples)
+            if wavs["text"] and txt_examples:
+                align_passage_wav(model, wavs["text"], txt_examples, audio_dir, assets_dir, matched_examples)
+        else:
+            for ex in dlg_examples + txt_examples:
+                if (audio_dir / "examples" / f"{ex['id']}.official.json").is_file():
+                    matched_examples.add(ex["id"])
 
         total_w = len(lesson["words"])
         total_dlg_txt = len(dlg_examples) + len(txt_examples)
@@ -409,6 +481,7 @@ def main() -> int:
     parser.add_argument("--audio-dir", type=Path, default=units.PATHS["audio_dir"])
     parser.add_argument("--assets-dir", type=Path, default=units.PATHS["android_assets_dir"])
     parser.add_argument("--model", default="small", help="faster-whisper model size (default: small)")
+    parser.add_argument("--words-only", action="store_true", help="only align vocab WAVs; keep existing example clips")
     parser.add_argument(
         "--report",
         type=Path,
@@ -421,7 +494,15 @@ def main() -> int:
         units.validate_units(lessons)
         if not args.official_dir.is_dir():
             raise ValueError(f"official audio dir not found: {args.official_dir}")
-        process_units(lessons, args.official_dir, args.audio_dir, args.assets_dir, args.model, args.report)
+        process_units(
+            lessons,
+            args.official_dir,
+            args.audio_dir,
+            args.assets_dir,
+            args.model,
+            args.report,
+            words_only=args.words_only,
+        )
     except (OSError, ValueError) as exc:
         parser.exit(1, f"{exc}\n")
     return 0

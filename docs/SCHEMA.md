@@ -136,6 +136,20 @@ CREATE TABLE IF NOT EXISTS word_relations (
 );
 
 CREATE INDEX IF NOT EXISTS idx_word_relations_source ON word_relations(source_word_id);
+
+CREATE TABLE IF NOT EXISTS grammar_guides (
+    id                 TEXT PRIMARY KEY,
+    unit               INTEGER NOT NULL REFERENCES units(unit_number),
+    title              TEXT NOT NULL,
+    textbook_pages     TEXT NOT NULL,
+    huang_ying_ref     TEXT NOT NULL,
+    summary_md         TEXT NOT NULL,
+    key_rules_json     TEXT NOT NULL DEFAULT '[]',
+    examples_json      TEXT NOT NULL DEFAULT '[]',
+    related_units_json TEXT NOT NULL DEFAULT '[]'
+);
+
+CREATE INDEX IF NOT EXISTS idx_grammar_guides_unit ON grammar_guides(unit);
 ```
 
 ### 3.2 可写用户进度库：`user_progress.db`

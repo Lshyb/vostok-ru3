@@ -10,9 +10,11 @@ from pathlib import Path
 
 if __package__:
     from . import validate_exam_drills as drills_mod
+    from . import validate_grammar_guides as grammar_mod
     from . import validate_unit as units
 else:
     import validate_exam_drills as drills_mod
+    import validate_grammar_guides as grammar_mod
     import validate_unit as units
 
 # docs/TEXTBOOK_MAP.md gives PDF = printed page + 9.
@@ -110,6 +112,20 @@ CREATE TABLE IF NOT EXISTS word_relations (
 );
 
 CREATE INDEX IF NOT EXISTS idx_word_relations_source ON word_relations(source_word_id);
+
+CREATE TABLE IF NOT EXISTS grammar_guides (
+    id                 TEXT PRIMARY KEY,
+    unit               INTEGER NOT NULL REFERENCES units(unit_number),
+    title              TEXT NOT NULL,
+    textbook_pages     TEXT NOT NULL,
+    huang_ying_ref     TEXT NOT NULL,
+    summary_md         TEXT NOT NULL,
+    key_rules_json     TEXT NOT NULL DEFAULT '[]',
+    examples_json      TEXT NOT NULL DEFAULT '[]',
+    related_units_json TEXT NOT NULL DEFAULT '[]'
+);
+
+CREATE INDEX IF NOT EXISTS idx_grammar_guides_unit ON grammar_guides(unit);
 """
 
 
@@ -183,18 +199,40 @@ def insert_drills_and_links(db, drill_batches, links):
             db.execute("INSERT OR IGNORE INTO word_examples VALUES (?,?)", (wid, eid))
 
 
-def build_database(lessons, output: Path, *, drill_batches=None, links=None):
+def insert_grammar_guides(db, grammar_batches):
+    for batch in grammar_batches or []:
+        for topic in batch["topics"]:
+            db.execute(
+                "INSERT INTO grammar_guides VALUES (?,?,?,?,?,?,?,?,?)",
+                (
+                    topic["id"],
+                    topic["unit"],
+                    topic["title"],
+                    topic["textbook_pages"],
+                    topic["huang_ying_ref"],
+                    topic["summary_md"],
+                    json.dumps(topic["key_rules"], ensure_ascii=False),
+                    json.dumps(topic["examples"], ensure_ascii=False),
+                    json.dumps(topic["related_units"], ensure_ascii=False),
+                ),
+            )
+
+
+def build_database(lessons, output: Path, *, drill_batches=None, links=None, grammar_batches=None):
     if not lessons:
         raise ValueError("no units to package")
     units.validate_units(lessons)
     if drill_batches:
         drills_mod.validate_drills_batch(drill_batches)
+    if grammar_batches:
+        grammar_mod.validate_grammar_batches(grammar_batches)
     with units.atomic_output(output) as temp:
         with closing(sqlite3.connect(temp)) as db, db:
             db.executescript(DDL)
             for lesson in lessons:
                 insert_lesson(db, lesson)
             insert_drills_and_links(db, drill_batches, links)
+            insert_grammar_guides(db, grammar_batches)
             if db.execute("PRAGMA foreign_key_check").fetchall():
                 raise ValueError("foreign key check failed")
             if db.execute("PRAGMA integrity_check").fetchall() != [("ok",)]:
@@ -206,6 +244,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input-dir", type=Path, default=units.PATHS["processed_dir"])
     parser.add_argument("--drills-dir", type=Path, default=units.PATHS["raw_dir"])
+    parser.add_argument("--grammar-dir", type=Path, default=units.PATHS["raw_dir"])
     parser.add_argument("--links-file", type=Path,
                         default=units.PATHS["processed_dir"] / "cross_unit_links.json")
     parser.add_argument("--output", type=Path,
@@ -216,13 +255,22 @@ def main():
         lessons = [units.read_json(path) for path in files]
         drill_files = sorted(args.drills_dir.glob("exam_unit_*.json"))
         drill_batches = [units.read_json(p) for p in drill_files] if drill_files else None
+        grammar_files = sorted(args.grammar_dir.glob("grammar_unit_*.json"))
+        grammar_batches = [units.read_json(p) for p in grammar_files] if grammar_files else None
         links = units.read_json(args.links_file) if args.links_file.is_file() else None
-        build_database(lessons, args.output, drill_batches=drill_batches, links=links)
+        build_database(
+            lessons,
+            args.output,
+            drill_batches=drill_batches,
+            links=links,
+            grammar_batches=grammar_batches,
+        )
     except (OSError, ValueError, sqlite3.Error) as exc:
         parser.exit(1, f"{exc}\n")
     drill_total = sum(len(b["drills"]) for b in (drill_batches or []))
+    grammar_total = sum(len(b["topics"]) for b in (grammar_batches or []))
     rel_total = len((links or {}).get("word_relations", []))
-    print(f"Built {args.output} from {len(lessons)} unit(s), {drill_total} drill(s), {rel_total} link(s)")
+    print(f"Built {args.output} from {len(lessons)} unit(s), {drill_total} drill(s), {grammar_total} grammar topic(s), {rel_total} link(s)")
 
 
 if __name__ == "__main__":
