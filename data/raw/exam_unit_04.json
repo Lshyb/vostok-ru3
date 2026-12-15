@@ -789,940 +789,116 @@
       "audio_path": null
     },
     {
-      "id": "u04_dd_polzovatsya",
-      "unit": 4,
-      "drill_type": "sentence_making",
-      "section": "lexics",
-      "page_num": 78,
-      "title": "单词精讲：испо́льзоваться 与 по́льзоваться",
-      "prompt_text": "辨析 испо́льзоваться（被使用）与 по́льзоваться（使用/享有）的语义与格支配（Зада́ние 12）",
-      "answer_ru_stressed": "испо́льзоваться (для чего́) — э́та ко́мната испо́льзуется для хране́ния проду́ктов; по́льзоваться (чем) — кита́йцы по́льзуются па́лочками; писа́тель по́льзуется большо́й популя́рностью.",
-      "answer_zh": "испо́льзоваться 表示“（某物）被使用/用来……”（如：这间屋子用来存放食品）；по́льзоваться 支配第五格，表示“使用（工具）”或“享有（欢迎/声誉）”（如：中国人用筷子；作家深受喜爱）。",
-      "grammar_note": "主语是人且主动使用某物或享有某声誉时用 по́льзоваться + 第五格；主语是物且表被利用/被采用时用 испо́льзоваться。",
-      "linked_word_ids": [
-        "u04_ispolzovatsya_verb",
-        "u04_polzovatsya_verb",
-        "u04_populyarnyi_adj"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr01_01",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 84,
-      "title": "句型改写（带 -то 的不定代词）1.1",
-      "prompt_text": "将不定人称句改写为带 -то 的人称句：Вас ждут у вхо́да.",
-      "answer_ru_stressed": "Кто́-то ждёт вас у вхо́да.",
-      "answer_zh": "不知谁在入口处等您。",
-      "grammar_note": "不定人称句（复数第三人称）改为主语 кто́-то 时，谓语动词须用单数第三人称（ждёт）。",
-      "linked_word_ids": [
-        "u04_kto_to_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr01_02",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 84,
-      "title": "句型改写（带 -то 的不定代词）1.2",
-      "prompt_text": "将不定人称句改写为带 -то 的人称句：Тебе́ звони́ли.",
-      "answer_ru_stressed": "Кто́-то звони́л тебе́.",
-      "answer_zh": "不知谁给你打过电话。",
-      "grammar_note": "кто́-то 作主语时，过去时动词用阳性单数（звони́л）。",
-      "linked_word_ids": [
-        "u04_kto_to_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr01_03",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 84,
-      "title": "句型改写（带 -то 的不定代词）1.3",
-      "prompt_text": "将不定人称句改写为带 -то 的人称句：Ему́ переда́ли кни́гу и журна́л.",
-      "answer_ru_stressed": "Кто́-то переда́л ему́ кни́гу и журна́л.",
-      "answer_zh": "有人把书和杂志转交给了他。",
-      "grammar_note": "кто́-то 作主语，过去时动词用阳性单数（переда́л）。",
-      "linked_word_ids": [
-        "u04_kto_to_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr01_04",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 84,
-      "title": "句型改写（带 -то 的不定代词）1.4",
-      "prompt_text": "将不定人称句改写为带 -то 的人称句：Тебя́ проси́ли зайти́ в декана́т.",
-      "answer_ru_stressed": "Кто́-то проси́л тебя́ зайти́ в декана́т.",
-      "answer_zh": "有人让你去一趟系办公室。",
-      "grammar_note": "кто́-то + 过去时阳性单数（проси́л）。",
-      "linked_word_ids": [
-        "u04_kto_to_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr01_05",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 84,
-      "title": "句型改写（带 -то 的不定代词）1.5",
-      "prompt_text": "将不定人称句改写为带 -то 的人称句：Не слы́шишь, сюда́ иду́т.",
-      "answer_ru_stressed": "Не слы́шишь, кто́-то идёт сюда́.",
-      "answer_zh": "你没听见吗，有人朝这边走来了。",
-      "grammar_note": "кто́-то + 现在时单数第三人称（идёт）。",
-      "linked_word_ids": [
-        "u04_kto_to_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr01_06",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 84,
-      "title": "句型改写（带 -то 的不定代词）1.6",
-      "prompt_text": "将不定人称句改写为带 -то 的人称句：Откры́ли все о́кна, и в ко́мнате ста́ло прохла́дно.",
-      "answer_ru_stressed": "Кто́-то откры́л все о́кна, и в ко́мнате ста́ло прохла́дно.",
-      "answer_zh": "有人把所有的窗户都打开了，屋里变凉快了。",
-      "grammar_note": "кто́-то + 过去时阳性单数（откры́л）。",
-      "linked_word_ids": [
-        "u04_kto_to_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr11_01",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 90,
-      "title": "引语转换（что 从句）11.1",
-      "prompt_text": "用连接词 что 将直接引语改写成间接引语：「Я послеза́втра на Во́лгу пое́ду», — сказа́л Са́ша.",
-      "answer_ru_stressed": "Са́ша сказа́л, что он послеза́втра пое́дет на Во́лгу.",
-      "answer_zh": "萨沙说他后天要去伏尔加河。",
-      "grammar_note": "第一人称 я 改为第三人称 он，动词 пое́ду 相应改为 пое́дет。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr11_02",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 90,
-      "title": "引语转换（что 从句）11.2",
-      "prompt_text": "用连接词 что 将直接引语改写成间接引语：Ребя́та объяви́ли: «Мы за́втра отправля́емся в похо́д».",
-      "answer_ru_stressed": "Ребя́та объяви́ли, что они́ за́втра отправля́ются в похо́д.",
-      "answer_zh": "同学们宣布他们明天出发去远足。",
-      "grammar_note": "第一人称复数 мы 改为 они́，动词 отправля́емся 改为 отправля́ются。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr11_03",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 90,
-      "title": "引语转换（что 从句）11.3",
-      "prompt_text": "用连接词 что 将直接引语改写成间接引语：Учи́тель говори́л: «Я как раз хочу́ спроси́ть Ко́лю об э́том».",
-      "answer_ru_stressed": "Учи́тель говори́л, что он как раз хо́чет спроси́ть Ко́лю об э́том.",
-      "answer_zh": "老师曾说过，他正想向科利亚问这件事。",
-      "grammar_note": "я → он，хочу́ → хо́чет，时态保持直接引语原貌（现在时）。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr11_04",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 90,
-      "title": "引语转换（что 从句）11.4",
-      "prompt_text": "用连接词 что 将直接引语改写成间接引语：「Э́то соверше́нно случа́йно», — объясни́л Никола́й.",
-      "answer_ru_stressed": "Никола́й объясни́л, что э́то соверше́нно случа́йно.",
-      "answer_zh": "尼古拉解释说这完全是偶然的。",
-      "grammar_note": "直接引语不含第一、二人称代词，改写时仅去掉引号并将引述者的话移至句首作主句。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr11_05",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 90,
-      "title": "引语转换（что 从句）11.5",
-      "prompt_text": "用连接词 что 将直接引语改写成间接引语：「Я тебя́ бу́ду ждать до восьми́», — обеща́л мой друг.",
-      "answer_ru_stressed": "Мой друг обеща́л, что он бу́дет ждать меня́ до восьми́.",
-      "answer_zh": "我的朋友答应说他会等我到八点。",
-      "grammar_note": "я → он，тебя́ → меня́，бу́ду ждать → бу́дет ждать。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr11_06",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 90,
-      "title": "引语转换（что 从句）11.6",
-      "prompt_text": "用连接词 что 将直接引语改写成间接引语：Я сказа́л родны́м: «На кани́кулах обяза́тельно прие́ду к вам».",
-      "answer_ru_stressed": "Я сказа́л родны́м, что на кани́кулах обяза́тельно прие́ду к ним.",
-      "answer_zh": "我对亲人们说，假期我一定会去看望他们。",
-      "grammar_note": "说话人 я 不变，对亲人们说的 к вам 改为 к ним。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr12_01",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 90,
-      "title": "引语转换（关联词）12.1",
-      "prompt_text": "将直接引语改写成间接引语并指出关联词：Мать подошла́ к две́ри и спроси́ла: «Кто там?»",
-      "answer_ru_stressed": "Мать подошла́ к две́ри и спроси́ла, кто там.",
-      "answer_zh": "母亲走到门边问道谁在那里。",
-      "grammar_note": "关联词：кто；间接疑问句句末用句号。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr12_02",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 90,
-      "title": "引语转换（关联词）12.2",
-      "prompt_text": "将直接引语改写成间接引语并指出关联词：Он спроси́л меня́: «Где ты был у́тром?»",
-      "answer_ru_stressed": "Он спроси́л меня́, где я был у́тром.",
-      "answer_zh": "他问我早上在哪儿。",
-      "grammar_note": "关联词：где；ты → я。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr12_03",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 90,
-      "title": "引语转换（关联词）12.3",
-      "prompt_text": "将直接引语改写成间接引语并指出关联词：Мать спроси́ла меня́: «Почему́ тебя́ так до́лго не́ было?»",
-      "answer_ru_stressed": "Мать спроси́ла меня́, почему́ меня́ так до́лго не бы́ло.",
-      "answer_zh": "母亲问我为什么这么久没在家。",
-      "grammar_note": "关联词：почему́；тебя́ → меня́（口语中常重读为 не́ было）。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr12_04",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 90,
-      "title": "引语转换（关联词）12.4",
-      "prompt_text": "将直接引语改写成间接引语并指出关联词：Он спроси́л: «Как мне пройти́ к вокза́лу?»",
-      "answer_ru_stressed": "Он спроси́л, как ему́ пройти́ к вокза́лу.",
-      "answer_zh": "他问他去火车站怎么走。",
-      "grammar_note": "关联词：как；мне → ему́。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr12_05",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 90,
-      "title": "引语转换（关联词）12.5",
-      "prompt_text": "将直接引语改写成间接引语并指出关联词：До́ктор спроси́л больно́го: «Кака́я у вас температу́ра?»",
-      "answer_ru_stressed": "До́ктор спроси́л больно́го, кака́я у него́ температу́ра.",
-      "answer_zh": "医生问病人他体温多少。",
-      "grammar_note": "关联词：кака́я；у вас → у него́。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr12_06",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 90,
-      "title": "引语转换（关联词）12.6",
-      "prompt_text": "将直接引语改写成间接引语并指出关联词：「О чём же ты с ней говори́шь?» — спроси́л я бра́та.",
-      "answer_ru_stressed": "Я спроси́л бра́та, о чём же он с ней говори́т.",
-      "answer_zh": "我问哥哥他在和她谈论什么。",
-      "grammar_note": "关联词：о чём；ты → он，говори́шь → говори́т。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr13_01",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 90,
-      "title": "引语转换与 что 的语法作用 13.1",
-      "prompt_text": "将直接引语改写成间接引语并指出 что 的作用：Она́ спроси́ла Ди́му: «Что с тобо́й случи́лось?»",
-      "answer_ru_stressed": "Она́ спроси́ла Ди́му, что с ним случи́лось.",
-      "answer_zh": "她问季马他怎么了。",
-      "grammar_note": "что 为关联词（连接代词，作从句主语）。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr13_02",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 90,
-      "title": "引语转换与 что 的语法作用 13.2",
-      "prompt_text": "将直接引语改写成间接引语并指出 что 的作用：На́дя мне сказа́ла: «Ты давно́ у меня́ не была́».",
-      "answer_ru_stressed": "На́дя мне сказа́ла, что я давно́ у неё не была́.",
-      "answer_zh": "娜佳对我说，我好久没去她家了。",
-      "grammar_note": "что 为连接词（引导说明从句，不作句子成分）。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr13_03",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 90,
-      "title": "引语转换与 что 的语法作用 13.3",
-      "prompt_text": "将直接引语改写成间接引语并指出 что 的作用：Де́вочка отве́тила: «Мой оте́ц уе́хал в командиро́вку».",
-      "answer_ru_stressed": "Де́вочка отве́тила, что её оте́ц уе́хал в командиро́вку.",
-      "answer_zh": "小女孩回答说，她爸爸出差去了。",
-      "grammar_note": "что 为连接词（引导说明从句）。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr13_04",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 90,
-      "title": "引语转换与 что 的语法作用 13.4",
-      "prompt_text": "将直接引语改写成间接引语并指出 что 的作用：「Что ты чита́ешь?» — меня́ спроси́ла мать.",
-      "answer_ru_stressed": "Мать спроси́ла меня́, что я чита́ю.",
-      "answer_zh": "母亲问我在读什么。",
-      "grammar_note": "что 为关联词（连接代词，作从句直接宾语）。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr13_05",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 90,
-      "title": "引语转换与 что 的语法作用 13.5",
-      "prompt_text": "将直接引语改写成间接引语并指出 что 的作用：Сестра́ поинтересова́лась: «О чём тебя́ спра́шивали на экза́мене?»",
-      "answer_ru_stressed": "Сестра́ поинтересова́лась, о чём меня́ спра́шивали на экза́мене.",
-      "answer_zh": "姐姐打听考试时问了我什么问题。",
-      "grammar_note": "关联词为 о чём（что 的第六格）。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr13_06",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 90,
-      "title": "引语转换与 что 的语法作用 13.6",
-      "prompt_text": "将直接引语改写成间接引语并指出 что 的作用：「И́ра, я приду́ к тебе́ ве́чером», — сказа́л Вади́м.",
-      "answer_ru_stressed": "Вади́м сказа́л И́ре, что он придёт к ней ве́чером.",
-      "answer_zh": "瓦季姆对伊拉说他晚上会去她那儿。",
-      "grammar_note": "что 为连接词；呼语 И́ра 在间接引语中改为作 сказа́л 的第三格间接宾语 И́ре。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr14_01",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 91,
-      "title": "引语转换（语气词 ли）14.1",
-      "prompt_text": "将直接引语改成带语气词 ли 的间接引语：「Вы не мо́жете помо́чь мне перейти́ у́лицу?» — спроси́ла меня́ пожила́я же́нщина.",
-      "answer_ru_stressed": "Пожила́я же́нщина спроси́ла меня́, не могу́ ли я помо́чь ей перейти́ у́лицу.",
-      "answer_zh": "一位年长的女士问我能否帮她过马路。",
-      "grammar_note": "不含疑问词的一般疑问句用 ли，疑问中心词（не могу́）+ ли 置于从句句首。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr14_02",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 91,
-      "title": "引语转换（语气词 ли）14.2",
-      "prompt_text": "将直接引语改成带语气词 ли 的间接引语：「Хо́чешь пойти́ сего́дня в кино́?» — спроси́л Андре́й Ната́шу.",
-      "answer_ru_stressed": "Андре́й спроси́л Ната́шу, хо́чет ли она́ пойти́ сего́дня в кино́.",
-      "answer_zh": "安德烈问娜塔莎今天想不想去看电影。",
-      "grammar_note": "疑问中心词 хо́чет + ли 置于从句句首，人称改为 она́。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr14_03",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 91,
-      "title": "引语转换（语气词 ли）14.3",
-      "prompt_text": "将直接引语改成带语气词 ли 的间接引语：Друзья́ спроси́ли меня́: «Ты бу́дешь игра́ть с на́ми в футбо́л по́сле заня́тий?»",
-      "answer_ru_stressed": "Друзья́ спроси́ли меня́, бу́ду ли я игра́ть с ни́ми в футбо́л по́сле заня́тий.",
-      "answer_zh": "朋友们问我下课后要不要和他们一起踢足球。",
-      "grammar_note": "бу́ду ли я 置于从句句首；с на́ми → с ни́ми。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr14_04",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 91,
-      "title": "引语转换（语气词 ли）14.4",
-      "prompt_text": "将直接引语改成带语气词 ли 的间接引语：「Вы надо́лго сюда́ прие́хали?» — спроси́ла она́ Влади́мира Серге́евича.",
-      "answer_ru_stressed": "Она́ спроси́ла Влади́мира Серге́евича, надо́лго ли он сюда́ прие́хал.",
-      "answer_zh": "她问弗拉基米尔·谢尔盖耶维奇他来这里是不是要住很久。",
-      "grammar_note": "询问重点是“是否很久”，故将 надо́лго + ли 置于从句句首。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr14_05",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 91,
-      "title": "引语转换（语气词 ли）14.5",
-      "prompt_text": "将直接引语改成带语气词 ли 的间接引语：「У вас нет ли́шнего биле́та?» — спра́шивают нас со всех сторо́н.",
-      "answer_ru_stressed": "Нас со всех сторо́н спра́шивают, нет ли у нас ли́шнего биле́та.",
-      "answer_zh": "四面八方都有人问我们有没有多余的票。",
-      "grammar_note": "否定词 нет + ли 置于从句句首；у вас → у нас。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr14_06",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 91,
-      "title": "引语转换（语气词 ли）14.6",
-      "prompt_text": "将直接引语改成带语气词 ли 的间接引语：「Понима́ешь ты э́ту фра́зу?» — спроси́л я това́рища.",
-      "answer_ru_stressed": "Я спроси́л това́рища, понима́ет ли он э́ту фра́зу.",
-      "answer_zh": "我问同学他是否理解这句话。",
-      "grammar_note": "понима́ет ли он 置于从句句首。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr16_01",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 91,
-      "title": "引语转换（连接词 что́бы）16.1",
-      "prompt_text": "用连接词 что́бы 将直接引语改写成间接引语：「Нале́й мне ча́шку ча́я», — про́сит муж жену́.",
-      "answer_ru_stressed": "Муж про́сит жену́, что́бы она́ налила́ ему́ ча́шку ча́я.",
-      "answer_zh": "丈夫请妻子给他倒一杯茶。",
-      "grammar_note": "祈使句改为带 что́бы 的从句，从句谓语用过去时（налила́）；мне → ему́。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr16_02",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 91,
-      "title": "引语转换（连接词 что́бы）16.2",
-      "prompt_text": "用连接词 что́бы 将直接引语改写成间接引语：「Посове́туйте, куда́ мне пое́хать отдыха́ть», — говори́т больно́й врачу́.",
-      "answer_ru_stressed": "Больно́й про́сит врача́, что́бы он посове́товал, куда́ ему́ пое́хать отдыха́ть.",
-      "answer_zh": "病人请医生建议他去哪里休养。",
-      "grammar_note": "请求/建议类祈使句用 что́бы + 过去时（посове́товал）；мне → ему́。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr16_03",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 91,
-      "title": "引语转换（连接词 что́бы）16.3",
-      "prompt_text": "用连接词 что́бы 将直接引语改写成间接引语：Преподава́тель сове́тует нам: «Сходи́те на вы́ставку де́тского рису́нка».",
-      "answer_ru_stressed": "Преподава́тель сове́тует нам, что́бы мы сходи́ли на вы́ставку де́тского рису́нка.",
-      "answer_zh": "老师建议我们去看儿童画展。",
-      "grammar_note": "что́бы мы сходи́ли（过去时复数）。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr16_04",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 91,
-      "title": "引语转换（连接词 что́бы）16.4",
-      "prompt_text": "用连接词 что́бы 将直接引语改写成间接引语：「Говори́те всегда́ пра́вду», — у́чит дете́й мать.",
-      "answer_ru_stressed": "Мать у́чит дете́й, что́бы они́ всегда́ говори́ли пра́вду.",
-      "answer_zh": "母亲教导孩子们要永远说实话。",
-      "grammar_note": "что́бы они́ говори́ли（过去时复数）。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr16_05",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 91,
-      "title": "引语转换（连接词 что́бы）16.5",
-      "prompt_text": "用连接词 что́бы 将直接引语改写成间接引语：Учи́тельница сказа́ла шко́льникам: «Откро́йте кни́гу на страни́це 22-й и прочита́йте текст».",
-      "answer_ru_stressed": "Учи́тельница сказа́ла шко́льникам, что́бы они́ откры́ли кни́гу на страни́це 22-й и прочита́ли текст.",
-      "answer_zh": "女老师对学生们说，让他们把书翻到第22页并朗读课文。",
-      "grammar_note": "что́бы они́ откры́ли ... и прочита́ли。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr16_06",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 91,
-      "title": "引语转换（连接词 что́бы）16.6",
-      "prompt_text": "用连接词 что́бы 将直接引语改写成间接引语：Мать сказа́ла сы́ну: «Не уходи́ никуда́, пока́ я не верну́сь».",
-      "answer_ru_stressed": "Мать сказа́ла сы́ну, что́бы он никуда́ не уходи́л, пока́ она́ не вернётся.",
-      "answer_zh": "母亲对儿子说，在她回来之前不要去任何地方。",
-      "grammar_note": "что́бы он не уходи́л；пока́ я не верну́сь → пока́ она́ не вернётся。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr17_01",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 91,
-      "title": "引语转换（что / что́бы 对比）17.1a",
-      "prompt_text": "用连接词 что 或 что́бы 改写为间接引语：Воло́дя сказа́л дру́гу: «Я посмотре́л фильм о Сиби́ри».",
-      "answer_ru_stressed": "Воло́дя сказа́л дру́гу, что он посмотре́л фильм о Сиби́ри.",
-      "answer_zh": "瓦洛佳对朋友说，他看了一部关于西伯利亚的电影。",
-      "grammar_note": "直接引语为陈述事实，用连接词 что。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr17_02",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 91,
-      "title": "引语转换（что / что́бы 对比）17.1b",
-      "prompt_text": "用连接词 что 或 что́бы 改写为间接引语：Воло́дя сказа́л дру́гу: «Посмотри́ фильм о Сиби́ри».",
-      "answer_ru_stressed": "Воло́дя сказа́л дру́гу, что́бы он посмотре́л фильм о Сиби́ри.",
-      "answer_zh": "瓦洛佳对朋友说，让他去看那部关于西伯利亚的电影。",
-      "grammar_note": "直接引语为祈使句（劝告/要求），用连接词 что́бы + 过去时。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr17_03",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 92,
-      "title": "引语转换（что / что́бы 对比）17.2a",
-      "prompt_text": "用连接词 что 或 что́бы 改写为间接引语：Мари́на сказа́ла мне: «Прочита́й но́вый рома́н Васи́лия Аксёнова».",
-      "answer_ru_stressed": "Мари́на сказа́ла мне, что́бы я прочита́л но́вый рома́н Васи́лия Аксёнова.",
-      "answer_zh": "玛丽娜对我说，让我读一读瓦西里·阿克肖诺夫的新长篇小说。",
-      "grammar_note": "祈使句改间接引语用 что́бы + 过去时。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr17_04",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 92,
-      "title": "引语转换（что / что́бы 对比）17.2b",
-      "prompt_text": "用连接词 что 或 что́бы 改写为间接引语：Мари́на сказа́ла мне: «Я прочита́ла но́вый рома́н Васи́лия Аксёнова».",
-      "answer_ru_stressed": "Мари́на сказа́ла мне, что она́ прочита́ла но́вый рома́н Васи́лия Аксёнова.",
-      "answer_zh": "玛丽娜对我说，她读了瓦西里·阿克肖诺夫的新长篇小说。",
-      "grammar_note": "陈述句改间接引语用 что。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr17_05",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 92,
-      "title": "引语转换（что / что́бы 对比）17.3a",
-      "prompt_text": "用连接词 что 或 что́бы 改写为间接引语：Студе́нт сказа́л: «По́сле уро́ка преподава́тель объясни́л мне но́вое пра́вило».",
-      "answer_ru_stressed": "Студе́нт сказа́л, что по́сле уро́ка преподава́тель объясни́л ему́ но́вое пра́вило.",
-      "answer_zh": "学生说，下课后老师给他讲解了新规则。",
-      "grammar_note": "陈述句改间接引语用 что；мне → ему́。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr17_06",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 92,
-      "title": "引语转换（что / что́бы 对比）17.3b",
-      "prompt_text": "用连接词 что 或 что́бы 改写为间接引语：Студе́нт сказа́л преподава́телю: «Объясни́те мне, пожа́луйста, но́вое пра́вило».",
-      "answer_ru_stressed": "Студе́нт попроси́л преподава́теля, что́бы он объясни́л ему́ но́вое пра́вило.",
-      "answer_zh": "学生请老师给他讲解一下新规则。",
-      "grammar_note": "祈使句请求改间接引语用 что́бы + 过去时，略去 пожа́луйста。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr17_07",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 92,
-      "title": "引语转换（что / что́бы 对比）17.4a",
-      "prompt_text": "用连接词 что 或 что́бы 改写为间接引语：Ни́на сказа́ла нам: «Вы должны́ спроси́ть сове́та у преподава́теля».",
-      "answer_ru_stressed": "Ни́на сказа́ла нам, что мы должны́ спроси́ть сове́та у преподава́теля.",
-      "answer_zh": "尼娜对我们说，我们应该向老师请教。",
-      "grammar_note": "陈述句用 что；вы → мы。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr17_08",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 92,
-      "title": "引语转换（что / что́бы 对比）17.4b",
-      "prompt_text": "用连接词 что 或 что́бы 改写为间接引语：Ни́на сказа́ла нам: «Спроси́те сове́та у преподава́теля».",
-      "answer_ru_stressed": "Ни́на сказа́ла нам, что́бы мы спроси́ли сове́та у преподава́теля.",
-      "answer_zh": "尼娜对我们说，让我们去向老师请教。",
-      "grammar_note": "祈使句用 что́бы + 过去时复数 спроси́ли。",
-      "linked_word_ids": [
-        "u04_kosvennaya_rech_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr18_01",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 92,
-      "title": "改写为直接引语 18.1",
-      "prompt_text": "将复合句改写成带直接引语的简单句：И́ра спроси́ла меня́, к кому́ ей обрати́ться с э́тим вопро́сом.",
-      "answer_ru_stressed": "И́ра спроси́ла меня́: «К кому́ мне обрати́ться с э́тим вопро́сом?»",
-      "answer_zh": "伊拉问我：“这个问题我该找谁咨询呢？”",
-      "grammar_note": "引用者的话在直接引语前时，后加冒号，引号内疑问句句末问号放在引号内。",
-      "linked_word_ids": [
-        "u04_pryamaya_rech_phrase",
-        "u04_kavychki_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr18_02",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 92,
-      "title": "改写为直接引语 18.2",
-      "prompt_text": "将复合句改写成带直接引语的简单句：Я попроси́л Ви́ктора, что́бы он переда́л мою́ запи́ску Смирно́ву.",
-      "answer_ru_stressed": "«Ви́ктор, переда́й, пожа́луйста, мою́ запи́ску Смирно́ву», — попроси́л я.",
-      "answer_zh": "“维克托，请把我的便条转交给斯米尔诺夫。”我请求道。",
-      "grammar_note": "带 что́бы 的间接祈使句改回命令式直接引语（переда́й）。",
-      "linked_word_ids": [
-        "u04_pryamaya_rech_phrase",
-        "u04_kavychki_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr18_03",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 92,
-      "title": "改写为直接引语 18.3",
-      "prompt_text": "将复合句改写成带直接引语的简单句：Мать сказа́ла Ко́ле, что ему́ бу́дет поле́зно жить самостоя́тельно.",
-      "answer_ru_stressed": "Мать сказа́ла Ко́ле: «Тебе́ бу́дет поле́зно жить самостоя́тельно».",
-      "answer_zh": "母亲对科利亚说：“独立生活对你会有好处的。”",
-      "grammar_note": "ему́ → тебе́；陈述句句号放在引号外。",
-      "linked_word_ids": [
-        "u04_pryamaya_rech_phrase",
-        "u04_kavychki_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr18_04",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 92,
-      "title": "改写为直接引语 18.4",
-      "prompt_text": "将复合句改写成带直接引语的简单句：Она́ говори́т, что она́ бу́дет до́ма в девя́том часу́.",
-      "answer_ru_stressed": "Она́ говори́т: «Я бу́ду до́ма в девя́том часу́».",
-      "answer_zh": "她说：“我八点多在家。”",
-      "grammar_note": "она́ → я，бу́дет → бу́ду。",
-      "linked_word_ids": [
-        "u04_pryamaya_rech_phrase",
-        "u04_kavychki_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr18_05",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 92,
-      "title": "改写为直接引语 18.5",
-      "prompt_text": "将复合句改写成带直接引语的简单句：Воло́дя спроси́л Са́шу, кото́рый час на его́ часа́х.",
-      "answer_ru_stressed": "Воло́дя спроси́л Са́шу: «Кото́рый час на твои́х часа́х?»",
-      "answer_zh": "瓦洛佳问萨沙：“你的表几点了？”",
-      "grammar_note": "на его́ часа́х → на твои́х часа́х。",
-      "linked_word_ids": [
-        "u04_pryamaya_rech_phrase",
-        "u04_kavychki_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr18_06",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 92,
-      "title": "改写为直接引语 18.6",
-      "prompt_text": "将复合句改写成带直接引语的简单句：Ста́роста сказа́л това́рищам, что́бы они́ за́няли места́.",
-      "answer_ru_stressed": "«Занима́йте места́», — сказа́л ста́роста това́рищам.",
-      "answer_zh": "“请大家就座。”班长对同学们说。",
-      "grammar_note": "引用者的话在直接引语之后时，中间用破折号连接，引用者的话用倒装语序（сказа́л ста́роста）。",
-      "linked_word_ids": [
-        "u04_pryamaya_rech_phrase",
-        "u04_kavychki_noun"
-      ],
-      "audio_path": null
-    },
-    {
       "id": "u04_sb_txt_01",
       "unit": 4,
       "drill_type": "sentence_builder",
       "section": "text",
-      "page_num": 74,
+      "page_num": 75,
       "title": "正文连词成句 1（主课文）",
-      "prompt_text": "Санкт-петербург, один, из, самый, красивый, город, в, Европа.",
-      "answer_ru_stressed": "Санкт-Петербу́рг — оди́н из са́мых краси́вых городо́в в Евро́пе.",
-      "answer_zh": "圣彼得堡是欧洲最美丽的城市之一。",
-      "grammar_note": "出自第 4 课主课文正文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请按原形词组还原完整句子的格、体与语序。",
+      "prompt_text": "город, всегда, рад, показать, всё, самый, хороший, свой, гость.",
+      "answer_ru_stressed": "Го́род всегда́ рад показа́ть всё са́мое лу́чшее свои́м гостя́м.",
+      "answer_zh": "这座城市总是乐意把最美好的一切展示给客人。",
+      "grammar_note": "出自第 4 课主课文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请根据括号/原型词还原变格变位与语序。",
       "linked_word_ids": [],
-      "audio_path": "audio/examples/u04_t1_01.mp3"
+      "audio_path": "audio/examples/u04_t1_16.mp3"
     },
     {
       "id": "u04_sb_txt_02",
       "unit": 4,
       "drill_type": "sentence_builder",
       "section": "text",
-      "page_num": 74,
-      "title": "正文连词成句 2（主课文）",
-      "prompt_text": "Санкт-петербург, находиться, на, остров, поэтому, его, часто, называть, северный, Венеция.",
-      "answer_ru_stressed": "Санкт-Петербу́рг нахо́дится на 105 острова́х, поэ́тому его́ ча́сто называ́ют «Се́верной Вене́цией».",
-      "answer_zh": "圣彼得堡坐落在105个岛屿上，因此常被称为“北方威尼斯”。",
-      "grammar_note": "出自第 4 课主课文正文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请按原形词组还原完整句子的格、体与语序。",
+      "page_num": 68,
+      "title": "正文连词成句 2（对话）",
+      "prompt_text": "я, не, любить, ехать, на, междугородный, автобус, меня, укачивать.",
+      "answer_ru_stressed": "Я не люблю́ е́хать на междугоро́дном авто́бусе: меня́ ука́чивает.",
+      "answer_zh": "我不喜欢坐长途汽车：我会晕车。",
+      "grammar_note": "出自第 4 课对话 · 重点考点：不定代词/不定副词与直接引语转间接引语。请根据括号/原型词还原变格变位与语序。",
       "linked_word_ids": [],
-      "audio_path": "audio/examples/u04_t1_08.mp3"
+      "audio_path": "audio/examples/u04_d1_08.mp3"
     },
     {
       "id": "u04_sb_txt_03",
       "unit": 4,
       "drill_type": "sentence_builder",
       "section": "text",
-      "page_num": 75,
+      "page_num": 74,
       "title": "正文连词成句 3（主课文）",
-      "prompt_text": "В, э́то, время, проходить, разнообразный, фестиваль, и, народный, гуляние.",
-      "answer_ru_stressed": "В э́то вре́мя прохо́дят разнообра́зные фестива́ли и наро́дные гуля́нья.",
-      "answer_zh": "在此期间会举办各种艺术节和民间游艺活动。",
-      "grammar_note": "出自第 4 课主课文正文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请按原形词组还原完整句子的格、体与语序。",
+      "prompt_text": "Э́то, город, мост, иногда, его, да́же, называть, музей, мост.",
+      "answer_ru_stressed": "Э́то го́род мосто́в, иногда́ его́ да́же называ́ют музе́ем мосто́в.",
+      "answer_zh": "这是一座桥梁之城，有时人们甚至称它为“桥梁博物馆”。",
+      "grammar_note": "出自第 4 课主课文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请根据括号/原型词还原变格变位与语序。",
       "linked_word_ids": [],
-      "audio_path": "audio/examples/u04_t1_14.mp3"
+      "audio_path": "audio/examples/u04_t1_08.mp3"
     },
     {
       "id": "u04_sb_txt_04",
       "unit": 4,
       "drill_type": "sentence_builder",
       "section": "text",
-      "page_num": 74,
-      "title": "正文连词成句 4（主课文）",
-      "prompt_text": "другой, важный, тема, для, экскурсия, и, знакомство, с, город, Петербург, литературный.",
-      "answer_ru_stressed": "Друга́я ва́жная те́ма для экску́рсии и знако́мства с го́родом — Петербу́рг литерату́рный.",
-      "answer_zh": "另一个游览和认识这座城市的重要主题是“文学彼得堡”。",
-      "grammar_note": "出自第 4 课主课文正文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请按原形词组还原完整句子的格、体与语序。",
+      "page_num": 68,
+      "title": "正文连词成句 4（对话）",
+      "prompt_text": "тогда, мы, заказать, вам, билет, на, высокоскоростной, поезд.",
+      "answer_ru_stressed": "Тогда́ мы зака́жем вам биле́т на высокоскоростно́й по́езд.",
+      "answer_zh": "那我们给您订高铁票。",
+      "grammar_note": "出自第 4 课对话 · 重点考点：不定代词/不定副词与直接引语转间接引语。请根据括号/原型词还原变格变位与语序。",
       "linked_word_ids": [],
-      "audio_path": "audio/examples/u04_t1_12.mp3"
+      "audio_path": "audio/examples/u04_d1_09.mp3"
     },
     {
       "id": "u04_sb_txt_05",
       "unit": 4,
       "drill_type": "sentence_builder",
       "section": "text",
-      "page_num": 82,
+      "page_num": 75,
       "title": "正文连词成句 5（主课文）",
-      "prompt_text": "хотеть, узнать, человек, совершить, с, ним, путешествие.",
-      "answer_ru_stressed": "Хо́чешь узна́ть челове́ка — соверши́ с ним путеше́ствие.",
-      "answer_zh": "欲知其人，同游方晓。",
-      "grammar_note": "出自第 4 课主课文正文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请按原形词组还原完整句子的格、体与语序。",
+      "prompt_text": "В, э́то, время, проходить, разнообразный, фестиваль, и, народный, гуляние.",
+      "answer_ru_stressed": "В э́то вре́мя прохо́дят разнообра́зные фестива́ли и наро́дные гуля́нья.",
+      "answer_zh": "在此期间会举办各种艺术节和民间游艺活动。",
+      "grammar_note": "出自第 4 课主课文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请根据括号/原型词还原变格变位与语序。",
       "linked_word_ids": [],
-      "audio_path": "audio/examples/u04_ex_43.mp3"
+      "audio_path": "audio/examples/u04_t1_14.mp3"
     },
     {
       "id": "u04_sb_txt_06",
       "unit": 4,
       "drill_type": "sentence_builder",
       "section": "text",
-      "page_num": 75,
-      "title": "正文连词成句 6（主课文）",
-      "prompt_text": "северный, столица, Россия, пользоваться, особый, популярность, у, посетитель.",
-      "answer_ru_stressed": "Се́верная столи́ца Росси́и по́льзуется осо́бой популя́рностью у посети́телей.",
-      "answer_zh": "俄罗斯的“北方之都”深受游客欢迎。",
-      "grammar_note": "出自第 4 课主课文正文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请按原形词组还原完整句子的格、体与语序。",
+      "page_num": 69,
+      "title": "正文连词成句 6（对话）",
+      "prompt_text": "тогда, я, тебе, очень, советовать, проплыть, по, Волга.",
+      "answer_ru_stressed": "Тогда́ я тебе́ о́чень сове́тую проплы́ть по Во́лге!",
+      "answer_zh": "那我非常建议你乘船沿伏尔加河游览！",
+      "grammar_note": "出自第 4 课对话 · 重点考点：不定代词/不定副词与直接引语转间接引语。请根据括号/原型词还原变格变位与语序。",
       "linked_word_ids": [],
-      "audio_path": "audio/examples/u04_ex_40.mp3"
+      "audio_path": "audio/examples/u04_d2_04.mp3"
     },
     {
       "id": "u04_sb_txt_07",
       "unit": 4,
       "drill_type": "sentence_builder",
       "section": "text",
-      "page_num": 75,
+      "page_num": 74,
       "title": "正文连词成句 7（主课文）",
-      "prompt_text": "По, данные, юнеско, город, войти, в, восьмёрка, наиболее, привлекательный, для, турист, город, мир.",
-      "answer_ru_stressed": "По да́нным ЮНЕ́СКО, го́род вошёл в восьмёрку наибо́лее привлека́тельных для тури́стов городо́в ми́ра.",
-      "answer_zh": "根据联合国教科文组织的数据，这座城市跻身世界八大最具旅游吸引力的城市之列。",
-      "grammar_note": "出自第 4 课主课文正文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请按原形词组还原完整句子的格、体与语序。",
+      "prompt_text": "Санкт-петербург, один, из, самый, красивый, город, в, Европа.",
+      "answer_ru_stressed": "Санкт-Петербу́рг — оди́н из са́мых краси́вых городо́в в Евро́пе.",
+      "answer_zh": "圣彼得堡是欧洲最美丽的城市之一。",
+      "grammar_note": "出自第 4 课主课文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请根据括号/原型词还原变格变位与语序。",
       "linked_word_ids": [],
-      "audio_path": "audio/examples/u04_t1_16.mp3"
+      "audio_path": "audio/examples/u04_t1_01.mp3"
     },
     {
       "id": "u04_sb_txt_08",
       "unit": 4,
       "drill_type": "sentence_builder",
       "section": "text",
-      "page_num": 75,
-      "title": "正文连词成句 8（主课文）",
-      "prompt_text": "один, из, символ, Санкт-петербург, являться, белые, ночь.",
-      "answer_ru_stressed": "Одни́м из си́мволов Санкт-Петербу́рга явля́ются бе́лые но́чи.",
-      "answer_zh": "圣彼得堡的象征之一是白夜。",
-      "grammar_note": "出自第 4 课主课文正文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请按原形词组还原完整句子的格、体与语序。",
+      "page_num": 69,
+      "title": "正文连词成句 8（对话）",
+      "prompt_text": "я, да́же, не, думать, что, там, столько, работа, известный, мастер.",
+      "answer_ru_stressed": "Я да́же не ду́мала, что там сто́лько рабо́т изве́стных мастеро́в!",
+      "answer_zh": "我甚至没想到那里有那么多著名大师的作品！",
+      "grammar_note": "出自第 4 课对话 · 重点考点：不定代词/不定副词与直接引语转间接引语。请根据括号/原型词还原变格变位与语序。",
       "linked_word_ids": [],
-      "audio_path": "audio/examples/u04_t1_13.mp3"
+      "audio_path": "audio/examples/u04_d2_08.mp3"
     },
     {
       "id": "u04_rz_01",

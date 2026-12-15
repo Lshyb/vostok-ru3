@@ -29,6 +29,19 @@
 
 ## 3. 最近一次交接记录
 
+### 2026-12-15 · Antigravity · `v2.2.1`：精准聚焦课后黄绿框造句、整句汉译俄与适中长度连词成句
+
+- **完成方**：Antigravity (Pro)
+- **完成内容**：
+  1. **三类题型精确精筛与正文句子适中化**（[refine_exam_drills.py](../pipeline/scripts/refine_exam_drills.py)）：
+     - **三、造句（`sentence_making`）**：仅保留 1–12 课教材“课后黄绿框”（`Определи́те значе́ние, управле́ние и сочета́емость... 并就各词的每个意义造句`）共 **139 题**（剔除无关语法注解及非黄绿框讲解）；
+     - **四、连词成句（`sentence_builder`）**：保留 **47 道**课后原版逗号单词连词成句 + 每课精选 **6–8 句**长度适中（**6–13 词**，主课文与对话均衡搭配）的正文句连词成句（共 **131 题**，剔除 ~330 道改写/替换题）；
+     - **五、汉译俄（`zh_to_ru`）**：严格仅保留教材明确标注“将句子(笔)译成俄语”的整句翻译题共 **215 题**（剔除括号补全与词组汉译俄）；
+     - 全库考题由 `2,076` 题精简为 **1,499 题**（`phrase_translation=433`、`fill_blank=437`、`sentence_making=139`、`sentence_builder=131`、`ru_to_zh=144`、`zh_to_ru=215`），同步清理 `1,130` 份废弃考题音频并重新编译 [vostok_ru3.db](../android/app/src/main/assets/vostok_ru3.db)（`0` 音频缺失）。
+  2. **UI 说明与验证（`v2.2.1` / `versionCode = 5`）**：
+     - 更新 [VostokUiState.kt](../android/app/src/main/java/com/vostok/ru3/ui/VostokUiState.kt) 题型副标题说明、在 [build.gradle.kts](../android/app/build.gradle.kts) 升至 `versionCode = 5` / `versionName = "2.2.1"`，更新 [VocabularyReaderTest.kt](../android/app/src/test/java/com/vostok/ru3/core/db/VocabularyReaderTest.kt) 全库校验；
+     - Python `unittest` **29 项全过**；Android `.\gradlew.bat testDebugUnitTest compileDebugAndroidTestKotlin assembleDebug` **29 项全过**（`0` 失败 `0` 跳过），`aapt2 dump badging` 确认 `versionCode='5'` / `versionName='2.2.1'`，输出 [app-debug.apk](../android/app/build/outputs/apk/debug/app-debug.apk)（**129.19 MB**，直接覆盖安装保留全部学习进度）。
+
 ### 2026-12-15 · Antigravity · `v2.2.0`：12 课官方 PPTX 积极短语全替换 + 《基俄》期末 5 大题型考题体系重构
 
 - **完成方**：Antigravity (Pro)

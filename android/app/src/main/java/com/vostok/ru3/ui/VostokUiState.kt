@@ -98,8 +98,8 @@ enum class ExamDrillType(
 ) {
     PHRASE_TRANSLATION("phrase_translation", "积极短语翻译", "一、短语翻译", "汉→俄 · 10×2 共20分"),
     FILL_BLANK("fill_blank", "括号/前置词填空", "二、填空", "括号适当形式/前置词 · 5×3 共15分"),
-    SENTENCE_MAKING("sentence_making", "词汇详解造句", "三、造句", "词汇详解 5–6词 · 3×5 共15分"),
-    SENTENCE_BUILDER("sentence_builder", "连词成句", "四、连词成句", "课本内容/正文部分 · 5×5 共25分"),
+    SENTENCE_MAKING("sentence_making", "词汇详解造句", "三、造句", "课后黄绿框词汇 · 3×5 共15分"),
+    SENTENCE_BUILDER("sentence_builder", "连词成句", "四、连词成句", "课后连词成句 + 课文/对话精选 · 5×5 共25分"),
     RU_TO_ZH("ru_to_zh", "课文俄译汉", "五、俄译汉", "课文精选 · 5×2.5 共12.5分"),
     ZH_TO_RU("zh_to_ru", "题目汉译俄", "五、汉译俄", "课后题目 · 5×2.5 共12.5分")
 }

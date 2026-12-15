@@ -829,70 +829,6 @@
       "audio_path": null
     },
     {
-      "id": "u02_dd_chto_by_ni_01",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "lexics",
-      "page_num": 26,
-      "title": "Коммента́рий ②：что бы ни 句式（1）",
-      "prompt_text": "解释句式「что бы ни」的用法并翻译：Что бы я ни пригото́вила, тебе́ не нра́вится.",
-      "answer_ru_stressed": "Что бы я ни пригото́вила, тебе́ не нра́вится.",
-      "answer_zh": "不管我做什么饭，你都不喜欢。",
-      "grammar_note": "что бы ни + 过去时动词，表示让步条件“不管什么，无论什么”。句中用否定语气词 ни（强化肯定意义），动词用过去时。",
-      "linked_word_ids": [
-        "u02_nedovolnyi_adj"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_chto_by_ni_02",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "lexics",
-      "page_num": 26,
-      "title": "Коммента́рий ②：что бы ни 句式（2）",
-      "prompt_text": "翻译例句：Что бы ты ни сказа́л, он всё равно́ не слу́шается.",
-      "answer_ru_stressed": "Что бы ты ни сказа́л, он всё равно́ не слу́шается.",
-      "answer_zh": "不管你说什么，他横竖都不会听的。",
-      "grammar_note": "что бы ни 引导让步从句，主句常搭配 всё равно́（仍然，横竖）。",
-      "linked_word_ids": [
-        "u02_prosto_adv"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_kak_chto_01",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "lexics",
-      "page_num": 26,
-      "title": "Коммента́рий ③：(что) как (что) 句式",
-      "prompt_text": "说明「(что) как (что)」句式的含义并翻译：– Как тебе́ нра́вится институ́т? – Институ́т как институ́т.",
-      "answer_ru_stressed": "– Как тебе́ нра́вится институ́т? – Институ́т как институ́т.",
-      "answer_zh": "——“你喜欢学校吗？”——“学校就是学校（没什么特别好或不好的）。”",
-      "grammar_note": "“(Что) как (что).”表示对某事物平淡、无所谓、一般般的态度，如 Рабо́та как рабо́та（工作就是工作）。",
-      "linked_word_ids": [
-        "u02_skuka_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_eshchyo_by_01",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "lexics",
-      "page_num": 26,
-      "title": "Коммента́рий ④：Ещё бы! 口语用法",
-      "prompt_text": "说明口语词组「Ещё бы!」的含义并翻译对话：– Ты хо́чешь погуля́ть по́сле рабо́ты? – Ещё бы!",
-      "answer_ru_stressed": "– Ты хо́чешь погуля́ть по́сле рабо́ты? – Ещё бы!",
-      "answer_zh": "——“下班后想散散步吗？”——“当然想！”",
-      "grammar_note": "Ещё бы! 在口语中表示强烈肯定对方的说法，意为“当然！那还用说！（不可能有别的选择）”。",
-      "linked_word_ids": [
-        "u02_obshchatsya_verb"
-      ],
-      "audio_path": null
-    },
-    {
       "id": "u02_dd_otnositsya_1_01",
       "unit": 2,
       "drill_type": "sentence_making",
@@ -1187,1044 +1123,116 @@
       "audio_path": null
     },
     {
-      "id": "u02_dd_kharakter_01",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "lexics",
-      "page_num": 32,
-      "title": "хара́ктер 搭配精讲 1",
-      "prompt_text": "读带名词 хара́ктер 的句子并译成汉语：1. Доброта́ – э́то гла́вная черта́ моего́ хара́ктера.",
-      "answer_ru_stressed": "Доброта́ – э́то гла́вная черта́ моего́ хара́ктера.",
-      "answer_zh": "善良是我性格最主要的特点。",
-      "grammar_note": "гла́вная черта́ чьего́ хара́ктера（某人性格的主要特点）。",
-      "linked_word_ids": [
-        "u02_kharakter_noun",
-        "u02_dobrota_noun",
-        "u02_cherta_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_kharakter_02",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "lexics",
-      "page_num": 32,
-      "title": "хара́ктер 搭配精讲 2",
-      "prompt_text": "读带名词 хара́ктер 的句子并译成汉语：2. С Ма́шей никто́ не дру́жит, потому́ что у неё тяжёлый хара́ктер.",
-      "answer_ru_stressed": "С Ма́шей никто́ не дру́жит, потому́ что у неё тяжёлый хара́ктер.",
-      "answer_zh": "没人愿意和玛莎交朋友，因为她性格难相处（脾气古怪）。",
-      "grammar_note": "тяжёлый хара́ктер（难以相处的性格；坏脾气），反义为 лёгкий хара́ктер。",
-      "linked_word_ids": [
-        "u02_kharakter_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_kharakter_03",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "lexics",
-      "page_num": 32,
-      "title": "хара́ктер 搭配精讲 3",
-      "prompt_text": "读带名词 хара́ктер 的句子并译成汉语：3. На экра́ны вы́шел фильм «Де́вушка с хара́ктером», где Ната́ша сыгра́ла центра́льную роль.",
-      "answer_ru_stressed": "На экра́ны вы́шел фильм «Де́вушка с хара́ктером», где Ната́ша сыгра́ла центра́льную роль.",
-      "answer_zh": "电影《有性格的姑娘》上映了，娜塔莎在片中担任主角。",
-      "grammar_note": "челове́к (де́вушка) с хара́ктером（有个性的、刚强果断的人）。",
-      "linked_word_ids": [
-        "u02_kharakter_noun",
-        "u02_vyiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_kharakter_04",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "lexics",
-      "page_num": 32,
-      "title": "хара́ктер 搭配精讲 4",
-      "prompt_text": "读句并译成汉语：4. Андре́й пошёл в ма́му – был тако́й же лёгкий и до́брый.",
-      "answer_ru_stressed": "Андре́й пошёл в ма́му – был тако́й же лёгкий и до́брый.",
-      "answer_zh": "安德烈随了他妈妈——同样性格随和又善良。",
-      "grammar_note": "пойти́ в кого́（性格/长相像长辈）。",
-      "linked_word_ids": [
-        "u02_dobryi_adj",
-        "u02_poiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_kharakter_05",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "lexics",
-      "page_num": 32,
-      "title": "хара́ктер 搭配精讲 5",
-      "prompt_text": "读带名词 хара́ктер 的句子并译成汉语：5. Макси́м был челове́к с умо́м, с хара́ктером самостоя́тельным и твёрдым.",
-      "answer_ru_stressed": "Макси́м был челове́к с умо́м, с хара́ктером самостоя́тельным и твёрдым.",
-      "answer_zh": "马克西姆是个有头脑的人，性格独立而坚毅。",
-      "grammar_note": "с хара́ктером каки́м（具有某种性格）。",
-      "linked_word_ids": [
-        "u02_kharakter_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_kharakter_06",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "lexics",
-      "page_num": 32,
-      "title": "хара́ктер 搭配精讲 6",
-      "prompt_text": "读带名词 хара́ктер 的句子并译成汉语：6. По слова́м бра́та, Со́фья уже́ с де́тства хара́ктером пошла́ в отца́.",
-      "answer_ru_stressed": "По слова́м бра́та, Со́фья уже́ с де́тства хара́ктером пошла́ в отца́.",
-      "answer_zh": "据哥哥说，索菲娅从小性格就随她父亲。",
-      "grammar_note": "хара́ктером пойти́ в кого́（性格随某人）。",
-      "linked_word_ids": [
-        "u02_kharakter_noun",
-        "u02_poiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_kharakter_07",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "lexics",
-      "page_num": 32,
-      "title": "хара́ктер 搭配精讲 7",
-      "prompt_text": "读带名词 хара́ктер 的句子并译成汉语：7. Он челове́к и с хара́ктером, и с больши́м о́пытом.",
-      "answer_ru_stressed": "Он челове́к и с хара́ктером, и с больши́м о́пытом.",
-      "answer_zh": "他是一个既有主见（有骨气），又有丰富经验的人。",
-      "grammar_note": "челове́к с хара́ктером（有个性、有主见的人）。",
-      "linked_word_ids": [
-        "u02_kharakter_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_motion_pri_u_01",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "grammar",
-      "page_num": 36,
-      "title": "前缀 при- 与 у- 的对比",
-      "prompt_text": "比较带前缀 при- 和 у- 的运动动词并翻译：Ко мне из Санкт-Петербу́рга прие́хал брат. — Ни́на уе́хала учи́ться в Москву́.",
-      "answer_ru_stressed": "Ко мне из Санкт-Петербу́рга прие́хал брат. Ни́на уе́хала учи́ться в Москву́.",
-      "answer_zh": "弟弟从圣彼得堡到我这儿来了。妮娜去莫斯科学习了。",
-      "grammar_note": "при- 表示“来到某处/从某处来”；у- 表示“从某处离开/去某处”，常搭配 в-из, на-с, к-от 三对前置词。",
-      "linked_word_ids": [
-        "u02_priekhat_verb",
-        "u02_uekhat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_motion_zaiti_01",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "grammar",
-      "page_num": 36,
-      "title": "зайти́ 与 прийти́ 辨析（[注]）",
-      "prompt_text": "辨析 зайти́ 与 прийти́ 的语义差异并翻译：– Почему́ вы так по́здно верну́лись из теа́тра? – Мы заходи́ли по́сле теа́тра к друзья́м.",
-      "answer_ru_stressed": "– Почему́ вы так по́здно верну́лись из теа́тра? – Мы заходи́ли по́сле теа́тра к друзья́м.",
-      "answer_zh": "——“你们怎么这么晚才从剧院回来？”——“我们看完戏顺便去了朋友们那里。”",
-      "grammar_note": "зайти́ 表示“顺路、顺便到某处”，属短时、近距离运动；прийти́ 表示来到主要目的地。",
-      "linked_word_ids": [
-        "u02_zakhodit_verb",
-        "u02_zaiti_verb",
-        "u02_priiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_motion_v_vy_01",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "grammar",
-      "page_num": 37,
-      "title": "前缀 в- 与 вы- 辨析（[注](1)）",
-      "prompt_text": "辨析 вы- 也可与前置词 в, на, к 连用的情况：Мы вошли́ в сад. vs. Мы вы́шли в сад.",
-      "answer_ru_stressed": "Мы вошли́ в сад. Мы вы́шли в сад.",
-      "answer_zh": "我们走进了花园（此前在街上）。我们出来到了花园里（此前在屋子里）。",
-      "grammar_note": "войти́ в сад 强调从外部进入；вы́йти в сад 强调从室内出来进入花园，起点在封闭空间内部。",
-      "linked_word_ids": [
-        "u02_voiti_verb",
-        "u02_vyiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_motion_vyiti_uiti_01",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "grammar",
-      "page_num": 37,
-      "title": "вы́йти 与 уйти́ 过去时辨析（[注](2)）",
-      "prompt_text": "辨析 вы́йти 与 уйти́ 过去时的含义差别：Она́ вы́шла. Ско́ро вернётся. vs. Она́ ушла́ домо́й.",
-      "answer_ru_stressed": "Она́ вы́шла. Ско́ро вернётся. Она́ ушла́ домо́й.",
-      "answer_zh": "她出去了，很快就会回来。（短暂离开）她回家去了。（离开某地）",
-      "grammar_note": "вы́йти 的过去时可表示主体短时离开、短时间内可能回来；уйти́ 无此意，仅表离开某地。",
-      "linked_word_ids": [
-        "u02_vyiti_verb",
-        "u02_uiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_motion_voiti_priiti_01",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "grammar",
-      "page_num": 37,
-      "title": "войти́ 与 прийти́ 辨析（[注](3)）",
-      "prompt_text": "辨析 войти́ 与 прийти́：Ка́ждый день он прихо́дит в институ́т во́время. vs. В ко́мнату кто-то вошёл.",
-      "answer_ru_stressed": "Ка́ждый день он прихо́дит в институ́т во́время. В ко́мнату кто-то вошёл.",
-      "answer_zh": "每天他都准时到校。有人进了房间。",
-      "grammar_note": "войти́ 表示从外向里进入某空间；прийти́ 着眼于抵达终点、目的地。",
-      "linked_word_ids": [
-        "u02_prikhodit_verb",
-        "u02_voiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_motion_priiti_doiti_01",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "grammar",
-      "page_num": 38,
-      "title": "прийти́ 与 дойти́ 辨析（[注]）",
-      "prompt_text": "辨析 прийти́ 与 дойти́：Когда́ дойдём до дере́вни, отдохнём немно́го. Впереди́ ещё пять киломе́тров.",
-      "answer_ru_stressed": "Когда́ дойдём до дере́вни, отдохнём немно́го. Впереди́ ещё пять киломе́тров.",
-      "answer_zh": "等到达村庄时我们休息一会儿，前面还有五公里路呢。",
-      "grammar_note": "дойти́ до чего́ 指到达某一点、某一界限；прийти́ 指到达目的地。",
-      "linked_word_ids": [
-        "u02_doiti_verb",
-        "u02_priiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_motion_ot_vyletat_01",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "grammar",
-      "page_num": 38,
-      "title": "车船与飞机离站用词对比",
-      "prompt_text": "说明车船离站与飞机起飞的动词差异并翻译：Мой по́езд отхо́дит в 16:40 с Пеки́нского вокза́ла. Наш самолёт вы́летел то́чно по расписа́нию.",
-      "answer_ru_stressed": "Мой по́езд отхо́дит в 16:40 с Пеки́нского вокза́ла. Наш самолёт вы́летел то́чно по расписа́нию.",
-      "answer_zh": "我乘坐的火车 16 点 40 分从北京站发车。我们的飞机准时起飞了。",
-      "grammar_note": "车、船离开常用 отходи́ть/отплыва́ть；飞机起飞一般使用 вылета́ть/вы́лететь。",
-      "linked_word_ids": [
-        "u02_otkhodit_verb",
-        "u02_vyletet_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_motion_aspect_01",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "grammar",
-      "page_num": 40,
-      "title": "带前缀运动动词体的用法：现在时表即将发生",
-      "prompt_text": "说明“来到/离开”类未完成体运动动词现在时表将来用法并翻译：Мы уезжа́ем че́рез неде́лю. Я выезжа́ю че́рез де́сять мину́т.",
-      "answer_ru_stressed": "Мы уезжа́ем че́рез неде́лю. Я выезжа́ю че́рез де́сять мину́т.",
-      "answer_zh": "一周后我们就要离开了。我十分钟后出发。",
-      "grammar_note": "具有“来到”“离开”意义的带前缀未完成体运动动词现在时，可表示按计划即将发生或肯定会发生的动作。",
-      "linked_word_ids": [
-        "u02_uezzhat_verb",
-        "u02_priezzhat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_motion_pere_01",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "grammar",
-      "page_num": 38,
-      "title": "前缀 пере- 的主要意义与接格关系",
-      "prompt_text": "说明前缀 пере- 运动动词的两种主要意义并翻译：Мы перее́хали (че́рез) мост. Студе́нты перешли́ с пе́рвого ку́рса на второ́й.",
-      "answer_ru_stressed": "Мы перее́хали че́рез мост. Студе́нты перешли́ с пе́рвого ку́рса на второ́й.",
-      "answer_zh": "我们乘车过了桥。大学生们从一年级升到了二年级。",
-      "grammar_note": "пере- 表“越过某处”时接 че́рез + 第四格或直接第四格；表“从一地/一状态转入另一地/另一状态”时用 отку́да куда́（如 с... на...）。",
-      "linked_word_ids": [
-        "u02_pereekhat_verb",
-        "u02_pereiti_verb",
-        "u02_kurs_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_motion_pro_01",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "grammar",
-      "page_num": 38,
-      "title": "前缀 про- 的四大语义与接格（1-2）",
-      "prompt_text": "辨析前缀 про- “穿过”与“从旁经过”的接格关系并翻译：Маши́на прое́хала че́рез лес и вы́ехала на шоссе́. Я прошёл ми́мо ну́жного мне до́ма.",
-      "answer_ru_stressed": "Маши́на прое́хала че́рез лес и вы́ехала на шоссе́. Я прошёл ми́мо ну́жного мне до́ма.",
-      "answer_zh": "汽车穿过森林，驶到公路上。我从我要找的那所房子旁走了过去（错过了）。",
-      "grammar_note": "(1) 穿过、通过某地：че́рез + 第四格或直接第四格；(2) 从某物/某人旁边经过：ми́мо + 第二格。",
-      "linked_word_ids": [
-        "u02_proekhat_verb",
-        "u02_proiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_motion_pro_02",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "grammar",
-      "page_num": 39,
-      "title": "前缀 про- 的四大语义与接格（3-4）",
-      "prompt_text": "辨析 про- “走过若干里程/坐过站”与“去某处”的用法并翻译：Мы прое́хали свою́ остано́вку. Скажи́те, пожа́луйста, как пройти́ к Большо́му теа́тру?",
-      "answer_ru_stressed": "Мы прое́хали свою́ остано́вку. Скажи́те, пожа́луйста, как пройти́ к Большо́му теа́тру?",
-      "answer_zh": "我们坐过站了。请问，去大剧院怎么走？",
-      "grammar_note": "(3) 走过某段距离/错过某站接第四格；(4) 去某处接 в, на, к 等地点状语。",
-      "linked_word_ids": [
-        "u02_proekhat_verb",
-        "u02_proiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_motion_po_01",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "grammar",
-      "page_num": 39,
-      "title": "前缀 по- 单体运动动词用法（пойти́ / пое́хать）",
-      "prompt_text": "说明 пойти́, пое́хать 将来时与过去时的用法并翻译：Куда́ вы пойдёте по́сле уро́ка? Оте́ц пошёл на рабо́ту.",
-      "answer_ru_stressed": "Куда́ вы пойдёте по́сле уро́ка? Оте́ц пошёл на рабо́ту.",
-      "answer_zh": "下课后您要去哪儿？父亲去上班了。",
-      "grammar_note": "пойти́/пое́хать 为单体完成体动词：(1) 将来时表“打算去、想去”；(2) 过去时表动作开始或说话时人已前往某处。",
-      "linked_word_ids": [
-        "u02_poiti_verb",
-        "u02_poekhat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_motion_aspect_02",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "grammar",
-      "page_num": 39,
-      "title": "带前缀运动动词体的用法：完成体 vs 未完成体往返",
-      "prompt_text": "对比完成体结果义与未完成体过去时往返义并翻译：Он пришёл к нам в го́сти и привёл свою́ подру́гу. vs. Меня́ не́ бы́ло в го́роде три дня: я уезжа́л на конфере́нцию.",
-      "answer_ru_stressed": "Он пришёл к нам в го́сти и привёл свою́ подру́гу. Меня́ не́ бы́ло в го́роде три дня: я уезжа́л на конфере́нцию.",
-      "answer_zh": "他来我们这儿做客，还带来了女友。我这三天没在城里：我去开会了。",
-      "grammar_note": "完成体过去时表示带有结果意义的一次具体运动；未完成体过去时可表示一次往返行为（去过又回来了）。",
-      "linked_word_ids": [
-        "u02_priiti_verb",
-        "u02_privesti_verb",
-        "u02_uezzhat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_dd_motion_aspect_03",
-      "unit": 2,
-      "drill_type": "sentence_making",
-      "section": "grammar",
-      "page_num": 40,
-      "title": "带前缀运动动词体的用法：过程与否定",
-      "prompt_text": "说明未完成体表运动过程及否定从未发生用法并翻译：Когда́ бу́дете уходи́ть, прове́рьте, закры́ты ли о́кна. Он никогда́ не приноси́л мне цвето́в.",
-      "answer_ru_stressed": "Когда́ бу́дете уходи́ть, прове́рьте, закры́ты ли о́кна. Он никогда́ не приноси́л мне цвето́в.",
-      "answer_zh": "你们要离开的时候，检查一下窗户是否已经关上了。他从没给我送过花儿。",
-      "grammar_note": "未完成体过去时和将来时（带 при- 除外）可表示运动过程；带否定词（никогда́ не）的未完成体表示行为从未发生。",
-      "linked_word_ids": [
-        "u02_ukhodit_verb",
-        "u02_prinosit_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_lex3_01",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 27,
-      "title": "Зада́ние 3-1：形容词转名词并造句",
-      "prompt_text": "акти́вный（仿照示例转换为名词并造句：скро́мный – скро́мность. Его́ хара́ктерная черта́ – скро́мность.）",
-      "answer_ru_stressed": "акти́вный – акти́вность. Его́ хара́ктерная черта́ – акти́вность.",
-      "answer_zh": "积极的——积极性。他的显著特点是积极主动。",
-      "grammar_note": "形容词词干 + 后缀 -ость 构成抽象阴性名词。",
-      "linked_word_ids": [
-        "u02_aktivnyi_adj",
-        "u02_cherta_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_lex3_02",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 27,
-      "title": "Зада́ние 3-2：形容词转名词并造句",
-      "prompt_text": "сме́лый（转换为名词并造句）",
-      "answer_ru_stressed": "сме́лый – сме́лость. Его́ хара́ктерная черта́ – сме́лость.",
-      "answer_zh": "勇敢的——勇敢。他的显著特点是勇敢。",
-      "grammar_note": "сме́лый → сме́лость（阴性）。",
-      "linked_word_ids": [
-        "u02_smelyi_adj",
-        "u02_smelost_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_lex3_03",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 27,
-      "title": "Зада́ние 3-3：形容词转名词并造句",
-      "prompt_text": "ве́жливый（转换为名词并造句）",
-      "answer_ru_stressed": "ве́жливый – ве́жливость. Его́ хара́ктерная черта́ – ве́жливость.",
-      "answer_zh": "有礼貌的——礼貌。他的显著特点是有礼貌。",
-      "grammar_note": "ве́жливый → ве́жливость（阴性）。",
-      "linked_word_ids": [
-        "u02_vezhlivyi_adj",
-        "u02_vezhlivost_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_lex3_04",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 27,
-      "title": "Зада́ние 3-4：形容词转名词并造句",
-      "prompt_text": "серьёзный（转换为名词并造句）",
-      "answer_ru_stressed": "серьёзный – серьёзность. Его́ хара́ктерная черта́ – серьёзность.",
-      "answer_zh": "严肃的——严肃认真。他的显著特点是严肃认真。",
-      "grammar_note": "серьёзный → серьёзность（阴性）。",
-      "linked_word_ids": [
-        "u02_seryoznyi_adj",
-        "u02_seryoznost_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_lex3_05",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 27,
-      "title": "Зада́ние 3-5：形容词转名词并造句",
-      "prompt_text": "гру́бый（转换为名词并造句）",
-      "answer_ru_stressed": "гру́бый – гру́бость. Его́ хара́ктерная черта́ – гру́бость.",
-      "answer_zh": "粗鲁的——粗鲁。他的显著特点是粗鲁。",
-      "grammar_note": "гру́бый → гру́бость（阴性）。",
-      "linked_word_ids": [
-        "u02_grubyi_adj",
-        "u02_grubost_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_lex3_06",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 27,
-      "title": "Зада́ние 3-6：形容词转名词并造句",
-      "prompt_text": "тре́бовательный（转换为名词并造句）",
-      "answer_ru_stressed": "тре́бовательный – тре́бовательность. Его́ хара́ктерная черта́ – тре́бовательность.",
-      "answer_zh": "要求严格的——严格要求。他的显著特点是要求严格。",
-      "grammar_note": "тре́бовательный → тре́бовательность（阴性）。",
-      "linked_word_ids": [
-        "u02_trebovatelnyi_adj",
-        "u02_trebovatelnost_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_lex3_07",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 27,
-      "title": "Зада́ние 3-7：形容词转名词并造句",
-      "prompt_text": "общи́тельный（转换为名词并造句）",
-      "answer_ru_stressed": "общи́тельный – общи́тельность. Его́ хара́ктерная черта́ – общи́тельность.",
-      "answer_zh": "善于交际的——合群健谈。他的显著特点是善于交际。",
-      "grammar_note": "общи́тельный → общи́тельность（阴性）。",
-      "linked_word_ids": [
-        "u02_obshchitelnyi_adj",
-        "u02_obshchitelnost_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_lex3_08",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 27,
-      "title": "Зада́ние 3-8：形容词转名词并造句",
-      "prompt_text": "легкомы́сленный（转换为名词并造句）",
-      "answer_ru_stressed": "легкомы́сленный – легкомы́слие. Его́ хара́ктерная черта́ – легкомы́слие.",
-      "answer_zh": "轻率的——轻率。他的显著特点是轻率。",
-      "grammar_note": "注意 легкомы́сленный 对应的名词是中性 легкомы́слие。",
-      "linked_word_ids": [
-        "u02_legkomyslennyi_adj",
-        "u02_legkomyslie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_lex4_01",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 27,
-      "title": "Зада́ние 4-1：根据性格描述造句",
-      "prompt_text": "Челове́к, кото́рый лю́бит труди́ться, мно́го рабо́тает.（写出对应性格评价句）",
-      "answer_ru_stressed": "Он трудолюби́вый челове́к. Его́ хара́ктерная черта́ – трудолю́бие.",
-      "answer_zh": "他是一个热爱劳动的人。他的显著特点是勤劳。",
-      "grammar_note": "трудолюби́вый（形容词）→ трудолю́бие（中性名词）。",
-      "linked_word_ids": [
-        "u02_trudolyubivyi_adj",
-        "u02_trudolyubie_noun",
-        "u02_truditsya_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_lex4_02",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 27,
-      "title": "Зада́ние 4-2：根据性格描述造句",
-      "prompt_text": "Челове́к, кото́рый всегда́ рад помо́чь други́м лю́дям, бли́зко к се́рдцу принима́ет их пробле́мы.",
-      "answer_ru_stressed": "Он до́брый челове́к. Его́ хара́ктерная черта́ – доброта́.",
-      "answer_zh": "他是个善良的人。他的显著特点是善良。",
-      "grammar_note": "до́брый → доброта́。",
-      "linked_word_ids": [
-        "u02_dobryi_adj",
-        "u02_dobrota_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_lex4_03",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 27,
-      "title": "Зада́ние 4-3：根据性格描述造句",
-      "prompt_text": "Челове́к, кото́рый де́лает всё во́время и аккура́тно.",
-      "answer_ru_stressed": "Он аккура́тный челове́к. Его́ хара́ктерная черта́ – аккура́тность.",
-      "answer_zh": "他是个严谨细致的人。他的显著特点是细致整洁。",
-      "grammar_note": "аккура́тный → аккура́тность。",
-      "linked_word_ids": [
-        "u02_akkuratnyi_adj",
-        "u02_cherta_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_lex4_04",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 27,
-      "title": "Зада́ние 4-4：根据性格描述造句",
-      "prompt_text": "Челове́к, кото́рый всегда́ говори́т открове́нно.",
-      "answer_ru_stressed": "Он открове́нный челове́к. Его́ хара́ктерная черта́ – открове́нность.",
-      "answer_zh": "他是个坦率的人。他的显著特点是坦诚。",
-      "grammar_note": "открове́нный → открове́нность。",
-      "linked_word_ids": [
-        "u02_otkrovennyi_adj",
-        "u02_cherta_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_lex4_05",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 27,
-      "title": "Зада́ние 4-5：根据性格描述造句",
-      "prompt_text": "Челове́к, кото́рый лю́бит обща́ться, легко́ знако́мится с людьми́.",
-      "answer_ru_stressed": "Он общи́тельный челове́к. Его́ хара́ктерная черта́ – общи́тельность.",
-      "answer_zh": "他是个善于交际的人。他的显著特点是健谈合群。",
-      "grammar_note": "общи́тельный → общи́тельность。",
-      "linked_word_ids": [
-        "u02_obshchitelnyi_adj",
-        "u02_obshchitelnost_noun",
-        "u02_obshchatsya_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_lex4_06",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 27,
-      "title": "Зада́ние 4-6：根据性格描述造句",
-      "prompt_text": "Челове́к, кото́рый ничего́ не бои́тся.",
-      "answer_ru_stressed": "Он сме́лый челове́к. Его́ хара́ктерная черта́ – сме́лость.",
-      "answer_zh": "他是个勇敢的人。他的显著特点是勇敢。",
-      "grammar_note": "сме́лый → сме́лость。",
-      "linked_word_ids": [
-        "u02_smelyi_adj",
-        "u02_smelost_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_lex4_07",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 27,
-      "title": "Зада́ние 4-7：根据性格描述造句",
-      "prompt_text": "Челове́к, кото́рый всегда́ забыва́ет свои́ ве́щи.",
-      "answer_ru_stressed": "Он рассе́янный челове́к. Его́ хара́ктерная черта́ – рассе́янность.",
-      "answer_zh": "他是个健忘/心不在焉的人。他的显著特点是粗心健忘。",
-      "grammar_note": "也可用 забы́вчивый / забы́вчивость。",
-      "linked_word_ids": [
-        "u02_cherta_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_lex4_08",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 27,
-      "title": "Зада́ние 4-8：根据性格描述造句",
-      "prompt_text": "Челове́к, кото́рый ду́мает одно́, а говори́т друго́е.",
-      "answer_ru_stressed": "Он лицеме́рный челове́к. Его́ хара́ктерная черта́ – лицеме́рие.",
-      "answer_zh": "他是个虚伪的人。他的显著特点是虚伪。",
-      "grammar_note": "лицеме́рный → лицеме́рие（中性）。",
-      "linked_word_ids": [
-        "u02_litsemernyi_adj",
-        "u02_cherta_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr4_01",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 41,
-      "title": "Зада́ние 4-1：用 войти́ / вы́йти 合并句子",
-      "prompt_text": "Преподава́тель стоя́л в коридо́ре. Сейча́с он в аудито́рии.",
-      "answer_ru_stressed": "Преподава́тель вошёл из коридо́ра в аудито́рию.",
-      "answer_zh": "老师从走廊走进了教室。",
-      "grammar_note": "由外向里进入教室，用 войти́ в + 第四格（也可加 из коридо́ра）。",
-      "linked_word_ids": [
-        "u02_voiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr4_02",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 41,
-      "title": "Зада́ние 4-2：用 войти́ / вы́йти 合并句子",
-      "prompt_text": "Студе́нты сиде́ли в аудито́рии. Сейча́с они́ стоя́т в коридо́ре.",
-      "answer_ru_stressed": "Студе́нты вы́шли из аудито́рии в коридо́р.",
-      "answer_zh": "学生们从教室走到了走廊里。",
-      "grammar_note": "从室内走向走廊，用 вы́йти из + 第二格 + в + 第四格。",
-      "linked_word_ids": [
-        "u02_vyiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr4_03",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 41,
-      "title": "Зада́ние 4-3：用 войти́ / вы́йти 合并句子",
-      "prompt_text": "Студе́нтка была́ на у́лице. Сейча́с она́ в общежи́тии.",
-      "answer_ru_stressed": "Студе́нтка вошла́ с у́лицы в общежи́тие.",
-      "answer_zh": "女大学生从街上走进了宿舍。",
-      "grammar_note": "с у́лицы（与 на у́лице 对应）+ вошла́ в общежи́тие（第四格）。",
-      "linked_word_ids": [
-        "u02_voiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr4_04",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 41,
-      "title": "Зада́ние 4-4：用 войти́ / вы́йти 合并句子",
-      "prompt_text": "Ма́ма была́ в магази́не. Сейча́с она́ стои́т на у́лице.",
-      "answer_ru_stressed": "Ма́ма вы́шла из магази́на на у́лицу.",
-      "answer_zh": "妈妈从商店走到了街上。",
-      "grammar_note": "вы́шла из магази́на на у́лицу（第四格）。",
-      "linked_word_ids": [
-        "u02_vyiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr4_05",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 41,
-      "title": "Зада́ние 4-5：用 войти́ / вы́йти 合并句子",
-      "prompt_text": "Мы стоя́ли о́коло до́ма. Сейча́с мы в до́ме.",
-      "answer_ru_stressed": "Мы вошли́ в дом.",
-      "answer_zh": "我们走进了屋子（房子里）。",
-      "grammar_note": "войти́ в дом（从外面进屋）。",
-      "linked_word_ids": [
-        "u02_voiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr4_06",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 41,
-      "title": "Зада́ние 4-6：用 войти́ / вы́йти 合并句子",
-      "prompt_text": "Мы бы́ли в теа́тре. Сейча́с мы стои́м на у́лице о́коло теа́тра.",
-      "answer_ru_stressed": "Мы вы́шли из теа́тра на у́лицу.",
-      "answer_zh": "我们从剧院走到了街上。",
-      "grammar_note": "вы́йти из теа́тра на у́лицу。",
-      "linked_word_ids": [
-        "u02_vyiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr5_01",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 41,
-      "title": "Зада́ние 5-1：反义句改写",
-      "prompt_text": "Тури́сты вы́шли из трамва́я.（改写成语义相反的句子）",
-      "answer_ru_stressed": "Тури́сты вошли́ в трамва́й.",
-      "answer_zh": "游客们上了（走进了）有轨电车。",
-      "grammar_note": "вы́йти из ↔ войти́ в。",
-      "linked_word_ids": [
-        "u02_vyiti_verb",
-        "u02_voiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr5_02",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 41,
-      "title": "Зада́ние 5-2：反义句改写",
-      "prompt_text": "Самолёт прилете́л с ю́га.（改写成语义相反的句子）",
-      "answer_ru_stressed": "Самолёт улете́л на юг.",
-      "answer_zh": "飞机飞往南方了。",
-      "grammar_note": "прилете́ть с ↔ улете́ть на（或 вы́лететь на юг）。",
-      "linked_word_ids": [
-        "u02_priletet_verb",
-        "u02_vyletet_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr5_03",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 41,
-      "title": "Зада́ние 5-3：反义句改写",
-      "prompt_text": "На про́шлой неде́ле Ивано́вы уе́хали за грани́цу.（改写成语义相反的句子）",
-      "answer_ru_stressed": "На про́шлой неде́ле Ивано́вы прие́хали из-за грани́цы.",
-      "answer_zh": "上周伊万诺夫一家从国外回来了。",
-      "grammar_note": "уе́хать за грани́цу ↔ прие́хать из-за грани́цы。",
-      "linked_word_ids": [
-        "u02_uekhat_verb",
-        "u02_priekhat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr5_04",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 41,
-      "title": "Зада́ние 5-4：反义句改写",
-      "prompt_text": "Маши́на вы́ехала из воро́т заво́да.（改写成语义相反的句子）",
-      "answer_ru_stressed": "Маши́на въе́хала в воро́та заво́да.",
-      "answer_zh": "汽车驶进了工厂大门。",
-      "grammar_note": "вы́ехать из ↔ въе́хать в（第四格）。",
-      "linked_word_ids": [
-        "u02_pereekhat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr5_05",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 41,
-      "title": "Зада́ние 5-5：反义句改写",
-      "prompt_text": "Он вбежа́л с у́лицы в дом.（改写成语义相反的句子）",
-      "answer_ru_stressed": "Он вы́бежал из до́ма на у́лицу.",
-      "answer_zh": "他从屋里跑到了街上。",
-      "grammar_note": "вбежа́ть с... в... ↔ вы́бежать из... на...（注意重音 вы́бежал）。",
-      "linked_word_ids": [
-        "u02_voiti_verb",
-        "u02_vyiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr5_06",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 41,
-      "title": "Зада́ние 5-6：反义句改写",
-      "prompt_text": "Же́ня внесла́ ча́йник в ко́мнату.（改写成语义相反的句子）",
-      "answer_ru_stressed": "Же́ня вы́несла ча́йник из ко́мнаты.",
-      "answer_zh": "热尼亚把茶壶从房间拿了出去。",
-      "grammar_note": "внести́ в ↔ вы́нести из。",
-      "linked_word_ids": [
-        "u02_prinesti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr13_01",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 43,
-      "title": "Зада́ние 13-1：用 обы́чно / ча́сто 改写",
-      "prompt_text": "Ребя́та вошли́ в класс и се́ли за па́рты.（用 обы́чно / ча́сто 改写为经常性行为）",
-      "answer_ru_stressed": "Ребя́та обы́чно входи́ли в класс и сади́лись за па́рты.",
-      "answer_zh": "同学们以前通常走进教室，坐在课桌旁。",
-      "grammar_note": "表示经常发生的过去行为时，完成体 вошли́, се́ли 改为未完成体 входи́ли, сади́лись。",
-      "linked_word_ids": [
-        "u02_vkhodit_verb",
-        "u02_voiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr13_02",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 43,
-      "title": "Зада́ние 13-2：用 обы́чно / ча́сто 改写",
-      "prompt_text": "Он вы́шел кури́ть на ле́стницу.（用 обы́чно / ча́сто 改写）",
-      "answer_ru_stressed": "Он ча́сто выходи́л кури́ть на ле́стницу.",
-      "answer_zh": "他过去常到楼梯口去抽烟。",
-      "grammar_note": "вы́шел → выходи́л（未完成体表经常性）。",
-      "linked_word_ids": [
-        "u02_vykhodit_verb",
-        "u02_vyiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr13_03",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 43,
-      "title": "Зада́ние 13-3：用 обы́чно / ча́сто 改写",
-      "prompt_text": "Я дое́хал до университе́та за два́дцать мину́т.（用 обы́чно / ча́сто 改写）",
-      "answer_ru_stressed": "Я обы́чно доезжа́л до университе́та за два́дцать мину́т.",
-      "answer_zh": "我通常二十分钟就坐车到大学了。",
-      "grammar_note": "дое́хал → доезжа́л（未完成体表经常性）。",
-      "linked_word_ids": [
-        "u02_dokhodit_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr13_04",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 43,
-      "title": "Зада́ние 13-4：用 обы́чно / ча́сто 改写",
-      "prompt_text": "Сего́дня друзья́ пришли́ ко мне.（用 обы́чно / ча́сто 改写）",
-      "answer_ru_stressed": "Ча́сто друзья́ приходи́ли ко мне.",
-      "answer_zh": "朋友们以前常来我这儿。",
-      "grammar_note": "пришли́ → приходи́ли（未完成体表经常性）。",
-      "linked_word_ids": [
-        "u02_prikhodit_verb",
-        "u02_priiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr13_05",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 43,
-      "title": "Зада́ние 13-5：用 обы́чно / ча́сто 改写",
-      "prompt_text": "Сего́дня он уе́хал в университе́т о́чень ра́но.（用 обы́чно / ча́сто 改写）",
-      "answer_ru_stressed": "Обы́чно он уезжа́л в университе́т о́чень ра́но.",
-      "answer_zh": "他通常很早就坐车去大学。",
-      "grammar_note": "уе́хал → уезжа́л（未完成体表经常性）。",
-      "linked_word_ids": [
-        "u02_uezzhat_verb",
-        "u02_uekhat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr13_06",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 43,
-      "title": "Зада́ние 13-6：用 обы́чно / ча́сто 改写",
-      "prompt_text": "Вчера́ ве́чером оте́ц прие́хал с рабо́ты в семь часо́в.（用 обы́чно / ча́сто 改写）",
-      "answer_ru_stressed": "Обы́чно ве́чером оте́ц приезжа́л с рабо́ты в семь часо́в.",
-      "answer_zh": "平时晚上父亲七点从单位坐车回家。",
-      "grammar_note": "прие́хал → приезжа́л（未完成体表经常性）。",
-      "linked_word_ids": [
-        "u02_priezzhat_verb",
-        "u02_priekhat_verb"
-      ],
-      "audio_path": null
-    },
-    {
       "id": "u02_sb_txt_01",
       "unit": 2,
       "drill_type": "sentence_builder",
       "section": "text",
       "page_num": 28,
       "title": "正文连词成句 1（主课文）",
-      "prompt_text": "сюда, заходить, кандидат, и, доктор, наука.",
-      "answer_ru_stressed": "Сюда́ заходи́ли кандида́ты и доктора́ нау́к. Они́ писа́ли диссерта́ции и кни́ги.",
-      "answer_zh": "副博士和科学博士们常来这里。他们正在撰写学位论文和专著。",
-      "grammar_note": "出自第 2 课主课文正文 · 重点考点：带前缀运动动词搭配与语义辨析。请按原形词组还原完整句子的格、体与语序。",
+      "prompt_text": "обыкновенный, библиографический, справка, мо́жно, получить, в, институт, и, университет.",
+      "answer_ru_stressed": "Обыкнове́нную библиографи́ческую спра́вку мо́жно получи́ть в институ́тах и университе́тах.",
+      "answer_zh": "普通的书目查询在学院和大学里就能办到。",
+      "grammar_note": "出自第 2 课主课文 · 重点考点：带前缀运动动词搭配与语义辨析。请根据括号/原型词还原变格变位与语序。",
       "linked_word_ids": [],
-      "audio_path": "audio/examples/u02_t1_04.mp3"
+      "audio_path": "audio/examples/u02_t1_07.mp3"
     },
     {
       "id": "u02_sb_txt_02",
       "unit": 2,
       "drill_type": "sentence_builder",
       "section": "text",
-      "page_num": 28,
-      "title": "正文连词成句 2（主课文）",
-      "prompt_text": "он, им, быть, коне́чно, нужный, искать, забытый, журнальный, статья, редкий, книга.",
-      "answer_ru_stressed": "Он им был, коне́чно, ну́жен: иска́л забы́тые журна́льные статьи́, ре́дкие кни́ги...",
-      "answer_zh": "他们当然需要他：他帮他们查找被遗忘的期刊论文、珍本图书……",
-      "grammar_note": "出自第 2 课主课文正文 · 重点考点：带前缀运动动词搭配与语义辨析。请按原形词组还原完整句子的格、体与语序。",
+      "page_num": 24,
+      "title": "正文连词成句 2（对话）",
+      "prompt_text": "У, него, про́сто, такой, характер, он, живой, и, общительный.",
+      "answer_ru_stressed": "У него́ про́сто тако́й хара́ктер: он живо́й и общи́тельный.",
+      "answer_zh": "他只是性格如此：活泼又健谈。",
+      "grammar_note": "出自第 2 课对话 · 重点考点：带前缀运动动词搭配与语义辨析。请根据括号/原型词还原变格变位与语序。",
       "linked_word_ids": [],
-      "audio_path": "audio/examples/u02_t1_05.mp3"
+      "audio_path": "audio/examples/u02_d1_02.mp3"
     },
     {
       "id": "u02_sb_txt_03",
       "unit": 2,
       "drill_type": "sentence_builder",
       "section": "text",
-      "page_num": 28,
+      "page_num": 29,
       "title": "正文连词成句 3（主课文）",
-      "prompt_text": "он, не, называть, свой, фамилия, вряд, ли, кто-нибудь, помнить, её.",
-      "answer_ru_stressed": "Он не называ́л свое́й фами́лии – вряд ли кто́-нибу́дь по́мнил её.",
-      "answer_zh": "他从不报自己的姓氏——未必有谁记得它。",
-      "grammar_note": "出自第 2 课主课文正文 · 重点考点：带前缀运动动词搭配与语义辨析。请按原形词组还原完整句子的格、体与语序。",
+      "prompt_text": "К, сожаление, мне, не, удаться, сказать, э́то, ему, сам.",
+      "answer_ru_stressed": "К сожале́нию, мне не удало́сь сказа́ть э́то ему́ самому́...",
+      "answer_zh": "遗憾的是，我没能亲口对他说出这些话……",
+      "grammar_note": "出自第 2 课主课文 · 重点考点：带前缀运动动词搭配与语义辨析。请根据括号/原型词还原变格变位与语序。",
       "linked_word_ids": [],
-      "audio_path": "audio/examples/u02_t1_10.mp3"
+      "audio_path": "audio/examples/u02_t1_20.mp3"
     },
     {
       "id": "u02_sb_txt_04",
       "unit": 2,
       "drill_type": "sentence_builder",
       "section": "text",
-      "page_num": 28,
-      "title": "正文连词成句 4（主课文）",
-      "prompt_text": "вскоре, с, ним, случиться, несчастие, умереть, жена.",
-      "answer_ru_stressed": "Вско́ре с ним случи́лось несча́стье – умерла́ жена́.",
-      "answer_zh": "不久，不幸降临在他身上——妻子去世了。",
-      "grammar_note": "出自第 2 课主课文正文 · 重点考点：带前缀运动动词搭配与语义辨析。请按原形词组还原完整句子的格、体与语序。",
+      "page_num": 24,
+      "title": "正文连词成句 4（对话）",
+      "prompt_text": "скромность, украшать, человек, вот, чему, учить, в, семья, раньше.",
+      "answer_ru_stressed": "«Скро́мность украша́ет челове́ка», – вот чему́ учи́ли в семье́ ра́ньше.",
+      "answer_zh": "“谦虚使人美丽”，这是以前家里教导的道理。",
+      "grammar_note": "出自第 2 课对话 · 重点考点：带前缀运动动词搭配与语义辨析。请根据括号/原型词还原变格变位与语序。",
       "linked_word_ids": [],
-      "audio_path": "audio/examples/u02_t1_12.mp3"
+      "audio_path": "audio/examples/u02_d1_04.mp3"
     },
     {
       "id": "u02_sb_txt_05",
       "unit": 2,
       "drill_type": "sentence_builder",
       "section": "text",
-      "page_num": 29,
+      "page_num": 28,
       "title": "正文连词成句 5（主课文）",
-      "prompt_text": "сотня, учёный, Москва, пользоваться, его, талант, знание, трудолюбие.",
-      "answer_ru_stressed": "«Со́тни учёных Москвы́ по́льзовались его́ тала́нтом, зна́ниями, трудолю́бием.",
-      "answer_zh": "“莫斯科数以百计的学者都曾受益于他的才华、学识和勤勉。",
-      "grammar_note": "出自第 2 课主课文正文 · 重点考点：带前缀运动动词搭配与语义辨析。请按原形词组还原完整句子的格、体与语序。",
+      "prompt_text": "Матвей, михаилович, давно, понять, как, незначительный, его, занятие.",
+      "answer_ru_stressed": "Матве́й Миха́йлович давно́ по́нял, как незначи́тельны его́ заня́тия.",
+      "answer_zh": "马特维·米哈伊洛维奇早就明白，自己的工作是多么微不足道。",
+      "grammar_note": "出自第 2 课主课文 · 重点考点：带前缀运动动词搭配与语义辨析。请根据括号/原型词还原变格变位与语序。",
       "linked_word_ids": [],
-      "audio_path": "audio/examples/u02_t1_20.mp3"
+      "audio_path": "audio/examples/u02_t1_01.mp3"
     },
     {
       "id": "u02_sb_txt_06",
       "unit": 2,
       "drill_type": "sentence_builder",
       "section": "text",
-      "page_num": 28,
-      "title": "正文连词成句 6（主课文）",
-      "prompt_text": "он, представлять, себе, какой, впечатление, производить, на, посетитель, библиографический, кабинет, где, он, работать.",
-      "answer_ru_stressed": "Он представля́л себе́, како́е впечатле́ние производи́л на посети́телей библиографи́ческого кабине́та, где он рабо́тал.",
-      "answer_zh": "他想象着自己给所工作的目录检索室的来访者留下了怎样的印象。",
-      "grammar_note": "出自第 2 课主课文正文 · 重点考点：带前缀运动动词搭配与语义辨析。请按原形词组还原完整句子的格、体与语序。",
+      "page_num": 24,
+      "title": "正文连词成句 6（对话）",
+      "prompt_text": "я, сам, скромный, до, застенчивость, и, от, этого, страдать.",
+      "answer_ru_stressed": "Я сама́ скро́мная до засте́нчивости и от э́того страда́ю.",
+      "answer_zh": "我自己谦虚到了腼腆的地步，并为此苦恼。",
+      "grammar_note": "出自第 2 课对话 · 重点考点：带前缀运动动词搭配与语义辨析。请根据括号/原型词还原变格变位与语序。",
       "linked_word_ids": [],
-      "audio_path": "audio/examples/u02_t1_03.mp3"
+      "audio_path": "audio/examples/u02_d1_05.mp3"
     },
     {
       "id": "u02_sb_txt_07",
       "unit": 2,
       "drill_type": "sentence_builder",
       "section": "text",
-      "page_num": 29,
+      "page_num": 28,
       "title": "正文连词成句 7（主课文）",
-      "prompt_text": "В, библиографический, отдел, прийти, странный, письмо.",
-      "answer_ru_stressed": "В библиографи́ческий отде́л пришло́ стра́нное письмо́. Его́ написа́л изве́стный учёный, профе́ссор, до́ктор нау́к.",
-      "answer_zh": "目录部收到了一封奇怪的信。写信的是一位著名的学者、教授、科学博士。",
-      "grammar_note": "出自第 2 课主课文正文 · 重点考点：带前缀运动动词搭配与语义辨析。请按原形词组还原完整句子的格、体与语序。",
+      "prompt_text": "он, не, называть, свой, фамилия, вряд, ли, кто-нибудь, помнить, её.",
+      "answer_ru_stressed": "Он не называ́л свое́й фами́лии – вряд ли кто́-нибу́дь по́мнил её.",
+      "answer_zh": "他从不报自己的姓氏——未必有谁记得它。",
+      "grammar_note": "出自第 2 课主课文 · 重点考点：带前缀运动动词搭配与语义辨析。请根据括号/原型词还原变格变位与语序。",
       "linked_word_ids": [],
-      "audio_path": "audio/examples/u02_t1_16.mp3"
+      "audio_path": "audio/examples/u02_t1_10.mp3"
     },
     {
       "id": "u02_sb_txt_08",
       "unit": 2,
       "drill_type": "sentence_builder",
       "section": "text",
-      "page_num": 29,
-      "title": "正文连词成句 8（主课文）",
-      "prompt_text": "А, в, э́то, время, Матвей, михаилович, снять, трубка, и, произнести, профессор, Сёмин.",
-      "answer_ru_stressed": "А в э́то вре́мя Матве́й Миха́йлович снял тру́бку и произнёс: – Профе́ссор Сёмин?",
-      "answer_zh": "而此时，马特维·米哈伊洛维奇拿起电话听筒说道：“——是谢明教授吗？",
-      "grammar_note": "出自第 2 课主课文正文 · 重点考点：带前缀运动动词搭配与语义辨析。请按原形词组还原完整句子的格、体与语序。",
+      "page_num": 24,
+      "title": "正文连词成句 8（对话）",
+      "prompt_text": "Что, бы, я, ни, приготовить, тебе, не, нравиться.",
+      "answer_ru_stressed": "Что бы я ни пригото́вила, тебе́ не нра́вится.",
+      "answer_zh": "不管我做什么菜，你都不喜欢。",
+      "grammar_note": "出自第 2 课对话 · 重点考点：带前缀运动动词搭配与语义辨析。请根据括号/原型词还原变格变位与语序。",
       "linked_word_ids": [],
-      "audio_path": "audio/examples/u02_t1_21.mp3"
+      "audio_path": "audio/examples/u02_d2_02.mp3"
     },
     {
       "id": "u02_rz_01",
@@ -2492,103 +1500,6 @@
       "linked_word_ids": [
         "u02_seryoznyi_adj",
         "u02_predstavit_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_tr_gr6_01",
-      "unit": 2,
-      "drill_type": "zh_to_ru",
-      "section": "grammar",
-      "page_num": 41,
-      "title": "Зада́ние 6-1：括号汉译俄（前缀 у-, вы-, от-）",
-      "prompt_text": "Пожа́луйста, ___ (离开我), ты мне меша́ешь занима́ться.",
-      "answer_ru_stressed": "Пожа́луйста, отойди́ от меня́, ты мне меша́ешь занима́ться.",
-      "answer_zh": "请你离我远点儿（离开我），你妨碍我学习了。",
-      "grammar_note": "离开某人一段距离，用 отойти́ от кого́。",
-      "linked_word_ids": [
-        "u02_otoiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_tr_gr6_02",
-      "unit": 2,
-      "drill_type": "zh_to_ru",
-      "section": "grammar",
-      "page_num": 41,
-      "title": "Зада́ние 6-2：括号汉译俄（前缀 у-, вы-, от-）",
-      "prompt_text": "Я ___ (走出家门) и откры́л зонт.",
-      "answer_ru_stressed": "Я вы́шел из до́ма и откры́л зонт.",
-      "answer_zh": "我走出家门，撑开了雨伞。",
-      "grammar_note": "从室内走出去，用 вы́шел из до́ма。",
-      "linked_word_ids": [
-        "u02_vyiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_tr_gr6_03",
-      "unit": 2,
-      "drill_type": "zh_to_ru",
-      "section": "grammar",
-      "page_num": 41,
-      "title": "Зада́ние 6-3：括号汉译俄（前缀 у-, вы-, от-）",
-      "prompt_text": "Его́ нет, он ___ (乘飞机去出差) на две неде́ли.",
-      "answer_ru_stressed": "Его́ нет, он улете́л в командиро́вку на две неде́ли.",
-      "answer_zh": "他不在，他乘飞机去出差两周了。",
-      "grammar_note": "乘飞机离开前往某地，用 улете́л в командиро́вку。",
-      "linked_word_ids": [
-        "u02_vyletet_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_tr_gr6_04",
-      "unit": 2,
-      "drill_type": "zh_to_ru",
-      "section": "grammar",
-      "page_num": 42,
-      "title": "Зада́ние 6-4：括号汉译俄（前缀 у-, вы-, от-）",
-      "prompt_text": "Маши́на ___ (驶离) недалеко́ от остано́вки и останови́лась.",
-      "answer_ru_stressed": "Маши́на отъе́хала недалеко́ от остано́вки и останови́лась.",
-      "answer_zh": "汽车驶离车站不远便停了下来。",
-      "grammar_note": "车辆离开一段距离，用 отъе́хала（硬音符号 ъ 后重音在 е́）。",
-      "linked_word_ids": [
-        "u02_otoiti_verb",
-        "u02_otkhodit_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_tr_gr6_05",
-      "unit": 2,
-      "drill_type": "zh_to_ru",
-      "section": "grammar",
-      "page_num": 42,
-      "title": "Зада́ние 6-5：括号汉译俄（前缀 у-, вы-, от-）",
-      "prompt_text": "– Ва́ши роди́тели сейча́с в го́роде? – Нет, они́ уже́ ___ (去) в дере́вню.",
-      "answer_ru_stressed": "– Ва́ши роди́тели сейча́с в го́роде? – Нет, они́ уже́ уе́хали в дере́вню.",
-      "answer_zh": "——“您父母现在在城里吗？”——“不，他们已经回（去）乡下了。”",
-      "grammar_note": "离开城市去乡下，用 уе́хали в дере́вню。",
-      "linked_word_ids": [
-        "u02_uekhat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_tr_gr6_06",
-      "unit": 2,
-      "drill_type": "zh_to_ru",
-      "section": "grammar",
-      "page_num": 42,
-      "title": "Зада́ние 6-6：括号汉译俄（前缀 у-, вы-, от-）",
-      "prompt_text": "– Я могу́ ви́деть секретаря́? – Подожди́те мину́точку, он ___ (出去了).",
-      "answer_ru_stressed": "– Я могу́ ви́деть секретаря́? – Подожди́те мину́точку, он вы́шел.",
-      "answer_zh": "——“我能见秘书吗？”——“请稍等一会儿，他出去了（很快回来）。”",
-      "grammar_note": "短时离开很快回来，用 вы́шел（不能用 ушёл）。",
-      "linked_word_ids": [
-        "u02_vyiti_verb"
       ],
       "audio_path": null
     },

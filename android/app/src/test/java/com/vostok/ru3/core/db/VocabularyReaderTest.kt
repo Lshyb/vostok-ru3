@@ -95,7 +95,7 @@ class VocabularyReaderTest {
             }
             assertEquals(24, reader.grammarGuides(null).size)
             val allDrills = reader.examDrills(null)
-            assertEquals(2076, allDrills.size)
+            assertEquals(1499, allDrills.size)
             val drillsByUnitAndType = allDrills.groupBy { it.unit to it.drillType }
             for (u in 1..12) {
                 for (type in ExamDrillType.entries) {
