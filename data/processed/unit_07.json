@@ -87,18 +87,11 @@
       },
       "phrases": [
         {
-          "id": "u07_p001",
-          "ru_stressed": "запо́мнить все пра́вила",
-          "zh": "记住所有规则",
-          "audio_path": "audio/phrases/u07_p001.mp3",
+          "id": "u07_ap_006",
+          "ru_stressed": "культу́рная програ́мма",
+          "zh": "文化参观，文化考察",
+          "audio_path": "audio/phrases/u07_ap_006.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u07_p002",
-          "ru_stressed": "запо́мнить гото́вые фра́зы",
-          "zh": "记住现成的短语",
-          "audio_path": "audio/phrases/u07_p002.mp3",
-          "source": "text"
         }
       ],
       "examples": [
@@ -177,10 +170,10 @@
       },
       "phrases": [
         {
-          "id": "u07_p003",
-          "ru_stressed": "быстре́е запомина́ть слова́",
-          "zh": "更快地记住单词",
-          "audio_path": "audio/phrases/u07_p003.mp3",
+          "id": "u07_ap_008",
+          "ru_stressed": "посмотре́ть достопримеча́тельности",
+          "zh": "参观名胜古迹",
+          "audio_path": "audio/phrases/u07_ap_008.mp3",
           "source": "dialogue"
         }
       ],
@@ -255,18 +248,11 @@
       },
       "phrases": [
         {
-          "id": "u07_p004",
+          "id": "u07_ap_002",
           "ru_stressed": "граммати́ческие пра́вила",
           "zh": "语法规则",
-          "audio_path": "audio/phrases/u07_p004.mp3",
+          "audio_path": "audio/phrases/u07_ap_002.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u07_p005",
-          "ru_stressed": "граммати́ческая оши́бка",
-          "zh": "语法错误",
-          "audio_path": "audio/phrases/u07_p005.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -316,18 +302,11 @@
       },
       "phrases": [
         {
-          "id": "u07_p006",
-          "ru_stressed": "большо́й прогре́сс",
-          "zh": "很大的进步",
-          "audio_path": "audio/phrases/u07_p006.mp3",
-          "source": "wordlist"
-        },
-        {
-          "id": "u07_p007",
-          "ru_stressed": "како́й-то прогре́сс",
-          "zh": "某种进展",
-          "audio_path": "audio/phrases/u07_p007.mp3",
-          "source": "dialogue"
+          "id": "u07_ap_019",
+          "ru_stressed": "удивля́ть весь мир",
+          "zh": "震惊全世界",
+          "audio_path": "audio/phrases/u07_ap_019.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -377,17 +356,10 @@
       },
       "phrases": [
         {
-          "id": "u07_p008",
-          "ru_stressed": "носи́тель языка́",
-          "zh": "母语者",
-          "audio_path": "audio/phrases/u07_p008.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u07_p009",
+          "id": "u07_ap_003",
           "ru_stressed": "обща́ться с носи́телями языка́",
-          "zh": "与母语者交流",
-          "audio_path": "audio/phrases/u07_p009.mp3",
+          "zh": "和母语者交流",
+          "audio_path": "audio/phrases/u07_ap_003.mp3",
           "source": "dialogue"
         }
       ],
@@ -447,10 +419,10 @@
       },
       "phrases": [
         {
-          "id": "u07_p010",
-          "ru_stressed": "ви́деть рекла́му о чём",
-          "zh": "看到关于……的广告",
-          "audio_path": "audio/phrases/u07_p010.mp3",
+          "id": "u07_ap_004",
+          "ru_stressed": "рекла́ма об образова́тельном ту́ре",
+          "zh": "游学广告",
+          "audio_path": "audio/phrases/u07_ap_004.mp3",
           "source": "dialogue"
         }
       ],
@@ -525,18 +497,11 @@
       },
       "phrases": [
         {
-          "id": "u07_p011",
-          "ru_stressed": "образова́тельный тур",
-          "zh": "教育游学团",
-          "audio_path": "audio/phrases/u07_p011.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u07_p012",
-          "ru_stressed": "образова́тельная програ́мма",
-          "zh": "教育项目",
-          "audio_path": "audio/phrases/u07_p012.mp3",
-          "source": "wordlist"
+          "id": "u07_ap_020",
+          "ru_stressed": "говори́ть на како́м языке́",
+          "zh": "讲…语言",
+          "audio_path": "audio/phrases/u07_ap_020.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -606,18 +571,11 @@
       },
       "phrases": [
         {
-          "id": "u07_p013",
-          "ru_stressed": "присоедини́ться к ту́ру",
-          "zh": "参加游学团",
-          "audio_path": "audio/phrases/u07_p013.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u07_p014",
-          "ru_stressed": "присоедини́ться к мне́нию",
-          "zh": "赞同某种意见",
-          "audio_path": "audio/phrases/u07_p014.mp3",
-          "source": "wordlist"
+          "id": "u07_ap_024",
+          "ru_stressed": "таки́м о́бразом",
+          "zh": "这样一来，由此可见",
+          "audio_path": "audio/phrases/u07_ap_024.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -687,11 +645,11 @@
       },
       "phrases": [
         {
-          "id": "u07_p015",
-          "ru_stressed": "присоединя́ться к поздравле́ниям",
-          "zh": "一同表示祝贺",
-          "audio_path": "audio/phrases/u07_p015.mp3",
-          "source": "wordlist"
+          "id": "u07_ap_030",
+          "ru_stressed": "привы́кнуть к чему́",
+          "zh": "习惯......",
+          "audio_path": "audio/phrases/u07_ap_030.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -770,18 +728,11 @@
       },
       "phrases": [
         {
-          "id": "u07_p016",
+          "id": "u07_ap_007",
           "ru_stressed": "разгово́рная пра́ктика",
-          "zh": "口语练习",
-          "audio_path": "audio/phrases/u07_p016.mp3",
+          "zh": "口语实践",
+          "audio_path": "audio/phrases/u07_ap_007.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u07_p017",
-          "ru_stressed": "разгово́рный ру́сский",
-          "zh": "俄语口语",
-          "audio_path": "audio/phrases/u07_p017.mp3",
-          "source": "exercise"
         }
       ],
       "examples": [
@@ -840,18 +791,11 @@
       },
       "phrases": [
         {
-          "id": "u07_p018",
-          "ru_stressed": "хоро́ший шанс",
-          "zh": "好机会",
-          "audio_path": "audio/phrases/u07_p018.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u07_p019",
-          "ru_stressed": "испо́льзовать шанс",
-          "zh": "抓住机会",
-          "audio_path": "audio/phrases/u07_p019.mp3",
-          "source": "wordlist"
+          "id": "u07_ap_033",
+          "ru_stressed": "други́ми слова́ми",
+          "zh": "换句话说",
+          "audio_path": "audio/phrases/u07_ap_033.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -928,22 +872,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p020",
-          "ru_stressed": "бога́тая культу́рная програ́мма",
-          "zh": "丰富的文化日程",
-          "audio_path": "audio/phrases/u07_p020.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u07_p021",
-          "ru_stressed": "бога́тый слова́рный запа́с",
-          "zh": "丰富的词汇量",
-          "audio_path": "audio/phrases/u07_p021.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_d1_09",
@@ -991,18 +920,11 @@
       },
       "phrases": [
         {
-          "id": "u07_p022",
+          "id": "u07_ap_009",
           "ru_stressed": "пробле́ма с произноше́нием",
-          "zh": "发音方面的问题",
-          "audio_path": "audio/phrases/u07_p022.mp3",
+          "zh": "发音问题",
+          "audio_path": "audio/phrases/u07_ap_009.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u07_p023",
-          "ru_stressed": "улучше́ние произноше́ния",
-          "zh": "改善发音",
-          "audio_path": "audio/phrases/u07_p023.mp3",
-          "source": "exercise"
         }
       ],
       "examples": [
@@ -1068,15 +990,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p024",
-          "ru_stressed": "ру́сские падежи́",
-          "zh": "俄语的格",
-          "audio_path": "audio/phrases/u07_p024.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_d1_alt_01",
@@ -1131,15 +1045,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p025",
-          "ru_stressed": "про́сто у́жас",
-          "zh": "简直太可怕了",
-          "audio_path": "audio/phrases/u07_p025.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_d1_alt_01",
@@ -1185,15 +1091,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p026",
-          "ru_stressed": "вы́учить склоне́ние и спряже́ние",
-          "zh": "学会变格和变位",
-          "audio_path": "audio/phrases/u07_p026.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_d1_alt_01",
@@ -1239,15 +1137,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p027",
-          "ru_stressed": "спряже́ние глаго́ла",
-          "zh": "动词变位",
-          "audio_path": "audio/phrases/u07_p027.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_d1_alt_01",
@@ -1293,15 +1183,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p028",
-          "ru_stressed": "дости́гнуть результа́тов",
-          "zh": "取得成果",
-          "audio_path": "audio/phrases/u07_p028.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_d1_alt_02",
@@ -1336,15 +1218,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p029",
-          "ru_stressed": "все вокру́г",
-          "zh": "周围所有人",
-          "audio_path": "audio/phrases/u07_p029.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_d1_alt_03",
@@ -1379,15 +1253,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p030",
-          "ru_stressed": "о́чень поле́зно обща́ться",
-          "zh": "交流非常有益",
-          "audio_path": "audio/phrases/u07_p030.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_d1_alt_03",
@@ -1435,10 +1301,10 @@
       },
       "phrases": [
         {
-          "id": "u07_p031",
+          "id": "u07_ap_011",
           "ru_stressed": "глаго́лы движе́ния",
           "zh": "运动动词",
-          "audio_path": "audio/phrases/u07_p031.mp3",
+          "audio_path": "audio/phrases/u07_ap_011.mp3",
           "source": "dialogue"
         }
       ],
@@ -1465,15 +1331,7 @@
       "audio_path": "audio/words/u07_glagol_dvizheniya_phrase.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u07_p032",
-          "ru_stressed": "изуча́ть глаго́лы движе́ния",
-          "zh": "学习运动动词",
-          "audio_path": "audio/phrases/u07_p032.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_d2_02",
@@ -1499,11 +1357,11 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u07_p033",
-          "ru_stressed": "глаго́лы соверше́нного ви́да",
-          "zh": "完成体动词",
-          "audio_path": "audio/phrases/u07_p033.mp3",
-          "source": "grammar"
+          "id": "u07_ap_012",
+          "ru_stressed": "соверше́нный и несоверше́нный вид",
+          "zh": "完成体与未完成体",
+          "audio_path": "audio/phrases/u07_ap_012.mp3",
+          "source": "dialogue"
         }
       ],
       "examples": [
@@ -1529,15 +1387,7 @@
       "audio_path": "audio/words/u07_nesovershennyi_vid_phrase.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u07_p034",
-          "ru_stressed": "соверше́нный и несоверше́нный вид",
-          "zh": "完成体和未完成体",
-          "audio_path": "audio/phrases/u07_p034.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_d2_02",
@@ -1583,15 +1433,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p035",
-          "ru_stressed": "кита́йские иеро́глифы",
-          "zh": "汉字",
-          "audio_path": "audio/phrases/u07_p035.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_d2_07",
@@ -1646,15 +1488,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p036",
-          "ru_stressed": "четы́ре то́на",
-          "zh": "四个声调",
-          "audio_path": "audio/phrases/u07_p036.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_d2_07",
@@ -1702,10 +1536,10 @@
       },
       "phrases": [
         {
-          "id": "u07_p037",
+          "id": "u07_ap_013",
           "ru_stressed": "сде́лать просто́й вы́вод",
           "zh": "得出简单的结论",
-          "audio_path": "audio/phrases/u07_p037.mp3",
+          "audio_path": "audio/phrases/u07_ap_013.mp3",
           "source": "dialogue"
         }
       ],
@@ -1754,15 +1588,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p038",
-          "ru_stressed": "тради́ции и обы́чаи",
-          "zh": "传统和风俗习惯",
-          "audio_path": "audio/phrases/u07_p038.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_d2_alt_01",
@@ -1817,15 +1643,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p039",
-          "ru_stressed": "язы́к комме́рции",
-          "zh": "商业语言",
-          "audio_path": "audio/phrases/u07_p039.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_02",
@@ -1871,15 +1689,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p040",
-          "ru_stressed": "совреме́нные техноло́гии",
-          "zh": "现代科技",
-          "audio_path": "audio/phrases/u07_p040.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_02",
@@ -1927,10 +1737,10 @@
       },
       "phrases": [
         {
-          "id": "u07_p041",
+          "id": "u07_ap_016",
           "ru_stressed": "во всех смы́слах",
-          "zh": "在所有意义上",
-          "audio_path": "audio/phrases/u07_p041.mp3",
+          "zh": "在各方面",
+          "audio_path": "audio/phrases/u07_ap_016.mp3",
           "source": "text"
         }
       ],
@@ -1981,10 +1791,10 @@
       },
       "phrases": [
         {
-          "id": "u07_p042",
+          "id": "u07_ap_017",
           "ru_stressed": "экономи́ческое чу́до",
           "zh": "经济奇迹",
-          "audio_path": "audio/phrases/u07_p042.mp3",
+          "audio_path": "audio/phrases/u07_ap_017.mp3",
           "source": "text"
         }
       ],
@@ -2064,10 +1874,10 @@
       },
       "phrases": [
         {
-          "id": "u07_p043",
+          "id": "u07_ap_018",
           "ru_stressed": "бу́рное разви́тие",
-          "zh": "迅猛发展",
-          "audio_path": "audio/phrases/u07_p043.mp3",
+          "zh": "飞速发展",
+          "audio_path": "audio/phrases/u07_ap_018.mp3",
           "source": "text"
         }
       ],
@@ -2116,15 +1926,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p044",
-          "ru_stressed": "разви́тие промы́шленности",
-          "zh": "工业的发展",
-          "audio_path": "audio/phrases/u07_p044.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_04",
@@ -2194,22 +1996,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p045",
-          "ru_stressed": "испа́нский язы́к",
-          "zh": "西班牙语",
-          "audio_path": "audio/phrases/u07_p045.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u07_p046",
-          "ru_stressed": "на испа́нском языке́",
-          "zh": "用西班牙语",
-          "audio_path": "audio/phrases/u07_p046.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_05",
@@ -2233,15 +2020,7 @@
       "audio_path": "audio/words/u07_polmilliarda_num.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u07_p047",
-          "ru_stressed": "бо́лее полумиллиа́рда челове́к",
-          "zh": "五亿多人",
-          "audio_path": "audio/phrases/u07_p047.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_05",
@@ -2311,15 +2090,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p048",
-          "ru_stressed": "италья́нский язы́к",
-          "zh": "意大利语",
-          "audio_path": "audio/phrases/u07_p048.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_06",
@@ -2379,22 +2150,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p049",
-          "ru_stressed": "звуча́ть романти́чно",
-          "zh": "听起来很浪漫",
-          "audio_path": "audio/phrases/u07_p049.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u07_p050",
-          "ru_stressed": "звуча́ть одина́ково",
-          "zh": "听起来一样",
-          "audio_path": "audio/phrases/u07_p050.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_06",
@@ -2438,15 +2194,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p051",
-          "ru_stressed": "звуча́т так романти́чно",
-          "zh": "听起来如此浪漫",
-          "audio_path": "audio/phrases/u07_p051.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_06",
@@ -2522,15 +2270,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p052",
-          "ru_stressed": "возрази́ть кому́-ли́бо",
-          "zh": "反驳某人",
-          "audio_path": "audio/phrases/u07_p052.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_07",
@@ -2601,15 +2341,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p053",
-          "ru_stressed": "не возража́ть про́тив чего́",
-          "zh": "不反对某事",
-          "audio_path": "audio/phrases/u07_p053.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_07",
@@ -2644,15 +2376,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p054",
-          "ru_stressed": "учи́ть два языка́ одновре́менно",
-          "zh": "同时学两门语言",
-          "audio_path": "audio/phrases/u07_p054.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_08",
@@ -2712,15 +2436,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p055",
-          "ru_stressed": "возни́кнет пу́таница",
-          "zh": "会产生混乱",
-          "audio_path": "audio/phrases/u07_p055.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_08",
@@ -2780,15 +2496,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p056",
-          "ru_stressed": "возника́ют вопро́сы",
-          "zh": "出现问题",
-          "audio_path": "audio/phrases/u07_p056.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_08",
@@ -2834,15 +2542,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p057",
-          "ru_stressed": "возни́кнет пу́таница",
-          "zh": "产生混乱",
-          "audio_path": "audio/phrases/u07_p057.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_08",
@@ -2888,15 +2588,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p058",
-          "ru_stressed": "ка́ша в голове́",
-          "zh": "脑子里一锅粥，思路混乱",
-          "audio_path": "audio/phrases/u07_p058.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_08",
@@ -2956,15 +2648,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p059",
-          "ru_stressed": "язы́к забу́дется",
-          "zh": "语言会被遗忘",
-          "audio_path": "audio/phrases/u07_p059.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_08",
@@ -3024,15 +2708,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p060",
-          "ru_stressed": "бы́стро забыва́ться",
-          "zh": "很快被遗忘",
-          "audio_path": "audio/phrases/u07_p060.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_08",
@@ -3078,15 +2754,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p061",
-          "ru_stressed": "своя́ ло́гика",
-          "zh": "自身的逻辑",
-          "audio_path": "audio/phrases/u07_p061.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_09",
@@ -3132,15 +2800,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p062",
-          "ru_stressed": "прийти́ из латы́ни",
-          "zh": "源自拉丁语",
-          "audio_path": "audio/phrases/u07_p062.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_09",
@@ -3210,15 +2870,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p063",
-          "ru_stressed": "гре́ческий язы́к",
-          "zh": "希腊语",
-          "audio_path": "audio/phrases/u07_p063.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_09",
@@ -3253,15 +2905,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p064",
-          "ru_stressed": "звуча́т приме́рно одина́ково",
-          "zh": "听起来大致相同",
-          "audio_path": "audio/phrases/u07_p064.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_09",
@@ -3327,15 +2971,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p065",
-          "ru_stressed": "обходи́ться без чи́сел и родо́в",
-          "zh": "不需要数和性的变化",
-          "audio_path": "audio/phrases/u07_p065.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_11",
@@ -3401,15 +3037,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p066",
-          "ru_stressed": "обойти́сь без словаря́",
-          "zh": "不用词典也行",
-          "audio_path": "audio/phrases/u07_p066.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_11",
@@ -3480,15 +3108,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p067",
-          "ru_stressed": "осво́ить язы́к",
-          "zh": "掌握语言",
-          "audio_path": "audio/phrases/u07_p067.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_12",
@@ -3554,15 +3174,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p068",
-          "ru_stressed": "осва́ивать но́вый материа́л",
-          "zh": "掌握新材料",
-          "audio_path": "audio/phrases/u07_p068.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_12",
@@ -3630,10 +3242,10 @@
       },
       "phrases": [
         {
-          "id": "u07_p069",
-          "ru_stressed": "справля́ться с языко́м",
-          "zh": "应付/学好这门语言",
-          "audio_path": "audio/phrases/u07_p069.mp3",
+          "id": "u07_ap_025",
+          "ru_stressed": "справля́ться-спра́виться с чем",
+          "zh": "能胜任......",
+          "audio_path": "audio/phrases/u07_ap_025.mp3",
           "source": "text"
         }
       ],
@@ -3702,15 +3314,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p070",
-          "ru_stressed": "спра́виться с тру́дностями",
-          "zh": "克服困难",
-          "audio_path": "audio/phrases/u07_p070.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_12",
@@ -3756,15 +3360,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p071",
-          "ru_stressed": "миллио́ны люде́й",
-          "zh": "数百万人",
-          "audio_path": "audio/phrases/u07_p071.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_12",
@@ -3799,15 +3395,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p072",
-          "ru_stressed": "занима́ться ежедне́вно",
-          "zh": "每天学习/练习",
-          "audio_path": "audio/phrases/u07_p072.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_13",
@@ -3867,22 +3455,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p073",
-          "ru_stressed": "рекоменду́ется смотре́ть фи́льмы",
-          "zh": "建议看电影",
-          "audio_path": "audio/phrases/u07_p073.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u07_p074",
-          "ru_stressed": "рекоменду́ется учи́ть наизу́сть",
-          "zh": "建议背诵",
-          "audio_path": "audio/phrases/u07_p074.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_14",
@@ -3928,10 +3501,10 @@
       },
       "phrases": [
         {
-          "id": "u07_p075",
+          "id": "u07_ap_026",
           "ru_stressed": "учи́ть наизу́сть диало́ги и стихи́",
           "zh": "背诵对话和诗歌",
-          "audio_path": "audio/phrases/u07_p075.mp3",
+          "audio_path": "audio/phrases/u07_ap_026.mp3",
           "source": "text"
         }
       ],
@@ -4005,15 +3578,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p076",
-          "ru_stressed": "стро́ить фра́зы с нуля́",
-          "zh": "从零构建句子/短语",
-          "audio_path": "audio/phrases/u07_p076.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_14",
@@ -4059,15 +3624,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p077",
-          "ru_stressed": "живо́й органи́зм",
-          "zh": "活的有机体",
-          "audio_path": "audio/phrases/u07_p077.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_15",
@@ -4127,15 +3684,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p078",
-          "ru_stressed": "язы́к меня́ется и́зо дня в день",
-          "zh": "语言日新月异地变化着",
-          "audio_path": "audio/phrases/u07_p078.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_15",
@@ -4195,15 +3744,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p079",
-          "ru_stressed": "жизнь измени́лась",
-          "zh": "生活发生了变化",
-          "audio_path": "audio/phrases/u07_p079.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_15",
@@ -4263,15 +3804,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p080",
-          "ru_stressed": "пого́да перемени́лась",
-          "zh": "天气变了",
-          "audio_path": "audio/phrases/u07_p080.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_15",
@@ -4295,15 +3828,7 @@
       "audio_path": "audio/words/u07_izo_dnya_v_den_phrase.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u07_p081",
-          "ru_stressed": "меня́ется и́зо дня в день",
-          "zh": "日复一日地变化",
-          "audio_path": "audio/phrases/u07_p081.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_15",
@@ -4371,10 +3896,10 @@
       },
       "phrases": [
         {
-          "id": "u07_p082",
-          "ru_stressed": "не отстава́ть от совреме́нного языка́",
-          "zh": "不落后于现代语言",
-          "audio_path": "audio/phrases/u07_p082.mp3",
+          "id": "u07_ap_029",
+          "ru_stressed": "не отстава́ть от чего́",
+          "zh": "不落后......",
+          "audio_path": "audio/phrases/u07_ap_029.mp3",
           "source": "text"
         }
       ],
@@ -4452,22 +3977,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p083",
-          "ru_stressed": "отста́ть от подру́ги",
-          "zh": "落后于女友",
-          "audio_path": "audio/phrases/u07_p083.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u07_p084",
-          "ru_stressed": "отста́ть от това́рищей",
-          "zh": "落后于同伴",
-          "audio_path": "audio/phrases/u07_p084.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_01",
@@ -4522,15 +4032,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p085",
-          "ru_stressed": "привы́кнуть к мело́дике языка́",
-          "zh": "习惯语言的旋律感",
-          "audio_path": "audio/phrases/u07_p085.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_16",
@@ -4565,15 +4067,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p086",
-          "ru_stressed": "пасси́вно вы́учить ряд слов",
-          "zh": "被动地学会一系列单词",
-          "audio_path": "audio/phrases/u07_p086.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_16",
@@ -4619,15 +4113,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p087",
-          "ru_stressed": "ряд слов и выраже́ний",
-          "zh": "一系列词语和表达",
-          "audio_path": "audio/phrases/u07_p087.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_16",
@@ -4673,15 +4159,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p088",
-          "ru_stressed": "ряд слов и выраже́ний",
-          "zh": "一系列词汇和表达",
-          "audio_path": "audio/phrases/u07_p088.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_16",
@@ -4754,18 +4232,11 @@
       },
       "phrases": [
         {
-          "id": "u07_p089",
+          "id": "u07_ap_031",
           "ru_stressed": "испра́вить акце́нт",
           "zh": "纠正口音",
-          "audio_path": "audio/phrases/u07_p089.mp3",
+          "audio_path": "audio/phrases/u07_ap_031.mp3",
           "source": "text"
-        },
-        {
-          "id": "u07_p090",
-          "ru_stressed": "испра́вить оши́бку",
-          "zh": "改正错误",
-          "audio_path": "audio/phrases/u07_p090.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -4833,15 +4304,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p091",
-          "ru_stressed": "исправля́ть произноше́ние",
-          "zh": "纠正发音",
-          "audio_path": "audio/phrases/u07_p091.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_17",
@@ -4887,22 +4350,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p092",
-          "ru_stressed": "испра́вить акце́нт",
-          "zh": "纠正口音",
-          "audio_path": "audio/phrases/u07_p092.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u07_p093",
-          "ru_stressed": "говори́ть без акце́нта",
-          "zh": "说话没有口音",
-          "audio_path": "audio/phrases/u07_p093.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_17",
@@ -4948,22 +4396,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p094",
-          "ru_stressed": "из о́бласти культу́ры",
-          "zh": "文化领域",
-          "audio_path": "audio/phrases/u07_p094.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u07_p095",
-          "ru_stressed": "в како́й о́бласти",
-          "zh": "在哪个领域",
-          "audio_path": "audio/phrases/u07_p095.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_18",
@@ -5047,15 +4480,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p096",
-          "ru_stressed": "паралле́льное увлече́ние",
-          "zh": "同时的兴趣爱好",
-          "audio_path": "audio/phrases/u07_p096.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_19",
@@ -5120,15 +4545,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p097",
-          "ru_stressed": "мы́слить широко́",
-          "zh": "思维开阔",
-          "audio_path": "audio/phrases/u07_p097.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_19",
@@ -5203,15 +4620,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p098",
-          "ru_stressed": "быть бо́лее ги́бкими",
-          "zh": "变得更灵活",
-          "audio_path": "audio/phrases/u07_p098.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_19",
@@ -5257,15 +4666,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p099",
-          "ru_stressed": "дли́тельный и нелёгкий проце́сс",
-          "zh": "漫长而艰难的过程",
-          "audio_path": "audio/phrases/u07_p099.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_20",
@@ -5340,15 +4741,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p100",
-          "ru_stressed": "дли́тельный проце́сс",
-          "zh": "长期的过程",
-          "audio_path": "audio/phrases/u07_p100.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_20",
@@ -5408,15 +4801,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p101",
-          "ru_stressed": "не сда́ться пе́ред тру́дностями",
-          "zh": "不在困难面前屈服",
-          "audio_path": "audio/phrases/u07_p101.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_21",
@@ -5478,10 +4863,10 @@
       },
       "phrases": [
         {
-          "id": "u07_p102",
+          "id": "u07_ap_032",
           "ru_stressed": "не сдава́ться",
-          "zh": "不要放弃/不屈服",
-          "audio_path": "audio/phrases/u07_p102.mp3",
+          "zh": "不放弃",
+          "audio_path": "audio/phrases/u07_ap_032.mp3",
           "source": "text"
         }
       ],
@@ -5530,15 +4915,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p103",
-          "ru_stressed": "стать полигло́том",
-          "zh": "成为通晓多门语言的人",
-          "audio_path": "audio/phrases/u07_p103.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_21",
@@ -5609,15 +4986,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p104",
-          "ru_stressed": "терпе́ние и труд всё перетру́т",
-          "zh": "只要功夫深，铁杵磨成针",
-          "audio_path": "audio/phrases/u07_p104.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_21",
@@ -5683,15 +5052,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p105",
-          "ru_stressed": "перетира́ть зерно́",
-          "zh": "磨碎谷物",
-          "audio_path": "audio/phrases/u07_p105.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_21",
@@ -5759,10 +5120,10 @@
       },
       "phrases": [
         {
-          "id": "u07_p106",
-          "ru_stressed": "как тебе́ даётся ру́сский язы́к?",
+          "id": "u07_ap_001",
+          "ru_stressed": "Как тебе́ даётся твой ру́сский язы́к?",
           "zh": "你的俄语学得怎么样？",
-          "audio_path": "audio/phrases/u07_p106.mp3",
+          "audio_path": "audio/phrases/u07_ap_001.mp3",
           "source": "dialogue"
         }
       ],
@@ -5833,10 +5194,10 @@
       },
       "phrases": [
         {
-          "id": "u07_p107",
-          "ru_stressed": "доби́ться успе́ха",
-          "zh": "取得成功",
-          "audio_path": "audio/phrases/u07_p107.mp3",
+          "id": "u07_ap_010",
+          "ru_stressed": "Чего́-нибу́дь успе́ла доби́ться?",
+          "zh": "你有什么收获吗？",
+          "audio_path": "audio/phrases/u07_ap_010.mp3",
           "source": "dialogue"
         }
       ],
@@ -5905,15 +5266,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p108",
-          "ru_stressed": "добива́ться высо́ких результа́тов",
-          "zh": "力求取得优异成绩",
-          "audio_path": "audio/phrases/u07_p108.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_d1_alt_02",
@@ -5984,15 +5337,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p109",
-          "ru_stressed": "дости́гнуть результа́тов",
-          "zh": "取得成果",
-          "audio_path": "audio/phrases/u07_p109.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_d1_alt_02",
@@ -6058,15 +5403,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p110",
-          "ru_stressed": "достига́ть це́ли",
-          "zh": "达到目标",
-          "audio_path": "audio/phrases/u07_p110.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_d1_alt_02",
@@ -6092,10 +5429,17 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u07_p111",
-          "ru_stressed": "тем не ме́нее, есть и други́е языки́",
-          "zh": "尽管如此，还有其他语言",
-          "audio_path": "audio/phrases/u07_p111.mp3",
+          "id": "u07_ap_015",
+          "ru_stressed": "тем не ме́нее",
+          "zh": "虽然....., 但是......; 然而",
+          "audio_path": "audio/phrases/u07_ap_015.mp3",
+          "source": "text"
+        },
+        {
+          "id": "u07_ap_021",
+          "ru_stressed": "а то и",
+          "zh": "甚至是",
+          "audio_path": "audio/phrases/u07_ap_021.mp3",
           "source": "text"
         }
       ],
@@ -6124,10 +5468,10 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u07_p112",
-          "ru_stressed": "возни́кнет ка́ша в голове́",
-          "zh": "脑子里会乱成一锅粥",
-          "audio_path": "audio/phrases/u07_p112.mp3",
+          "id": "u07_ap_022",
+          "ru_stressed": "ка́ша в голове́",
+          "zh": "脑袋一团乱",
+          "audio_path": "audio/phrases/u07_ap_022.mp3",
           "source": "text"
         }
       ],
@@ -6156,10 +5500,10 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u07_p113",
-          "ru_stressed": "звуча́т совсе́м оди́н в оди́н",
-          "zh": "听起来完全一模一样",
-          "audio_path": "audio/phrases/u07_p113.mp3",
+          "id": "u07_ap_023",
+          "ru_stressed": "оди́н в оди́н",
+          "zh": "一模一样",
+          "audio_path": "audio/phrases/u07_ap_023.mp3",
           "source": "text"
         }
       ],
@@ -6188,10 +5532,17 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u07_p114",
-          "ru_stressed": "что́бы идти́ в но́гу со вре́менем",
-          "zh": "为了与时俱进",
-          "audio_path": "audio/phrases/u07_p114.mp3",
+          "id": "u07_ap_014",
+          "ru_stressed": "год с ли́шним",
+          "zh": "一年多",
+          "audio_path": "audio/phrases/u07_ap_014.mp3",
+          "source": "dialogue"
+        },
+        {
+          "id": "u07_ap_028",
+          "ru_stressed": "идти́ в но́гу со вре́менем",
+          "zh": "与时俱进",
+          "audio_path": "audio/phrases/u07_ap_028.mp3",
           "source": "text"
         }
       ],
@@ -6218,15 +5569,7 @@
       "audio_path": "audio/words/u07_po_silam_phrase.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u07_p115",
-          "ru_stressed": "всем э́то по си́лам",
-          "zh": "这对大家来说都是力所能及的",
-          "audio_path": "audio/phrases/u07_p115.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_21",
@@ -6252,18 +5595,11 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u07_p116",
-          "ru_stressed": "стро́ить с нуля́",
-          "zh": "从零构建",
-          "audio_path": "audio/phrases/u07_p116.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u07_p117",
-          "ru_stressed": "начина́ть с нуля́",
+          "id": "u07_ap_027",
+          "ru_stressed": "с нуля́",
           "zh": "从零开始",
-          "audio_path": "audio/phrases/u07_p117.mp3",
-          "source": "exercise"
+          "audio_path": "audio/phrases/u07_ap_027.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -6320,22 +5656,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p118",
-          "ru_stressed": "гла́вное – терпе́ние",
-          "zh": "最重要的是耐心",
-          "audio_path": "audio/phrases/u07_p118.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u07_p119",
-          "ru_stressed": "терпе́ние и труд всё перетру́т",
-          "zh": "只要功夫深，铁杵磨成针",
-          "audio_path": "audio/phrases/u07_p119.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_20",
@@ -6415,22 +5736,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p120",
-          "ru_stressed": "зада́ча каза́лась просто́й",
-          "zh": "任务看起来很简单",
-          "audio_path": "audio/phrases/u07_p120.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u07_p121",
-          "ru_stressed": "мне ка́жется, что...",
-          "zh": "我觉得……",
-          "audio_path": "audio/phrases/u07_p121.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_d2_05",
@@ -6528,22 +5834,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p122",
-          "ru_stressed": "показа́лась мне гру́стной",
-          "zh": "在我看来显得很难过",
-          "audio_path": "audio/phrases/u07_p122.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u07_p123",
-          "ru_stressed": "ей снача́ла показа́лось",
-          "zh": "她起初觉得",
-          "audio_path": "audio/phrases/u07_p123.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_03",
@@ -6609,15 +5900,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p124",
-          "ru_stressed": "вы, ока́зывается, давно́ знако́мы",
-          "zh": "原来你们早就认识",
-          "audio_path": "audio/phrases/u07_p124.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_06",
@@ -6688,22 +5971,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p125",
-          "ru_stressed": "оказа́лся лётчиком",
-          "zh": "原来是个飞行员",
-          "audio_path": "audio/phrases/u07_p125.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u07_p126",
-          "ru_stressed": "оказа́лись в тру́дной ситуа́ции",
-          "zh": "陷入了困境",
-          "audio_path": "audio/phrases/u07_p126.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_18",
@@ -6767,15 +6035,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p127",
-          "ru_stressed": "чита́ть журна́лы и соцсе́ти",
-          "zh": "看杂志和社交媒体",
-          "audio_path": "audio/phrases/u07_p127.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_15",
@@ -6841,15 +6101,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p128",
-          "ru_stressed": "владе́ть други́м языко́м",
-          "zh": "掌握另一门语言",
-          "audio_path": "audio/phrases/u07_p128.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_13",
@@ -6873,15 +6125,7 @@
       "audio_path": "audio/words/u07_iskusstvennyi_intellekt_phrase.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u07_p129",
-          "ru_stressed": "с по́мощью иску́сственного интелле́кта",
-          "zh": "借助人工智能",
-          "audio_path": "audio/phrases/u07_p129.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_09",
@@ -6905,15 +6149,7 @@
       "audio_path": "audio/words/u07_slovarnyi_zapas_phrase.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u07_p130",
-          "ru_stressed": "бога́тый слова́рный запа́с",
-          "zh": "丰富的词汇量",
-          "audio_path": "audio/phrases/u07_p130.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_10",
@@ -6939,11 +6175,11 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u07_p131",
-          "ru_stressed": "развива́ть у́стную речь",
-          "zh": "提高口语表达",
-          "audio_path": "audio/phrases/u07_p131.mp3",
-          "source": "exercise"
+          "id": "u07_ap_005",
+          "ru_stressed": "слу́шать чи́стую ру́сскую речь",
+          "zh": "听纯正的俄语",
+          "audio_path": "audio/phrases/u07_ap_005.mp3",
+          "source": "dialogue"
         }
       ],
       "examples": [
@@ -6991,15 +6227,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p132",
-          "ru_stressed": "улу́чшить свои́ на́выки",
-          "zh": "提高自己的技能",
-          "audio_path": "audio/phrases/u07_p132.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_12",
@@ -7023,15 +6251,7 @@
       "audio_path": "audio/words/u07_povelitelnoe_naklonenie_phrase.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u07_p133",
-          "ru_stressed": "глаго́л в повели́тельном наклоне́нии",
-          "zh": "命令式动词",
-          "audio_path": "audio/phrases/u07_p133.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": []
     },
     {
@@ -7045,15 +6265,7 @@
       "audio_path": "audio/words/u07_pridatochnoe_izyasnitelnoe_phrase.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u07_p134",
-          "ru_stressed": "прида́точное изъясни́тельное с сою́зом что",
-          "zh": "带连接词 что 的说明从句",
-          "audio_path": "audio/phrases/u07_p134.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_14",
@@ -7088,15 +6300,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p135",
-          "ru_stressed": "жела́тельно, что́бы...",
-          "zh": "最好……",
-          "audio_path": "audio/phrases/u07_p135.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_17",
@@ -7131,15 +6335,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p136",
-          "ru_stressed": "необходи́мо, что́бы...",
-          "zh": "必须……",
-          "audio_path": "audio/phrases/u07_p136.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_t1_07",
@@ -7214,15 +6410,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p137",
-          "ru_stressed": "прису́тствовать на собра́нии",
-          "zh": "出席会议",
-          "audio_path": "audio/phrases/u07_p137.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_19",
@@ -7293,15 +6481,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p138",
-          "ru_stressed": "предупреди́ть кого́-ли́бо",
-          "zh": "预先通知某人",
-          "audio_path": "audio/phrases/u07_p138.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_20",
@@ -7367,15 +6547,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p139",
-          "ru_stressed": "предупрежда́ть об опа́сности",
-          "zh": "警告有危险",
-          "audio_path": "audio/phrases/u07_p139.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_20",
@@ -7446,15 +6618,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p140",
-          "ru_stressed": "напо́мнить о биле́тах",
-          "zh": "提醒有关门票的事",
-          "audio_path": "audio/phrases/u07_p140.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_20",
@@ -7520,15 +6684,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p141",
-          "ru_stressed": "напомина́ть, что́бы...",
-          "zh": "提醒以便……",
-          "audio_path": "audio/phrases/u07_p141.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_20",
@@ -7594,15 +6750,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p142",
-          "ru_stressed": "намекну́ла мне, что́бы я верну́л слова́рь",
-          "zh": "暗示我把词典还回去",
-          "audio_path": "audio/phrases/u07_p142.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_21",
@@ -7668,15 +6816,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p143",
-          "ru_stressed": "намека́ть на что́-ли́бо",
-          "zh": "暗示某事",
-          "audio_path": "audio/phrases/u07_p143.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_21",
@@ -7747,15 +6887,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p144",
-          "ru_stressed": "пообеща́ла вы́полнить про́сьбу",
-          "zh": "承诺履行请求",
-          "audio_path": "audio/phrases/u07_p144.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_22",
@@ -7826,15 +6958,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p145",
-          "ru_stressed": "обеща́ла зайти́ ко мне",
-          "zh": "答应来找我",
-          "audio_path": "audio/phrases/u07_p145.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_22",
@@ -7909,22 +7033,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p146",
-          "ru_stressed": "абсолю́тно уве́рен, что...",
-          "zh": "绝对确信……",
-          "audio_path": "audio/phrases/u07_p146.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u07_p147",
-          "ru_stressed": "быть уве́ренной в произноше́нии",
-          "zh": "对发音有把握",
-          "audio_path": "audio/phrases/u07_p147.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_23",
@@ -7999,15 +7108,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p148",
-          "ru_stressed": "не о́чень дово́льны, что...",
-          "zh": "不太满意……",
-          "audio_path": "audio/phrases/u07_p148.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_23",
@@ -8082,15 +7183,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p149",
-          "ru_stressed": "я винова́т, что...",
-          "zh": "我有错，因为……",
-          "audio_path": "audio/phrases/u07_p149.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_24",
@@ -8165,15 +7258,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u07_p150",
-          "ru_stressed": "благода́рен вам за по́мощь",
-          "zh": "感谢您的帮助",
-          "audio_path": "audio/phrases/u07_p150.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u07_ex_24",

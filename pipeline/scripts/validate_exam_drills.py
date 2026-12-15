@@ -1,4 +1,4 @@
-"""Validate exam drills JSON files (单词精讲 / 连词成句 / 汉译俄)."""
+"""Validate exam drills JSON files (短语翻译 / 填空 / 造句 / 连词成句 / 俄译汉 / 汉译俄)."""
 
 from __future__ import annotations
 
@@ -15,10 +15,18 @@ else:
 
 DRILL_SCHEMA = units.read_json(units.ROOT / "schema/exam_drills.schema.json")
 DRILL_VALIDATOR = Draft202012Validator(DRILL_SCHEMA)
+ALLOWED_REUSED_AUDIO_RE = re.compile(r"^audio/(drills|phrases|examples)/[a-z0-9_]+\.mp3$")
 
 
 def drill_audio_path(drill: dict) -> str:
     return f"audio/drills/{drill['id']}.mp3"
+
+
+def is_valid_drill_audio_path(drill: dict) -> bool:
+    audio = drill["audio_path"]
+    if audio is None or audio == drill_audio_path(drill):
+        return True
+    return bool(ALLOWED_REUSED_AUDIO_RE.fullmatch(audio))
 
 
 def validate_drills_batch(batches: list[dict], *, require_stress: bool = True) -> None:
@@ -42,7 +50,7 @@ def validate_drills_batch(batches: list[dict], *, require_stress: bool = True) -
             seen_ids.add(did)
             if drill["unit"] != unit_num or not did.startswith(f"u{unit_num:02d}_"):
                 errors.append(f"{did}: expected unit {unit_num} and matching id prefix")
-            if drill["audio_path"] not in (None, drill_audio_path(drill)):
+            if not is_valid_drill_audio_path(drill):
                 errors.append(f"{did}: unexpected audio_path {drill['audio_path']!r}")
             err = units.stress_error(drill["answer_ru_stressed"], require=require_stress)
             if err:

@@ -2,9 +2,1645 @@
   "unit_number": 5,
   "drills": [
     {
+      "id": "u05_pt_001",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 1（对话 · 课件第45页）",
+      "prompt_text": "课程论文",
+      "answer_ru_stressed": "курсова́я рабо́та",
+      "answer_zh": "课程论文",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_kursovaya_rabota_phrase"
+      ],
+      "audio_path": "audio/phrases/u05_ap_001.mp3"
+    },
+    {
+      "id": "u05_pt_002",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 2（对话 · 课件第45页）",
+      "prompt_text": "家庭图书馆",
+      "answer_ru_stressed": "дома́шняя библиоте́ка",
+      "answer_zh": "家庭图书馆",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_klassika_noun"
+      ],
+      "audio_path": "audio/phrases/u05_ap_002.mp3"
+    },
+    {
+      "id": "u05_pt_003",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 3（对话 · 课件第45页）",
+      "prompt_text": "珍稀书籍",
+      "answer_ru_stressed": "ре́дкие кни́ги",
+      "answer_zh": "珍稀书籍",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_perechityvat_verb"
+      ],
+      "audio_path": "audio/phrases/u05_ap_003.mp3"
+    },
+    {
+      "id": "u05_pt_004",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 4（对话 · 课件第45页）",
+      "prompt_text": "一般说来",
+      "answer_ru_stressed": "Вообще́-то",
+      "answer_zh": "一般说来",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_perechitat_verb"
+      ],
+      "audio_path": "audio/phrases/u05_ap_004.mp3"
+    },
+    {
+      "id": "u05_pt_005",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 5（对话 · 课件第45页）",
+      "prompt_text": "文艺\\文学作品",
+      "answer_ru_stressed": "худо́жественная литерату́ра",
+      "answer_zh": "文艺\\文学作品",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_khudozhestvennaya_literatura_phrase"
+      ],
+      "audio_path": "audio/phrases/u05_ap_005.mp3"
+    },
+    {
+      "id": "u05_pt_006",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 6（对话 · 课件第45页）",
+      "prompt_text": "经典（名著）",
+      "answer_ru_stressed": "кла́ссика",
+      "answer_zh": "经典（名著）",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_klassika_noun"
+      ],
+      "audio_path": "audio/phrases/u05_ap_006.mp3"
+    },
+    {
+      "id": "u05_pt_007",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 7（对话 · 课件第45页）",
+      "prompt_text": "专业书籍",
+      "answer_ru_stressed": "кни́ги по специа́льности",
+      "answer_zh": "专业书籍",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_po_nastoyashchemu_adv"
+      ],
+      "audio_path": "audio/phrases/u05_ap_007.mp3"
+    },
+    {
+      "id": "u05_pt_008",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 8（对话 · 课件第45页）",
+      "prompt_text": "儿童故事",
+      "answer_ru_stressed": "де́тские расска́зы",
+      "answer_zh": "儿童故事",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_zamuchitsya_verb"
+      ],
+      "audio_path": "audio/phrases/u05_ap_008.mp3"
+    },
+    {
+      "id": "u05_pt_009",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 9（对话 · 课件第45页）",
+      "prompt_text": "书籍因阅读而生。",
+      "answer_ru_stressed": "Кни́ги живу́т, когда́ их чита́ют.",
+      "answer_zh": "书籍因阅读而生。",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_zamuchivatsya_verb"
+      ],
+      "audio_path": "audio/phrases/u05_ap_009.mp3"
+    },
+    {
+      "id": "u05_pt_010",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 10（对话 · 课件第45页）",
+      "prompt_text": "最……",
+      "answer_ru_stressed": "бо́льше всего́",
+      "answer_zh": "最……",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_registratsiya_noun"
+      ],
+      "audio_path": "audio/phrases/u05_ap_010.mp3"
+    },
+    {
+      "id": "u05_pt_011",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 11（对话 · 课件第45页）",
+      "prompt_text": "那里无奇不有！",
+      "answer_ru_stressed": "Там чего́ то́лько нет!",
+      "answer_zh": "那里无奇不有！",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_chitatelskii_bilet_phrase"
+      ],
+      "audio_path": "audio/phrases/u05_ap_011.mp3"
+    },
+    {
+      "id": "u05_pt_012",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 12（对话 · 课件第46页）",
+      "prompt_text": "在列宁图书馆注册",
+      "answer_ru_stressed": "записа́ться в Ле́нинку",
+      "answer_zh": "在列宁图书馆注册",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_v_etom_otnoshenii_phrase"
+      ],
+      "audio_path": "audio/phrases/u05_ap_012.mp3"
+    },
+    {
+      "id": "u05_pt_013",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 13（对话 · 课件第46页）",
+      "prompt_text": "借阅证",
+      "answer_ru_stressed": "чита́тельский биле́т",
+      "answer_zh": "借阅证",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_chitatelskii_bilet_phrase"
+      ],
+      "audio_path": "audio/phrases/u05_ap_013.mp3"
+    },
+    {
+      "id": "u05_pt_014",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 14（对话 · 课件第46页）",
+      "prompt_text": "出示证件",
+      "answer_ru_stressed": "предъяви́ть докуме́нт",
+      "answer_zh": "出示证件",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_predyavit_verb"
+      ],
+      "audio_path": "audio/phrases/u05_ap_014.mp3"
+    },
+    {
+      "id": "u05_pt_015",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 15（对话 · 课件第46页）",
+      "prompt_text": "远程注册",
+      "answer_ru_stressed": "запи́сываться удалённо",
+      "answer_zh": "远程注册",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_udalyonno_adv"
+      ],
+      "audio_path": "audio/phrases/u05_ap_015.mp3"
+    },
+    {
+      "id": "u05_pt_016",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 16（对话 · 课件第46页）",
+      "prompt_text": "证件复印件",
+      "answer_ru_stressed": "ко́пия докуме́нта",
+      "answer_zh": "证件复印件",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_kopiya_noun"
+      ],
+      "audio_path": "audio/phrases/u05_ap_016.mp3"
+    },
+    {
+      "id": "u05_pt_017",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 17（对话 · 课件第46页）",
+      "prompt_text": "真方便！",
+      "answer_ru_stressed": "Как удо́бно!",
+      "answer_zh": "真方便！",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_vydavat_verb"
+      ],
+      "audio_path": "audio/phrases/u05_ap_017.mp3"
+    },
+    {
+      "id": "u05_pt_018",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 18（对话 · 课件第46页）",
+      "prompt_text": "当然！",
+      "answer_ru_stressed": "Разуме́ется!",
+      "answer_zh": "当然！",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_razumeetsya_other"
+      ],
+      "audio_path": "audio/phrases/u05_ap_018.mp3"
+    },
+    {
+      "id": "u05_pt_019",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 19（对话 · 课件第46页）",
+      "prompt_text": "电子目录",
+      "answer_ru_stressed": "электро́нный катало́г",
+      "answer_zh": "电子目录",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_katalog_noun"
+      ],
+      "audio_path": "audio/phrases/u05_ap_019.mp3"
+    },
+    {
+      "id": "u05_pt_020",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 20（对话 · 课件第46页）",
+      "prompt_text": "虚拟咨询服务",
+      "answer_ru_stressed": "виртуа́льная спра́вочная слу́жба",
+      "answer_zh": "虚拟咨询服务",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_spravochnaya_sluzhba_phrase"
+      ],
+      "audio_path": "audio/phrases/u05_ap_020.mp3"
+    },
+    {
+      "id": "u05_pt_021",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 21（对话 · 课件第46页）",
+      "prompt_text": "书籍能外借多长时间？",
+      "answer_ru_stressed": "На како́й срок выдаю́т кни́ги?",
+      "answer_zh": "书籍能外借多长时间？",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_srok_noun"
+      ],
+      "audio_path": "audio/phrases/u05_ap_021.mp3"
+    },
+    {
+      "id": "u05_pt_022",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 22（对话 · 课件第46页）",
+      "prompt_text": "再续借一个月",
+      "answer_ru_stressed": "продли́ть ещё на ме́сяц",
+      "answer_zh": "再续借一个月",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u05_prodlit_verb"
+      ],
+      "audio_path": "audio/phrases/u05_ap_022.mp3"
+    },
+    {
+      "id": "u05_pt_023",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 23（课文 · 课件第82页）",
+      "prompt_text": "热烈/积极讨论",
+      "answer_ru_stressed": "акти́вно обсужда́ть о чём",
+      "answer_zh": "热烈/积极讨论",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u05_vydat_verb"
+      ],
+      "audio_path": "audio/phrases/u05_ap_023.mp3"
+    },
+    {
+      "id": "u05_pt_024",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 24（课文 · 课件第82页）",
+      "prompt_text": "对…深深着迷",
+      "answer_ru_stressed": "глубоко́ интересова́ться чем",
+      "answer_zh": "对…深深着迷",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u05_glubokii_adj"
+      ],
+      "audio_path": "audio/phrases/u05_ap_024.mp3"
+    },
+    {
+      "id": "u05_pt_025",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 25（课文 · 课件第82页）",
+      "prompt_text": "有涵养的人",
+      "answer_ru_stressed": "культу́рный челове́к",
+      "answer_zh": "有涵养的人",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u05_predyavlyat_verb"
+      ],
+      "audio_path": "audio/phrases/u05_ap_025.mp3"
+    },
+    {
+      "id": "u05_pt_026",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 26（课文 · 课件第82页）",
+      "prompt_text": "自主阅读",
+      "answer_ru_stressed": "самостоя́тельно чита́ть",
+      "answer_zh": "自主阅读",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u05_samostoyatelno_adv"
+      ],
+      "audio_path": "audio/phrases/u05_ap_026.mp3"
+    },
+    {
+      "id": "u05_pt_027",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 27（课文 · 课件第82页）",
+      "prompt_text": "漂亮的封页",
+      "answer_ru_stressed": "краси́вая обло́жка",
+      "answer_zh": "漂亮的封页",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u05_oblozhka_noun"
+      ],
+      "audio_path": "audio/phrases/u05_ap_027.mp3"
+    },
+    {
+      "id": "u05_pt_028",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 28（课文 · 课件第82页）",
+      "prompt_text": "克雷洛夫寓言",
+      "answer_ru_stressed": "ба́сни Крыло́ва",
+      "answer_zh": "克雷洛夫寓言",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u05_basnya_noun"
+      ],
+      "audio_path": "audio/phrases/u05_ap_028.mp3"
+    },
+    {
+      "id": "u05_pt_029",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 29（课文 · 课件第82页）",
+      "prompt_text": "对......的评论",
+      "answer_ru_stressed": "о́тклик на что",
+      "answer_zh": "对......的评论",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u05_otklik_noun"
+      ],
+      "audio_path": "audio/phrases/u05_ap_029.mp3"
+    },
+    {
+      "id": "u05_pt_030",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 30（课文 · 课件第82页）",
+      "prompt_text": "信件片段/部分信件内容",
+      "answer_ru_stressed": "отры́вки из пи́сем",
+      "answer_zh": "信件片段/部分信件内容",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u05_otryvok_noun"
+      ],
+      "audio_path": "audio/phrases/u05_ap_030.mp3"
+    },
+    {
+      "id": "u05_pt_031",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 31（课文 · 课件第83页）",
+      "prompt_text": "自幼年起",
+      "answer_ru_stressed": "с ра́ннего де́тства",
+      "answer_zh": "自幼年起",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u05_viza_noun"
+      ],
+      "audio_path": "audio/phrases/u05_ap_031.mp3"
+    },
+    {
+      "id": "u05_pt_032",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 32（课文 · 课件第83页）",
+      "prompt_text": "把书读破",
+      "answer_ru_stressed": "зачита́ть до ды́р",
+      "answer_zh": "把书读破",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u05_zachitat_do_dyr_phrase"
+      ],
+      "audio_path": "audio/phrases/u05_ap_032.mp3"
+    },
+    {
+      "id": "u05_pt_033",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 33（课文 · 课件第83页）",
+      "prompt_text": "（偶然）出现在眼前",
+      "answer_ru_stressed": "попа́сться на глаза́",
+      "answer_zh": "（偶然）出现在眼前",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u05_popastsya_verb"
+      ],
+      "audio_path": "audio/phrases/u05_ap_033.mp3"
+    },
+    {
+      "id": "u05_pt_034",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 34（课文 · 课件第83页）",
+      "prompt_text": "无事可做",
+      "answer_ru_stressed": "не́чего де́лать",
+      "answer_zh": "无事可做",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u05_neobkhodimyi_adj"
+      ],
+      "audio_path": "audio/phrases/u05_ap_034.mp3"
+    },
+    {
+      "id": "u05_pt_035",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 35（课文 · 课件第83页）",
+      "prompt_text": "在这方面",
+      "answer_ru_stressed": "в э́том отноше́нии",
+      "answer_zh": "在这方面",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u05_v_etom_otnoshenii_phrase"
+      ],
+      "audio_path": "audio/phrases/u05_ap_035.mp3"
+    },
+    {
+      "id": "u05_pt_036",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 36（课文 · 课件第83页）",
+      "prompt_text": "给......树立榜样",
+      "answer_ru_stressed": "подава́ть кому́ приме́р",
+      "answer_zh": "给......树立榜样",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u05_primer_noun"
+      ],
+      "audio_path": "audio/phrases/u05_ap_036.mp3"
+    },
+    {
+      "id": "u05_pt_037",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 37（课文 · 课件第83页）",
+      "prompt_text": "首先",
+      "answer_ru_stressed": "в пе́рвую о́чередь",
+      "answer_zh": "首先",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u05_v_pervuyu_ochered_phrase"
+      ],
+      "audio_path": "audio/phrases/u05_ap_037.mp3"
+    },
+    {
+      "id": "u05_pt_038",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 38（课文 · 课件第83页）",
+      "prompt_text": "引人入胜的文学世界",
+      "answer_ru_stressed": "увлека́тельный мир литерату́ры",
+      "answer_zh": "引人入胜的文学世界",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u05_uvlekatelnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u05_ap_038.mp3"
+    },
+    {
+      "id": "u05_pt_039",
+      "unit": 5,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 39（课文 · 课件第83页）",
+      "prompt_text": "打开孩子们的眼界",
+      "answer_ru_stressed": "раскры́ть малышу́ глаза́",
+      "answer_zh": "打开孩子们的眼界",
+      "grammar_note": "出自第 5 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u05_raskryt_verb"
+      ],
+      "audio_path": "audio/phrases/u05_ap_039.mp3"
+    },
+    {
+      "id": "u05_sb_lex03_01",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 97,
+      "title": "时间结构填空 3.1",
+      "prompt_text": "从右栏选出表示时间的词组补全句子（две неде́ли / на две неде́ли / за две неде́ли / на ме́сяц / за ме́сяц / ме́сяц / за э́тот срок / на како́й срок / пять дней）：1. Ната́ша взяла́ кни́гу у Ни́ны ___.",
+      "answer_ru_stressed": "Ната́ша взяла́ кни́гу у Ни́ны на две неде́ли.",
+      "answer_zh": "娜塔莎从妮娜那里借了这本书两个星期。",
+      "grammar_note": "взять кни́гу + на ско́лько вре́мени 表示借书的延续期限（借期两周，也可用 на ме́сяц，此处与第4句搭配区分）。",
+      "linked_word_ids": [
+        "u05_srok_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_lex03_02",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 97,
+      "title": "时间结构填空 3.2",
+      "prompt_text": "选用表示时间的结构续完句子：2. Она́ обеща́ла прочита́ть рома́н Ла́о Шэ ___.",
+      "answer_ru_stressed": "Она́ обеща́ла прочита́ть рома́н Ла́о Шэ за две неде́ли.",
+      "answer_zh": "她答应在两周内读完老舍的长篇小说。",
+      "grammar_note": "прочита́ть（СВ）+ за ско́лько вре́мени 表示在某时段内完成。",
+      "linked_word_ids": [
+        "u05_perechitat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_lex03_03",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 97,
+      "title": "时间结构填空 3.3",
+      "prompt_text": "选用表示时间的结构续完句子：3. Она́ чита́ла сбо́рник стихотворе́ний А.С. Пу́шкина ___, но так и не прочита́ла.",
+      "answer_ru_stressed": "Она́ чита́ла сбо́рник стихотворе́ний А.С. Пу́шкина две неде́ли, но так и не прочита́ла.",
+      "answer_zh": "她读普希金诗集读了两周，但终究没读完。",
+      "grammar_note": "чита́ла（НСВ）+ 纯第四格（две неде́ли）表示行为持续的时间，未达到结果。",
+      "linked_word_ids": [
+        "u05_klassika_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_lex03_04",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 97,
+      "title": "时间结构填空 3.4",
+      "prompt_text": "选用表示时间的结构续完句子：4. Ему́ да́ли о́тпуск ___.",
+      "answer_ru_stressed": "Ему́ да́ли о́тпуск на ме́сяц.",
+      "answer_zh": "给了他一个月的假期。",
+      "grammar_note": "дать о́тпуск на ме́сяц（给假期的期限）。",
+      "linked_word_ids": [
+        "u05_srok_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_lex03_05",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 97,
+      "title": "时间结构填空 3.5",
+      "prompt_text": "选用表示时间的结构续完句子：5. Он гото́вился к докла́ду ___.",
+      "answer_ru_stressed": "Он гото́вился к докла́ду пять дней.",
+      "answer_zh": "他准备报告准备了五天。",
+      "grammar_note": "гото́вился（НСВ）+ 纯第四格（пять дней / ме́сяц）表持续时长。",
+      "linked_word_ids": [
+        "u05_referat_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_lex03_06",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 97,
+      "title": "时间结构填空 3.6",
+      "prompt_text": "选用表示时间的结构续完句子：6. Он успе́л подгото́виться ___.",
+      "answer_ru_stressed": "Он успе́л подгото́виться за ме́сяц.",
+      "answer_zh": "他来得及在一个月内准备好了。",
+      "grammar_note": "успе́л подгото́виться（СВ）+ за ме́сяц（或 за э́тот срок）表在某段时间内完成。",
+      "linked_word_ids": [
+        "u05_srok_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_lex03_07",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 97,
+      "title": "时间结构填空 3.7",
+      "prompt_text": "选用表示时间的结构续完句子：7. ___ выдаю́т э́ти кни́ги?",
+      "answer_ru_stressed": "На како́й срок выдаю́т э́ти кни́ги?",
+      "answer_zh": "这些书借期是多久？",
+      "grammar_note": "提问出借期限用 На како́й срок。",
+      "linked_word_ids": [
+        "u05_vydavat_verb",
+        "u05_srok_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_lex03_08",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 97,
+      "title": "时间结构填空 3.8",
+      "prompt_text": "选用表示时间的结构续完句子：8. Я не успе́ю прочита́ть «До́ктор Жива́го» ___.",
+      "answer_ru_stressed": "Я не успе́ю прочита́ть «До́ктор Жива́го» за э́тот срок.",
+      "answer_zh": "我来不及在这个期限内读完《日瓦戈医生》。",
+      "grammar_note": "не успе́ю прочита́ть（СВ）+ за э́тот срок（在这段时间内）。",
+      "linked_word_ids": [
+        "u05_srok_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_lex03_09",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 97,
+      "title": "时间结构填空 3.9",
+      "prompt_text": "选用表示时间的结构续完句子：9. Я бу́ду чита́ть «Сон в кра́сном те́реме» ___.",
+      "answer_ru_stressed": "Я бу́ду чита́ть «Сон в кра́сном те́реме» ме́сяц.",
+      "answer_zh": "我要读《红楼梦》一个月。",
+      "grammar_note": "бу́ду чита́ть（НСВ 将来时）+ 纯第四格 ме́сяц 表行为将持续的时间。",
+      "linked_word_ids": [
+        "u05_klassika_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_lex04_01",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 97,
+      "title": "前置词填空与对话翻译 4.1",
+      "prompt_text": "在需要处填上适当的前置词并将对话译成汉语：1. – Что плохо́го, е́сли я бу́ду держа́ть кни́гу ___ ме́сяц? – Но ведь ты получи́л её всего́ ___ две неде́ли.",
+      "answer_ru_stressed": "– Что плохо́го, е́сли я бу́ду держа́ть кни́гу ме́сяц? – Но ведь ты получи́л её всего́ на две неде́ли.",
+      "answer_zh": "——“如果我把书留一个月有什么不好吗？”——“可你借这本书的期限总共才两周啊。”",
+      "grammar_note": "бу́ду держа́ть（持续保存/留着，НСВ）不需要前置词；получи́л（取得借书期限）用 на две неде́ли。",
+      "linked_word_ids": [
+        "u05_srok_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_lex04_02",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 98,
+      "title": "前置词填空与对话翻译 4.2",
+      "prompt_text": "在需要处填上适当的前置词并将对话译成汉语：2. – А ___ ско́лько вре́мени мо́жно взять э́тот слова́рь? – Вы мо́жете по́льзоваться им ___ неде́лю.",
+      "answer_ru_stressed": "– А на ско́лько вре́мени мо́жно взять э́тот слова́рь? – Вы мо́жете по́льзоваться им неде́лю.",
+      "answer_zh": "——“这本词典可以借多久？”——“您可以用它一个星期。”",
+      "grammar_note": "взять на ско́лько вре́мени 表借用期限；по́льзоваться им неде́лю 表持续使用时长（无需前置词）。",
+      "linked_word_ids": [
+        "u05_srok_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_lex04_03",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 98,
+      "title": "前置词填空与对话翻译 4.3",
+      "prompt_text": "在需要处填上适当的前置词并将对话译成汉语：3. – ___ ско́лько вре́мени он собра́л свои́ кни́ги? – ___ 10 лет.",
+      "answer_ru_stressed": "– За ско́лько вре́мени он собра́л свои́ кни́ги? – За де́сять лет.",
+      "answer_zh": "——“他花了多长时间收集齐自己的书？”——“花了十年。”",
+      "grammar_note": "собра́л（СВ，收集完成）搭配 за ско́лько вре́мени / за де́сять лет。",
+      "linked_word_ids": [
+        "u05_sostavit_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_lex04_04",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 98,
+      "title": "前置词填空与对话翻译 4.4",
+      "prompt_text": "在需要处填上适当的前置词并将对话译成汉语：4. – ___ ско́лько вре́мени он пошёл в библиоте́ку? – Он сказа́л, что бу́дет занима́ться там ___ два часа́.",
+      "answer_ru_stressed": "– На ско́лько вре́мени он пошёл в библиоте́ку? – Он сказа́л, что бу́дет занима́ться там два часа́.",
+      "answer_zh": "——“他去图书馆打算待多久？”——“他说他要在那儿学习两个小时。”",
+      "grammar_note": "пойти́ на ско́лько вре́мени（去了待多久）；бу́дет занима́ться два часа́（持续学习两小时，不用前置词）。",
+      "linked_word_ids": [
+        "u05_srok_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_lex04_05",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 98,
+      "title": "前置词填空与对话翻译 4.5",
+      "prompt_text": "在需要处填上适当的前置词并将对话译成汉语：5. – ___ ско́лько дней закрыва́ется библиоте́ка на ремо́нт? – Говоря́т, её бу́дут ремонти́ровать ___ ме́сяц.",
+      "answer_ru_stressed": "– На ско́лько дней закрыва́ется библиоте́ка на ремо́нт? – Говоря́т, её бу́дут ремонти́ровать ме́сяц.",
+      "answer_zh": "——“图书馆因为装修关闭几天？”——“听说要装修一个月。”",
+      "grammar_note": "закрыва́ется на ско́лько дней（关闭持续的期限）；бу́дут ремонти́ровать ме́сяц（装修持续一个月，不用前置词）。",
+      "linked_word_ids": [
+        "u05_srok_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_lex11_01",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 103,
+      "title": "仿照课文句型造句（Зада́ние 11）",
+      "prompt_text": "仿照课文例句，使用结构 «Оди́н…, друго́й…, тре́тий…» 造句（示例主题：在图书馆/阅览室里同学们各自在做什么）。",
+      "answer_ru_stressed": "В чита́льном за́ле оди́н студе́нт чита́ет нау́чную статью́, друго́й и́щет материа́лы в электро́нном катало́ге, тре́тий перепи́сывает отры́вок из ре́дкой кни́ги, четвёртый гото́вится к презента́ции.",
+      "answer_zh": "在阅览室里，一个大学生在读学术论文，另一个在电子目录里查找资料，第三个在抄录珍本书的片段，第四个在准备演示报告。",
+      "grammar_note": "序数词与不定代词 оди́н, друго́й, тре́тий, четвёртый 等依次列举不同对象各自的动作。",
+      "linked_word_ids": [
+        "u05_elektronnyi_adj",
+        "u05_katalog_noun",
+        "u05_otryvok_noun",
+        "u05_prezentatsiya_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr01_01",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 108,
+      "title": "语法填空（体）1.1",
+      "prompt_text": "选择适当体的动词填空：1. Я ча́сто ___ проду́кты в э́том магази́не. Сего́дня я то́же ___ там сыр и ма́сло. (покупа́л – купи́л)",
+      "answer_ru_stressed": "Я ча́сто покупа́л проду́кты в э́том магази́не. Сего́дня я то́же купи́л там сыр и ма́сло.",
+      "answer_zh": "我经常在这家商店买食品。今天我也在那儿买了奶酪和黄油。",
+      "grammar_note": "ча́сто 表经常反复（покупа́л, НСВ）；сего́дня 一次具体行为（купи́л, СВ）。",
+      "linked_word_ids": [
+        "u05_privychka_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr01_02",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 108,
+      "title": "语法填空（体）1.2",
+      "prompt_text": "选择适当体的动词填空：2. Брат ча́сто ___ пи́сьма от дру́га. И вчера́ он ___ от него́ письмо́. (получа́л – получи́л)",
+      "answer_ru_stressed": "Брат ча́сто получа́л пи́сьма от дру́га. И вчера́ он получи́л от него́ письмо́.",
+      "answer_zh": "哥哥经常收到朋友的来信。昨天他又收到了一封他的信。",
+      "grammar_note": "ча́сто 表反复（получа́л）；вчера́ 表一次具体收到（получи́л）。",
+      "linked_word_ids": [
+        "u05_prislat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr01_03",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 108,
+      "title": "语法填空（体）1.3",
+      "prompt_text": "选择适当体的动词填空：3. Обы́чно де́ти ___ спать в во́семь часо́в, а сего́дня они́ ___ в де́вять. (ложи́лись – легли́)",
+      "answer_ru_stressed": "Обы́чно де́ти ложи́лись спать в во́семь часо́в, а сего́дня они́ легли́ в де́вять.",
+      "answer_zh": "通常孩子们八点睡觉，但今天他们九点才睡。",
+      "grammar_note": "обы́чно 表习惯反复（ложи́лись）；сего́дня 表今天这一次（легли́）。",
+      "linked_word_ids": [
+        "u05_privychka_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr01_04",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 108,
+      "title": "语法填空（体）1.4",
+      "prompt_text": "选择适当体的动词填空：4. Мы мно́го раз ___ И́горя в па́рке, а в воскресе́нье мы ___ его́ на стадио́не. (встреча́ли – встре́тили)",
+      "answer_ru_stressed": "Мы мно́го раз встреча́ли И́горя в па́рке, а в воскресе́нье мы встре́тили его́ на стадио́не.",
+      "answer_zh": "我们在公园里多次遇见过伊戈尔，而星期天我们在体育场遇见了他。",
+      "grammar_note": "мно́го раз 表多次（встреча́ли）；в воскресе́нье 指该周日这一次（встре́тили）。",
+      "linked_word_ids": [
+        "u05_mimo_prep"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr01_05",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 108,
+      "title": "语法填空（体）1.5",
+      "prompt_text": "选择适当体的动词填空：5. Па́вел ча́сто ___ Мари́ну в теа́тр, а в суббо́ту он ___ её на конце́рт. (приглаша́л – пригласи́л)",
+      "answer_ru_stressed": "Па́вел ча́сто приглаша́л Мари́ну в теа́тр, а в суббо́ту он пригласи́л её на конце́рт.",
+      "answer_zh": "帕维尔经常邀请玛丽娜去剧院，星期六他邀请她去了音乐会。",
+      "grammar_note": "ча́сто 表经常（приглаша́л）；в суббо́ту 指周六那一次（пригласи́л）。",
+      "linked_word_ids": [
+        "u05_zhivopis_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr01_06",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 108,
+      "title": "语法填空（体）1.6",
+      "prompt_text": "选择适当体的动词填空：6. Я всегда́ ___ своему́ мла́дшему бра́ту. Вчера́ я ___ мла́дшему бра́ту реши́ть тру́дную зада́чу. (помога́л – помо́г)",
+      "answer_ru_stressed": "Я всегда́ помога́л своему́ мла́дшему бра́ту. Вчера́ я помо́г мла́дшему бра́ту реши́ть тру́дную зада́чу.",
+      "answer_zh": "我一向帮助弟弟。昨天我帮弟弟解出了一道难题。",
+      "grammar_note": "всегда́ 表一贯（помога́л）；вчера́ 表具体一次并解决（помо́г）。",
+      "linked_word_ids": [
+        "u05_pomoshch_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr02_01",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 108,
+      "title": "语法续写句子（体）2.1",
+      "prompt_text": "用适当体动词的过去时形式续完句子：1. Ле́том я всегда́ ___. (встава́ть – встать)",
+      "answer_ru_stressed": "Ле́том я всегда́ встава́л в шесть часо́в утра́.",
+      "answer_zh": "夏天我总是早上六点起床。",
+      "grammar_note": "всегда́ 表示经常性动作，必须用未完成体 встава́л。",
+      "linked_word_ids": [
+        "u05_privychka_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr02_02",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 108,
+      "title": "语法续写句子（体）2.2",
+      "prompt_text": "用适当体动词的过去时形式续完句子：2. Вчера́ он ___. (возвраща́ться – возврати́ться)",
+      "answer_ru_stressed": "Вчера́ он возврати́лся домо́й по́здно ве́чером.",
+      "answer_zh": "昨天他很晚才回到家。",
+      "grammar_note": "вчера́ 表过去一次具体完成的动作，用完成体 возврати́лся。",
+      "linked_word_ids": [
+        "u05_privesti_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr02_03",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 108,
+      "title": "语法续写句子（体）2.3",
+      "prompt_text": "用适当体动词的过去时形式续完句子：3. Ка́ждое у́тро Андре́й ___. (повторя́ть – повтори́ть)",
+      "answer_ru_stressed": "Ка́ждое у́тро Андре́й повторя́л но́вые слова́.",
+      "answer_zh": "每天早上安德烈都复习生词。",
+      "grammar_note": "ка́ждое у́тро 表每日反复，用未完成体 повторя́л。",
+      "linked_word_ids": [
+        "u05_perechityvat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr02_04",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 108,
+      "title": "语法续写句子（体）2.4",
+      "prompt_text": "用适当体动词的过去时形式续完句子：4. Преподава́тель ка́ждый день ___. (проверя́ть – прове́рить)",
+      "answer_ru_stressed": "Преподава́тель ка́ждый день проверя́л на́ши дома́шние зада́ния.",
+      "answer_zh": "老师每天都检查我们的家庭作业。",
+      "grammar_note": "ка́ждый день 表每天重复，用未完成体 проверя́л。",
+      "linked_word_ids": [
+        "u05_utochnyat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr02_05",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 108,
+      "title": "语法续写句子（体）2.5",
+      "prompt_text": "用适当体动词的过去时形式续完句子：5. Я случа́йно ___. (встреча́ться – встре́титься)",
+      "answer_ru_stressed": "Я случа́йно встре́тился со ста́рым дру́гом на у́лице.",
+      "answer_zh": "我在街上偶然遇见了一位老朋友。",
+      "grammar_note": "случа́йно 表一次偶发事件，用完成体 встре́тился（或 встре́тилась）。",
+      "linked_word_ids": [
+        "u05_popastsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr02_06",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 108,
+      "title": "语法续写句子（体）2.6",
+      "prompt_text": "用适当体动词的过去时形式续完句子：6. Ра́ньше экза́мены он всегда́ ___. (сдава́ть – сдать)",
+      "answer_ru_stressed": "Ра́ньше экза́мены он всегда́ сдава́л на «отли́чно».",
+      "answer_zh": "以前他考试总是考优秀。",
+      "grammar_note": "ра́ньше + всегда́ 表过去一贯情况，用未完成体 сдава́л。",
+      "linked_word_ids": [
+        "u05_otchyot_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr04_01",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 109,
+      "title": "语法时间填空（体）4.1",
+      "prompt_text": "选择适当体动词的过去时形式填空：1. Рабо́чие ___ (стро́ить – постро́ить) общежи́тие шесть ме́сяцев.",
+      "answer_ru_stressed": "Рабо́чие стро́или общежи́тие шесть ме́сяцев.",
+      "answer_zh": "工人们盖这栋宿舍楼盖了六个月。",
+      "grammar_note": "без предло́га шесть ме́сяцев 表纯持续时长，用未完成体 стро́или。",
+      "linked_word_ids": [
+        "u05_srok_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr04_02",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 109,
+      "title": "语法时间填空（体）4.2",
+      "prompt_text": "选择适当体动词的过去时形式填空：2. Мари́я ___ (учи́ться – научи́ться) пла́вать за не́сколько дней.",
+      "answer_ru_stressed": "Мари́я научи́лась пла́вать за не́сколько дней.",
+      "answer_zh": "玛丽亚只用了几天就学会了游泳。",
+      "grammar_note": "за не́сколько дней 表在某时段内达成结果，用完成体 научи́лась。",
+      "linked_word_ids": [
+        "u05_usvoit_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr04_03",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 109,
+      "title": "语法时间填空（体）4.3",
+      "prompt_text": "选择适当体动词的过去时形式填空：3. Ма́ма ___ (гото́вить – пригото́вить) у́жин весь ве́чер.",
+      "answer_ru_stressed": "Ма́ма гото́вила у́жин весь ве́чер.",
+      "answer_zh": "妈妈整个晚上都在做晚饭。",
+      "grammar_note": "весь ве́чер 表持续整个晚上，用未完成体 гото́вила。",
+      "linked_word_ids": [
+        "u05_srok_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr04_04",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 109,
+      "title": "语法时间填空（体）4.4",
+      "prompt_text": "选择适当体动词的过去时形式填空：4. Мой брат ___ (изуча́ть – изучи́ть) англи́йский язы́к пять лет.",
+      "answer_ru_stressed": "Мой брат изуча́л англи́йский язы́к пять лет.",
+      "answer_zh": "我哥哥学过五年英语。",
+      "grammar_note": "пять лет（纯第四格）表持续学习时长，用未完成体 изуча́л。",
+      "linked_word_ids": [
+        "u05_obrazovanie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr04_05",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 109,
+      "title": "语法时间填空（体）4.5",
+      "prompt_text": "选择适当体动词的过去时形式填空：5. Преподава́тель ___ (проверя́ть – прове́рить) контро́льные рабо́ты студе́нтов за час.",
+      "answer_ru_stressed": "Преподава́тель прове́рил контро́льные рабо́ты студе́нтов за час.",
+      "answer_zh": "老师用一小时批改完了学生们的测验卷。",
+      "grammar_note": "за час 表在一小时内完成，用完成体 прове́рил。",
+      "linked_word_ids": [
+        "u05_utochnit_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr04_06",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 109,
+      "title": "语法时间填空（体）4.6",
+      "prompt_text": "选择适当体动词的过去时形式填空：6. Э́ту статью́ я ___ (переводи́ть – перевести́) це́лый ве́чер.",
+      "answer_ru_stressed": "Э́ту статью́ я переводи́л це́лый ве́чер.",
+      "answer_zh": "这篇文章我翻译了一整个晚上。",
+      "grammar_note": "це́лый ве́чер 表持续过程，用未完成体 переводи́л。",
+      "linked_word_ids": [
+        "u05_srok_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr07_01",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 109,
+      "title": "语法填空（同时 vs 先后）7.1",
+      "prompt_text": "选择适当体动词的过去时形式填空：1. Я чита́л газе́ту, а мой де́ти ___ (смотре́ть – посмотре́ть) телеви́зор.",
+      "answer_ru_stressed": "Я чита́л газе́ту, а мои́ де́ти смотре́ли телеви́зор.",
+      "answer_zh": "我在看报纸，而我的孩子们在看电视。",
+      "grammar_note": "并列同时进行的两个动作，均用未完成体（чита́л ... смотре́ли）。",
+      "linked_word_ids": [
+        "u05_vklyuchyonnyi_adj"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr07_02",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 109,
+      "title": "语法填空（同时 vs 先后）7.2",
+      "prompt_text": "选择适当体动词的过去时形式填空：2. Де́ти принесли́ цветы́ и ___ (отдава́ть – отда́ть) их ма́тери.",
+      "answer_ru_stressed": "Де́ти принесли́ цветы́ и о́тдали их ма́тери.",
+      "answer_zh": "孩子们拿来了鲜花并把花送给了母亲。",
+      "grammar_note": "先拿来后送给，先后完成的两个动作均用完成体（отда́ли）。",
+      "linked_word_ids": [
+        "u05_vydat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr07_03",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 109,
+      "title": "语法填空（同时 vs 先后）7.3",
+      "prompt_text": "选择适当体动词的过去时形式填空：3. Оле́г послу́шал после́дние изве́стия и ___ (ложи́ться – лечь) спать.",
+      "answer_ru_stressed": "Оле́г послу́шал после́дние изве́стия и лёг спать.",
+      "answer_zh": "奥列格听完最新新闻后便上床睡觉了。",
+      "grammar_note": "先听完新闻后躺下睡觉，先后衔接用完成体 лёг。",
+      "linked_word_ids": [
+        "u05_informatsiya_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr07_04",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 109,
+      "title": "语法填空（同时 vs 先后）7.4",
+      "prompt_text": "选择适当体动词的过去时形式填空：4. Учи́тель объясня́л но́вое пра́вило, а де́ти внима́тельно его́ ___ (слу́шать – послу́шать).",
+      "answer_ru_stressed": "Учи́тель объясня́л но́вое пра́вило, а де́ти внима́тельно его́ слу́шали.",
+      "answer_zh": "老师讲解新规则时，孩子们都在认真地听他讲。",
+      "grammar_note": "讲解与听同时进行，均用未完成体 слу́шали。",
+      "linked_word_ids": [
+        "u05_vnimanie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr07_05",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 110,
+      "title": "语法填空（同时 vs 先后）7.5",
+      "prompt_text": "选择适当体动词的过去时形式填空：5. Жена́ гото́вила у́жин, а муж ___ (расска́зывать – рассказа́ть) ей но́вости.",
+      "answer_ru_stressed": "Жена́ гото́вила у́жин, а муж расска́зывал ей но́вости.",
+      "answer_zh": "妻子在做晚饭，丈夫在给她讲新闻。",
+      "grammar_note": "做饭与讲新闻同时进行，用未完成体 расска́зывал。",
+      "linked_word_ids": [
+        "u05_informatsiya_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr07_06",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 110,
+      "title": "语法填空（同时 vs 先后）7.6",
+      "prompt_text": "选择适当体动词的过去时形式填空：6. Бори́с встал и ___ (включа́ть – включи́ть) свет.",
+      "answer_ru_stressed": "Бори́с встал и включи́л свет.",
+      "answer_zh": "鲍里斯站起来并打开了灯。",
+      "grammar_note": "先站起后开灯，先后完成的动作用完成体 включи́л。",
+      "linked_word_ids": [
+        "u05_vklyuchyonnyi_adj"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr09_01",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 110,
+      "title": "语法填空（结果 vs 事实）9.1",
+      "prompt_text": "用适当体动词的过去时形式填空：1. Суп на столе́. Ма́ма уже́ ___ (гото́вить – пригото́вить) его́.",
+      "answer_ru_stressed": "Суп на столе́. Ма́ма уже́ пригото́вила его́.",
+      "answer_zh": "汤在桌上了。妈妈已经做好了。",
+      "grammar_note": "уже́ 及结果在场（Суп на столе́）表明已完成，用完成体 пригото́вила。",
+      "linked_word_ids": [
+        "u05_vskrytyi_adj"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr09_02",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 110,
+      "title": "语法填空（结果 vs 事实）9.2",
+      "prompt_text": "用适当体动词的过去时形式填空：2. Возьми́те журна́л, я ___ (чита́ть – прочита́ть) его́.",
+      "answer_ru_stressed": "Возьми́те журна́л, я прочита́л его́.",
+      "answer_zh": "请拿走杂志吧，我已经读完了。",
+      "grammar_note": "说明已读完可以让给别人看（强调完成结果），用完成体 прочита́л。",
+      "linked_word_ids": [
+        "u05_perechitat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr09_03",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 110,
+      "title": "语法填空（结果 vs 事实）9.3",
+      "prompt_text": "用适当体动词的过去时形式填空：3. Я уве́рен, что ты хорошо́ ___ (гото́виться – подгото́виться) к экза́мену.",
+      "answer_ru_stressed": "Я уве́рен, что ты хорошо́ подгото́вился к экза́мену.",
+      "answer_zh": "我确信你已经充分准备好考试了。",
+      "grammar_note": "强调准备充分、达到应考状态的结果，用完成体 подгото́вился。",
+      "linked_word_ids": [
+        "u05_usvoit_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr09_04",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 110,
+      "title": "语法填空（结果 vs 事实）9.4",
+      "prompt_text": "用适当体动词的过去时形式填空：4. – Вы хорошо́ зна́ете но́вые слова́? – Да, я их ___ (учи́ть – вы́учить).",
+      "answer_ru_stressed": "– Вы хорошо́ зна́ете но́вые слова́? – Да, я их вы́учил.",
+      "answer_zh": "——“您生词掌握得好吗？”——“是的，我都背会了。”",
+      "grammar_note": "回答“现在掌握得很好”的原因是已经背会（结果），用完成体 вы́учил。",
+      "linked_word_ids": [
+        "u05_usvoit_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr09_05",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 110,
+      "title": "语法填空（结果 vs 事实）9.5",
+      "prompt_text": "用适当体动词的过去时形式填空：5. – Почему́ ты верну́лась по́зже обы́чного? – Я ___ (покупа́ть – купи́ть) фру́кты.",
+      "answer_ru_stressed": "– Почему́ ты верну́лась по́зже обы́чного? – Я покупа́ла фру́кты.",
+      "answer_zh": "——“你为什么比平时回来得晚？”——“我去买水果了。”",
+      "grammar_note": "解释晚归是因为途中从事了某项活动（事实，不强调买到某特定水果），用未完成体 покупа́ла。",
+      "linked_word_ids": [
+        "u05_mimo_prep"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr09_06",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 110,
+      "title": "语法填空（结果 vs 事实）9.6",
+      "prompt_text": "用适当体动词的过去时形式填空：6. – Чем вы занима́лись вчера́ ве́чером? – Я ___ (смотре́ть – посмотре́ть) футбо́л по телеви́зору.",
+      "answer_ru_stressed": "– Чем вы занима́лись вчера́ ве́чером? – Я смотре́л футбо́л по телеви́зору.",
+      "answer_zh": "——“您昨天晚上干什么了？”——“我看电视转播的足球赛了。”",
+      "grammar_note": "回答 Чем вы занима́лись（从事什么活动），用未完成体 смотре́л。",
+      "linked_word_ids": [
+        "u05_vklyuchyonnyi_adj"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr12_01",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 111,
+      "title": "语法否定句填空（体）12.1",
+      "prompt_text": "用适当体动词的过去时形式填空：1. Он так и не ___ (зака́нчивать – зако́нчить) свою́ рабо́ту.",
+      "answer_ru_stressed": "Он так и не зако́нчил свою́ рабо́ту.",
+      "answer_zh": "他终究没能完成自己的工作。",
+      "grammar_note": "так и не + 完成体过去时表示“终究没能（达到预期结果）”，用 зако́нчил。",
+      "linked_word_ids": [
+        "u05_otchyot_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr12_02",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 111,
+      "title": "语法否定句填空（体）12.2",
+      "prompt_text": "用适当体动词的过去时形式填空：2. И́горь давно́ не ___ (заходи́ть – зайти́) к друзья́м.",
+      "answer_ru_stressed": "И́горь давно́ не заходи́л к друзья́м.",
+      "answer_zh": "伊戈尔很久没去朋友那儿串门了。",
+      "grammar_note": "давно́ не + 未完成体过去时表示很久未曾发生过某行为，用 заходи́л。",
+      "linked_word_ids": [
+        "u05_privychka_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr12_03",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 111,
+      "title": "语法否定句填空（体）12.3",
+      "prompt_text": "用适当体动词的过去时形式填空：3. Он до́лго не ___ (писа́ть – написа́ть) мне.",
+      "answer_ru_stressed": "Он до́лго не писа́л мне.",
+      "answer_zh": "他很长时间没给我写信了。",
+      "grammar_note": "до́лго не 表长时期一直没做某事，用未完成体 писа́л。",
+      "linked_word_ids": [
+        "u05_prisylat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr12_04",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 111,
+      "title": "语法否定句填空（体）12.4",
+      "prompt_text": "用适当体动词的过去时形式填空：4. Извини́те, я ещё не ___ (выполня́ть – вы́полнить) ва́шу про́сьбу, не успе́л.",
+      "answer_ru_stressed": "Извини́те, я ещё не вы́полнил ва́шу про́сьбу, не успе́л.",
+      "answer_zh": "对不起，我还没完成您的请求，没来得及。",
+      "grammar_note": "ещё не + 完成体（加 не успе́л 说明），表示预计应做之事尚未完成，用 вы́полнил。",
+      "linked_word_ids": [
+        "u05_srok_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr12_05",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 111,
+      "title": "语法否定句填空（体）12.5",
+      "prompt_text": "用适当体动词的过去时形式填空：5. Я никогда́ не ___ (меша́ть – помеша́ть) сосе́дям.",
+      "answer_ru_stressed": "Я никогда́ не меша́л сосе́дям.",
+      "answer_zh": "我从来没有打扰过邻居。",
+      "grammar_note": "никогда́ не + 未完成体过去时，用 меша́л。",
+      "linked_word_ids": [
+        "u05_vnimanie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr12_06",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 111,
+      "title": "语法否定句填空（体）12.6",
+      "prompt_text": "用适当体动词的过去时形式填空：6. – Уже́ обсуди́ли ва́шу статью́? – Нет, ещё не ___ (обсужда́ть – обсуди́ть), всё продолжа́ют обсужда́ть.",
+      "answer_ru_stressed": "– Уже́ обсуди́ли ва́шу статью́? – Нет, ещё не обсуди́ли, всё продолжа́ют обсужда́ть.",
+      "answer_zh": "——“您的文章已经讨论完了吗？”——“还没有讨论完，一直在继续讨论。”",
+      "grammar_note": "ещё не + 完成体表示尚未得出结果（仍在继续讨论），用 обсуди́ли。",
+      "linked_word_ids": [
+        "u05_otklik_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr14_01a",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 111,
+      "title": "语法对句填空（结果消失 vs 保留）14.1(1)",
+      "prompt_text": "用适当体动词的过去时形式填空并解释意义（брать – взять）：1) Я ___ рома́н в библиоте́ке, а пото́м верну́л его́.",
+      "answer_ru_stressed": "Я брал рома́н в библиоте́ке, а пото́м верну́л его́.",
+      "answer_zh": "我从图书馆借过那本长篇小说，后来又还回去了。",
+      "grammar_note": "а пото́м верну́л 说明借书结果已取消，用未完成体 брал。",
+      "linked_word_ids": [
+        "u05_vydavat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr14_01b",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 111,
+      "title": "语法对句填空（结果消失 vs 保留）14.1(2)",
+      "prompt_text": "用适当体动词的过去时形式填空并解释意义（брать – взять）：2) Я чита́л э́ту кни́гу, но у меня́ её сейча́с нет: я ___ её у дру́га.",
+      "answer_ru_stressed": "Я чита́л э́ту кни́гу, но у меня́ её сейча́с нет: я брал её у дру́га.",
+      "answer_zh": "我读过这本书，但我现在手头没有：我当时是从朋友那儿借的（后来还了）。",
+      "grammar_note": "у меня́ её сейча́с нет 说明当时借过但已归还（结果消失），用未完成体 брал。",
+      "linked_word_ids": [
+        "u05_vydavat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr14_02a",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 111,
+      "title": "语法对句填空（结果消失 vs 保留）14.2(1)",
+      "prompt_text": "用适当体动词的过去时形式填空并解释意义（надева́ть – наде́ть）：1) Вчера́ она́ ___ но́вое пальто́, потому́ что ходи́ла в теа́тр.",
+      "answer_ru_stressed": "Вчера́ она́ надева́ла но́вое пальто́, потому́ что ходи́ла в теа́тр.",
+      "answer_zh": "昨天她穿着新大衣，因为她去剧院了（现在没穿）。",
+      "grammar_note": "вчера́ 去剧院时穿的，说话时已脱下，用未完成体 надева́ла（若单纯叙述昨天的事件顺序也可视语境，课本第14题对比结果消失 vs 经常/结果）。",
+      "linked_word_ids": [
+        "u05_privychka_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr14_02b",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 111,
+      "title": "语法对句填空（结果消失 vs 保留）14.2(2)",
+      "prompt_text": "用适当体动词的过去时形式填空并解释意义（надева́ть – наде́ть）：2) Он ___ спорти́вный костю́м для заня́тия спо́ртом.",
+      "answer_ru_stressed": "Он наде́л спорти́вный костю́м для заня́тия спо́ртом.",
+      "answer_zh": "他换上了运动服去锻炼（现在正穿着）。",
+      "grammar_note": "表示为了即将进行的锻炼已经穿上且衣服正穿在身上，用完成体 наде́л。",
+      "linked_word_ids": [
+        "u05_privychka_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr14_03a",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 111,
+      "title": "语法对句填空（结果消失 vs 保留）14.3(1)",
+      "prompt_text": "用适当体动词的过去时形式填空并解释意义（просыпа́ться – просну́ться）：1) Ребёнок ___, но сейча́с он опя́ть спит.",
+      "answer_ru_stressed": "Ребёнок просыпа́лся, но сейча́с он опя́ть спит.",
+      "answer_zh": "孩子刚才醒过，但现在又睡着了。",
+      "grammar_note": "сейча́с он опя́ть спит 说明“醒来”的结果已经消失，用未完成体 просыпа́лся。",
+      "linked_word_ids": [
+        "u05_malysh_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr14_03b",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 111,
+      "title": "语法对句填空（结果消失 vs 保留）14.3(2)",
+      "prompt_text": "用适当体动词的过去时形式填空并解释意义（просыпа́ться – просну́ться）：2) Ребёнок ___ и опя́ть засну́л.",
+      "answer_ru_stressed": "Ребёнок просну́лся и опя́ть засну́л.",
+      "answer_zh": "孩子醒了，随后又睡着了。",
+      "grammar_note": "两个先后完成的动作连接（... и опя́ть засну́л），均用完成体 просну́лся。",
+      "linked_word_ids": [
+        "u05_malysh_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr14_04a",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 112,
+      "title": "语法对句填空（结果消失 vs 保留）14.4(1)",
+      "prompt_text": "用适当体动词的过去时形式填空并解释意义（ложи́ться – лечь）：1) Я ___ на дива́н и мгнове́нно усну́л.",
+      "answer_ru_stressed": "Я лёг на дива́н и мгнове́нно усну́л.",
+      "answer_zh": "我躺到沙发上，瞬间就睡着了。",
+      "grammar_note": "先后发生的两个一次性动作（лёг и усну́л），用完成体 лёг。",
+      "linked_word_ids": [
+        "u05_privychka_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr14_04b",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 112,
+      "title": "语法对句填空（结果消失 vs 保留）14.4(2)",
+      "prompt_text": "用适当体动词的过去时形式填空并解释意义（ложи́ться – лечь）：2) – А́нна отдыха́ла? – Да, она́ ___ полчаса́, но уже́ вста́ла.",
+      "answer_ru_stressed": "– А́нна отдыха́ла? – Да, она́ ложи́лась на полчаса́, но уже́ вста́ла.",
+      "answer_zh": "——“安娜刚才休息了吗？”——“是的，她躺了半小时，但已经起来了。”",
+      "grammar_note": "но уже́ вста́ла 表明“躺下”的结果已经取消（注：题干为 она́ ___ полчаса́，用未完成体 ложи́лась 表曾躺下但已起身）。",
+      "linked_word_ids": [
+        "u05_srok_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr14_05a",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 112,
+      "title": "语法对句填空（结果消失 vs 保留）14.5(1)",
+      "prompt_text": "用适当体动词的过去时形式填空并解释意义（открыва́ть – откры́ть）：1) Кто ___ окно́? В ко́мнате и так хо́лодно.",
+      "answer_ru_stressed": "Кто открыва́л окно́? В ко́мнате и так хо́лодно.",
+      "answer_zh": "刚才是谁开过窗户（现在关上了）？屋里本来就冷。",
+      "grammar_note": "对比 5(2)：5(1) 可指“谁开过窗”（открыва́л，窗户已关但屋子冷）或指当前开着（откры́л）；此处 5(1) 与 5(2) 成对，5(1) 侧重 открыва́л（曾打开后已关，屋里本来就冷）或 5(2) 侧重 откры́л（现在仍开着，所以很冷）。",
+      "linked_word_ids": [
+        "u05_vskrytyi_adj"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr14_05b",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 112,
+      "title": "语法对句填空（结果消失 vs 保留）14.5(2)",
+      "prompt_text": "用适当体动词的过去时形式填空并解释意义（открыва́ть – откры́ть）：2) Наве́рное, кто́-то ___ окно́: в ко́мнате о́чень хо́лодно.",
+      "answer_ru_stressed": "Наве́рное, кто́-то откры́л окно́: в ко́мнате о́чень хо́лодно.",
+      "answer_zh": "大概有人把窗户打开了：屋里非常冷。",
+      "grammar_note": "结果仍在持续（窗开着导致屋里很冷），用完成体 откры́л。",
+      "linked_word_ids": [
+        "u05_vskrytyi_adj"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr14_06a",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 112,
+      "title": "语法对句填空（结果消失 vs 保留）14.6(1)",
+      "prompt_text": "用适当体动词的过去时形式填空并解释意义（включа́ть – включи́ть）：1) – Кто ___ свет в лаборато́рии? – Студе́нты приходи́ли занима́ться и забы́ли вы́ключить.",
+      "answer_ru_stressed": "– Кто включи́л свет в лаборато́рии? – Студе́нты приходи́ли занима́ться и забы́ли вы́ключить.",
+      "answer_zh": "——“实验室的灯是谁开的？”——“学生们来学习，忘了关了。”",
+      "grammar_note": "灯现在还亮着（结果保留），故用完成体 включи́л；注意答句中 приходи́ли 用 НСВ（人来过又走了）。",
+      "linked_word_ids": [
+        "u05_vklyuchyonnyi_adj"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u05_sb_gr14_06b",
+      "unit": 5,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 112,
+      "title": "语法对句填空（结果消失 vs 保留）14.6(2)",
+      "prompt_text": "用适当体动词的过去时形式填空并解释意义（включа́ть – включи́ть）：2) – Вчера́ кто́-нибу́дь ___ телеви́зор? – Не зна́ю, а что? – Он не рабо́тает.",
+      "answer_ru_stressed": "– Вчера́ кто́-нибу́дь включа́л телеви́зор? – Не зна́ю, а что? – Он не рабо́тает.",
+      "answer_zh": "——“昨天有人开过电视吗？”——“不知道，怎么了？”——“它坏了。”",
+      "grammar_note": "询问昨天是否发生过“打开”这个动作（现在电视是关着的），用未完成体 включа́л。",
+      "linked_word_ids": [
+        "u05_vklyuchyonnyi_adj"
+      ],
+      "audio_path": null
+    },
+    {
       "id": "u05_dd_comm_01",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 96,
       "title": "Коммента́рий ①：Разуме́ется! 用法",
@@ -20,7 +1656,7 @@
     {
       "id": "u05_dd_comm_02",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 96,
       "title": "Коммента́рий ②：Ле́нинка（俄罗斯国立图书馆）",
@@ -37,7 +1673,7 @@
     {
       "id": "u05_dd_comm_03",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 96,
       "title": "Коммента́рий ③：Э́то мысль! 口语用法",
@@ -53,7 +1689,7 @@
     {
       "id": "u05_dd_duration_01",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 97,
       "title": "时间表达精讲（1）：глаго́л НСВ + ско́лько вре́мени",
@@ -69,7 +1705,7 @@
     {
       "id": "u05_dd_duration_02",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 97,
       "title": "时间表达精讲（2）：глаго́л СВ + за ско́лько вре́мени",
@@ -85,7 +1721,7 @@
     {
       "id": "u05_dd_duration_03",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 97,
       "title": "时间表达精讲（3）：глаго́л СВ/НСВ + на ско́лько вре́мени",
@@ -103,7 +1739,7 @@
     {
       "id": "u05_dd_zachitat_do_dyr",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 101,
       "title": "Коммента́рий ①：зачита́ть до дыр",
@@ -122,7 +1758,7 @@
     {
       "id": "u05_dd_prefix_za_01",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 102,
       "title": "词缀精讲（Зада́ние 8.1）：前缀 за- 表“开始”",
@@ -139,7 +1775,7 @@
     {
       "id": "u05_dd_prefix_za_02",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 102,
       "title": "词缀精讲（Зада́ние 8.2）：前缀 за- 表“顺便，附带”",
@@ -155,7 +1791,7 @@
     {
       "id": "u05_dd_prefix_za_03",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 102,
       "title": "词缀精讲（Зада́ние 8.3）：前缀 за- 表“盖上，掩上，合上”",
@@ -171,7 +1807,7 @@
     {
       "id": "u05_dd_prefix_za_04",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 102,
       "title": "词缀精讲（Зада́ние 8.4）：前缀 за- 表“热衷于，沉溺于”",
@@ -187,7 +1823,7 @@
     {
       "id": "u05_dd_privodit_1_01",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 102,
       "title": "приводи́ть – привести́ 义项1：领到；带来（例1）",
@@ -204,7 +1840,7 @@
     {
       "id": "u05_dd_privodit_1_02",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 102,
       "title": "приводи́ть – привести́ 义项1：领到；带来（例2）",
@@ -221,7 +1857,7 @@
     {
       "id": "u05_dd_privodit_2_01",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 102,
       "title": "приводи́ть – привести́ 义项2：通往，通到（例1）",
@@ -238,7 +1874,7 @@
     {
       "id": "u05_dd_privodit_2_02",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 102,
       "title": "приводи́ть – привести́ 义项2：通往，通到（例2）",
@@ -255,7 +1891,7 @@
     {
       "id": "u05_dd_privodit_3_01",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 102,
       "title": "приводи́ть – привести́ 义项3：造成，导致（例1）",
@@ -272,7 +1908,7 @@
     {
       "id": "u05_dd_privodit_3_02",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 102,
       "title": "приводи́ть – привести́ 义项3：造成，导致（例2）",
@@ -289,7 +1925,7 @@
     {
       "id": "u05_dd_privodit_4_01",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 102,
       "title": "приводи́ть – привести́ 义项4：援引，引用（例1）",
@@ -306,7 +1942,7 @@
     {
       "id": "u05_dd_privodit_4_02",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 102,
       "title": "приводи́ть – привести́ 义项4：援引，引用（例2）",
@@ -324,7 +1960,7 @@
     {
       "id": "u05_dd_sposobstvovat_1_01",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 102,
       "title": "спосо́бствовать 义项1：帮助，协助（例1）",
@@ -340,7 +1976,7 @@
     {
       "id": "u05_dd_sposobstvovat_1_02",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 102,
       "title": "спосо́бствовать 义项1：帮助，协助（例2）",
@@ -357,7 +1993,7 @@
     {
       "id": "u05_dd_sposobstvovat_2_01",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 102,
       "title": "спосо́бствовать 义项2：促使，促进（例1）",
@@ -373,7 +2009,7 @@
     {
       "id": "u05_dd_sposobstvovat_2_02",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 103,
       "title": "спосо́бствовать 义项2：促使，促进（例2）",
@@ -390,7 +2026,7 @@
     {
       "id": "u05_dd_sposobstvovat_2_03",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 103,
       "title": "спосо́бствовать 义项2：促使，促进（例3）",
@@ -407,7 +2043,7 @@
     {
       "id": "u05_dd_lex10_01",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 103,
       "title": "Зада́ние 10.1：присыла́ть – присла́ть",
@@ -426,7 +2062,7 @@
     {
       "id": "u05_dd_lex10_02",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 103,
       "title": "Зада́ние 10.2：усва́ивать – усво́ить",
@@ -445,7 +2081,7 @@
     {
       "id": "u05_dd_lex10_03",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 103,
       "title": "Зада́ние 10.3：занима́ться – заня́ться",
@@ -462,7 +2098,7 @@
     {
       "id": "u05_dd_lex10_04",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 103,
       "title": "Зада́ние 10.4：обнару́живать – обнару́жить",
@@ -479,7 +2115,7 @@
     {
       "id": "u05_dd_lex10_05",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 103,
       "title": "Зада́ние 10.5：подава́ть – пода́ть",
@@ -498,7 +2134,7 @@
     {
       "id": "u05_dd_gr_point1",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 106,
       "title": "语法精讲（1）：经常反复行为 vs 一次具体行为",
@@ -519,7 +2155,7 @@
     {
       "id": "u05_dd_gr_point2",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 106,
       "title": "语法精讲（2）：持续行为 vs 在一定时间内结束",
@@ -535,7 +2171,7 @@
     {
       "id": "u05_dd_gr_point3",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 106,
       "title": "语法精讲（3）：进行中/同时 vs 某时完成/先后",
@@ -551,7 +2187,7 @@
     {
       "id": "u05_dd_gr_point4",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 107,
       "title": "语法精讲（4）：疑问句与否定句中的体",
@@ -568,7 +2204,7 @@
     {
       "id": "u05_dd_gr_point5",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 107,
       "title": "语法精讲（5）：结果消失（双向行为）vs 结果保持",
@@ -586,7 +2222,7 @@
     {
       "id": "u05_dd_gr06_01",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 109,
       "title": "语法 Зада́ние 6.1：体对比（за́втракала vs поза́втракала）",
@@ -602,7 +2238,7 @@
     {
       "id": "u05_dd_gr06_02",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 109,
       "title": "语法 Зада́ние 6.2：体对比（сади́лось vs се́ло）",
@@ -618,7 +2254,7 @@
     {
       "id": "u05_dd_gr06_03",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 109,
       "title": "语法 Зада́ние 6.3：体对比（конча́лся vs ко́нчился）",
@@ -634,7 +2270,7 @@
     {
       "id": "u05_dd_gr06_04",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 109,
       "title": "语法 Зада́ние 6.4：体对比（ложи́лась vs легла́）",
@@ -650,7 +2286,7 @@
     {
       "id": "u05_dd_gr06_05",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 109,
       "title": "语法 Зада́ние 6.5：体对比（убира́л vs убра́л）",
@@ -666,7 +2302,7 @@
     {
       "id": "u05_dd_gr10_01",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 110,
       "title": "语法 Зада́ние 10.1：расска́зывал 的体用法",
@@ -682,7 +2318,7 @@
     {
       "id": "u05_dd_gr10_02",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 110,
       "title": "语法 Зада́ние 10.2：рабо́тал 的体用法",
@@ -698,7 +2334,7 @@
     {
       "id": "u05_dd_gr10_03",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 110,
       "title": "语法 Зада́ние 10.3：позвони́ла 的体用法",
@@ -714,7 +2350,7 @@
     {
       "id": "u05_dd_gr10_04",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 110,
       "title": "语法 Зада́ние 10.4：написа́л 的体用法",
@@ -730,7 +2366,7 @@
     {
       "id": "u05_dd_gr10_05",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 110,
       "title": "语法 Зада́ние 10.5：сказа́л 的体用法",
@@ -746,7 +2382,7 @@
     {
       "id": "u05_dd_gr10_06",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 110,
       "title": "语法 Зада́ние 10.6：чита́л 的体用法",
@@ -762,7 +2398,7 @@
     {
       "id": "u05_dd_gr11_01",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 110,
       "title": "语法 Зада́ние 11.1：否定句 не пока́зывали",
@@ -778,7 +2414,7 @@
     {
       "id": "u05_dd_gr11_02",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 111,
       "title": "语法 Зада́ние 11.2：否定句 не поступи́л",
@@ -794,7 +2430,7 @@
     {
       "id": "u05_dd_gr11_03",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 111,
       "title": "语法 Зада́ние 11.3：否定句 не чита́л",
@@ -810,7 +2446,7 @@
     {
       "id": "u05_dd_gr11_04",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 111,
       "title": "语法 Зада́ние 11.4：否定句 никогда́ не опа́здывал",
@@ -826,7 +2462,7 @@
     {
       "id": "u05_dd_gr11_05",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 111,
       "title": "语法 Зада́ние 11.5：否定句 не разбуди́л",
@@ -842,7 +2478,7 @@
     {
       "id": "u05_dd_gr11_06",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 111,
       "title": "语法 Зада́ние 11.6：否定句 не позвони́л",
@@ -858,7 +2494,7 @@
     {
       "id": "u05_dd_gr13_01",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 111,
       "title": "语法 Зада́ние 13.1：результа́т сохраня́ется（о́тдал）",
@@ -874,7 +2510,7 @@
     {
       "id": "u05_dd_gr13_02",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 111,
       "title": "语法 Зада́ние 13.2：результа́т не сохрани́лся（оставля́л）",
@@ -890,7 +2526,7 @@
     {
       "id": "u05_dd_gr13_03",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 111,
       "title": "语法 Зада́ние 13.3：приходи́ли（结果消失）vs принесли́（结果保留）",
@@ -906,7 +2542,7 @@
     {
       "id": "u05_dd_gr13_04",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 111,
       "title": "语法 Зада́ние 13.4：снима́л（结果消失）vs наде́л（结果保留）",
@@ -922,7 +2558,7 @@
     {
       "id": "u05_dd_gr13_05",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 111,
       "title": "语法 Зада́ние 13.5：закрыва́ли（结果消失）",
@@ -938,7 +2574,7 @@
     {
       "id": "u05_dd_gr13_06",
       "unit": 5,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 111,
       "title": "语法 Зада́ние 13.6：уходи́ла（结果消失）",
@@ -948,442 +2584,6 @@
       "grammar_note": "未完成体 уходи́ла 表示刚才外出了但说话时人已回来（离开的结果已消失）。",
       "linked_word_ids": [
         "u05_registratsiya_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_lex03_01",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 97,
-      "title": "时间结构填空 3.1",
-      "prompt_text": "从右栏选出表示时间的词组补全句子（две неде́ли / на две неде́ли / за две неде́ли / на ме́сяц / за ме́сяц / ме́сяц / за э́тот срок / на како́й срок / пять дней）：1. Ната́ша взяла́ кни́гу у Ни́ны ___.",
-      "answer_ru_stressed": "Ната́ша взяла́ кни́гу у Ни́ны на две неде́ли.",
-      "answer_zh": "娜塔莎从妮娜那里借了这本书两个星期。",
-      "grammar_note": "взять кни́гу + на ско́лько вре́мени 表示借书的延续期限（借期两周，也可用 на ме́сяц，此处与第4句搭配区分）。",
-      "linked_word_ids": [
-        "u05_srok_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_lex03_02",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 97,
-      "title": "时间结构填空 3.2",
-      "prompt_text": "选用表示时间的结构续完句子：2. Она́ обеща́ла прочита́ть рома́н Ла́о Шэ ___.",
-      "answer_ru_stressed": "Она́ обеща́ла прочита́ть рома́н Ла́о Шэ за две неде́ли.",
-      "answer_zh": "她答应在两周内读完老舍的长篇小说。",
-      "grammar_note": "прочита́ть（СВ）+ за ско́лько вре́мени 表示在某时段内完成。",
-      "linked_word_ids": [
-        "u05_perechitat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_lex03_03",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 97,
-      "title": "时间结构填空 3.3",
-      "prompt_text": "选用表示时间的结构续完句子：3. Она́ чита́ла сбо́рник стихотворе́ний А.С. Пу́шкина ___, но так и не прочита́ла.",
-      "answer_ru_stressed": "Она́ чита́ла сбо́рник стихотворе́ний А.С. Пу́шкина две неде́ли, но так и не прочита́ла.",
-      "answer_zh": "她读普希金诗集读了两周，但终究没读完。",
-      "grammar_note": "чита́ла（НСВ）+ 纯第四格（две неде́ли）表示行为持续的时间，未达到结果。",
-      "linked_word_ids": [
-        "u05_klassika_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_lex03_04",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 97,
-      "title": "时间结构填空 3.4",
-      "prompt_text": "选用表示时间的结构续完句子：4. Ему́ да́ли о́тпуск ___.",
-      "answer_ru_stressed": "Ему́ да́ли о́тпуск на ме́сяц.",
-      "answer_zh": "给了他一个月的假期。",
-      "grammar_note": "дать о́тпуск на ме́сяц（给假期的期限）。",
-      "linked_word_ids": [
-        "u05_srok_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_lex03_05",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 97,
-      "title": "时间结构填空 3.5",
-      "prompt_text": "选用表示时间的结构续完句子：5. Он гото́вился к докла́ду ___.",
-      "answer_ru_stressed": "Он гото́вился к докла́ду пять дней.",
-      "answer_zh": "他准备报告准备了五天。",
-      "grammar_note": "гото́вился（НСВ）+ 纯第四格（пять дней / ме́сяц）表持续时长。",
-      "linked_word_ids": [
-        "u05_referat_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_lex03_06",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 97,
-      "title": "时间结构填空 3.6",
-      "prompt_text": "选用表示时间的结构续完句子：6. Он успе́л подгото́виться ___.",
-      "answer_ru_stressed": "Он успе́л подгото́виться за ме́сяц.",
-      "answer_zh": "他来得及在一个月内准备好了。",
-      "grammar_note": "успе́л подгото́виться（СВ）+ за ме́сяц（或 за э́тот срок）表在某段时间内完成。",
-      "linked_word_ids": [
-        "u05_srok_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_lex03_07",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 97,
-      "title": "时间结构填空 3.7",
-      "prompt_text": "选用表示时间的结构续完句子：7. ___ выдаю́т э́ти кни́ги?",
-      "answer_ru_stressed": "На како́й срок выдаю́т э́ти кни́ги?",
-      "answer_zh": "这些书借期是多久？",
-      "grammar_note": "提问出借期限用 На како́й срок。",
-      "linked_word_ids": [
-        "u05_vydavat_verb",
-        "u05_srok_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_lex03_08",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 97,
-      "title": "时间结构填空 3.8",
-      "prompt_text": "选用表示时间的结构续完句子：8. Я не успе́ю прочита́ть «До́ктор Жива́го» ___.",
-      "answer_ru_stressed": "Я не успе́ю прочита́ть «До́ктор Жива́го» за э́тот срок.",
-      "answer_zh": "我来不及在这个期限内读完《日瓦戈医生》。",
-      "grammar_note": "не успе́ю прочита́ть（СВ）+ за э́тот срок（在这段时间内）。",
-      "linked_word_ids": [
-        "u05_srok_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_lex03_09",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 97,
-      "title": "时间结构填空 3.9",
-      "prompt_text": "选用表示时间的结构续完句子：9. Я бу́ду чита́ть «Сон в кра́сном те́реме» ___.",
-      "answer_ru_stressed": "Я бу́ду чита́ть «Сон в кра́сном те́реме» ме́сяц.",
-      "answer_zh": "我要读《红楼梦》一个月。",
-      "grammar_note": "бу́ду чита́ть（НСВ 将来时）+ 纯第四格 ме́сяц 表行为将持续的时间。",
-      "linked_word_ids": [
-        "u05_klassika_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_lex04_01",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 97,
-      "title": "前置词填空与对话翻译 4.1",
-      "prompt_text": "在需要处填上适当的前置词并将对话译成汉语：1. – Что плохо́го, е́сли я бу́ду держа́ть кни́гу ___ ме́сяц? – Но ведь ты получи́л её всего́ ___ две неде́ли.",
-      "answer_ru_stressed": "– Что плохо́го, е́сли я бу́ду держа́ть кни́гу ме́сяц? – Но ведь ты получи́л её всего́ на две неде́ли.",
-      "answer_zh": "——“如果我把书留一个月有什么不好吗？”——“可你借这本书的期限总共才两周啊。”",
-      "grammar_note": "бу́ду держа́ть（持续保存/留着，НСВ）不需要前置词；получи́л（取得借书期限）用 на две неде́ли。",
-      "linked_word_ids": [
-        "u05_srok_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_lex04_02",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 98,
-      "title": "前置词填空与对话翻译 4.2",
-      "prompt_text": "在需要处填上适当的前置词并将对话译成汉语：2. – А ___ ско́лько вре́мени мо́жно взять э́тот слова́рь? – Вы мо́жете по́льзоваться им ___ неде́лю.",
-      "answer_ru_stressed": "– А на ско́лько вре́мени мо́жно взять э́тот слова́рь? – Вы мо́жете по́льзоваться им неде́лю.",
-      "answer_zh": "——“这本词典可以借多久？”——“您可以用它一个星期。”",
-      "grammar_note": "взять на ско́лько вре́мени 表借用期限；по́льзоваться им неде́лю 表持续使用时长（无需前置词）。",
-      "linked_word_ids": [
-        "u05_srok_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_lex04_03",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 98,
-      "title": "前置词填空与对话翻译 4.3",
-      "prompt_text": "在需要处填上适当的前置词并将对话译成汉语：3. – ___ ско́лько вре́мени он собра́л свои́ кни́ги? – ___ 10 лет.",
-      "answer_ru_stressed": "– За ско́лько вре́мени он собра́л свои́ кни́ги? – За де́сять лет.",
-      "answer_zh": "——“他花了多长时间收集齐自己的书？”——“花了十年。”",
-      "grammar_note": "собра́л（СВ，收集完成）搭配 за ско́лько вре́мени / за де́сять лет。",
-      "linked_word_ids": [
-        "u05_sostavit_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_lex04_04",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 98,
-      "title": "前置词填空与对话翻译 4.4",
-      "prompt_text": "在需要处填上适当的前置词并将对话译成汉语：4. – ___ ско́лько вре́мени он пошёл в библиоте́ку? – Он сказа́л, что бу́дет занима́ться там ___ два часа́.",
-      "answer_ru_stressed": "– На ско́лько вре́мени он пошёл в библиоте́ку? – Он сказа́л, что бу́дет занима́ться там два часа́.",
-      "answer_zh": "——“他去图书馆打算待多久？”——“他说他要在那儿学习两个小时。”",
-      "grammar_note": "пойти́ на ско́лько вре́мени（去了待多久）；бу́дет занима́ться два часа́（持续学习两小时，不用前置词）。",
-      "linked_word_ids": [
-        "u05_srok_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_lex04_05",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 98,
-      "title": "前置词填空与对话翻译 4.5",
-      "prompt_text": "在需要处填上适当的前置词并将对话译成汉语：5. – ___ ско́лько дней закрыва́ется библиоте́ка на ремо́нт? – Говоря́т, её бу́дут ремонти́ровать ___ ме́сяц.",
-      "answer_ru_stressed": "– На ско́лько дней закрыва́ется библиоте́ка на ремо́нт? – Говоря́т, её бу́дут ремонти́ровать ме́сяц.",
-      "answer_zh": "——“图书馆因为装修关闭几天？”——“听说要装修一个月。”",
-      "grammar_note": "закрыва́ется на ско́лько дней（关闭持续的期限）；бу́дут ремонти́ровать ме́сяц（装修持续一个月，不用前置词）。",
-      "linked_word_ids": [
-        "u05_srok_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_lex11_01",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 103,
-      "title": "仿照课文句型造句（Зада́ние 11）",
-      "prompt_text": "仿照课文例句，使用结构 «Оди́н…, друго́й…, тре́тий…» 造句（示例主题：在图书馆/阅览室里同学们各自在做什么）。",
-      "answer_ru_stressed": "В чита́льном за́ле оди́н студе́нт чита́ет нау́чную статью́, друго́й и́щет материа́лы в электро́нном катало́ге, тре́тий перепи́сывает отры́вок из ре́дкой кни́ги, четвёртый гото́вится к презента́ции.",
-      "answer_zh": "在阅览室里，一个大学生在读学术论文，另一个在电子目录里查找资料，第三个在抄录珍本书的片段，第四个在准备演示报告。",
-      "grammar_note": "序数词与不定代词 оди́н, друго́й, тре́тий, четвёртый 等依次列举不同对象各自的动作。",
-      "linked_word_ids": [
-        "u05_elektronnyi_adj",
-        "u05_katalog_noun",
-        "u05_otryvok_noun",
-        "u05_prezentatsiya_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr01_01",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 108,
-      "title": "语法填空（体）1.1",
-      "prompt_text": "选择适当体的动词填空：1. Я ча́сто ___ проду́кты в э́том магази́не. Сего́дня я то́же ___ там сыр и ма́сло. (покупа́л – купи́л)",
-      "answer_ru_stressed": "Я ча́сто покупа́л проду́кты в э́том магази́не. Сего́дня я то́же купи́л там сыр и ма́сло.",
-      "answer_zh": "我经常在这家商店买食品。今天我也在那儿买了奶酪和黄油。",
-      "grammar_note": "ча́сто 表经常反复（покупа́л, НСВ）；сего́дня 一次具体行为（купи́л, СВ）。",
-      "linked_word_ids": [
-        "u05_privychka_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr01_02",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 108,
-      "title": "语法填空（体）1.2",
-      "prompt_text": "选择适当体的动词填空：2. Брат ча́сто ___ пи́сьма от дру́га. И вчера́ он ___ от него́ письмо́. (получа́л – получи́л)",
-      "answer_ru_stressed": "Брат ча́сто получа́л пи́сьма от дру́га. И вчера́ он получи́л от него́ письмо́.",
-      "answer_zh": "哥哥经常收到朋友的来信。昨天他又收到了一封他的信。",
-      "grammar_note": "ча́сто 表反复（получа́л）；вчера́ 表一次具体收到（получи́л）。",
-      "linked_word_ids": [
-        "u05_prislat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr01_03",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 108,
-      "title": "语法填空（体）1.3",
-      "prompt_text": "选择适当体的动词填空：3. Обы́чно де́ти ___ спать в во́семь часо́в, а сего́дня они́ ___ в де́вять. (ложи́лись – легли́)",
-      "answer_ru_stressed": "Обы́чно де́ти ложи́лись спать в во́семь часо́в, а сего́дня они́ легли́ в де́вять.",
-      "answer_zh": "通常孩子们八点睡觉，但今天他们九点才睡。",
-      "grammar_note": "обы́чно 表习惯反复（ложи́лись）；сего́дня 表今天这一次（легли́）。",
-      "linked_word_ids": [
-        "u05_privychka_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr01_04",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 108,
-      "title": "语法填空（体）1.4",
-      "prompt_text": "选择适当体的动词填空：4. Мы мно́го раз ___ И́горя в па́рке, а в воскресе́нье мы ___ его́ на стадио́не. (встреча́ли – встре́тили)",
-      "answer_ru_stressed": "Мы мно́го раз встреча́ли И́горя в па́рке, а в воскресе́нье мы встре́тили его́ на стадио́не.",
-      "answer_zh": "我们在公园里多次遇见过伊戈尔，而星期天我们在体育场遇见了他。",
-      "grammar_note": "мно́го раз 表多次（встреча́ли）；в воскресе́нье 指该周日这一次（встре́тили）。",
-      "linked_word_ids": [
-        "u05_mimo_prep"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr01_05",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 108,
-      "title": "语法填空（体）1.5",
-      "prompt_text": "选择适当体的动词填空：5. Па́вел ча́сто ___ Мари́ну в теа́тр, а в суббо́ту он ___ её на конце́рт. (приглаша́л – пригласи́л)",
-      "answer_ru_stressed": "Па́вел ча́сто приглаша́л Мари́ну в теа́тр, а в суббо́ту он пригласи́л её на конце́рт.",
-      "answer_zh": "帕维尔经常邀请玛丽娜去剧院，星期六他邀请她去了音乐会。",
-      "grammar_note": "ча́сто 表经常（приглаша́л）；в суббо́ту 指周六那一次（пригласи́л）。",
-      "linked_word_ids": [
-        "u05_zhivopis_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr01_06",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 108,
-      "title": "语法填空（体）1.6",
-      "prompt_text": "选择适当体的动词填空：6. Я всегда́ ___ своему́ мла́дшему бра́ту. Вчера́ я ___ мла́дшему бра́ту реши́ть тру́дную зада́чу. (помога́л – помо́г)",
-      "answer_ru_stressed": "Я всегда́ помога́л своему́ мла́дшему бра́ту. Вчера́ я помо́г мла́дшему бра́ту реши́ть тру́дную зада́чу.",
-      "answer_zh": "我一向帮助弟弟。昨天我帮弟弟解出了一道难题。",
-      "grammar_note": "всегда́ 表一贯（помога́л）；вчера́ 表具体一次并解决（помо́г）。",
-      "linked_word_ids": [
-        "u05_pomoshch_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr02_01",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 108,
-      "title": "语法续写句子（体）2.1",
-      "prompt_text": "用适当体动词的过去时形式续完句子：1. Ле́том я всегда́ ___. (встава́ть – встать)",
-      "answer_ru_stressed": "Ле́том я всегда́ встава́л в шесть часо́в утра́.",
-      "answer_zh": "夏天我总是早上六点起床。",
-      "grammar_note": "всегда́ 表示经常性动作，必须用未完成体 встава́л。",
-      "linked_word_ids": [
-        "u05_privychka_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr02_02",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 108,
-      "title": "语法续写句子（体）2.2",
-      "prompt_text": "用适当体动词的过去时形式续完句子：2. Вчера́ он ___. (возвраща́ться – возврати́ться)",
-      "answer_ru_stressed": "Вчера́ он возврати́лся домо́й по́здно ве́чером.",
-      "answer_zh": "昨天他很晚才回到家。",
-      "grammar_note": "вчера́ 表过去一次具体完成的动作，用完成体 возврати́лся。",
-      "linked_word_ids": [
-        "u05_privesti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr02_03",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 108,
-      "title": "语法续写句子（体）2.3",
-      "prompt_text": "用适当体动词的过去时形式续完句子：3. Ка́ждое у́тро Андре́й ___. (повторя́ть – повтори́ть)",
-      "answer_ru_stressed": "Ка́ждое у́тро Андре́й повторя́л но́вые слова́.",
-      "answer_zh": "每天早上安德烈都复习生词。",
-      "grammar_note": "ка́ждое у́тро 表每日反复，用未完成体 повторя́л。",
-      "linked_word_ids": [
-        "u05_perechityvat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr02_04",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 108,
-      "title": "语法续写句子（体）2.4",
-      "prompt_text": "用适当体动词的过去时形式续完句子：4. Преподава́тель ка́ждый день ___. (проверя́ть – прове́рить)",
-      "answer_ru_stressed": "Преподава́тель ка́ждый день проверя́л на́ши дома́шние зада́ния.",
-      "answer_zh": "老师每天都检查我们的家庭作业。",
-      "grammar_note": "ка́ждый день 表每天重复，用未完成体 проверя́л。",
-      "linked_word_ids": [
-        "u05_utochnyat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr02_05",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 108,
-      "title": "语法续写句子（体）2.5",
-      "prompt_text": "用适当体动词的过去时形式续完句子：5. Я случа́йно ___. (встреча́ться – встре́титься)",
-      "answer_ru_stressed": "Я случа́йно встре́тился со ста́рым дру́гом на у́лице.",
-      "answer_zh": "我在街上偶然遇见了一位老朋友。",
-      "grammar_note": "случа́йно 表一次偶发事件，用完成体 встре́тился（或 встре́тилась）。",
-      "linked_word_ids": [
-        "u05_popastsya_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr02_06",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 108,
-      "title": "语法续写句子（体）2.6",
-      "prompt_text": "用适当体动词的过去时形式续完句子：6. Ра́ньше экза́мены он всегда́ ___. (сдава́ть – сдать)",
-      "answer_ru_stressed": "Ра́ньше экза́мены он всегда́ сдава́л на «отли́чно».",
-      "answer_zh": "以前他考试总是考优秀。",
-      "grammar_note": "ра́ньше + всегда́ 表过去一贯情况，用未完成体 сдава́л。",
-      "linked_word_ids": [
-        "u05_otchyot_noun"
       ],
       "audio_path": null
     },
@@ -1400,102 +2600,6 @@
       "grammar_note": "注意成对对应：встава́л→встал, де́лал→сде́лал, принима́л→при́нял, одева́лся→оде́лся, гото́вил→пригото́вил, пил→вы́пил, ел→съел, выходи́л→вы́шел, приезжа́л→прие́хал, начина́лись→нача́лись, конча́лись→ко́нчились, возвраща́лся→верну́лся, отдыха́л→отдохну́л, смотре́л→посмотре́л, ложи́лся→лёг。",
       "linked_word_ids": [
         "u05_privychka_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr04_01",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 109,
-      "title": "语法时间填空（体）4.1",
-      "prompt_text": "选择适当体动词的过去时形式填空：1. Рабо́чие ___ (стро́ить – постро́ить) общежи́тие шесть ме́сяцев.",
-      "answer_ru_stressed": "Рабо́чие стро́или общежи́тие шесть ме́сяцев.",
-      "answer_zh": "工人们盖这栋宿舍楼盖了六个月。",
-      "grammar_note": "без предло́га шесть ме́сяцев 表纯持续时长，用未完成体 стро́или。",
-      "linked_word_ids": [
-        "u05_srok_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr04_02",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 109,
-      "title": "语法时间填空（体）4.2",
-      "prompt_text": "选择适当体动词的过去时形式填空：2. Мари́я ___ (учи́ться – научи́ться) пла́вать за не́сколько дней.",
-      "answer_ru_stressed": "Мари́я научи́лась пла́вать за не́сколько дней.",
-      "answer_zh": "玛丽亚只用了几天就学会了游泳。",
-      "grammar_note": "за не́сколько дней 表在某时段内达成结果，用完成体 научи́лась。",
-      "linked_word_ids": [
-        "u05_usvoit_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr04_03",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 109,
-      "title": "语法时间填空（体）4.3",
-      "prompt_text": "选择适当体动词的过去时形式填空：3. Ма́ма ___ (гото́вить – пригото́вить) у́жин весь ве́чер.",
-      "answer_ru_stressed": "Ма́ма гото́вила у́жин весь ве́чер.",
-      "answer_zh": "妈妈整个晚上都在做晚饭。",
-      "grammar_note": "весь ве́чер 表持续整个晚上，用未完成体 гото́вила。",
-      "linked_word_ids": [
-        "u05_srok_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr04_04",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 109,
-      "title": "语法时间填空（体）4.4",
-      "prompt_text": "选择适当体动词的过去时形式填空：4. Мой брат ___ (изуча́ть – изучи́ть) англи́йский язы́к пять лет.",
-      "answer_ru_stressed": "Мой брат изуча́л англи́йский язы́к пять лет.",
-      "answer_zh": "我哥哥学过五年英语。",
-      "grammar_note": "пять лет（纯第四格）表持续学习时长，用未完成体 изуча́л。",
-      "linked_word_ids": [
-        "u05_obrazovanie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr04_05",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 109,
-      "title": "语法时间填空（体）4.5",
-      "prompt_text": "选择适当体动词的过去时形式填空：5. Преподава́тель ___ (проверя́ть – прове́рить) контро́льные рабо́ты студе́нтов за час.",
-      "answer_ru_stressed": "Преподава́тель прове́рил контро́льные рабо́ты студе́нтов за час.",
-      "answer_zh": "老师用一小时批改完了学生们的测验卷。",
-      "grammar_note": "за час 表在一小时内完成，用完成体 прове́рил。",
-      "linked_word_ids": [
-        "u05_utochnit_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr04_06",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 109,
-      "title": "语法时间填空（体）4.6",
-      "prompt_text": "选择适当体动词的过去时形式填空：6. Э́ту статью́ я ___ (переводи́ть – перевести́) це́лый ве́чер.",
-      "answer_ru_stressed": "Э́ту статью́ я переводи́л це́лый ве́чер.",
-      "answer_zh": "这篇文章我翻译了一整个晚上。",
-      "grammar_note": "це́лый ве́чер 表持续过程，用未完成体 переводи́л。",
-      "linked_word_ids": [
-        "u05_srok_noun"
       ],
       "audio_path": null
     },
@@ -1596,102 +2700,6 @@
       "audio_path": null
     },
     {
-      "id": "u05_sb_gr07_01",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 109,
-      "title": "语法填空（同时 vs 先后）7.1",
-      "prompt_text": "选择适当体动词的过去时形式填空：1. Я чита́л газе́ту, а мой де́ти ___ (смотре́ть – посмотре́ть) телеви́зор.",
-      "answer_ru_stressed": "Я чита́л газе́ту, а мои́ де́ти смотре́ли телеви́зор.",
-      "answer_zh": "我在看报纸，而我的孩子们在看电视。",
-      "grammar_note": "并列同时进行的两个动作，均用未完成体（чита́л ... смотре́ли）。",
-      "linked_word_ids": [
-        "u05_vklyuchyonnyi_adj"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr07_02",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 109,
-      "title": "语法填空（同时 vs 先后）7.2",
-      "prompt_text": "选择适当体动词的过去时形式填空：2. Де́ти принесли́ цветы́ и ___ (отдава́ть – отда́ть) их ма́тери.",
-      "answer_ru_stressed": "Де́ти принесли́ цветы́ и о́тдали их ма́тери.",
-      "answer_zh": "孩子们拿来了鲜花并把花送给了母亲。",
-      "grammar_note": "先拿来后送给，先后完成的两个动作均用完成体（отда́ли）。",
-      "linked_word_ids": [
-        "u05_vydat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr07_03",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 109,
-      "title": "语法填空（同时 vs 先后）7.3",
-      "prompt_text": "选择适当体动词的过去时形式填空：3. Оле́г послу́шал после́дние изве́стия и ___ (ложи́ться – лечь) спать.",
-      "answer_ru_stressed": "Оле́г послу́шал после́дние изве́стия и лёг спать.",
-      "answer_zh": "奥列格听完最新新闻后便上床睡觉了。",
-      "grammar_note": "先听完新闻后躺下睡觉，先后衔接用完成体 лёг。",
-      "linked_word_ids": [
-        "u05_informatsiya_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr07_04",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 109,
-      "title": "语法填空（同时 vs 先后）7.4",
-      "prompt_text": "选择适当体动词的过去时形式填空：4. Учи́тель объясня́л но́вое пра́вило, а де́ти внима́тельно его́ ___ (слу́шать – послу́шать).",
-      "answer_ru_stressed": "Учи́тель объясня́л но́вое пра́вило, а де́ти внима́тельно его́ слу́шали.",
-      "answer_zh": "老师讲解新规则时，孩子们都在认真地听他讲。",
-      "grammar_note": "讲解与听同时进行，均用未完成体 слу́шали。",
-      "linked_word_ids": [
-        "u05_vnimanie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr07_05",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 110,
-      "title": "语法填空（同时 vs 先后）7.5",
-      "prompt_text": "选择适当体动词的过去时形式填空：5. Жена́ гото́вила у́жин, а муж ___ (расска́зывать – рассказа́ть) ей но́вости.",
-      "answer_ru_stressed": "Жена́ гото́вила у́жин, а муж расска́зывал ей но́вости.",
-      "answer_zh": "妻子在做晚饭，丈夫在给她讲新闻。",
-      "grammar_note": "做饭与讲新闻同时进行，用未完成体 расска́зывал。",
-      "linked_word_ids": [
-        "u05_informatsiya_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr07_06",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 110,
-      "title": "语法填空（同时 vs 先后）7.6",
-      "prompt_text": "选择适当体动词的过去时形式填空：6. Бори́с встал и ___ (включа́ть – включи́ть) свет.",
-      "answer_ru_stressed": "Бори́с встал и включи́л свет.",
-      "answer_zh": "鲍里斯站起来并打开了灯。",
-      "grammar_note": "先站起后开灯，先后完成的动作用完成体 включи́л。",
-      "linked_word_ids": [
-        "u05_vklyuchyonnyi_adj"
-      ],
-      "audio_path": null
-    },
-    {
       "id": "u05_sb_gr08_01",
       "unit": 5,
       "drill_type": "sentence_builder",
@@ -1788,388 +2796,284 @@
       "audio_path": null
     },
     {
-      "id": "u05_sb_gr09_01",
+      "id": "u05_sb_txt_01",
       "unit": 5,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 110,
-      "title": "语法填空（结果 vs 事实）9.1",
-      "prompt_text": "用适当体动词的过去时形式填空：1. Суп на столе́. Ма́ма уже́ ___ (гото́вить – пригото́вить) его́.",
-      "answer_ru_stressed": "Суп на столе́. Ма́ма уже́ пригото́вила его́.",
-      "answer_zh": "汤在桌上了。妈妈已经做好了。",
-      "grammar_note": "уже́ 及结果在场（Суп на столе́）表明已完成，用完成体 пригото́вила。",
-      "linked_word_ids": [
-        "u05_vskrytyi_adj"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 98,
+      "title": "正文连词成句 1（主课文）",
+      "prompt_text": "В, один, из, номер, неделя, быть, статья, о, домашний, библиотека.",
+      "answer_ru_stressed": "В одно́м из номеро́в «Неде́ли» была́ статья́ о дома́шней библиоте́ке.",
+      "answer_zh": "有一期《星期》杂志登了一篇关于家庭藏书的文章。",
+      "grammar_note": "出自第 5 课主课文正文 · 重点考点：动词过去时体（未完成体过程/反复 vs 完成体一次性结果）。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_t1_01.mp3"
     },
     {
-      "id": "u05_sb_gr09_02",
+      "id": "u05_sb_txt_02",
       "unit": 5,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 110,
-      "title": "语法填空（结果 vs 事实）9.2",
-      "prompt_text": "用适当体动词的过去时形式填空：2. Возьми́те журна́л, я ___ (чита́ть – прочита́ть) его́.",
-      "answer_ru_stressed": "Возьми́те журна́л, я прочита́л его́.",
-      "answer_zh": "请拿走杂志吧，我已经读完了。",
-      "grammar_note": "说明已读完可以让给别人看（强调完成结果），用完成体 прочита́л。",
-      "linked_word_ids": [
-        "u05_perechitat_verb"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 98,
+      "title": "正文连词成句 2（主课文）",
+      "prompt_text": "С, ранний, детство, мой, сын, начать, знакомство, с, книга.",
+      "answer_ru_stressed": "«С ра́ннего де́тства мой сын на́чал знако́мство с кни́гами.",
+      "answer_zh": "“从童年起，我儿子就开始接触书籍。",
+      "grammar_note": "出自第 5 课主课文正文 · 重点考点：动词过去时体（未完成体过程/反复 vs 完成体一次性结果）。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_t1_02.mp3"
     },
     {
-      "id": "u05_sb_gr09_03",
+      "id": "u05_sb_txt_03",
       "unit": 5,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 110,
-      "title": "语法填空（结果 vs 事实）9.3",
-      "prompt_text": "用适当体动词的过去时形式填空：3. Я уве́рен, что ты хорошо́ ___ (гото́виться – подгото́виться) к экза́мену.",
-      "answer_ru_stressed": "Я уве́рен, что ты хорошо́ подгото́вился к экза́мену.",
-      "answer_zh": "我确信你已经充分准备好考试了。",
-      "grammar_note": "强调准备充分、达到应考状态的结果，用完成体 подгото́вился。",
-      "linked_word_ids": [
-        "u05_usvoit_verb"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 99,
+      "title": "正文连词成句 3（主课文）",
+      "prompt_text": "проходить, ребёнок, ми́мо, шкаф, с, книга, по, медицина.",
+      "answer_ru_stressed": "Прохо́дит ребёнок ми́мо шка́фа с кни́гами по медици́не.",
+      "answer_zh": "孩子经常从装满医学书籍的书柜旁走过。",
+      "grammar_note": "出自第 5 课主课文正文 · 重点考点：动词过去时体（未完成体过程/反复 vs 完成体一次性结果）。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_t1_05.mp3"
     },
     {
-      "id": "u05_sb_gr09_04",
+      "id": "u05_sb_txt_04",
       "unit": 5,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 110,
-      "title": "语法填空（结果 vs 事实）9.4",
-      "prompt_text": "用适当体动词的过去时形式填空：4. – Вы хорошо́ зна́ете но́вые слова́? – Да, я их ___ (учи́ть – вы́учить).",
-      "answer_ru_stressed": "– Вы хорошо́ зна́ете но́вые слова́? – Да, я их вы́учил.",
-      "answer_zh": "——“您生词掌握得好吗？”——“是的，我都背会了。”",
-      "grammar_note": "回答“现在掌握得很好”的原因是已经背会（结果），用完成体 вы́учил。",
-      "linked_word_ids": [
-        "u05_usvoit_verb"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 99,
+      "title": "正文连词成句 4（主课文）",
+      "prompt_text": "Так, любопытство, быть, способствовать, образование, наш, ребёнок.",
+      "answer_ru_stressed": "Так любопы́тство бу́дет спосо́бствовать образова́нию на́ших дете́й.",
+      "answer_zh": "就这样，好奇心会促进我们孩子的教育。",
+      "grammar_note": "出自第 5 课主课文正文 · 重点考点：动词过去时体（未完成体过程/反复 vs 完成体一次性结果）。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_t1_06.mp3"
     },
     {
-      "id": "u05_sb_gr09_05",
+      "id": "u05_sb_txt_05",
       "unit": 5,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 110,
-      "title": "语法填空（结果 vs 事实）9.5",
-      "prompt_text": "用适当体动词的过去时形式填空：5. – Почему́ ты верну́лась по́зже обы́чного? – Я ___ (покупа́ть – купи́ть) фру́кты.",
-      "answer_ru_stressed": "– Почему́ ты верну́лась по́зже обы́чного? – Я покупа́ла фру́кты.",
-      "answer_zh": "——“你为什么比平时回来得晚？”——“我去买水果了。”",
-      "grammar_note": "解释晚归是因为途中从事了某项活动（事实，不强调买到某特定水果），用未完成体 покупа́ла。",
-      "linked_word_ids": [
-        "u05_mimo_prep"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 98,
+      "title": "正文连词成句 5（主课文）",
+      "prompt_text": "мой, внук, читать, уже, отцовский, книга.",
+      "answer_ru_stressed": "Мой внук чита́ет уже́ отцо́вские кни́ги.",
+      "answer_zh": "我孙子现在已经在读他父亲留下的书了。",
+      "grammar_note": "出自第 5 课主课文正文 · 重点考点：动词过去时体（未完成体过程/反复 vs 完成体一次性结果）。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_t1_03.mp3"
     },
     {
-      "id": "u05_sb_gr09_06",
+      "id": "u05_sb_txt_06",
       "unit": 5,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 110,
-      "title": "语法填空（结果 vs 事实）9.6",
-      "prompt_text": "用适当体动词的过去时形式填空：6. – Чем вы занима́лись вчера́ ве́чером? – Я ___ (смотре́ть – посмотре́ть) футбо́л по телеви́зору.",
-      "answer_ru_stressed": "– Чем вы занима́лись вчера́ ве́чером? – Я смотре́л футбо́л по телеви́зору.",
-      "answer_zh": "——“您昨天晚上干什么了？”——“我看电视转播的足球赛了。”",
-      "grammar_note": "回答 Чем вы занима́лись（从事什么活动），用未完成体 смотре́л。",
-      "linked_word_ids": [
-        "u05_vklyuchyonnyi_adj"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 99,
+      "title": "正文连词成句 6（主课文）",
+      "prompt_text": "почти, все, кто, писать, в, редакция, согласный, что, составлять, личный, библиотека, следовать, по, потребность.",
+      "answer_ru_stressed": "Почти́ все, кто писа́л в реда́кцию, согла́сны, что составля́ть ли́чную библиоте́ку сле́дует по потре́бностям.",
+      "answer_zh": "几乎所有给编辑部写信的人都同意，应当根据需要来组建个人藏书。",
+      "grammar_note": "出自第 5 课主课文正文 · 重点考点：动词过去时体（未完成体过程/反复 vs 完成体一次性结果）。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_t1_10.mp3"
     },
     {
-      "id": "u05_sb_gr12_01",
+      "id": "u05_sb_txt_07",
       "unit": 5,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 111,
-      "title": "语法否定句填空（体）12.1",
-      "prompt_text": "用适当体动词的过去时形式填空：1. Он так и не ___ (зака́нчивать – зако́нчить) свою́ рабо́ту.",
-      "answer_ru_stressed": "Он так и не зако́нчил свою́ рабо́ту.",
-      "answer_zh": "他终究没能完成自己的工作。",
-      "grammar_note": "так и не + 完成体过去时表示“终究没能（达到预期结果）”，用 зако́нчил。",
-      "linked_word_ids": [
-        "u05_otchyot_noun"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 99,
+      "title": "正文连词成句 7（主课文）",
+      "prompt_text": "Чем, заняться, в, свободный, время.",
+      "answer_ru_stressed": "«Чем заня́ться в свобо́дное вре́мя?",
+      "answer_zh": "“空闲时间做什么呢？",
+      "grammar_note": "出自第 5 课主课文正文 · 重点考点：动词过去时体（未完成体过程/反复 vs 完成体一次性结果）。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_t1_07.mp3"
     },
     {
-      "id": "u05_sb_gr12_02",
+      "id": "u05_sb_txt_08",
       "unit": 5,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 111,
-      "title": "语法否定句填空（体）12.2",
-      "prompt_text": "用适当体动词的过去时形式填空：2. И́горь давно́ не ___ (заходи́ть – зайти́) к друзья́м.",
-      "answer_ru_stressed": "И́горь давно́ не заходи́л к друзья́м.",
-      "answer_zh": "伊戈尔很久没去朋友那儿串门了。",
-      "grammar_note": "давно́ не + 未完成体过去时表示很久未曾发生过某行为，用 заходи́л。",
-      "linked_word_ids": [
-        "u05_privychka_noun"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 99,
+      "title": "正文连词成句 8（主课文）",
+      "prompt_text": "Да, в, домашний, библиотека, мочь, быть, не, только, художественный, литература, но, и, книга, о, самый, разный, отрасль, наука.",
+      "answer_ru_stressed": "«Да, в дома́шней библиоте́ке мо́жет быть не то́лько худо́жественная литерату́ра, но и кни́ги о са́мых ра́зных отрасля́х нау́ки.",
+      "answer_zh": "“是的，家庭藏书里不仅可以有文学作品，还可以有关于科学各个领域的书籍。",
+      "grammar_note": "出自第 5 课主课文正文 · 重点考点：动词过去时体（未完成体过程/反复 vs 完成体一次性结果）。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_t1_04.mp3"
     },
     {
-      "id": "u05_sb_gr12_03",
+      "id": "u05_rz_01",
       "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 111,
-      "title": "语法否定句填空（体）12.3",
-      "prompt_text": "用适当体动词的过去时形式填空：3. Он до́лго не ___ (писа́ть – написа́ть) мне.",
-      "answer_ru_stressed": "Он до́лго не писа́л мне.",
-      "answer_zh": "他很长时间没给我写信了。",
-      "grammar_note": "до́лго не 表长时期一直没做某事，用未完成体 писа́л。",
-      "linked_word_ids": [
-        "u05_prisylat_verb"
-      ],
-      "audio_path": null
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 99,
+      "title": "课文俄译汉 1（主课文高频考点句）",
+      "prompt_text": "Так любопы́тство бу́дет спосо́бствовать образова́нию на́ших дете́й. А мо́жет быть, позво́лит де́тям поня́ть свои́ интере́сы в жи́зни, помо́жет вы́брать им е́сли не профе́ссию, то хо́бби».",
+      "answer_ru_stressed": "Так любопы́тство бу́дет спосо́бствовать образова́нию на́ших дете́й. А мо́жет быть, позво́лит де́тям поня́ть свои́ интере́сы в жи́зни, помо́жет вы́брать им е́сли не профе́ссию, то хо́бби».",
+      "answer_zh": "就这样，好奇心会促进我们孩子的教育。也许还能让孩子们明白自己生活中的兴趣所在，帮助他们即使选不定职业，也能找到一项爱好。”",
+      "grammar_note": "第 5 课主课文重点句 · 关注：动词过去时体（未完成体过程/反复 vs 完成体一次性结果），结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_t1_06.mp3"
     },
     {
-      "id": "u05_sb_gr12_04",
+      "id": "u05_rz_02",
       "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 111,
-      "title": "语法否定句填空（体）12.4",
-      "prompt_text": "用适当体动词的过去时形式填空：4. Извини́те, я ещё не ___ (выполня́ть – вы́полнить) ва́шу про́сьбу, не успе́л.",
-      "answer_ru_stressed": "Извини́те, я ещё не вы́полнил ва́шу про́сьбу, не успе́л.",
-      "answer_zh": "对不起，我还没完成您的请求，没来得及。",
-      "grammar_note": "ещё не + 完成体（加 не успе́л 说明），表示预计应做之事尚未完成，用 вы́полнил。",
-      "linked_word_ids": [
-        "u05_srok_noun"
-      ],
-      "audio_path": null
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 98,
+      "title": "课文俄译汉 2（主课文高频考点句）",
+      "prompt_text": "В одно́м из номеро́в «Неде́ли» была́ статья́ о дома́шней библиоте́ке. Чита́тели присла́ли ты́сячу о́ткликов на э́ту статью́, акти́вно обсужда́ли вопро́с о ро́ли и значе́нии дома́шней библиоте́ки. Приведём неко́торые отры́вки из пи́сем:",
+      "answer_ru_stressed": "В одно́м из номеро́в «Неде́ли» была́ статья́ о дома́шней библиоте́ке. Чита́тели присла́ли ты́сячу о́ткликов на э́ту статью́, акти́вно обсужда́ли вопро́с о ро́ли и значе́нии дома́шней библиоте́ки. Приведём неко́торые отры́вки из пи́сем:",
+      "answer_zh": "有一期《星期》杂志登了一篇关于家庭藏书的文章。读者对这篇文章寄来了上千条反馈，热烈讨论了家庭藏书的作用与意义问题。下面我们摘录几段读者来信：",
+      "grammar_note": "第 5 课主课文重点句 · 关注：动词过去时体（未完成体过程/反复 vs 完成体一次性结果），结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_t1_01.mp3"
     },
     {
-      "id": "u05_sb_gr12_05",
+      "id": "u05_rz_03",
       "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 111,
-      "title": "语法否定句填空（体）12.5",
-      "prompt_text": "用适当体动词的过去时形式填空：5. Я никогда́ не ___ (меша́ть – помеша́ть) сосе́дям.",
-      "answer_ru_stressed": "Я никогда́ не меша́л сосе́дям.",
-      "answer_zh": "我从来没有打扰过邻居。",
-      "grammar_note": "никогда́ не + 未完成体过去时，用 меша́л。",
-      "linked_word_ids": [
-        "u05_vnimanie_noun"
-      ],
-      "audio_path": null
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 99,
+      "title": "课文俄译汉 3（主课文高频考点句）",
+      "prompt_text": "«Да, в дома́шней библиоте́ке мо́жет быть не то́лько худо́жественная литерату́ра, но и кни́ги о са́мых ра́зных отрасля́х нау́ки. Фи́зика, матема́тика, геогра́фия – всё, что интере́сно и ва́жно роди́телям, мо́жет быть с по́мощью библиоте́ки откры́то и досту́пно де́тям.",
+      "answer_ru_stressed": "«Да, в дома́шней библиоте́ке мо́жет быть не то́лько худо́жественная литерату́ра, но и кни́ги о са́мых ра́зных отрасля́х нау́ки. Фи́зика, матема́тика, геогра́фия – всё, что интере́сно и ва́жно роди́телям, мо́жет быть с по́мощью библиоте́ки откры́то и досту́пно де́тям.",
+      "answer_zh": "“是的，家庭藏书里不仅可以有文学作品，还可以有关于科学各个领域的书籍。物理、数学、地理——凡是父母觉得有趣且重要的内容，都可以借助家庭藏书向孩子们敞开并变得通俗易懂。",
+      "grammar_note": "第 5 课主课文重点句 · 关注：动词过去时体（未完成体过程/反复 vs 完成体一次性结果），结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_t1_04.mp3"
     },
     {
-      "id": "u05_sb_gr12_06",
+      "id": "u05_rz_04",
       "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 111,
-      "title": "语法否定句填空（体）12.6",
-      "prompt_text": "用适当体动词的过去时形式填空：6. – Уже́ обсуди́ли ва́шу статью́? – Нет, ещё не ___ (обсужда́ть – обсуди́ть), всё продолжа́ют обсужда́ть.",
-      "answer_ru_stressed": "– Уже́ обсуди́ли ва́шу статью́? – Нет, ещё не обсуди́ли, всё продолжа́ют обсужда́ть.",
-      "answer_zh": "——“您的文章已经讨论完了吗？”——“还没有讨论完，一直在继续讨论。”",
-      "grammar_note": "ещё не + 完成体表示尚未得出结果（仍在继续讨论），用 обсуди́ли。",
-      "linked_word_ids": [
-        "u05_otklik_noun"
-      ],
-      "audio_path": null
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 98,
+      "title": "课文俄译汉 4（主课文高频考点句）",
+      "prompt_text": "Мой внук чита́ет уже́ отцо́вские кни́ги. Я ви́жу, что наш ма́льчик серьёзнее, глу́бже интересу́ется чте́нием, чем его́ оте́ц в э́том во́зрасте… По-мо́ему, без книг в до́ме – са́мых ра́зных, не похо́жих одна́ на другу́ю – нельзя́ вы́растить по-настоя́щему культу́рного челове́ка».",
+      "answer_ru_stressed": "Мой внук чита́ет уже́ отцо́вские кни́ги. Я ви́жу, что наш ма́льчик серьёзнее, глу́бже интересу́ется чте́нием, чем его́ оте́ц в э́том во́зрасте… По-мо́ему, без книг в до́ме – са́мых ра́зных, не похо́жих одна́ на другу́ю – нельзя́ вы́растить по-настоя́щему культу́рного челове́ка».",
+      "answer_zh": "我孙子现在已经在读他父亲留下的书了。我看到我们的孩子在这个年龄对阅读比他父亲当年更认真、更有深度……依我看，家里如果没有各种各样的、各不相同的书，就无法培养出真正有文化修养的人。”",
+      "grammar_note": "第 5 课主课文重点句 · 关注：动词过去时体（未完成体过程/反复 vs 完成体一次性结果），结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_t1_03.mp3"
     },
     {
-      "id": "u05_sb_gr14_01a",
+      "id": "u05_rz_05",
       "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 111,
-      "title": "语法对句填空（结果消失 vs 保留）14.1(1)",
-      "prompt_text": "用适当体动词的过去时形式填空并解释意义（брать – взять）：1) Я ___ рома́н в библиоте́ке, а пото́м верну́л его́.",
-      "answer_ru_stressed": "Я брал рома́н в библиоте́ке, а пото́м верну́л его́.",
-      "answer_zh": "我从图书馆借过那本长篇小说，后来又还回去了。",
-      "grammar_note": "а пото́м верну́л 说明借书结果已取消，用未完成体 брал。",
-      "linked_word_ids": [
-        "u05_vydavat_verb"
-      ],
-      "audio_path": null
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 98,
+      "title": "课文俄译汉 5（主课文高频考点句）",
+      "prompt_text": "«С ра́ннего де́тства мой сын на́чал знако́мство с кни́гами. Рос сын – росла́ его́ библиоте́ка. Сейча́с он био́лог, до́ктор нау́к. Мо́жет быть, И́горь не стал бы био́логом, е́сли бы не зачита́л до дыр в своё вре́мя кни́гу «Живо́тные-геро́и» кана́дского писа́теля Се́тона-То́мпсона.",
+      "answer_ru_stressed": "«С ра́ннего де́тства мой сын на́чал знако́мство с кни́гами. Рос сын – росла́ его́ библиоте́ка. Сейча́с он био́лог, до́ктор нау́к. Мо́жет быть, И́горь не стал бы био́логом, е́сли бы не зачита́л до дыр в своё вре́мя кни́гу «Живо́тные-геро́и» кана́дского писа́теля Се́тона-То́мпсона.",
+      "answer_zh": "“从童年起，我儿子就开始接触书籍。儿子长大了，他的藏书也随之增多。现在他是生物学家，科学博士。如果当年他没有把加拿大作家西顿·汤姆森的《动物英雄》翻烂读破，也许伊戈尔就不会成为生物学家了。",
+      "grammar_note": "第 5 课主课文重点句 · 关注：动词过去时体（未完成体过程/反复 vs 完成体一次性结果），结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_t1_02.mp3"
     },
     {
-      "id": "u05_sb_gr14_01b",
+      "id": "u05_rz_06",
       "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 111,
-      "title": "语法对句填空（结果消失 vs 保留）14.1(2)",
-      "prompt_text": "用适当体动词的过去时形式填空并解释意义（брать – взять）：2) Я чита́л э́ту кни́гу, но у меня́ её сейча́с нет: я ___ её у дру́га.",
-      "answer_ru_stressed": "Я чита́л э́ту кни́гу, но у меня́ её сейча́с нет: я брал её у дру́га.",
-      "answer_zh": "我读过这本书，但我现在手头没有：我当时是从朋友那儿借的（后来还了）。",
-      "grammar_note": "у меня́ её сейча́с нет 说明当时借过但已归还（结果消失），用未完成体 брал。",
-      "linked_word_ids": [
-        "u05_vydavat_verb"
-      ],
-      "audio_path": null
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 99,
+      "title": "课文俄译汉 6（主课文高频考点句）",
+      "prompt_text": "Прохо́дит ребёнок ми́мо шка́фа с кни́гами по медици́не. А одна́жды остано́вится и посмо́трит, про́сто из любопы́тства. И, мо́жет быть, откро́ет кни́гу, почита́ет. Самостоя́тельно начнёт чита́ть – зна́чит, его́ внима́ние бу́дет акти́вным, и информа́цию он усво́ит максима́льно по́лно.",
+      "answer_ru_stressed": "Прохо́дит ребёнок ми́мо шка́фа с кни́гами по медици́не. А одна́жды остано́вится и посмо́трит, про́сто из любопы́тства. И, мо́жет быть, откро́ет кни́гу, почита́ет. Самостоя́тельно начнёт чита́ть – зна́чит, его́ внима́ние бу́дет акти́вным, и информа́цию он усво́ит максима́льно по́лно.",
+      "answer_zh": "孩子经常从装满医学书籍的书柜旁走过。有一天他会停下来看看，纯粹出于好奇。也许还会打开书读一读。自己主动开始读——就意味着他的注意力会很集中，吸收信息也会达到最大限度的全面。",
+      "grammar_note": "第 5 课主课文重点句 · 关注：动词过去时体（未完成体过程/反复 vs 完成体一次性结果），结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_t1_05.mp3"
     },
     {
-      "id": "u05_sb_gr14_02a",
+      "id": "u05_rz_07",
       "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 111,
-      "title": "语法对句填空（结果消失 vs 保留）14.2(1)",
-      "prompt_text": "用适当体动词的过去时形式填空并解释意义（надева́ть – наде́ть）：1) Вчера́ она́ ___ но́вое пальто́, потому́ что ходи́ла в теа́тр.",
-      "answer_ru_stressed": "Вчера́ она́ надева́ла но́вое пальто́, потому́ что ходи́ла в теа́тр.",
-      "answer_zh": "昨天她穿着新大衣，因为她去剧院了（现在没穿）。",
-      "grammar_note": "вчера́ 去剧院时穿的，说话时已脱下，用未完成体 надева́ла（若单纯叙述昨天的事件顺序也可视语境，课本第14题对比结果消失 vs 经常/结果）。",
-      "linked_word_ids": [
-        "u05_privychka_noun"
-      ],
-      "audio_path": null
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 99,
+      "title": "课文俄译汉 7（主课文高频考点句）",
+      "prompt_text": "«Чем заня́ться в свобо́дное вре́мя? Ча́сто – тем, что попада́ется на глаза́. Включённый телеви́зор, ша́хматы на столе́, вскры́тая коро́бка с пластили́ном… Де́ти от не́чего де́лать открыва́ют кни́ги, е́сли ря́дом с ни́ми одни́ кни́ги. Потому́ что заинтересова́ло назва́ние, потому́ что обло́жка краси́вая…",
+      "answer_ru_stressed": "«Чем заня́ться в свобо́дное вре́мя? Ча́сто – тем, что попада́ется на глаза́. Включённый телеви́зор, ша́хматы на столе́, вскры́тая коро́бка с пластили́ном… Де́ти от не́чего де́лать открыва́ют кни́ги, е́сли ря́дом с ни́ми одни́ кни́ги. Потому́ что заинтересова́ло назва́ние, потому́ что обло́жка краси́вая…",
+      "answer_zh": "“空闲时间做什么呢？常常是手边碰巧有什么就做什么。开着的电视、桌上的国际象棋、打开的橡皮泥盒……如果孩子们身边只有书，他们闲来无事就会翻开书本。因为标题引起了兴趣，或者因为封面漂亮……",
+      "grammar_note": "第 5 课主课文重点句 · 关注：动词过去时体（未完成体过程/反复 vs 完成体一次性结果），结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_t1_07.mp3"
     },
     {
-      "id": "u05_sb_gr14_02b",
+      "id": "u05_rz_08",
       "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 111,
-      "title": "语法对句填空（结果消失 vs 保留）14.2(2)",
-      "prompt_text": "用适当体动词的过去时形式填空并解释意义（надева́ть – наде́ть）：2) Он ___ спорти́вный костю́м для заня́тия спо́ртом.",
-      "answer_ru_stressed": "Он наде́л спорти́вный костю́м для заня́тия спо́ртом.",
-      "answer_zh": "他换上了运动服去锻炼（现在正穿着）。",
-      "grammar_note": "表示为了即将进行的锻炼已经穿上且衣服正穿在身上，用完成体 наде́л。",
-      "linked_word_ids": [
-        "u05_privychka_noun"
-      ],
-      "audio_path": null
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 99,
+      "title": "课文俄译汉 8（主课文高频考点句）",
+      "prompt_text": "Оди́н ребёнок возьмёт с по́лки альбо́м с ви́дами ста́рой Москвы́ – и так бу́дет знако́миться с исто́рией, культу́рой, архитекту́рой. Друго́й откро́ет кни́гу про насеко́мых, тре́тий полиста́ет ба́сни Крыло́ва, четвёртый возьмёт Го́голя, пя́тый обнару́жит, как интере́сно Нечволо́дов пи́шет об исто́рии Росси́и».",
+      "answer_ru_stressed": "Оди́н ребёнок возьмёт с по́лки альбо́м с ви́дами ста́рой Москвы́ – и так бу́дет знако́миться с исто́рией, культу́рой, архитекту́рой. Друго́й откро́ет кни́гу про насеко́мых, тре́тий полиста́ет ба́сни Крыло́ва, четвёртый возьмёт Го́голя, пя́тый обнару́жит, как интере́сно Нечволо́дов пи́шет об исто́рии Росси́и».",
+      "answer_zh": "一个孩子会从书架上拿起一本老莫斯科风光照画册——就这样开始了解历史、文化和建筑。另一个会翻开昆虫书，第三个会翻一翻克雷洛夫寓言，第四个会拿起果戈理的书，第五个则会发现涅奇沃洛多夫把俄国历史写得多么有趣。”",
+      "grammar_note": "第 5 课主课文重点句 · 关注：动词过去时体（未完成体过程/反复 vs 完成体一次性结果），结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_t1_08.mp3"
     },
     {
-      "id": "u05_sb_gr14_03a",
+      "id": "u05_rz_09",
       "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 111,
-      "title": "语法对句填空（结果消失 vs 保留）14.3(1)",
-      "prompt_text": "用适当体动词的过去时形式填空并解释意义（просыпа́ться – просну́ться）：1) Ребёнок ___, но сейча́с он опя́ть спит.",
-      "answer_ru_stressed": "Ребёнок просыпа́лся, но сейча́с он опя́ть спит.",
-      "answer_zh": "孩子刚才醒过，但现在又睡着了。",
-      "grammar_note": "сейча́с он опя́ть спит 说明“醒来”的结果已经消失，用未完成体 просыпа́лся。",
-      "linked_word_ids": [
-        "u05_malysh_noun"
-      ],
-      "audio_path": null
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 94,
+      "title": "课文俄译汉 9（对话高频考点句）",
+      "prompt_text": "— Чжан Хань, говоря́т, у тебя́ больша́я дома́шняя библиоте́ка? — Да, она́ действи́тельно больша́я, и мы е́ю о́чень горди́мся!",
+      "answer_ru_stressed": "— Чжан Хань, говоря́т, у тебя́ больша́я дома́шняя библиоте́ка? — Да, она́ действи́тельно больша́я, и мы е́ю о́чень горди́мся!",
+      "answer_zh": "——张涵，听说你家藏书很丰富？——是的，确实很多，我们为此感到非常自豪！",
+      "grammar_note": "第 5 课对话重点句 · 关注：动词过去时体（未完成体过程/反复 vs 完成体一次性结果），结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_d1_01.mp3"
     },
     {
-      "id": "u05_sb_gr14_03b",
+      "id": "u05_rz_10",
       "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 111,
-      "title": "语法对句填空（结果消失 vs 保留）14.3(2)",
-      "prompt_text": "用适当体动词的过去时形式填空并解释意义（просыпа́ться – просну́ться）：2) Ребёнок ___ и опя́ть засну́л.",
-      "answer_ru_stressed": "Ребёнок просну́лся и опя́ть засну́л.",
-      "answer_zh": "孩子醒了，随后又睡着了。",
-      "grammar_note": "两个先后完成的动作连接（... и опя́ть засну́л），均用完成体 просну́лся。",
-      "linked_word_ids": [
-        "u05_malysh_noun"
-      ],
-      "audio_path": null
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 94,
+      "title": "课文俄译汉 10（对话高频考点句）",
+      "prompt_text": "— Я люблю́ кла́ссику. Э́ти кни́ги ка́ждый раз перечи́тываешь по-но́вому, открыва́ешь то, что ра́ньше не замеча́л.",
+      "answer_ru_stressed": "— Я люблю́ кла́ссику. Э́ти кни́ги ка́ждый раз перечи́тываешь по-но́вому, открыва́ешь то, что ра́ньше не замеча́л.",
+      "answer_zh": "——我喜欢经典名著。这些书每次重读都会有新的体会，会发现以前没注意到的东西。",
+      "grammar_note": "第 5 课对话重点句 · 关注：动词过去时体（未完成体过程/反复 vs 完成体一次性结果），结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_d1_06.mp3"
     },
     {
-      "id": "u05_sb_gr14_04a",
+      "id": "u05_rz_11",
       "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 112,
-      "title": "语法对句填空（结果消失 vs 保留）14.4(1)",
-      "prompt_text": "用适当体动词的过去时形式填空并解释意义（ложи́ться – лечь）：1) Я ___ на дива́н и мгнове́нно усну́л.",
-      "answer_ru_stressed": "Я лёг на дива́н и мгнове́нно усну́л.",
-      "answer_zh": "我躺到沙发上，瞬间就睡着了。",
-      "grammar_note": "先后发生的两个一次性动作（лёг и усну́л），用完成体 лёг。",
-      "linked_word_ids": [
-        "u05_privychka_noun"
-      ],
-      "audio_path": null
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 95,
+      "title": "课文俄译汉 11（对话高频考点句）",
+      "prompt_text": "— Мо́жно да́же и записа́ться онла́йн?! Как удо́бно! Тогда́ в интерне́те мо́жно уточни́ть и ну́жные мне кни́ги?",
+      "answer_ru_stressed": "— Мо́жно да́же и записа́ться онла́йн?! Как удо́бно! Тогда́ в интерне́те мо́жно уточни́ть и ну́жные мне кни́ги?",
+      "answer_zh": "——甚至还能在线注册吗？！真方便！那在网上也可以核实我需要的书籍吗？",
+      "grammar_note": "第 5 课对话重点句 · 关注：动词过去时体（未完成体过程/反复 vs 完成体一次性结果），结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_d2_06.mp3"
     },
     {
-      "id": "u05_sb_gr14_04b",
+      "id": "u05_rz_12",
       "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 112,
-      "title": "语法对句填空（结果消失 vs 保留）14.4(2)",
-      "prompt_text": "用适当体动词的过去时形式填空并解释意义（ложи́ться – лечь）：2) – А́нна отдыха́ла? – Да, она́ ___ полчаса́, но уже́ вста́ла.",
-      "answer_ru_stressed": "– А́нна отдыха́ла? – Да, она́ ложи́лась на полчаса́, но уже́ вста́ла.",
-      "answer_zh": "——“安娜刚才休息了吗？”——“是的，她躺了半小时，但已经起来了。”",
-      "grammar_note": "но уже́ вста́ла 表明“躺下”的结果已经取消（注：题干为 она́ ___ полчаса́，用未完成体 ложи́лась 表曾躺下但已起身）。",
-      "linked_word_ids": [
-        "u05_srok_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr14_05a",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 112,
-      "title": "语法对句填空（结果消失 vs 保留）14.5(1)",
-      "prompt_text": "用适当体动词的过去时形式填空并解释意义（открыва́ть – откры́ть）：1) Кто ___ окно́? В ко́мнате и так хо́лодно.",
-      "answer_ru_stressed": "Кто открыва́л окно́? В ко́мнате и так хо́лодно.",
-      "answer_zh": "刚才是谁开过窗户（现在关上了）？屋里本来就冷。",
-      "grammar_note": "对比 5(2)：5(1) 可指“谁开过窗”（открыва́л，窗户已关但屋子冷）或指当前开着（откры́л）；此处 5(1) 与 5(2) 成对，5(1) 侧重 открыва́л（曾打开后已关，屋里本来就冷）或 5(2) 侧重 откры́л（现在仍开着，所以很冷）。",
-      "linked_word_ids": [
-        "u05_vskrytyi_adj"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr14_05b",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 112,
-      "title": "语法对句填空（结果消失 vs 保留）14.5(2)",
-      "prompt_text": "用适当体动词的过去时形式填空并解释意义（открыва́ть – откры́ть）：2) Наве́рное, кто́-то ___ окно́: в ко́мнате о́чень хо́лодно.",
-      "answer_ru_stressed": "Наве́рное, кто́-то откры́л окно́: в ко́мнате о́чень хо́лодно.",
-      "answer_zh": "大概有人把窗户打开了：屋里非常冷。",
-      "grammar_note": "结果仍在持续（窗开着导致屋里很冷），用完成体 откры́л。",
-      "linked_word_ids": [
-        "u05_vskrytyi_adj"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr14_06a",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 112,
-      "title": "语法对句填空（结果消失 vs 保留）14.6(1)",
-      "prompt_text": "用适当体动词的过去时形式填空并解释意义（включа́ть – включи́ть）：1) – Кто ___ свет в лаборато́рии? – Студе́нты приходи́ли занима́ться и забы́ли вы́ключить.",
-      "answer_ru_stressed": "– Кто включи́л свет в лаборато́рии? – Студе́нты приходи́ли занима́ться и забы́ли вы́ключить.",
-      "answer_zh": "——“实验室的灯是谁开的？”——“学生们来学习，忘了关了。”",
-      "grammar_note": "灯现在还亮着（结果保留），故用完成体 включи́л；注意答句中 приходи́ли 用 НСВ（人来过又走了）。",
-      "linked_word_ids": [
-        "u05_vklyuchyonnyi_adj"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u05_sb_gr14_06b",
-      "unit": 5,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 112,
-      "title": "语法对句填空（结果消失 vs 保留）14.6(2)",
-      "prompt_text": "用适当体动词的过去时形式填空并解释意义（включа́ть – включи́ть）：2) – Вчера́ кто́-нибу́дь ___ телеви́зор? – Не зна́ю, а что? – Он не рабо́тает.",
-      "answer_ru_stressed": "– Вчера́ кто́-нибу́дь включа́л телеви́зор? – Не зна́ю, а что? – Он не рабо́тает.",
-      "answer_zh": "——“昨天有人开过电视吗？”——“不知道，怎么了？”——“它坏了。”",
-      "grammar_note": "询问昨天是否发生过“打开”这个动作（现在电视是关着的），用未完成体 включа́л。",
-      "linked_word_ids": [
-        "u05_vklyuchyonnyi_adj"
-      ],
-      "audio_path": null
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 95,
+      "title": "课文俄译汉 12（对话高频考点句）",
+      "prompt_text": "— А на како́й срок выдаю́т кни́ги? — На ме́сяц. Но че́рез ме́сяц мо́жешь продли́ть ещё на ме́сяц. — Здо́рово!",
+      "answer_ru_stressed": "— А на како́й срок выдаю́т кни́ги? — На ме́сяц. Но че́рез ме́сяц мо́жешь продли́ть ещё на ме́сяц. — Здо́рово!",
+      "answer_zh": "——书借期是多久？——一个月。不过一个月后还可以再续借一个月。——太棒了！",
+      "grammar_note": "第 5 课对话重点句 · 关注：动词过去时体（未完成体过程/反复 vs 完成体一次性结果），结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u05_d2_08.mp3"
     },
     {
       "id": "u05_tr_lex16_01",

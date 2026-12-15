@@ -2,272 +2,745 @@
   "unit_number": 11,
   "drills": [
     {
-      "id": "u11_dd_sluchai_00",
+      "id": "u11_pt_001",
       "unit": 11,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 232,
-      "title": "固定词组精讲：带 слу́чай 的常用表达",
-      "prompt_text": "Зада́ние 2：熟悉并区分以下 8 个带 слу́чай 的固定词组，用于完形填空和写作。",
-      "answer_ru_stressed": "в лу́чшем слу́чае（至多/在最好的情况下）；во мно́гих слу́чаях（在许多情况下）；ни в ко́ем слу́чае（无论如何不/绝不）；в отде́льных слу́чаях（在个别情况下）；на вся́кий слу́чай（以防万一）；в большинстве́ слу́чаев（在大多数情况下）；в ре́дких слу́чаях（在极少情况下）；во вся́ком слу́чае（无论如何/不管怎样）。",
-      "answer_zh": "八个带 слу́чай 的固定词组分别表示条件限度、频率范围、绝对禁止（ни в ко́ем слу́чае 常与 нельзя́/не 连用）、预防（на вся́кий слу́чай）及转折总结（во вся́ком слу́чае）。",
-      "grammar_note": "注意单复数和格：в + 第六格单数（в лу́чшем слу́чае, ни в ко́ем слу́чае, во вся́ком слу́чае, в большинстве́ слу́чаев），в + 第六格复数（во мно́гих слу́чаях, в отде́льных слу́чаях, в ре́дких слу́чаях），на + 第四格单数（на вся́кий слу́чай）。",
+      "page_num": null,
+      "title": "积极短语翻译 1（对话 · 课件第33页）",
+      "prompt_text": "这是一个什么日子？",
+      "answer_ru_stressed": "Что э́то за число́?",
+      "answer_zh": "这是一个什么日子？",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u11_sluchai_noun"
+        "u11_besplatnyi_adj"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u11_ap_001.mp3"
     },
     {
-      "id": "u11_dd_ustroit_00",
+      "id": "u11_pt_002",
       "unit": 11,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 233,
-      "title": "多义词精讲：устро́ить – устра́ивать 的五种核心义项",
-      "prompt_text": "Зада́ние 3：总结动词 устро́ить 在不同语境中的核心意义与支配关系。",
-      "answer_ru_stressed": "① 构成/构造（быть устро́енным как）；② 使满意/合适（устро́ить кого́）；③ 安置工作/入学等（устро́ить кого́ на рабо́ту / в шко́лу）；④ 布置/整顿场所（устро́ить ко́мнату для кого́）；⑤ 组织/举办活动（устро́ить перегово́ры / вы́ставку / день откры́тых двере́й）。",
-      "answer_zh": "устро́ить – устра́ивать 常见五义：① 构成、构造（常用被动短尾 устро́ен）；② 使满意、适合；③ 安置（就业、住宿等）；④ 布置、整理；⑤ 组织、举办。",
-      "grammar_note": "表示“合某人心意”时，被适合的人作第四格（меня́ э́то устро́ит）；表示“为某人安排工作”用 устро́ить кого́ на рабо́ту。",
+      "page_num": null,
+      "title": "积极短语翻译 2（对话 · 课件第33页）",
+      "prompt_text": "国际博物馆日",
+      "answer_ru_stressed": "Междунаро́дный день музе́ев",
+      "answer_zh": "国际博物馆日",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u11_ustroit_verb",
-        "u11_ustraivat_verb"
+        "u11_dom_muzei_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u11_ap_002.mp3"
     },
     {
-      "id": "u11_dd_ustroit_01",
+      "id": "u11_pt_003",
       "unit": 11,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 233,
-      "title": "多义词精讲：устро́ить 例句 1（构造）",
-      "prompt_text": "Зада́ние 3 (1)：翻译下列含有 устро́ить 的句子，并说明动词词义。",
-      "answer_ru_stressed": "В мо́лодости о́чень хо́чется знать, как устро́ен мир.",
-      "answer_zh": "年轻时人总是很想知道世界是如何构成的。（устро́ен：构成、构造）",
-      "grammar_note": "как устро́ен мир 使用过去时被动形动词短尾 устро́ен，表示事物内部结构或运行规律。",
+      "page_num": null,
+      "title": "积极短语翻译 3（对话 · 课件第33页）",
+      "prompt_text": "免费进入",
+      "answer_ru_stressed": "вход беспла́тный",
+      "answer_zh": "免费进入",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u11_ustroit_verb"
+        "u11_besplatnyi_adj"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u11_ap_003.mp3"
     },
     {
-      "id": "u11_dd_ustroit_02",
+      "id": "u11_pt_004",
       "unit": 11,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 233,
-      "title": "多义词精讲：устро́ить 例句 2（使满意/适合）",
-      "prompt_text": "Зада́ние 3 (2)：翻译下列含有 устро́ить 的句子，并说明动词词义。",
-      "answer_ru_stressed": "Е́сли мо́жно взять биле́т на вече́рний рейс, то меня́ э́то вполне́ устро́ит.",
-      "answer_zh": "如果能买到晚间航班（或车次）的票，那对我来说完全合适。（устро́ить：使满意、合适）",
-      "grammar_note": "устро́ить кого́（第四格 меня́），常与 вполне́ / совсе́м 连用，意为“完全合……的意”。",
+      "page_num": null,
+      "title": "积极短语翻译 4（对话 · 课件第33页）",
+      "prompt_text": "排长队",
+      "answer_ru_stressed": "больша́я о́чередь",
+      "answer_zh": "排长队",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u11_ustroit_verb"
+        "u11_poseshchaemyi_adj"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u11_ap_004.mp3"
     },
     {
-      "id": "u11_dd_ustroit_03",
+      "id": "u11_pt_005",
       "unit": 11,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 233,
-      "title": "多义词精讲：устро́ить 例句 3（安置工作）",
-      "prompt_text": "Зада́ние 3 (3)：翻译下列含有 устро́ить 的句子，并说明动词词义。",
-      "answer_ru_stressed": "Друзья́ пыта́ются устро́ить Ми́шу на рабо́ту, но пока́ не получа́ется.",
-      "answer_zh": "朋友们正设法帮米沙找份工作，但暂时还没成功。（устро́ить на рабо́ту：安置工作）",
-      "grammar_note": "устро́ить кого́ на рабо́ту / в университе́т（帮某人安排工作/入学）。",
+      "page_num": null,
+      "title": "积极短语翻译 5（对话 · 课件第33页）",
+      "prompt_text": "故居博物馆",
+      "answer_ru_stressed": "дом-музе́й",
+      "answer_zh": "故居博物馆",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u11_ustroit_verb"
+        "u11_dom_muzei_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u11_ap_005.mp3"
     },
     {
-      "id": "u11_dd_ustroit_04",
+      "id": "u11_pt_006",
       "unit": 11,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 233,
-      "title": "多义词精讲：устро́ить 例句 4（布置房间）",
-      "prompt_text": "Зада́ние 3 (4)：翻译下列含有 устро́ить 的句子，并说明动词词义。",
-      "answer_ru_stressed": "Э́ту ко́мнату роди́тели специа́льно устро́или для молодожёнов.",
-      "answer_zh": "这间房是父母特意为新婚夫妇布置安排的。（устро́ить：布置、安排）",
-      "grammar_note": "устро́ить что для кого́（为某人布置好房间/场所）。",
+      "page_num": null,
+      "title": "积极短语翻译 6（对话 · 课件第33页）",
+      "prompt_text": "迫不及待地等待/急切地期待",
+      "answer_ru_stressed": "с нетерпе́нием ждать",
+      "answer_zh": "迫不及待地等待/急切地期待",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u11_ustroit_verb",
+        "u11_s_neterpeniem_phrase"
+      ],
+      "audio_path": "audio/phrases/u11_ap_006.mp3"
+    },
+    {
+      "id": "u11_pt_007",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 7（对话 · 课件第33页）",
+      "prompt_text": "职业节日/行业节日",
+      "answer_ru_stressed": "профессиона́льный пра́здник",
+      "answer_zh": "职业节日/行业节日",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u11_professionalnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u11_ap_007.mp3"
+    },
+    {
+      "id": "u11_pt_008",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 8（对话 · 课件第33页）",
+      "prompt_text": "开放日",
+      "answer_ru_stressed": "день откры́тых двере́й",
+      "answer_zh": "开放日",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u11_krasavitsa_noun"
+      ],
+      "audio_path": "audio/phrases/u11_ap_008.mp3"
+    },
+    {
+      "id": "u11_pt_009",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 9（对话 · 课件第33页）",
+      "prompt_text": "文物保护区/自然保护区博物馆",
+      "answer_ru_stressed": "музе́й-запове́дник",
+      "answer_zh": "文物保护区/自然保护区博物馆",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u11_muzei_zapovednik_noun"
+      ],
+      "audio_path": "audio/phrases/u11_ap_009.mp3"
+    },
+    {
+      "id": "u11_pt_010",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 10（对话 · 课件第33页）",
+      "prompt_text": "骑自行车",
+      "answer_ru_stressed": "ката́ться на велосипе́де",
+      "answer_zh": "骑自行车",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u11_venchanie_noun"
+      ],
+      "audio_path": "audio/phrases/u11_ap_010.mp3"
+    },
+    {
+      "id": "u11_pt_011",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 11（对话 · 课件第34页）",
+      "prompt_text": "在莫斯科市区",
+      "answer_ru_stressed": "в черте́ Москвы́",
+      "answer_zh": "在莫斯科市区",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u11_cherta_noun"
+      ],
+      "audio_path": "audio/phrases/u11_ap_011.mp3"
+    },
+    {
+      "id": "u11_pt_012",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 12（对话 · 课件第34页）",
+      "prompt_text": "拥有这片领地",
+      "answer_ru_stressed": "приобрести́ э́ту террито́рию",
+      "answer_zh": "拥有这片领地",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u11_priobresti_verb"
+      ],
+      "audio_path": "audio/phrases/u11_ap_012.mp3"
+    },
+    {
+      "id": "u11_pt_013",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 13（对话 · 课件第34页）",
+      "prompt_text": "皇家庄园",
+      "answer_ru_stressed": "импера́торская уса́дьба",
+      "answer_zh": "皇家庄园",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u11_usadba_noun"
+      ],
+      "audio_path": "audio/phrases/u11_ap_013.mp3"
+    },
+    {
+      "id": "u11_pt_014",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 14（对话 · 课件第34页）",
+      "prompt_text": "占据大片面积",
+      "answer_ru_stressed": "занима́ть большу́ю пло́щадь",
+      "answer_zh": "占据大片面积",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u11_skulptura_noun"
+      ],
+      "audio_path": "audio/phrases/u11_ap_014.mp3"
+    },
+    {
+      "id": "u11_pt_015",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 15（对话 · 课件第34页）",
+      "prompt_text": "保护区包括整个宫殿",
+      "answer_ru_stressed": "В запове́дник вхо́дит це́лый дворцо́во-",
+      "answer_zh": "保护区包括整个宫殿",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u11_dvortsovo_parkovyi_adj"
+      ],
+      "audio_path": "audio/phrases/u11_ap_015.mp3"
+    },
+    {
+      "id": "u11_pt_016",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 16（对话 · 课件第34页）",
+      "prompt_text": "和公园建筑群。",
+      "answer_ru_stressed": "па́рковый анса́мбль.",
+      "answer_zh": "和公园建筑群。",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u11_ansambl_noun"
+      ],
+      "audio_path": "audio/phrases/u11_ap_016.mp3"
+    },
+    {
+      "id": "u11_pt_017",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 17（对话 · 课件第34页）",
+      "prompt_text": "当然可以",
+      "answer_ru_stressed": "само́ собо́й",
+      "answer_zh": "当然可以",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u11_samo_soboi_phrase"
+      ],
+      "audio_path": "audio/phrases/u11_ap_017.mp3"
+    },
+    {
+      "id": "u11_pt_018",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 18（对话 · 课件第34页）",
+      "prompt_text": "度过休息日/过周末",
+      "answer_ru_stressed": "провести́ выходно́й день",
+      "answer_zh": "度过休息日/过周末",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
         "u11_molodozheny_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u11_ap_018.mp3"
     },
     {
-      "id": "u11_dd_ustroit_05",
+      "id": "u11_pt_019",
       "unit": 11,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 233,
-      "title": "多义词精讲：устро́ить 例句 5（组织/举办）",
-      "prompt_text": "Зада́ние 3 (5)：翻译下列含有 устро́ить 的句子，并说明动词词义。",
-      "answer_ru_stressed": "Диплома́ты до́лго обсужда́ли, где и как устро́ить официа́льные перегово́ры.",
-      "answer_zh": "外交官们长时间商讨在何处以及如何安排正式谈判。（устро́ить：组织、筹办）",
-      "grammar_note": "устро́ить перегово́ры / встре́чу / вы́ставку（筹办谈判/会面/展览）。",
+      "page_num": null,
+      "title": "积极短语翻译 19（对话 · 课件第34页）",
+      "prompt_text": "举办展览会",
+      "answer_ru_stressed": "устра́ивать вы́ставки",
+      "answer_zh": "举办展览会",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u11_ustroit_verb"
+        "u11_ustraivat_verb"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u11_ap_019.mp3"
     },
     {
-      "id": "u11_dd_dolzhno_byt_00",
+      "id": "u11_pt_020",
       "unit": 11,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 233,
-      "title": "插入语精讲：должно́ быть（大概，想必）",
-      "prompt_text": "Зада́ние 4：掌握插入语 должно́ быть 的句中位置、标点及推测语气。",
-      "answer_ru_stressed": "1. Должно́ быть, что́-то произошло́, ина́че Са́ша не стал бы пропуска́ть ле́кцию. 2. Я, должно́ быть, забы́ла вы́ключить плиту́ – па́хнет горе́лым. 3. Верони́ка, должно́ быть, уже́ ушла́, потому́ что её о́буви в прихо́жей нет. 4. Кста́ти, ба́бушка, должно́ быть, собира́ется к нам в го́сти, потому́ что она́ спра́шивала, каки́е у нас пла́ны на выходны́е.",
-      "answer_zh": "1. 大概是出了什么事，不然萨沙不会缺课的。 2. 我大概是忘了关炉灶了——有股烧焦味。 3. 维罗妮卡想必已经走了，因为门厅里没有她的鞋。 4. 顺便说一句，奶奶大概是打算来我们家做客，因为她问过我们周末有什么计划。",
-      "grammar_note": "должно́ быть（不变形，永远是中性单数形式）作插入语，表示把握较大的推测“大概、想必”，前后均需用逗号与句子其他成分隔开。",
+      "page_num": null,
+      "title": "积极短语翻译 20（对话 · 课件第34页）",
+      "prompt_text": "在后代的记忆中",
+      "answer_ru_stressed": "в па́мяти пото́мков",
+      "answer_zh": "在后代的记忆中",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u11_dolzhno_byt_phrase"
+        "u11_potomok_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u11_ap_020.mp3"
     },
     {
-      "id": "u11_dd_oglyadyvatsya_01",
+      "id": "u11_pt_021",
       "unit": 11,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 238,
-      "title": "动词精讲：огля́дываться – огляну́ться（义项1：回顾，回头一看）",
-      "prompt_text": "Зада́ние 9：掌握 огля́дываться – огляну́ться（на кого́-что и́ли без доп.）的用法并翻译例句。",
-      "answer_ru_stressed": "1. Ната́ша шла по у́лице, и прохо́жие с удивле́нием огля́дывались на неё: в таку́ю пого́ду никто́ так легко́ не одева́лся. 2. Ко́стя, каза́лось, без осо́бого внима́ния прошёл ми́мо и лишь пото́м огляну́лся. 3. И вот огляну́ться не успе́ли, как прошёл ещё оди́н год.",
-      "answer_zh": "1. 娜塔莎走在街上，路人惊讶地回头看她：这样的天气没人穿得这么单薄。 2. 科斯佳似乎漫不经心地走过去，只是后来才回头看了一眼。 3. 一转眼（还没来得及回头看），又一年过去了。",
-      "grammar_note": "义项 1：回顾，回头一看（на кого́-что 或不带宾语）。常用习语：огляну́ться не успе́ли, как...（一眨眼的功夫，还没回过神来就……）。",
+      "page_num": null,
+      "title": "积极短语翻译 21（对话 · 课件第34页）",
+      "prompt_text": "女皇诞辰280周年",
+      "answer_ru_stressed": "280-ле́тие со дня рожде́ния императри́цы",
+      "answer_zh": "女皇诞辰280周年",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u11_oglyadyvatsya_verb",
+        "u11_imperatritsa_noun"
+      ],
+      "audio_path": "audio/phrases/u11_ap_021.mp3"
+    },
+    {
+      "id": "u11_pt_022",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 22（课文 · 课件第64页）",
+      "prompt_text": "回望/回头看",
+      "answer_ru_stressed": "огляну́ться наза́д",
+      "answer_zh": "回望/回头看",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
         "u11_oglyanutsya_verb"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u11_ap_022.mp3"
     },
     {
-      "id": "u11_dd_oglyadyvatsya_02",
+      "id": "u11_pt_023",
       "unit": 11,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 238,
-      "title": "动词精讲：огля́дываться – огляну́ться（义项2：环顾）",
-      "prompt_text": "Зада́ние 9：掌握 огля́дываться – огляну́ться（环顾四周）的搭配并翻译例句。",
-      "answer_ru_stressed": "1. На обра́тном пути́ Ла́рин огля́дывался по сторона́м, сло́вно запомина́л доро́гу. 2. На са́мой верши́не мы огляну́лись круго́м и порази́лись красото́й го́рного пейза́жа. 3. Я огляну́лся – вокру́г бы́ло опя́ть-та́ки полно́ наро́да, все оживлённо о чём-то бесе́довали.",
-      "answer_zh": "1. 在返回的路上，拉林向四周环顾，仿佛在记路。 2. 到了山顶，我们环顾四周，被高山景色的壮美震撼了。 3. 我环顾四周——周围依然挤满了人，大家都在兴致勃勃地交谈着什么。",
-      "grammar_note": "义项 2：环顾，常与副词/前置词词组 по сторона́м（向两边/四周）、круго́м / вокру́г（围绕四周）连用。",
+      "page_num": null,
+      "title": "积极短语翻译 23（课文 · 课件第64页）",
+      "prompt_text": "自我认知的需要",
+      "answer_ru_stressed": "потре́бность в самопозна́нии",
+      "answer_zh": "自我认知的需要",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
       "linked_word_ids": [
-        "u11_oglyadyvatsya_verb",
-        "u11_oglyanutsya_verb"
+        "u11_potrebnost_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u11_ap_023.mp3"
     },
     {
-      "id": "u11_dd_dostavlyat_01",
+      "id": "u11_pt_024",
       "unit": 11,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 238,
-      "title": "动词精讲：доставля́ть – доста́вить（义项1：运送，送到）",
-      "prompt_text": "Зада́ние 9：掌握 доставля́ть – доста́вить（把……运到/送到 кого́-что）的搭配并翻译例句。",
-      "answer_ru_stressed": "1. Ко́стя доста́вил меня́ на свое́й маши́не в шко́лу. 2. Наш магази́н доставля́ет зака́зы на́ дом.",
-      "answer_zh": "1. 科斯佳开自己的车把我送到了学校。 2. 我们商店提供送货上门服务。",
-      "grammar_note": "义项 1：把（人或物品）运到、送到（кого́-что куда́）。如 доста́вить зака́зы на́ дом（送货上门）。",
+      "page_num": null,
+      "title": "积极短语翻译 24（课文 · 课件第64页）",
+      "prompt_text": "接触文化/融入文化",
+      "answer_ru_stressed": "приобща́ться к культу́ре",
+      "answer_zh": "接触文化/融入文化",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
       "linked_word_ids": [
-        "u11_dostavlyat_verb",
+        "u11_priobshchatsya_verb"
+      ],
+      "audio_path": "audio/phrases/u11_ap_024.mp3"
+    },
+    {
+      "id": "u11_pt_025",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 25（课文 · 课件第64页）",
+      "prompt_text": "列入教育大纲",
+      "answer_ru_stressed": "входи́ть в образова́тельно-воспита́тельную програ́мму",
+      "answer_zh": "列入教育大纲",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_vospitatelnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u11_ap_025.mp3"
+    },
+    {
+      "id": "u11_pt_026",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 26（课文 · 课件第64页）",
+      "prompt_text": "班主任",
+      "answer_ru_stressed": "кла́ссный руководи́тель",
+      "answer_zh": "班主任",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_svadba_noun"
+      ],
+      "audio_path": "audio/phrases/u11_ap_026.mp3"
+    },
+    {
+      "id": "u11_pt_027",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 27（课文 · 课件第64页）",
+      "prompt_text": "令（某人）感到高兴",
+      "answer_ru_stressed": "вы́звать у кого́ восто́рг",
+      "answer_zh": "令（某人）感到高兴",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_vostorg_noun"
+      ],
+      "audio_path": "audio/phrases/u11_ap_027.mp3"
+    },
+    {
+      "id": "u11_pt_028",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 28（课文 · 课件第64页）",
+      "prompt_text": "历史学得不怎么样",
+      "answer_ru_stressed": "с исто́рией не в лада́х",
+      "answer_zh": "历史学得不怎么样",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_ne_v_ladakh_phrase"
+      ],
+      "audio_path": "audio/phrases/u11_ap_028.mp3"
+    },
+    {
+      "id": "u11_pt_029",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 29（课文 · 课件第64页）",
+      "prompt_text": "难以记住/难以理解",
+      "answer_ru_stressed": "пло́хо укла́дываться в голове́",
+      "answer_zh": "难以记住/难以理解",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_ukladyvatsya_verb"
+      ],
+      "audio_path": "audio/phrases/u11_ap_029.mp3"
+    },
+    {
+      "id": "u11_pt_030",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 30（课文 · 课件第65页）",
+      "prompt_text": "随着周四的临近",
+      "answer_ru_stressed": "с приближе́нием четверга́",
+      "answer_zh": "随着周四的临近",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_priblizhenie_noun"
+      ],
+      "audio_path": "audio/phrases/u11_ap_030.mp3"
+    },
+    {
+      "id": "u11_pt_031",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 31（课文 · 课件第65页）",
+      "prompt_text": "博物馆入口处",
+      "answer_ru_stressed": "у вхо́да в музе́й",
+      "answer_zh": "博物馆入口处",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_muzei_zapovednik_noun"
+      ],
+      "audio_path": "audio/phrases/u11_ap_031.mp3"
+    },
+    {
+      "id": "u11_pt_032",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 32（课文 · 课件第65页）",
+      "prompt_text": "奇怪的感觉",
+      "answer_ru_stressed": "стра́нное ощуще́ние",
+      "answer_zh": "奇怪的感觉",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_oshchushchenie_noun"
+      ],
+      "audio_path": "audio/phrases/u11_ap_032.mp3"
+    },
+    {
+      "id": "u11_pt_033",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 33（课文 · 课件第65页）",
+      "prompt_text": "真人大小的古代人物塑像",
+      "answer_ru_stressed": "фигу́ры дре́вних люде́й в по́лный рост",
+      "answer_zh": "真人大小的古代人物塑像",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_figura_noun"
+      ],
+      "audio_path": "audio/phrases/u11_ap_033.mp3"
+    },
+    {
+      "id": "u11_pt_034",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 34（课文 · 课件第65页）",
+      "prompt_text": "属于哪一时代",
+      "answer_ru_stressed": "к како́му вре́мени относи́ться",
+      "answer_zh": "属于哪一时代",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_izobrazitelnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u11_ap_034.mp3"
+    },
+    {
+      "id": "u11_pt_035",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 35（课文 · 课件第65页）",
+      "prompt_text": "在考古挖掘的时候",
+      "answer_ru_stressed": "при археологи́ческих раско́пках",
+      "answer_zh": "在考古挖掘的时候",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_arkheolog_noun"
+      ],
+      "audio_path": "audio/phrases/u11_ap_035.mp3"
+    },
+    {
+      "id": "u11_pt_036",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 36（课文 · 课件第65页）",
+      "prompt_text": "得到许可/允许",
+      "answer_ru_stressed": "получи́ть разреше́ние",
+      "answer_zh": "得到许可/允许",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_razreshenie_noun"
+      ],
+      "audio_path": "audio/phrases/u11_ap_036.mp3"
+    },
+    {
+      "id": "u11_pt_037",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 37（课文 · 课件第65页）",
+      "prompt_text": "感受到自己与过去的联系",
+      "answer_ru_stressed": "почу́вствовать свою́ ли́чную прича́стность к про́шлому",
+      "answer_zh": "感受到自己与过去的联系",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_prichastnost_noun"
+      ],
+      "audio_path": "audio/phrases/u11_ap_037.mp3"
+    },
+    {
+      "id": "u11_pt_038",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 38（课文 · 课件第66页）",
+      "prompt_text": "在遥不可及的远方",
+      "answer_ru_stressed": "в запреде́льной да́ли",
+      "answer_zh": "在遥不可及的远方",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_zapredelnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u11_ap_038.mp3"
+    },
+    {
+      "id": "u11_pt_039",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 39（课文 · 课件第66页）",
+      "prompt_text": "伸出手",
+      "answer_ru_stressed": "протяну́ть ру́ку",
+      "answer_zh": "伸出手",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_protyanut_verb"
+      ],
+      "audio_path": "audio/phrases/u11_ap_039.mp3"
+    },
+    {
+      "id": "u11_pt_040",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 40（课文 · 课件第66页）",
+      "prompt_text": "点燃了我对历史的兴趣",
+      "answer_ru_stressed": "заже́чь во мне интере́с к исто́рии",
+      "answer_zh": "点燃了我对历史的兴趣",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_zazhech_verb"
+      ],
+      "audio_path": "audio/phrases/u11_ap_040.mp3"
+    },
+    {
+      "id": "u11_pt_041",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 41（课文 · 课件第66页）",
+      "prompt_text": "去旅行",
+      "answer_ru_stressed": "е́здить в путеше́ствия",
+      "answer_zh": "去旅行",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_v_chest_phrase"
+      ],
+      "audio_path": "audio/phrases/u11_ap_041.mp3"
+    },
+    {
+      "id": "u11_pt_042",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 42（课文 · 课件第66页）",
+      "prompt_text": "产生难忘的印象",
+      "answer_ru_stressed": "произвести́ незабыва́емые впечатле́ния",
+      "answer_zh": "产生难忘的印象",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_nezabyvaemyi_adj"
+      ],
+      "audio_path": "audio/phrases/u11_ap_042.mp3"
+    },
+    {
+      "id": "u11_pt_043",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 43（课文 · 课件第66页）",
+      "prompt_text": "课余时间",
+      "answer_ru_stressed": "в свобо́дное от заня́тий вре́мя",
+      "answer_zh": "课余时间",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_v_kachestve_phrase"
+      ],
+      "audio_path": "audio/phrases/u11_ap_043.mp3"
+    },
+    {
+      "id": "u11_pt_044",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 44（课文 · 课件第66页）",
+      "prompt_text": "这座城市拥有丰富的历史文化。",
+      "answer_ru_stressed": "Го́род бога́т свое́й истори́ческой культу́рой.",
+      "answer_zh": "这座城市拥有丰富的历史文化。",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u11_meropriyatie_noun"
+      ],
+      "audio_path": "audio/phrases/u11_ap_044.mp3"
+    },
+    {
+      "id": "u11_pt_045",
+      "unit": 11,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 45（课文 · 课件第66页）",
+      "prompt_text": "给（某人）带来很大的快乐",
+      "answer_ru_stressed": "доста́вить ко́му большо́е удово́льствие",
+      "answer_zh": "给（某人）带来很大的快乐",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
         "u11_dostavit_verb"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u11_ap_045.mp3"
     },
     {
-      "id": "u11_dd_dostavlyat_02",
+      "id": "u11_pt_046",
       "unit": 11,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 238,
-      "title": "动词精讲：доставля́ть – доста́вить（义项2：给予，提供，带来）",
-      "prompt_text": "Зада́ние 9：掌握 доставля́ть – доста́вить（给予/带来 что кому́）的搭配并翻译例句。",
-      "answer_ru_stressed": "1. Не совсе́м представля́ю, как э́то мо́жет доставля́ть удово́льствие, но раз все счита́ют, что э́то прия́тно, наве́рное, и мне бы понра́вилось. 2. Ма́ма стреми́тся доста́вить ра́дость де́тям и не забо́тится о себе́.",
-      "answer_zh": "1. 我不太能想象这怎么会给人带来愉悦，不过既然大家都觉得这很愉快，或许我也会喜欢的。 2. 妈妈竭力给孩子们带来快乐，却不顾及自己。",
-      "grammar_note": "义项 2：给予、提供、带来（抽象感受或影响），常见搭配：доставля́ть удово́льствие / ра́дость / неприя́тности кому́（给某人带来愉悦/快乐/麻烦）。注意课本印刷提示 кого́-что，实际与抽象名词第四格连用（удово́льствие, ра́дость）。",
+      "page_num": null,
+      "title": "积极短语翻译 46（课文 · 课件第66页）",
+      "prompt_text": "想象未来",
+      "answer_ru_stressed": "предста́вить себе́ бу́дущее",
+      "answer_zh": "想象未来",
+      "grammar_note": "出自第 11 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
       "linked_word_ids": [
-        "u11_dostavlyat_verb",
-        "u11_dostavit_verb"
+        "u11_samo_soboi_phrase"
       ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_dd_gr_deeprichastie_00",
-      "unit": 11,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 243,
-      "title": "语法精讲：副动词（дееприча́стие）的构成与核心规则",
-      "prompt_text": "Грамма́тика 1–2：掌握未完成体与完成体副动词的构成后缀、特殊变化及主体一致规则（Book pp.243–245）。",
-      "answer_ru_stressed": "① 未完成体副动词（现在时复数第三人称去词尾 + -я / 唏音后 + -а）：чита́я, стро́я, неся́, лёжа, слы́ша, крича́；带 -ся 变 -сь（занима́ясь, уча́сь）；-ава́ть 去 -ть 加 -я（дава́я, узнава́я）；быть → бу́дучи；无未完成体副动词：ждать, спать, пить, мочь, писа́ть, петь, е́хать, хоте́ть, бежа́ть。② 完成体副动词（过去时去 -л + -в / 辅音后 + -ши / 带 -ся 元音后 + -вшись）：прочита́в, уви́дев, спа́сши, помо́гши, верну́вшись, собра́вшись；部分可由简单将来时复数第三人称 + -я/-а：придя́, приведя́, уви́дя, возвратя́сь, услы́ша。",
-      "answer_zh": "① 未完成体副动词表与主要行为同时进行的次要行为；② 完成体副动词表先于主要行为完成的次要行为；③ 主体一致核心原则：副动词所表示的行为必须与句中主语（或无人称句中用第三格表示的逻辑主体）为同一主体！",
-      "grammar_note": "易错点：① 主句主体与副动词主体不同时，不能使用副动词（如不能说 Находя́сь в пути́, мне бы́ло хо́лодно）；② -ава́ть 结尾动词构成未完成体副动词时保留 -ва-（дава́я, создава́я）；③ 动词 ждать, писа́ть, пить, петь, е́хать, спать, мочь, хоте́ть, бежа́ть 没有未完成体副动词。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_dd_gr01_01",
-      "unit": 11,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 245,
-      "title": "副动词构成训练 1.1（未完成体动词变副动词）",
-      "prompt_text": "Зада́ние 1.1：将下列未完成体动词变为副动词：понима́ть, рабо́тать, чита́ть, перепи́сываться, держа́ть, слы́шать, крича́ть, уме́ть, танцева́ть, ра́доваться, стро́ить, стоя́ть, спеши́ть, нести́, вести́, идти́, смея́ться, дава́ть, расстава́ться。",
-      "answer_ru_stressed": "понима́я, рабо́тая, чита́я, перепи́сываясь, держа́, слы́ша, крича́, уме́я, танцу́я, ра́дуясь, стро́я, сто́я, спеша́, неся́, ведя́, идя́, смея́сь, дава́я, расстава́ясь。",
-      "answer_zh": "未完成体副动词变化要点：唏音（ж, ш, ч, щ）后用 -а（держа́, слы́ша, крича́, спеша́）；带 -ся 变为 -сь/-ясь（перепи́сываясь, ра́дуясь, смея́сь, расстава́ясь）；-ова-/-ева- 动词由现在时词干构成（танцева́ть → танцу́ют → танцу́я）；-ава́ть 保留 -ва-（дава́я, расстава́ясь）。",
-      "grammar_note": "注意重音：держа́ть → де́ржат → держа́（重音后移）；стоя́ть → стоя́т → сто́я（重音前移）；смотреть → смо́трят → смотря́。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_dd_gr01_02",
-      "unit": 11,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 245,
-      "title": "副动词构成训练 1.2（完成体动词变副动词）",
-      "prompt_text": "Зада́ние 1.2：将下列完成体动词变为副动词：дать, взять, поня́ть, просну́ться, возврати́ться, произвести́, найти́。",
-      "answer_ru_stressed": "дав, взяв, поня́в, просну́вшись, возврати́вшись（或 возвратя́сь）, произведя́, найдя́。",
-      "answer_zh": "完成体副动词变化要点：元音词干去 -л 加 -в（дав, взяв, поня́в）；带 -ся 元音词干加 -вшись（просну́вшись, возврати́вшись）或 -ясь（возвратя́сь）；部分运动或带 -вести́/-йти́ 动词由简单将来时复数第三人称去词尾加 -я（произведя́, найдя́）。",
-      "grammar_note": "注意：поня́ть 的完成体副动词重音在 я 上（поня́в），与过去时阳性 по́нял 不同；прийти́ → придя́，найти́ → найдя́，произвести́ → произведя́。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_dd_gr_oba_obe_00",
-      "unit": 11,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 249,
-      "title": "语法精讲：集合数词 о́ба / о́бе 的变格与用法",
-      "prompt_text": "Грамма́тика 3：掌握集合数词 о́ба（阳/中）与 о́бе（阴）的六格变格及与名词、代词的搭配规则（Book pp.249–250）。",
-      "answer_ru_stressed": "① 变格：о́ба, обо́их, обо́им, о́ба/обо́их, обо́ими, (об) обо́их；о́бе, обе́их, обе́им, о́бе/обе́их, обе́ими, (об) обе́их。② 用法：о́ба (о́бе) 用于第一格（及与第一格相同的第四格）时，名词用单数第二格（о́ба я́блока, о́ба бра́та, о́бе кни́ги），形容词用复数（阳性/中性用二格 о́ба молоды́х челове́ка；阴性用一格 о́бе краси́вые де́вушки）。③ 用于间接格时，名词和形容词均用复数相应间接格（об обе́их ма́леньких де́вочках）。④ 与人称代词连用：о́ба мы / мы о́ба（间接格：с ни́ми обе́ими, нас обо́их）。",
-      "answer_zh": "о́ба, о́бе 意为“两个都、二者都”。阳性、中性及一男一女混合性别用 о́ба（词干 -о-：обо́их...），纯阴性用 о́бе（词干 -е-：обе́их...）。",
-      "grammar_note": "关键区别：① о́ба + 阳/中名词单数二格，修饰语用复数二格（о́ба широ́ких окна́）；② о́бе + 阴名词单数二格，修饰语用复数一格（о́бе но́вые кни́ги）；③ 在间接格中，后接名词改用复数同格（обо́им бра́тьям, обе́ими рука́ми）。",
-      "linked_word_ids": [
-        "u11_oba_num",
-        "u11_obe_num"
-      ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u11_ap_046.mp3"
     },
     {
       "id": "u11_sb_lex02_01",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 232,
       "title": "слу́чай 固定词组填空 2.1",
@@ -283,7 +756,7 @@
     {
       "id": "u11_sb_lex02_02",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 233,
       "title": "слу́чай 固定词组填空 2.2",
@@ -299,7 +772,7 @@
     {
       "id": "u11_sb_lex02_03",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 233,
       "title": "слу́чай 固定词组填空 2.3",
@@ -315,7 +788,7 @@
     {
       "id": "u11_sb_lex02_04",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 233,
       "title": "слу́чай 固定词组填空 2.4",
@@ -331,7 +804,7 @@
     {
       "id": "u11_sb_lex02_05",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 233,
       "title": "слу́чай 固定词组填空 2.5",
@@ -347,7 +820,7 @@
     {
       "id": "u11_sb_lex08_01",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 237,
       "title": "运动动词填空 8.1（е́хать / дое́хать / подъе́хать）",
@@ -363,7 +836,7 @@
     {
       "id": "u11_sb_lex08_02",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 237,
       "title": "运动动词填空 8.2（вы́йти / пойти́）",
@@ -377,7 +850,7 @@
     {
       "id": "u11_sb_lex08_03",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 237,
       "title": "运动动词填空 8.3（переходи́ть）",
@@ -393,7 +866,7 @@
     {
       "id": "u11_sb_lex08_04",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 237,
       "title": "运动动词填空 8.4（обойти́ / прие́хать）",
@@ -407,7 +880,7 @@
     {
       "id": "u11_sb_lex10_01",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 238,
       "title": "前置词与词形填空 10.1（потре́бность в чём）",
@@ -423,7 +896,7 @@
     {
       "id": "u11_sb_lex10_02",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 238,
       "title": "前置词与词形填空 10.2（объявле́ние о чём）",
@@ -439,7 +912,7 @@
     {
       "id": "u11_sb_lex10_03",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 238,
       "title": "前置词与词形填空 10.3（согласи́ться с кем）",
@@ -453,7 +926,7 @@
     {
       "id": "u11_sb_lex10_04",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 238,
       "title": "前置词与词形填空 10.4（из за́ла в зал / расска́зывать о том）",
@@ -469,7 +942,7 @@
     {
       "id": "u11_sb_lex10_05",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 238,
       "title": "前置词与词形填空 10.5（производи́ть впечатле́ние на кого́）",
@@ -483,7 +956,7 @@
     {
       "id": "u11_sb_lex10_06",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 238,
       "title": "前置词与词形填空 10.6（бога́т на собы́тия / собы́тиями）",
@@ -497,7 +970,7 @@
     {
       "id": "u11_sb_lex10_07",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 238,
       "title": "前置词与词形填空 10.7（приобща́ться к чему́）",
@@ -513,7 +986,7 @@
     {
       "id": "u11_sb_lex10_08",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 239,
       "title": "前置词与词形填空 10.8（прича́стность к чему́）",
@@ -530,7 +1003,7 @@
     {
       "id": "u11_sb_gr02_01",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "grammar",
       "page_num": 245,
       "title": "未完成体副动词短语替换 2.1",
@@ -546,7 +1019,7 @@
     {
       "id": "u11_sb_gr02_02",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "grammar",
       "page_num": 245,
       "title": "未完成体副动词短语替换 2.2",
@@ -562,7 +1035,7 @@
     {
       "id": "u11_sb_gr02_03",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "grammar",
       "page_num": 245,
       "title": "未完成体副动词短语替换 2.3",
@@ -578,7 +1051,7 @@
     {
       "id": "u11_sb_gr02_04",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "grammar",
       "page_num": 245,
       "title": "未完成体副动词短语替换 2.4",
@@ -594,7 +1067,7 @@
     {
       "id": "u11_sb_gr02_05",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "grammar",
       "page_num": 245,
       "title": "未完成体副动词短语替换 2.5",
@@ -610,7 +1083,7 @@
     {
       "id": "u11_sb_gr02_06",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "grammar",
       "page_num": 245,
       "title": "未完成体副动词短语替换 2.6",
@@ -626,7 +1099,7 @@
     {
       "id": "u11_sb_gr02_07",
       "unit": 11,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "grammar",
       "page_num": 245,
       "title": "未完成体副动词短语替换 2.7",
@@ -636,6 +1109,872 @@
       "grammar_note": "жить → живу́т → живя́。",
       "linked_word_ids": [
         "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr05_01",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 246,
+      "title": "完成体副动词短语替换 5.1",
+      "prompt_text": "Зада́ние 5.1：_____ (прочита́ть кни́гу), я отнёс её в библиоте́ку.",
+      "answer_ru_stressed": "Прочита́в кни́гу, я отнёс её в библиоте́ку.",
+      "answer_zh": "读完书后，我把它还回了图书馆。",
+      "grammar_note": "прочита́ть → прочита́л → прочита́в。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr05_02",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 246,
+      "title": "完成体副动词短语替换 5.2",
+      "prompt_text": "Зада́ние 5.2：_____ (взгляну́ть на часы́), Екатери́на Петро́вна поспе́шно вы́шла из ко́мнаты.",
+      "answer_ru_stressed": "Взгляну́в на часы́, Екатери́на Петро́вна поспе́шно вы́шла из ко́мнаты.",
+      "answer_zh": "看了一眼手表后，叶卡捷琳娜·彼得罗夫娜匆忙走出了房间。",
+      "grammar_note": "взгляну́ть → взгляну́л → взгляну́в。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr05_03",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 246,
+      "title": "完成体副动词短语替换 5.3",
+      "prompt_text": "Зада́ние 5.3：_____ (вы́йти из маши́ны), я уви́дел свои́х друзе́й.",
+      "answer_ru_stressed": "Вы́йдя из маши́ны, я уви́дел свои́х друзе́й.",
+      "answer_zh": "从车里出来后，我看见了自己的朋友们。",
+      "grammar_note": "вы́йти → вы́йдут → вы́йдя（带 -йти́ 动词构成完成体副动词用 -я，重音仍在 вы́-）。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr05_04",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 246,
+      "title": "完成体副动词短语替换 5.4",
+      "prompt_text": "Зада́ние 5.4：_____ (посиде́ть немно́го в ко́мнате), оте́ц встал и пошёл к две́ри.",
+      "answer_ru_stressed": "Посиде́в немно́го в ко́мнате, оте́ц встал и пошёл к две́ри.",
+      "answer_zh": "在房间里坐了一会儿后，父亲起身朝门口走去。",
+      "grammar_note": "посиде́ть → посиде́л → посиде́в。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr05_05",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 246,
+      "title": "完成体副动词短语替换 5.5",
+      "prompt_text": "Зада́ние 5.5：_____ (прожи́ть в Ло́ндоне мно́го лет), он знал э́тот го́род о́чень хорошо́.",
+      "answer_ru_stressed": "Прожи́в в Ло́ндоне мно́го лет, он знал э́тот го́род о́чень хорошо́.",
+      "answer_zh": "在伦敦生活了多年之后，他对这座城市非常了解。",
+      "grammar_note": "прожи́ть → про́жил → прожи́в（注意重音在 -жи́в 上）。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr05_06",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 246,
+      "title": "完成体副动词短语替换 5.6",
+      "prompt_text": "Зада́ние 5.6：_____ (встре́титься со ста́рыми знако́мыми), я узна́л, что Петро́в уе́хал в Аме́рику.",
+      "answer_ru_stressed": "Встре́тившись со ста́рыми знако́мыми, я узна́л, что Петро́в уе́хал в Аме́рику.",
+      "answer_zh": "与老熟人见面后，我得知彼得罗夫去了美国。",
+      "grammar_note": "встре́титься → встре́тился → встре́тившись（或 встре́тясь）。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr05_07",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 246,
+      "title": "完成体副动词短语替换 5.7",
+      "prompt_text": "Зада́ние 5.7：_____ (отдохну́ть две неде́ли у мо́ря), мы верну́лись домо́й.",
+      "answer_ru_stressed": "Отдохну́в две неде́ли у мо́ря, мы верну́лись домо́й.",
+      "answer_zh": "在海边休养了两周后，我们回到了家。",
+      "grammar_note": "отдохну́ть → отдохну́л → отдохну́в。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr08_01",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 247,
+      "title": "副动词体对比填空 8.1（отвеча́ть – отве́тить）",
+      "prompt_text": "Зада́ние 8.1：1) _____ на вопро́сы, профе́ссор привёл мно́го интере́сных приме́ров. 2) _____ на вопро́сы, профе́ссор на́чал объясня́ть но́вый материа́л.",
+      "answer_ru_stressed": "Отвеча́я на вопро́сы, профе́ссор привёл мно́го интере́сных приме́ров. Отве́тив на вопро́сы, профе́ссор на́чал объясня́ть но́вый материа́л.",
+      "answer_zh": "1) 在回答问题时，教授举了许多有趣的例子。 2) 回答完问题后，教授开始讲解新内容。",
+      "grammar_note": "① 在回答过程中举例子（同时）用未完成体 отвеча́я；② 回答完毕后再开始新内容（先后）用完成体 отве́тив。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr08_02",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 247,
+      "title": "副动词体对比填空 8.2（знако́миться – познако́миться）",
+      "prompt_text": "Зада́ние 8.2：1) _____ с го́родом, тури́сты ста́ли собира́ться да́льше. 2) _____ с го́родом, тури́сты обраща́ли внима́ние на его́ истори́ческие па́мятники.",
+      "answer_ru_stressed": "Познако́мившись с го́родом, тури́сты ста́ли собира́ться да́льше. Знако́мясь с го́родом, тури́сты обраща́ли внима́ние на его́ истори́ческие па́мятники.",
+      "answer_zh": "1) 参观了解完这座城市后，游客们开始准备继续行程。 2) 在游览这座城市的同时，游客们留意着它的历史遗迹。",
+      "grammar_note": "① 先了解完再出发用完成体 познако́мившись；② 在了解过程中伴随留意用未完成体 знако́мясь。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr08_03",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 247,
+      "title": "副动词体对比填空 8.3（приходи́ть – прийти́）",
+      "prompt_text": "Зада́ние 8.3：1) Ча́сто _____ к вну́кам, он приноси́л им пода́рки. 2) _____ к вну́кам, он принёс им пода́рки.",
+      "answer_ru_stressed": "Ча́сто приходя́ к вну́кам, он приноси́л им пода́рки. Придя́ к вну́кам, он принёс им пода́рки.",
+      "answer_zh": "1) 他常去看望孙辈，每次都给他们带礼物。 2) 来到孙辈这儿后，他给他们带来了礼物。",
+      "grammar_note": "① ча́сто + 反复行为 приноси́л 用未完成体 приходя́；② 一次性行为 принёс 用完成体 придя́。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr08_04",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 247,
+      "title": "副动词体对比填空 8.4（боле́ть – заболе́ть）",
+      "prompt_text": "Зада́ние 8.4：1) Тяжело́ _____, оте́ц потеря́л рабо́ту. 2) До́лго _____, он всё вре́мя принима́л э́то лека́рство.",
+      "answer_ru_stressed": "Тяжело́ заболе́в, оте́ц потеря́л рабо́ту. До́лго боле́я, он всё вре́мя принима́л э́то лека́рство.",
+      "answer_zh": "1) 得了一场重病后，父亲失去了工作。 2) 在长期生病期间，他一直在吃这种药。",
+      "grammar_note": "① 患病导致失去工作（结果/先后）用完成体 заболе́в；② до́лго + всё вре́мя принима́л 表长期持续伴随状态，用未完成体 боле́я。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr08_05",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 247,
+      "title": "副动词体对比填空 8.5（брать – взять）",
+      "prompt_text": "Зада́ние 8.5：1) Врач помога́л больны́м, не _____ де́нег за лече́ние. 2) _____ реце́пт, больно́й пошёл в апте́ку.",
+      "answer_ru_stressed": "Врач помога́л больны́м, не беря́ де́нег за лече́ние. Взяв реце́пт, больно́й пошёл в апте́ку.",
+      "answer_zh": "1) 医生帮助病人看病，不收治疗费。 2) 拿到处方后，病人去了药店。",
+      "grammar_note": "① 经常性伴随方式 помога́л 用未完成体 беря́（брать → беру́т → беря́）；② 拿到处方后去药店（先后）用完成体 взяв。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr08_06",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 247,
+      "title": "副动词体对比填空 8.6（создава́ть – созда́ть）",
+      "prompt_text": "Зада́ние 8.6：1) Учёный мно́го рабо́тал, _____ но́вые ме́тоды рабо́ты. 2) Он получи́л мирову́ю изве́стность, _____ но́вую тео́рию.",
+      "answer_ru_stressed": "Учёный мно́го рабо́тал, создава́я но́вые ме́тоды рабо́ты. Он получи́л мирову́ю изве́стность, созда́в но́вую тео́рию.",
+      "answer_zh": "1) 这位学者努力工作，不断创造新的工作方法。 2) 他因创立了新理论而获得了世界声誉。",
+      "grammar_note": "① мно́го рабо́тал（持续过程）用未完成体 создава́я（保留 -ва-）；② 创立后获得声誉（结果/先后）用完成体 созда́в。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr09_01",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 248,
+      "title": "副动词主体一致选择 9.1",
+      "prompt_text": "Зада́ние 9.1：Рабо́тая в акаде́мии, _____. （а) он мно́го занима́лся. / б) ему́ бы́ло тру́дно.）",
+      "answer_ru_stressed": "Рабо́тая в акаде́мии, он мно́го занима́лся.",
+      "answer_zh": "在学院工作期间，他刻苦学习钻研。（选 а）",
+      "grammar_note": "选 а：主句主语 он 与 рабо́тая 同一主体。б 为状态词谓语无人称句（无不定式），不能与副动词搭配。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr09_02",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 248,
+      "title": "副动词主体一致选择 9.2",
+      "prompt_text": "Зада́ние 9.2：Перечи́тывая э́тот текст, _____. （а) он мне понра́вился. / б) я всегда́ получа́л удово́льствие.）",
+      "answer_ru_stressed": "Перечи́тывая э́тот текст, я всегда́ получа́л удово́льствие.",
+      "answer_zh": "每当重读这篇课文时，我总能获得愉悦。（选 б）",
+      "grammar_note": "选 б：重读课文的是 я，与主句主语 я 一致；а 中主语是 он（指课文），课文不能自己“重读”。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr09_03",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 248,
+      "title": "副动词主体一致选择 9.3",
+      "prompt_text": "Зада́ние 9.3：Находя́сь в столи́це, _____. （а) у нас состоя́лись встре́чи со мно́гими интере́сными людьми́. / б) мы встреча́лись со мно́гими интере́сными людьми́.）",
+      "answer_ru_stressed": "Находя́сь в столи́це, мы встреча́лись со мно́гими интере́сными людьми́.",
+      "answer_zh": "在首都期间，我们和许多有趣的人见过面。（选 б）",
+      "grammar_note": "选 б：主语 мы 与 находя́сь 同一主体；а 中主语是 встре́чи，主体不一致。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun",
+        "u11_sostoyatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr09_04",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 248,
+      "title": "副动词主体一致选择 9.4",
+      "prompt_text": "Зада́ние 9.4：Войдя́ в ко́мнату, _____. （а) брат рабо́тал за пи́сьменным столо́м. / б) я уви́дел бра́та за пи́сьменным столо́м.）",
+      "answer_ru_stressed": "Войдя́ в ко́мнату, я уви́дел бра́та за пи́сьменным столо́м.",
+      "answer_zh": "走进房间后，我看见哥哥正在书桌前工作。（选 б）",
+      "grammar_note": "选 б：走进房间的是 я，看见哥哥的也是 я；а 中主语是 брат，导致逻辑矛盾。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr09_05",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 248,
+      "title": "副动词主体一致选择 9.5",
+      "prompt_text": "Зада́ние 9.5：Подожда́в не́сколько мину́т, _____. （а) я позвони́л ему́ по телефо́ну. / б) мне позвони́ли по телефо́ну.）",
+      "answer_ru_stressed": "Подожда́в не́сколько мину́т, я позвони́л ему́ по телефо́ну.",
+      "answer_zh": "等了几分钟后，我给他打了电话。（选 а）",
+      "grammar_note": "选 а：等待和打电话的都是主语 я；б 是无人称不定代词句（别人打来），主体不同。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr09_06",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 248,
+      "title": "副动词主体一致选择 9.6",
+      "prompt_text": "Зада́ние 9.6：Получи́в от ма́тери письмо́, _____. （а) у него́ не́ было вре́мени отве́тить ей. / б) он сра́зу же отве́тил ей.）",
+      "answer_ru_stressed": "Получи́в от ма́тери письмо́, он сра́зу же отве́тил ей.",
+      "answer_zh": "收到母亲的来信后，他立刻给她回了信。（选 б）",
+      "grammar_note": "选 б：收信和回信的主语均为 он；а 为否定无人称句 у него́ не́ было вре́мени，不能作副动词主体。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr13_01",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 250,
+      "title": "集合数词 о́ба / о́бе 填空 13.1",
+      "prompt_text": "Зада́ние 13.1：Мой друг подари́л мне слова́рь ру́сского языка́ и рома́н Толсто́го «Война́ и мир». _____ (кни́га) мне понра́вились.",
+      "answer_ru_stressed": "О́бе кни́ги мне понра́вились.",
+      "answer_zh": "两本书我都喜欢。",
+      "grammar_note": "кни́га 为阴性名词，故用 о́бе + 单数第二格 кни́ги。",
+      "linked_word_ids": [
+        "u11_obe_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr13_02",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 250,
+      "title": "集合数词 о́ба / о́бе 填空 13.2",
+      "prompt_text": "Зада́ние 13.2：Нале́во уче́бный ко́рпус, напра́во библиоте́ка. _____ (зда́ние) бы́ли постро́ены три́дцать лет наза́д.",
+      "answer_ru_stressed": "О́ба зда́ния бы́ли постро́ены три́дцать лет наза́д.",
+      "answer_zh": "两座楼都是三十年前建成的。",
+      "grammar_note": "зда́ние 为中性名词，中性用 о́ба + 单数第二格 зда́ния。",
+      "linked_word_ids": [
+        "u11_oba_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr13_03",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 250,
+      "title": "集合数词 о́ба / о́бе 填空 13.3",
+      "prompt_text": "Зада́ние 13.3：На сце́не пою́т А́ня и На́дя. _____ (де́вушка) у́чатся в консервато́рии.",
+      "answer_ru_stressed": "О́бе де́вушки у́чатся в консервато́рии.",
+      "answer_zh": "两位姑娘都在音乐学院学习。",
+      "grammar_note": "де́вушка 为阴性，用 о́бе + 单数第二格 де́вушки。",
+      "linked_word_ids": [
+        "u11_obe_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr13_04",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 250,
+      "title": "集合数词 о́ба / о́бе 填空 13.4",
+      "prompt_text": "Зада́ние 13.4：На ве́чер пришли́ дво́е ру́сских. _____ (иностра́нец) прекра́сно говори́ли по-кита́йски.",
+      "answer_ru_stressed": "О́ба иностра́нца прекра́сно говори́ли по-кита́йски.",
+      "answer_zh": "两位外国人都把汉语说得非常流利。",
+      "grammar_note": "иностра́нец 为阳性名词，用 о́ба + 单数第二格 иностра́нца（脱落元音 е）。",
+      "linked_word_ids": [
+        "u11_oba_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr13_05",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 250,
+      "title": "集合数词 о́ба / о́бе 填空 13.5",
+      "prompt_text": "Зада́ние 13.5：Ко мне заходи́ли Ни́на и Андре́й. _____ (това́рищ по шко́ле) у́чатся на факульте́те англи́йского языка́.",
+      "answer_ru_stressed": "О́ба това́рища по шко́ле у́чатся на факульте́те англи́йского языка́.",
+      "answer_zh": "两位中学同学都在英语系学习。",
+      "grammar_note": "Ни́на и Андре́й 为男女混合，това́рищ 为阳性，故用 о́ба + 单数第二格 това́рища по шко́ле。",
+      "linked_word_ids": [
+        "u11_oba_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr13_06",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 250,
+      "title": "集合数词 о́ба / о́бе 填空 13.6",
+      "prompt_text": "Зада́ние 13.6：Мне о́чень жаль, что я потеря́л _____ (твой кни́ги).",
+      "answer_ru_stressed": "Мне о́чень жаль, что я потеря́л о́бе твои́ кни́ги.",
+      "answer_zh": "真遗憾，我把你的两本书都弄丢了。",
+      "grammar_note": "非动物名词作第四格与第一格同形：о́бе；修饰语 твой 变为复数第一格 твои́，名词用单数第二格 кни́ги。",
+      "linked_word_ids": [
+        "u11_obe_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr14_01",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 250,
+      "title": "о́ба / о́бе 变格填空 14.1",
+      "prompt_text": "Зада́ние 14.1：У _____ (о́ба бра́та) ка́рие глаза́.",
+      "answer_ru_stressed": "У обо́их бра́тьев ка́рие глаза́.",
+      "answer_zh": "兄弟俩都有一双棕褐色的眼睛。",
+      "grammar_note": "у + 第二格：о́ба → обо́их，名词用复数第二格 бра́тьев。",
+      "linked_word_ids": [
+        "u11_oba_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr14_02",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 250,
+      "title": "о́ба / о́бе 变格填空 14.2",
+      "prompt_text": "Зада́ние 14.2：Ка́ждый из нас уме́ет рабо́тать _____ (о́бе ру́ки).",
+      "answer_ru_stressed": "Ка́ждый из нас уме́ет рабо́тать обе́ими рука́ми.",
+      "answer_zh": "我们每个人都会用双手工作。",
+      "grammar_note": "рабо́тать чем（第五格）：рука́ 阴性用 обе́ими + 复数第五格 рука́ми。",
+      "linked_word_ids": [
+        "u11_obe_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr14_03",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 250,
+      "title": "о́ба / о́бе 变格填空 14.3",
+      "prompt_text": "Зада́ние 14.3：Где ва́ши бра́тья Ко́ля и Ми́ша? Я ре́дко ви́жу _____ (о́ба ва́ших бра́та).",
+      "answer_ru_stressed": "Где ва́ши бра́тья Ко́ля и Ми́ша? Я ре́дко ви́жу обо́их ва́ших бра́тьев.",
+      "answer_zh": "你们的兄弟科利亚和米沙在哪儿？我很少见到你们兄弟俩。",
+      "grammar_note": "ви́деть 支配第四格，动物名词第四格同第二格：обо́их ва́ших бра́тьев。",
+      "linked_word_ids": [
+        "u11_oba_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr14_04",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 250,
+      "title": "о́ба / о́бе 变格填空 14.4",
+      "prompt_text": "Зада́ние 14.4：Мы пригласи́ли _____ (о́бе мла́дшие сёстры Воло́ди).",
+      "answer_ru_stressed": "Мы пригласи́ли обе́их мла́дших сестёр Воло́ди.",
+      "answer_zh": "我们邀请了沃洛佳的两个妹妹。",
+      "grammar_note": "пригласи́ть кого́（动物第四格同第二格）：обе́их мла́дших сестёр。",
+      "linked_word_ids": [
+        "u11_obe_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr14_05",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 250,
+      "title": "о́ба / о́бе 变格填空 14.5",
+      "prompt_text": "Зада́ние 14.5：_____ (О́ба шко́льных дру́га) я посла́л поздрави́тельные пи́сьма.",
+      "answer_ru_stressed": "Обо́им шко́льным друзья́м я посла́л поздрави́тельные пи́сьма.",
+      "answer_zh": "我给两位中学朋友都寄去了贺信。",
+      "grammar_note": "посла́ть кому́（第三格）：обо́им шко́льным друзья́м。",
+      "linked_word_ids": [
+        "u11_oba_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr14_06",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 250,
+      "title": "о́ба / о́бе 变格填空 14.6",
+      "prompt_text": "Зада́ние 14.6：Вчера́ на у́лице я встре́тился с _____ (они́ о́ба).",
+      "answer_ru_stressed": "Вчера́ на у́лице я встре́тился с ни́ми обо́ими.",
+      "answer_zh": "昨天在街上我碰见了他们两个。",
+      "grammar_note": "встре́титься с кем（第五格）：代词 они́ 加 н- 变为 с ни́ми，о́ба 变为 обо́ими。",
+      "linked_word_ids": [
+        "u11_oba_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr14_07",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 250,
+      "title": "о́ба / о́бе 变格填空 14.7",
+      "prompt_text": "Зада́ние 14.7：В э́той ко́мнате живём мы с Бори́сом. Но сего́дня _____ (мы о́ба) не́ было до́ма.",
+      "answer_ru_stressed": "В э́той ко́мнате живём мы с Бори́сом. Но сего́дня нас обо́их не́ бы́ло до́ма.",
+      "answer_zh": "这间屋子住着我和鲍里斯。但今天我们两个都不在家。",
+      "grammar_note": "не́ было 要求第二格：мы → нас，о́ба → обо́их。",
+      "linked_word_ids": [
+        "u11_oba_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr15_01",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 250,
+      "title": "数词 2（два / дво́е / о́ба）综合辨析 15.1",
+      "prompt_text": "Зада́ние 15.1：Э́тот до́мик стро́или _____ (2, рабо́чий).",
+      "answer_ru_stressed": "Э́тот до́мик стро́или дво́е рабо́чих.",
+      "answer_zh": "这座小屋是两名工人建造的。",
+      "grammar_note": "名词化形容词（рабо́чий）常与集合数词 дво́е 连用，名词用复数第二格 рабо́чих。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr15_02",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 250,
+      "title": "数词 2（два / дво́е / о́ба）综合辨析 15.2",
+      "prompt_text": "Зада́ние 15.2：О́коло до́ма ве́село игра́ли _____ (2, де́ти).",
+      "answer_ru_stressed": "О́коло до́ма ве́село игра́ли дво́е дете́й.",
+      "answer_zh": "房子附近有两个孩子在愉快地玩耍。",
+      "grammar_note": "де́ти 与集合数词 дво́е 连用：дво́е дете́й。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr15_03",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 250,
+      "title": "数词 2（два / дво́е / о́ба）综合辨析 15.3",
+      "prompt_text": "Зада́ние 15.3：У него́ _____ (2, сестра́). _____ (2, они́) ко́нчили институ́т неда́вно.",
+      "answer_ru_stressed": "У него́ две сестры́. О́бе они́ ко́нчили институ́т неда́вно.",
+      "answer_zh": "他有两个姐妹。她们俩不久前刚大学毕业。",
+      "grammar_note": "女性人物不能用 дво́е，第一空用 две сестры́；第二空表“她们两个都”用 о́бе они́（或 они́ о́бе / о́бе）。",
+      "linked_word_ids": [
+        "u11_obe_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr15_04",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 250,
+      "title": "数词 2（два / дво́е / о́ба）综合辨析 15.4",
+      "prompt_text": "Зада́ние 15.4：В лаборато́рии рабо́тают _____ (2, мужчи́на) и _____ (2, же́нщина).",
+      "answer_ru_stressed": "В лаборато́рии рабо́тают дво́е мужчи́н и две же́нщины.",
+      "answer_zh": "实验室里有两名男子和两名女子在工作。",
+      "grammar_note": "男性人物可用 дво́е мужчи́н（或 два мужчи́ны）；女性人物只能用定量数词 две же́нщины（绝不能用 *дво́е же́нщин）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr15_05",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 250,
+      "title": "数词 2（два / дво́е / о́ба）综合辨析 15.5",
+      "prompt_text": "Зада́ние 15.5：Э́то Воло́дя и Са́ша. У _____ (2, ма́льчик) нет уче́бников.",
+      "answer_ru_stressed": "Э́то Воло́дя и Са́ша. У обо́их ма́льчиков нет уче́бников.",
+      "answer_zh": "这是沃洛佳和萨沙。两个男孩都没有课本。（也可用 У двои́х ма́льчиков / У двух ма́льчиков）",
+      "grammar_note": "前句已特指沃洛佳和萨沙两人，故最地道的是“两个男孩都” у обо́их ма́льчиков；用集合数词二格 у двои́х ма́льчиков 或定量数词 у двух ма́льчиков 语法亦通。",
+      "linked_word_ids": [
+        "u11_oba_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_sb_gr15_06",
+      "unit": 11,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 250,
+      "title": "数词 2（два / дво́е / о́ба）综合辨析 15.6",
+      "prompt_text": "Зада́ние 15.6：В ко́мнату вошли́ де́вушка и юно́ша. _____ (2, они́) бы́ли в очка́х.",
+      "answer_ru_stressed": "В ко́мнату вошли́ де́вушка и юно́ша. О́ба они́ бы́ли в очка́х.",
+      "answer_zh": "一位姑娘和一位小伙子走进了房间。他们两人都戴着眼镜。",
+      "grammar_note": "男女混合的“他们两人”与代词 они́ 连用，只能用 о́ба（о́ба они́ / они́ о́ба）。",
+      "linked_word_ids": [
+        "u11_oba_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_dd_sluchai_00",
+      "unit": 11,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 232,
+      "title": "固定词组精讲：带 слу́чай 的常用表达",
+      "prompt_text": "Зада́ние 2：熟悉并区分以下 8 个带 слу́чай 的固定词组，用于完形填空和写作。",
+      "answer_ru_stressed": "в лу́чшем слу́чае（至多/在最好的情况下）；во мно́гих слу́чаях（在许多情况下）；ни в ко́ем слу́чае（无论如何不/绝不）；в отде́льных слу́чаях（在个别情况下）；на вся́кий слу́чай（以防万一）；в большинстве́ слу́чаев（在大多数情况下）；в ре́дких слу́чаях（在极少情况下）；во вся́ком слу́чае（无论如何/不管怎样）。",
+      "answer_zh": "八个带 слу́чай 的固定词组分别表示条件限度、频率范围、绝对禁止（ни в ко́ем слу́чае 常与 нельзя́/не 连用）、预防（на вся́кий слу́чай）及转折总结（во вся́ком слу́чае）。",
+      "grammar_note": "注意单复数和格：в + 第六格单数（в лу́чшем слу́чае, ни в ко́ем слу́чае, во вся́ком слу́чае, в большинстве́ слу́чаев），в + 第六格复数（во мно́гих слу́чаях, в отде́льных слу́чаях, в ре́дких слу́чаях），на + 第四格单数（на вся́кий слу́чай）。",
+      "linked_word_ids": [
+        "u11_sluchai_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_dd_ustroit_00",
+      "unit": 11,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 233,
+      "title": "多义词精讲：устро́ить – устра́ивать 的五种核心义项",
+      "prompt_text": "Зада́ние 3：总结动词 устро́ить 在不同语境中的核心意义与支配关系。",
+      "answer_ru_stressed": "① 构成/构造（быть устро́енным как）；② 使满意/合适（устро́ить кого́）；③ 安置工作/入学等（устро́ить кого́ на рабо́ту / в шко́лу）；④ 布置/整顿场所（устро́ить ко́мнату для кого́）；⑤ 组织/举办活动（устро́ить перегово́ры / вы́ставку / день откры́тых двере́й）。",
+      "answer_zh": "устро́ить – устра́ивать 常见五义：① 构成、构造（常用被动短尾 устро́ен）；② 使满意、适合；③ 安置（就业、住宿等）；④ 布置、整理；⑤ 组织、举办。",
+      "grammar_note": "表示“合某人心意”时，被适合的人作第四格（меня́ э́то устро́ит）；表示“为某人安排工作”用 устро́ить кого́ на рабо́ту。",
+      "linked_word_ids": [
+        "u11_ustroit_verb",
+        "u11_ustraivat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_dd_ustroit_01",
+      "unit": 11,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 233,
+      "title": "多义词精讲：устро́ить 例句 1（构造）",
+      "prompt_text": "Зада́ние 3 (1)：翻译下列含有 устро́ить 的句子，并说明动词词义。",
+      "answer_ru_stressed": "В мо́лодости о́чень хо́чется знать, как устро́ен мир.",
+      "answer_zh": "年轻时人总是很想知道世界是如何构成的。（устро́ен：构成、构造）",
+      "grammar_note": "как устро́ен мир 使用过去时被动形动词短尾 устро́ен，表示事物内部结构或运行规律。",
+      "linked_word_ids": [
+        "u11_ustroit_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_dd_ustroit_02",
+      "unit": 11,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 233,
+      "title": "多义词精讲：устро́ить 例句 2（使满意/适合）",
+      "prompt_text": "Зада́ние 3 (2)：翻译下列含有 устро́ить 的句子，并说明动词词义。",
+      "answer_ru_stressed": "Е́сли мо́жно взять биле́т на вече́рний рейс, то меня́ э́то вполне́ устро́ит.",
+      "answer_zh": "如果能买到晚间航班（或车次）的票，那对我来说完全合适。（устро́ить：使满意、合适）",
+      "grammar_note": "устро́ить кого́（第四格 меня́），常与 вполне́ / совсе́м 连用，意为“完全合……的意”。",
+      "linked_word_ids": [
+        "u11_ustroit_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_dd_ustroit_03",
+      "unit": 11,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 233,
+      "title": "多义词精讲：устро́ить 例句 3（安置工作）",
+      "prompt_text": "Зада́ние 3 (3)：翻译下列含有 устро́ить 的句子，并说明动词词义。",
+      "answer_ru_stressed": "Друзья́ пыта́ются устро́ить Ми́шу на рабо́ту, но пока́ не получа́ется.",
+      "answer_zh": "朋友们正设法帮米沙找份工作，但暂时还没成功。（устро́ить на рабо́ту：安置工作）",
+      "grammar_note": "устро́ить кого́ на рабо́ту / в университе́т（帮某人安排工作/入学）。",
+      "linked_word_ids": [
+        "u11_ustroit_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_dd_ustroit_04",
+      "unit": 11,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 233,
+      "title": "多义词精讲：устро́ить 例句 4（布置房间）",
+      "prompt_text": "Зада́ние 3 (4)：翻译下列含有 устро́ить 的句子，并说明动词词义。",
+      "answer_ru_stressed": "Э́ту ко́мнату роди́тели специа́льно устро́или для молодожёнов.",
+      "answer_zh": "这间房是父母特意为新婚夫妇布置安排的。（устро́ить：布置、安排）",
+      "grammar_note": "устро́ить что для кого́（为某人布置好房间/场所）。",
+      "linked_word_ids": [
+        "u11_ustroit_verb",
+        "u11_molodozheny_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_dd_ustroit_05",
+      "unit": 11,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 233,
+      "title": "多义词精讲：устро́ить 例句 5（组织/举办）",
+      "prompt_text": "Зада́ние 3 (5)：翻译下列含有 устро́ить 的句子，并说明动词词义。",
+      "answer_ru_stressed": "Диплома́ты до́лго обсужда́ли, где и как устро́ить официа́льные перегово́ры.",
+      "answer_zh": "外交官们长时间商讨在何处以及如何安排正式谈判。（устро́ить：组织、筹办）",
+      "grammar_note": "устро́ить перегово́ры / встре́чу / вы́ставку（筹办谈判/会面/展览）。",
+      "linked_word_ids": [
+        "u11_ustroit_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_dd_dolzhno_byt_00",
+      "unit": 11,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 233,
+      "title": "插入语精讲：должно́ быть（大概，想必）",
+      "prompt_text": "Зада́ние 4：掌握插入语 должно́ быть 的句中位置、标点及推测语气。",
+      "answer_ru_stressed": "1. Должно́ быть, что́-то произошло́, ина́че Са́ша не стал бы пропуска́ть ле́кцию. 2. Я, должно́ быть, забы́ла вы́ключить плиту́ – па́хнет горе́лым. 3. Верони́ка, должно́ быть, уже́ ушла́, потому́ что её о́буви в прихо́жей нет. 4. Кста́ти, ба́бушка, должно́ быть, собира́ется к нам в го́сти, потому́ что она́ спра́шивала, каки́е у нас пла́ны на выходны́е.",
+      "answer_zh": "1. 大概是出了什么事，不然萨沙不会缺课的。 2. 我大概是忘了关炉灶了——有股烧焦味。 3. 维罗妮卡想必已经走了，因为门厅里没有她的鞋。 4. 顺便说一句，奶奶大概是打算来我们家做客，因为她问过我们周末有什么计划。",
+      "grammar_note": "должно́ быть（不变形，永远是中性单数形式）作插入语，表示把握较大的推测“大概、想必”，前后均需用逗号与句子其他成分隔开。",
+      "linked_word_ids": [
+        "u11_dolzhno_byt_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_dd_oglyadyvatsya_01",
+      "unit": 11,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 238,
+      "title": "动词精讲：огля́дываться – огляну́ться（义项1：回顾，回头一看）",
+      "prompt_text": "Зада́ние 9：掌握 огля́дываться – огляну́ться（на кого́-что и́ли без доп.）的用法并翻译例句。",
+      "answer_ru_stressed": "1. Ната́ша шла по у́лице, и прохо́жие с удивле́нием огля́дывались на неё: в таку́ю пого́ду никто́ так легко́ не одева́лся. 2. Ко́стя, каза́лось, без осо́бого внима́ния прошёл ми́мо и лишь пото́м огляну́лся. 3. И вот огляну́ться не успе́ли, как прошёл ещё оди́н год.",
+      "answer_zh": "1. 娜塔莎走在街上，路人惊讶地回头看她：这样的天气没人穿得这么单薄。 2. 科斯佳似乎漫不经心地走过去，只是后来才回头看了一眼。 3. 一转眼（还没来得及回头看），又一年过去了。",
+      "grammar_note": "义项 1：回顾，回头一看（на кого́-что 或不带宾语）。常用习语：огляну́ться не успе́ли, как...（一眨眼的功夫，还没回过神来就……）。",
+      "linked_word_ids": [
+        "u11_oglyadyvatsya_verb",
+        "u11_oglyanutsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_dd_oglyadyvatsya_02",
+      "unit": 11,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 238,
+      "title": "动词精讲：огля́дываться – огляну́ться（义项2：环顾）",
+      "prompt_text": "Зада́ние 9：掌握 огля́дываться – огляну́ться（环顾四周）的搭配并翻译例句。",
+      "answer_ru_stressed": "1. На обра́тном пути́ Ла́рин огля́дывался по сторона́м, сло́вно запомина́л доро́гу. 2. На са́мой верши́не мы огляну́лись круго́м и порази́лись красото́й го́рного пейза́жа. 3. Я огляну́лся – вокру́г бы́ло опя́ть-та́ки полно́ наро́да, все оживлённо о чём-то бесе́довали.",
+      "answer_zh": "1. 在返回的路上，拉林向四周环顾，仿佛在记路。 2. 到了山顶，我们环顾四周，被高山景色的壮美震撼了。 3. 我环顾四周——周围依然挤满了人，大家都在兴致勃勃地交谈着什么。",
+      "grammar_note": "义项 2：环顾，常与副词/前置词词组 по сторона́м（向两边/四周）、круго́м / вокру́г（围绕四周）连用。",
+      "linked_word_ids": [
+        "u11_oglyadyvatsya_verb",
+        "u11_oglyanutsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_dd_dostavlyat_01",
+      "unit": 11,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 238,
+      "title": "动词精讲：доставля́ть – доста́вить（义项1：运送，送到）",
+      "prompt_text": "Зада́ние 9：掌握 доставля́ть – доста́вить（把……运到/送到 кого́-что）的搭配并翻译例句。",
+      "answer_ru_stressed": "1. Ко́стя доста́вил меня́ на свое́й маши́не в шко́лу. 2. Наш магази́н доставля́ет зака́зы на́ дом.",
+      "answer_zh": "1. 科斯佳开自己的车把我送到了学校。 2. 我们商店提供送货上门服务。",
+      "grammar_note": "义项 1：把（人或物品）运到、送到（кого́-что куда́）。如 доста́вить зака́зы на́ дом（送货上门）。",
+      "linked_word_ids": [
+        "u11_dostavlyat_verb",
+        "u11_dostavit_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_dd_dostavlyat_02",
+      "unit": 11,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 238,
+      "title": "动词精讲：доставля́ть – доста́вить（义项2：给予，提供，带来）",
+      "prompt_text": "Зада́ние 9：掌握 доставля́ть – доста́вить（给予/带来 что кому́）的搭配并翻译例句。",
+      "answer_ru_stressed": "1. Не совсе́м представля́ю, как э́то мо́жет доставля́ть удово́льствие, но раз все счита́ют, что э́то прия́тно, наве́рное, и мне бы понра́вилось. 2. Ма́ма стреми́тся доста́вить ра́дость де́тям и не забо́тится о себе́.",
+      "answer_zh": "1. 我不太能想象这怎么会给人带来愉悦，不过既然大家都觉得这很愉快，或许我也会喜欢的。 2. 妈妈竭力给孩子们带来快乐，却不顾及自己。",
+      "grammar_note": "义项 2：给予、提供、带来（抽象感受或影响），常见搭配：доставля́ть удово́льствие / ра́дость / неприя́тности кому́（给某人带来愉悦/快乐/麻烦）。注意课本印刷提示 кого́-что，实际与抽象名词第四格连用（удово́льствие, ра́дость）。",
+      "linked_word_ids": [
+        "u11_dostavlyat_verb",
+        "u11_dostavit_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_dd_gr_deeprichastie_00",
+      "unit": 11,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 243,
+      "title": "语法精讲：副动词（дееприча́стие）的构成与核心规则",
+      "prompt_text": "Грамма́тика 1–2：掌握未完成体与完成体副动词的构成后缀、特殊变化及主体一致规则（Book pp.243–245）。",
+      "answer_ru_stressed": "① 未完成体副动词（现在时复数第三人称去词尾 + -я / 唏音后 + -а）：чита́я, стро́я, неся́, лёжа, слы́ша, крича́；带 -ся 变 -сь（занима́ясь, уча́сь）；-ава́ть 去 -ть 加 -я（дава́я, узнава́я）；быть → бу́дучи；无未完成体副动词：ждать, спать, пить, мочь, писа́ть, петь, е́хать, хоте́ть, бежа́ть。② 完成体副动词（过去时去 -л + -в / 辅音后 + -ши / 带 -ся 元音后 + -вшись）：прочита́в, уви́дев, спа́сши, помо́гши, верну́вшись, собра́вшись；部分可由简单将来时复数第三人称 + -я/-а：придя́, приведя́, уви́дя, возвратя́сь, услы́ша。",
+      "answer_zh": "① 未完成体副动词表与主要行为同时进行的次要行为；② 完成体副动词表先于主要行为完成的次要行为；③ 主体一致核心原则：副动词所表示的行为必须与句中主语（或无人称句中用第三格表示的逻辑主体）为同一主体！",
+      "grammar_note": "易错点：① 主句主体与副动词主体不同时，不能使用副动词（如不能说 Находя́сь в пути́, мне бы́ло хо́лодно）；② -ава́ть 结尾动词构成未完成体副动词时保留 -ва-（дава́я, создава́я）；③ 动词 ждать, писа́ть, пить, петь, е́хать, спать, мочь, хоте́ть, бежа́ть 没有未完成体副动词。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_dd_gr01_01",
+      "unit": 11,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 245,
+      "title": "副动词构成训练 1.1（未完成体动词变副动词）",
+      "prompt_text": "Зада́ние 1.1：将下列未完成体动词变为副动词：понима́ть, рабо́тать, чита́ть, перепи́сываться, держа́ть, слы́шать, крича́ть, уме́ть, танцева́ть, ра́доваться, стро́ить, стоя́ть, спеши́ть, нести́, вести́, идти́, смея́ться, дава́ть, расстава́ться。",
+      "answer_ru_stressed": "понима́я, рабо́тая, чита́я, перепи́сываясь, держа́, слы́ша, крича́, уме́я, танцу́я, ра́дуясь, стро́я, сто́я, спеша́, неся́, ведя́, идя́, смея́сь, дава́я, расстава́ясь。",
+      "answer_zh": "未完成体副动词变化要点：唏音（ж, ш, ч, щ）后用 -а（держа́, слы́ша, крича́, спеша́）；带 -ся 变为 -сь/-ясь（перепи́сываясь, ра́дуясь, смея́сь, расстава́ясь）；-ова-/-ева- 动词由现在时词干构成（танцева́ть → танцу́ют → танцу́я）；-ава́ть 保留 -ва-（дава́я, расстава́ясь）。",
+      "grammar_note": "注意重音：держа́ть → де́ржат → держа́（重音后移）；стоя́ть → стоя́т → сто́я（重音前移）；смотреть → смо́трят → смотря́。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_dd_gr01_02",
+      "unit": 11,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 245,
+      "title": "副动词构成训练 1.2（完成体动词变副动词）",
+      "prompt_text": "Зада́ние 1.2：将下列完成体动词变为副动词：дать, взять, поня́ть, просну́ться, возврати́ться, произвести́, найти́。",
+      "answer_ru_stressed": "дав, взяв, поня́в, просну́вшись, возврати́вшись（或 возвратя́сь）, произведя́, найдя́。",
+      "answer_zh": "完成体副动词变化要点：元音词干去 -л 加 -в（дав, взяв, поня́в）；带 -ся 元音词干加 -вшись（просну́вшись, возврати́вшись）或 -ясь（возвратя́сь）；部分运动或带 -вести́/-йти́ 动词由简单将来时复数第三人称去词尾加 -я（произведя́, найдя́）。",
+      "grammar_note": "注意：поня́ть 的完成体副动词重音在 я 上（поня́в），与过去时阳性 по́нял 不同；прийти́ → придя́，найти́ → найдя́，произвести́ → произведя́。",
+      "linked_word_ids": [
+        "u11_deeprichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u11_dd_gr_oba_obe_00",
+      "unit": 11,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 249,
+      "title": "语法精讲：集合数词 о́ба / о́бе 的变格与用法",
+      "prompt_text": "Грамма́тика 3：掌握集合数词 о́ба（阳/中）与 о́бе（阴）的六格变格及与名词、代词的搭配规则（Book pp.249–250）。",
+      "answer_ru_stressed": "① 变格：о́ба, обо́их, обо́им, о́ба/обо́их, обо́ими, (об) обо́их；о́бе, обе́их, обе́им, о́бе/обе́их, обе́ими, (об) обе́их。② 用法：о́ба (о́бе) 用于第一格（及与第一格相同的第四格）时，名词用单数第二格（о́ба я́блока, о́ба бра́та, о́бе кни́ги），形容词用复数（阳性/中性用二格 о́ба молоды́х челове́ка；阴性用一格 о́бе краси́вые де́вушки）。③ 用于间接格时，名词和形容词均用复数相应间接格（об обе́их ма́леньких де́вочках）。④ 与人称代词连用：о́ба мы / мы о́ба（间接格：с ни́ми обе́ими, нас обо́их）。",
+      "answer_zh": "о́ба, о́бе 意为“两个都、二者都”。阳性、中性及一男一女混合性别用 о́ба（词干 -о-：обо́их...），纯阴性用 о́бе（词干 -е-：обе́их...）。",
+      "grammar_note": "关键区别：① о́ба + 阳/中名词单数二格，修饰语用复数二格（о́ба широ́ких окна́）；② о́бе + 阴名词单数二格，修饰语用复数一格（о́бе но́вые кни́ги）；③ 在间接格中，后接名词改用复数同格（обо́им бра́тьям, обе́ими рука́ми）。",
+      "linked_word_ids": [
+        "u11_oba_num",
+        "u11_obe_num"
       ],
       "audio_path": null
     },
@@ -826,118 +2165,6 @@
       "answer_ru_stressed": "Хорошо́ зна́я ру́сский язы́к, ты мо́жешь перевести́ статью́ без вся́кого затрудне́ния.",
       "answer_zh": "精通俄语的话，你就能毫不费力地翻译这篇文章。",
       "grammar_note": "знать → зна́ют → зна́я。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr05_01",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 246,
-      "title": "完成体副动词短语替换 5.1",
-      "prompt_text": "Зада́ние 5.1：_____ (прочита́ть кни́гу), я отнёс её в библиоте́ку.",
-      "answer_ru_stressed": "Прочита́в кни́гу, я отнёс её в библиоте́ку.",
-      "answer_zh": "读完书后，我把它还回了图书馆。",
-      "grammar_note": "прочита́ть → прочита́л → прочита́в。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr05_02",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 246,
-      "title": "完成体副动词短语替换 5.2",
-      "prompt_text": "Зада́ние 5.2：_____ (взгляну́ть на часы́), Екатери́на Петро́вна поспе́шно вы́шла из ко́мнаты.",
-      "answer_ru_stressed": "Взгляну́в на часы́, Екатери́на Петро́вна поспе́шно вы́шла из ко́мнаты.",
-      "answer_zh": "看了一眼手表后，叶卡捷琳娜·彼得罗夫娜匆忙走出了房间。",
-      "grammar_note": "взгляну́ть → взгляну́л → взгляну́в。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr05_03",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 246,
-      "title": "完成体副动词短语替换 5.3",
-      "prompt_text": "Зада́ние 5.3：_____ (вы́йти из маши́ны), я уви́дел свои́х друзе́й.",
-      "answer_ru_stressed": "Вы́йдя из маши́ны, я уви́дел свои́х друзе́й.",
-      "answer_zh": "从车里出来后，我看见了自己的朋友们。",
-      "grammar_note": "вы́йти → вы́йдут → вы́йдя（带 -йти́ 动词构成完成体副动词用 -я，重音仍在 вы́-）。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr05_04",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 246,
-      "title": "完成体副动词短语替换 5.4",
-      "prompt_text": "Зада́ние 5.4：_____ (посиде́ть немно́го в ко́мнате), оте́ц встал и пошёл к две́ри.",
-      "answer_ru_stressed": "Посиде́в немно́го в ко́мнате, оте́ц встал и пошёл к две́ри.",
-      "answer_zh": "在房间里坐了一会儿后，父亲起身朝门口走去。",
-      "grammar_note": "посиде́ть → посиде́л → посиде́в。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr05_05",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 246,
-      "title": "完成体副动词短语替换 5.5",
-      "prompt_text": "Зада́ние 5.5：_____ (прожи́ть в Ло́ндоне мно́го лет), он знал э́тот го́род о́чень хорошо́.",
-      "answer_ru_stressed": "Прожи́в в Ло́ндоне мно́го лет, он знал э́тот го́род о́чень хорошо́.",
-      "answer_zh": "在伦敦生活了多年之后，他对这座城市非常了解。",
-      "grammar_note": "прожи́ть → про́жил → прожи́в（注意重音在 -жи́в 上）。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr05_06",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 246,
-      "title": "完成体副动词短语替换 5.6",
-      "prompt_text": "Зада́ние 5.6：_____ (встре́титься со ста́рыми знако́мыми), я узна́л, что Петро́в уе́хал в Аме́рику.",
-      "answer_ru_stressed": "Встре́тившись со ста́рыми знако́мыми, я узна́л, что Петро́в уе́хал в Аме́рику.",
-      "answer_zh": "与老熟人见面后，我得知彼得罗夫去了美国。",
-      "grammar_note": "встре́титься → встре́тился → встре́тившись（或 встре́тясь）。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr05_07",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 246,
-      "title": "完成体副动词短语替换 5.7",
-      "prompt_text": "Зада́ние 5.7：_____ (отдохну́ть две неде́ли у мо́ря), мы верну́лись домо́й.",
-      "answer_ru_stressed": "Отдохну́в две неде́ли у мо́ря, мы верну́лись домо́й.",
-      "answer_zh": "在海边休养了两周后，我们回到了家。",
-      "grammar_note": "отдохну́ть → отдохну́л → отдохну́в。",
       "linked_word_ids": [
         "u11_deeprichastie_noun"
       ],
@@ -1136,199 +2363,6 @@
       "audio_path": null
     },
     {
-      "id": "u11_sb_gr08_01",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 247,
-      "title": "副动词体对比填空 8.1（отвеча́ть – отве́тить）",
-      "prompt_text": "Зада́ние 8.1：1) _____ на вопро́сы, профе́ссор привёл мно́го интере́сных приме́ров. 2) _____ на вопро́сы, профе́ссор на́чал объясня́ть но́вый материа́л.",
-      "answer_ru_stressed": "Отвеча́я на вопро́сы, профе́ссор привёл мно́го интере́сных приме́ров. Отве́тив на вопро́сы, профе́ссор на́чал объясня́ть но́вый материа́л.",
-      "answer_zh": "1) 在回答问题时，教授举了许多有趣的例子。 2) 回答完问题后，教授开始讲解新内容。",
-      "grammar_note": "① 在回答过程中举例子（同时）用未完成体 отвеча́я；② 回答完毕后再开始新内容（先后）用完成体 отве́тив。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr08_02",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 247,
-      "title": "副动词体对比填空 8.2（знако́миться – познако́миться）",
-      "prompt_text": "Зада́ние 8.2：1) _____ с го́родом, тури́сты ста́ли собира́ться да́льше. 2) _____ с го́родом, тури́сты обраща́ли внима́ние на его́ истори́ческие па́мятники.",
-      "answer_ru_stressed": "Познако́мившись с го́родом, тури́сты ста́ли собира́ться да́льше. Знако́мясь с го́родом, тури́сты обраща́ли внима́ние на его́ истори́ческие па́мятники.",
-      "answer_zh": "1) 参观了解完这座城市后，游客们开始准备继续行程。 2) 在游览这座城市的同时，游客们留意着它的历史遗迹。",
-      "grammar_note": "① 先了解完再出发用完成体 познако́мившись；② 在了解过程中伴随留意用未完成体 знако́мясь。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr08_03",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 247,
-      "title": "副动词体对比填空 8.3（приходи́ть – прийти́）",
-      "prompt_text": "Зада́ние 8.3：1) Ча́сто _____ к вну́кам, он приноси́л им пода́рки. 2) _____ к вну́кам, он принёс им пода́рки.",
-      "answer_ru_stressed": "Ча́сто приходя́ к вну́кам, он приноси́л им пода́рки. Придя́ к вну́кам, он принёс им пода́рки.",
-      "answer_zh": "1) 他常去看望孙辈，每次都给他们带礼物。 2) 来到孙辈这儿后，他给他们带来了礼物。",
-      "grammar_note": "① ча́сто + 反复行为 приноси́л 用未完成体 приходя́；② 一次性行为 принёс 用完成体 придя́。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr08_04",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 247,
-      "title": "副动词体对比填空 8.4（боле́ть – заболе́ть）",
-      "prompt_text": "Зада́ние 8.4：1) Тяжело́ _____, оте́ц потеря́л рабо́ту. 2) До́лго _____, он всё вре́мя принима́л э́то лека́рство.",
-      "answer_ru_stressed": "Тяжело́ заболе́в, оте́ц потеря́л рабо́ту. До́лго боле́я, он всё вре́мя принима́л э́то лека́рство.",
-      "answer_zh": "1) 得了一场重病后，父亲失去了工作。 2) 在长期生病期间，他一直在吃这种药。",
-      "grammar_note": "① 患病导致失去工作（结果/先后）用完成体 заболе́в；② до́лго + всё вре́мя принима́л 表长期持续伴随状态，用未完成体 боле́я。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr08_05",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 247,
-      "title": "副动词体对比填空 8.5（брать – взять）",
-      "prompt_text": "Зада́ние 8.5：1) Врач помога́л больны́м, не _____ де́нег за лече́ние. 2) _____ реце́пт, больно́й пошёл в апте́ку.",
-      "answer_ru_stressed": "Врач помога́л больны́м, не беря́ де́нег за лече́ние. Взяв реце́пт, больно́й пошёл в апте́ку.",
-      "answer_zh": "1) 医生帮助病人看病，不收治疗费。 2) 拿到处方后，病人去了药店。",
-      "grammar_note": "① 经常性伴随方式 помога́л 用未完成体 беря́（брать → беру́т → беря́）；② 拿到处方后去药店（先后）用完成体 взяв。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr08_06",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 247,
-      "title": "副动词体对比填空 8.6（создава́ть – созда́ть）",
-      "prompt_text": "Зада́ние 8.6：1) Учёный мно́го рабо́тал, _____ но́вые ме́тоды рабо́ты. 2) Он получи́л мирову́ю изве́стность, _____ но́вую тео́рию.",
-      "answer_ru_stressed": "Учёный мно́го рабо́тал, создава́я но́вые ме́тоды рабо́ты. Он получи́л мирову́ю изве́стность, созда́в но́вую тео́рию.",
-      "answer_zh": "1) 这位学者努力工作，不断创造新的工作方法。 2) 他因创立了新理论而获得了世界声誉。",
-      "grammar_note": "① мно́го рабо́тал（持续过程）用未完成体 создава́я（保留 -ва-）；② 创立后获得声誉（结果/先后）用完成体 созда́в。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr09_01",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 248,
-      "title": "副动词主体一致选择 9.1",
-      "prompt_text": "Зада́ние 9.1：Рабо́тая в акаде́мии, _____. （а) он мно́го занима́лся. / б) ему́ бы́ло тру́дно.）",
-      "answer_ru_stressed": "Рабо́тая в акаде́мии, он мно́го занима́лся.",
-      "answer_zh": "在学院工作期间，他刻苦学习钻研。（选 а）",
-      "grammar_note": "选 а：主句主语 он 与 рабо́тая 同一主体。б 为状态词谓语无人称句（无不定式），不能与副动词搭配。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr09_02",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 248,
-      "title": "副动词主体一致选择 9.2",
-      "prompt_text": "Зада́ние 9.2：Перечи́тывая э́тот текст, _____. （а) он мне понра́вился. / б) я всегда́ получа́л удово́льствие.）",
-      "answer_ru_stressed": "Перечи́тывая э́тот текст, я всегда́ получа́л удово́льствие.",
-      "answer_zh": "每当重读这篇课文时，我总能获得愉悦。（选 б）",
-      "grammar_note": "选 б：重读课文的是 я，与主句主语 я 一致；а 中主语是 он（指课文），课文不能自己“重读”。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr09_03",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 248,
-      "title": "副动词主体一致选择 9.3",
-      "prompt_text": "Зада́ние 9.3：Находя́сь в столи́це, _____. （а) у нас состоя́лись встре́чи со мно́гими интере́сными людьми́. / б) мы встреча́лись со мно́гими интере́сными людьми́.）",
-      "answer_ru_stressed": "Находя́сь в столи́це, мы встреча́лись со мно́гими интере́сными людьми́.",
-      "answer_zh": "在首都期间，我们和许多有趣的人见过面。（选 б）",
-      "grammar_note": "选 б：主语 мы 与 находя́сь 同一主体；а 中主语是 встре́чи，主体不一致。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun",
-        "u11_sostoyatsya_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr09_04",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 248,
-      "title": "副动词主体一致选择 9.4",
-      "prompt_text": "Зада́ние 9.4：Войдя́ в ко́мнату, _____. （а) брат рабо́тал за пи́сьменным столо́м. / б) я уви́дел бра́та за пи́сьменным столо́м.）",
-      "answer_ru_stressed": "Войдя́ в ко́мнату, я уви́дел бра́та за пи́сьменным столо́м.",
-      "answer_zh": "走进房间后，我看见哥哥正在书桌前工作。（选 б）",
-      "grammar_note": "选 б：走进房间的是 я，看见哥哥的也是 я；а 中主语是 брат，导致逻辑矛盾。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr09_05",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 248,
-      "title": "副动词主体一致选择 9.5",
-      "prompt_text": "Зада́ние 9.5：Подожда́в не́сколько мину́т, _____. （а) я позвони́л ему́ по телефо́ну. / б) мне позвони́ли по телефо́ну.）",
-      "answer_ru_stressed": "Подожда́в не́сколько мину́т, я позвони́л ему́ по телефо́ну.",
-      "answer_zh": "等了几分钟后，我给他打了电话。（选 а）",
-      "grammar_note": "选 а：等待和打电话的都是主语 я；б 是无人称不定代词句（别人打来），主体不同。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr09_06",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 248,
-      "title": "副动词主体一致选择 9.6",
-      "prompt_text": "Зада́ние 9.6：Получи́в от ма́тери письмо́, _____. （а) у него́ не́ было вре́мени отве́тить ей. / б) он сра́зу же отве́тил ей.）",
-      "answer_ru_stressed": "Получи́в от ма́тери письмо́, он сра́зу же отве́тил ей.",
-      "answer_zh": "收到母亲的来信后，他立刻给她回了信。（选 б）",
-      "grammar_note": "选 б：收信和回信的主语均为 он；а 为否定无人称句 у него́ не́ было вре́мени，不能作副动词主体。",
-      "linked_word_ids": [
-        "u11_deeprichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
       "id": "u11_sb_gr10_01",
       "unit": 11,
       "drill_type": "sentence_builder",
@@ -1521,302 +2555,284 @@
       "audio_path": null
     },
     {
-      "id": "u11_sb_gr13_01",
+      "id": "u11_sb_txt_01",
       "unit": 11,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 250,
-      "title": "集合数词 о́ба / о́бе 填空 13.1",
-      "prompt_text": "Зада́ние 13.1：Мой друг подари́л мне слова́рь ру́сского языка́ и рома́н Толсто́го «Война́ и мир». _____ (кни́га) мне понра́вились.",
-      "answer_ru_stressed": "О́бе кни́ги мне понра́вились.",
-      "answer_zh": "两本书我都喜欢。",
-      "grammar_note": "кни́га 为阴性名词，故用 о́бе + 单数第二格 кни́ги。",
-      "linked_word_ids": [
-        "u11_obe_num"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr13_02",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 250,
-      "title": "集合数词 о́ба / о́бе 填空 13.2",
-      "prompt_text": "Зада́ние 13.2：Нале́во уче́бный ко́рпус, напра́во библиоте́ка. _____ (зда́ние) бы́ли постро́ены три́дцать лет наза́д.",
-      "answer_ru_stressed": "О́ба зда́ния бы́ли постро́ены три́дцать лет наза́д.",
-      "answer_zh": "两座楼都是三十年前建成的。",
-      "grammar_note": "зда́ние 为中性名词，中性用 о́ба + 单数第二格 зда́ния。",
-      "linked_word_ids": [
-        "u11_oba_num"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr13_03",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 250,
-      "title": "集合数词 о́ба / о́бе 填空 13.3",
-      "prompt_text": "Зада́ние 13.3：На сце́не пою́т А́ня и На́дя. _____ (де́вушка) у́чатся в консервато́рии.",
-      "answer_ru_stressed": "О́бе де́вушки у́чатся в консервато́рии.",
-      "answer_zh": "两位姑娘都在音乐学院学习。",
-      "grammar_note": "де́вушка 为阴性，用 о́бе + 单数第二格 де́вушки。",
-      "linked_word_ids": [
-        "u11_obe_num"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr13_04",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 250,
-      "title": "集合数词 о́ба / о́бе 填空 13.4",
-      "prompt_text": "Зада́ние 13.4：На ве́чер пришли́ дво́е ру́сских. _____ (иностра́нец) прекра́сно говори́ли по-кита́йски.",
-      "answer_ru_stressed": "О́ба иностра́нца прекра́сно говори́ли по-кита́йски.",
-      "answer_zh": "两位外国人都把汉语说得非常流利。",
-      "grammar_note": "иностра́нец 为阳性名词，用 о́ба + 单数第二格 иностра́нца（脱落元音 е）。",
-      "linked_word_ids": [
-        "u11_oba_num"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr13_05",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 250,
-      "title": "集合数词 о́ба / о́бе 填空 13.5",
-      "prompt_text": "Зада́ние 13.5：Ко мне заходи́ли Ни́на и Андре́й. _____ (това́рищ по шко́ле) у́чатся на факульте́те англи́йского языка́.",
-      "answer_ru_stressed": "О́ба това́рища по шко́ле у́чатся на факульте́те англи́йского языка́.",
-      "answer_zh": "两位中学同学都在英语系学习。",
-      "grammar_note": "Ни́на и Андре́й 为男女混合，това́рищ 为阳性，故用 о́ба + 单数第二格 това́рища по шко́ле。",
-      "linked_word_ids": [
-        "u11_oba_num"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr13_06",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 250,
-      "title": "集合数词 о́ба / о́бе 填空 13.6",
-      "prompt_text": "Зада́ние 13.6：Мне о́чень жаль, что я потеря́л _____ (твой кни́ги).",
-      "answer_ru_stressed": "Мне о́чень жаль, что я потеря́л о́бе твои́ кни́ги.",
-      "answer_zh": "真遗憾，我把你的两本书都弄丢了。",
-      "grammar_note": "非动物名词作第四格与第一格同形：о́бе；修饰语 твой 变为复数第一格 твои́，名词用单数第二格 кни́ги。",
-      "linked_word_ids": [
-        "u11_obe_num"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr14_01",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 250,
-      "title": "о́ба / о́бе 变格填空 14.1",
-      "prompt_text": "Зада́ние 14.1：У _____ (о́ба бра́та) ка́рие глаза́.",
-      "answer_ru_stressed": "У обо́их бра́тьев ка́рие глаза́.",
-      "answer_zh": "兄弟俩都有一双棕褐色的眼睛。",
-      "grammar_note": "у + 第二格：о́ба → обо́их，名词用复数第二格 бра́тьев。",
-      "linked_word_ids": [
-        "u11_oba_num"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr14_02",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 250,
-      "title": "о́ба / о́бе 变格填空 14.2",
-      "prompt_text": "Зада́ние 14.2：Ка́ждый из нас уме́ет рабо́тать _____ (о́бе ру́ки).",
-      "answer_ru_stressed": "Ка́ждый из нас уме́ет рабо́тать обе́ими рука́ми.",
-      "answer_zh": "我们每个人都会用双手工作。",
-      "grammar_note": "рабо́тать чем（第五格）：рука́ 阴性用 обе́ими + 复数第五格 рука́ми。",
-      "linked_word_ids": [
-        "u11_obe_num"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr14_03",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 250,
-      "title": "о́ба / о́бе 变格填空 14.3",
-      "prompt_text": "Зада́ние 14.3：Где ва́ши бра́тья Ко́ля и Ми́ша? Я ре́дко ви́жу _____ (о́ба ва́ших бра́та).",
-      "answer_ru_stressed": "Где ва́ши бра́тья Ко́ля и Ми́ша? Я ре́дко ви́жу обо́их ва́ших бра́тьев.",
-      "answer_zh": "你们的兄弟科利亚和米沙在哪儿？我很少见到你们兄弟俩。",
-      "grammar_note": "ви́деть 支配第四格，动物名词第四格同第二格：обо́их ва́ших бра́тьев。",
-      "linked_word_ids": [
-        "u11_oba_num"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr14_04",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 250,
-      "title": "о́ба / о́бе 变格填空 14.4",
-      "prompt_text": "Зада́ние 14.4：Мы пригласи́ли _____ (о́бе мла́дшие сёстры Воло́ди).",
-      "answer_ru_stressed": "Мы пригласи́ли обе́их мла́дших сестёр Воло́ди.",
-      "answer_zh": "我们邀请了沃洛佳的两个妹妹。",
-      "grammar_note": "пригласи́ть кого́（动物第四格同第二格）：обе́их мла́дших сестёр。",
-      "linked_word_ids": [
-        "u11_obe_num"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr14_05",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 250,
-      "title": "о́ба / о́бе 变格填空 14.5",
-      "prompt_text": "Зада́ние 14.5：_____ (О́ба шко́льных дру́га) я посла́л поздрави́тельные пи́сьма.",
-      "answer_ru_stressed": "Обо́им шко́льным друзья́м я посла́л поздрави́тельные пи́сьма.",
-      "answer_zh": "我给两位中学朋友都寄去了贺信。",
-      "grammar_note": "посла́ть кому́（第三格）：обо́им шко́льным друзья́м。",
-      "linked_word_ids": [
-        "u11_oba_num"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr14_06",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 250,
-      "title": "о́ба / о́бе 变格填空 14.6",
-      "prompt_text": "Зада́ние 14.6：Вчера́ на у́лице я встре́тился с _____ (они́ о́ба).",
-      "answer_ru_stressed": "Вчера́ на у́лице я встре́тился с ни́ми обо́ими.",
-      "answer_zh": "昨天在街上我碰见了他们两个。",
-      "grammar_note": "встре́титься с кем（第五格）：代词 они́ 加 н- 变为 с ни́ми，о́ба 变为 обо́ими。",
-      "linked_word_ids": [
-        "u11_oba_num"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr14_07",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 250,
-      "title": "о́ба / о́бе 变格填空 14.7",
-      "prompt_text": "Зада́ние 14.7：В э́той ко́мнате живём мы с Бори́сом. Но сего́дня _____ (мы о́ба) не́ было до́ма.",
-      "answer_ru_stressed": "В э́той ко́мнате живём мы с Бори́сом. Но сего́дня нас обо́их не́ бы́ло до́ма.",
-      "answer_zh": "这间屋子住着我和鲍里斯。但今天我们两个都不在家。",
-      "grammar_note": "не́ было 要求第二格：мы → нас，о́ба → обо́их。",
-      "linked_word_ids": [
-        "u11_oba_num"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr15_01",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 250,
-      "title": "数词 2（два / дво́е / о́ба）综合辨析 15.1",
-      "prompt_text": "Зада́ние 15.1：Э́тот до́мик стро́или _____ (2, рабо́чий).",
-      "answer_ru_stressed": "Э́тот до́мик стро́или дво́е рабо́чих.",
-      "answer_zh": "这座小屋是两名工人建造的。",
-      "grammar_note": "名词化形容词（рабо́чий）常与集合数词 дво́е 连用，名词用复数第二格 рабо́чих。",
+      "section": "text",
+      "page_num": 235,
+      "title": "正文连词成句 1（主课文）",
+      "prompt_text": "они, открыть, мне, уникальный, исторический, мир, и, произвести, незабываемый, впечатление.",
+      "answer_ru_stressed": "Они́ откры́ли мне уника́льный истори́ческий мир и произвели́ незабыва́емые впечатле́ния.",
+      "answer_zh": "它们为我打开了一个独特的历史世界，给我留下了难忘的印象。",
+      "grammar_note": "出自第 11 课主课文正文 · 重点考点：未完成体/完成体副动词构成与句法作用。请按原形词组还原完整句子的格、体与语序。",
       "linked_word_ids": [],
-      "audio_path": null
+      "audio_path": "audio/examples/u11_t1_17.mp3"
     },
     {
-      "id": "u11_sb_gr15_02",
+      "id": "u11_sb_txt_02",
       "unit": 11,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 250,
-      "title": "数词 2（два / дво́е / о́ба）综合辨析 15.2",
-      "prompt_text": "Зада́ние 15.2：О́коло до́ма ве́село игра́ли _____ (2, де́ти).",
-      "answer_ru_stressed": "О́коло до́ма ве́село игра́ли дво́е дете́й.",
-      "answer_zh": "房子附近有两个孩子在愉快地玩耍。",
-      "grammar_note": "де́ти 与集合数词 дво́е 连用：дво́е дете́й。",
+      "section": "text",
+      "page_num": 234,
+      "title": "正文连词成句 2（主课文）",
+      "prompt_text": "музей, э́то, надёжный, хранитель, исторический, память, и, наследие, прошедшее, эпоха.",
+      "answer_ru_stressed": "Музе́и – э́то надёжные храни́тели истори́ческой па́мяти и насле́дия проше́дших эпо́х.",
+      "answer_zh": "博物馆是历史记忆与过往时代遗产的可靠守护者。",
+      "grammar_note": "出自第 11 课主课文正文 · 重点考点：未完成体/完成体副动词构成与句法作用。请按原形词组还原完整句子的格、体与语序。",
       "linked_word_ids": [],
-      "audio_path": null
+      "audio_path": "audio/examples/u11_t1_02.mp3"
     },
     {
-      "id": "u11_sb_gr15_03",
+      "id": "u11_sb_txt_03",
       "unit": 11,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 250,
-      "title": "数词 2（два / дво́е / о́ба）综合辨析 15.3",
-      "prompt_text": "Зада́ние 15.3：У него́ _____ (2, сестра́). _____ (2, они́) ко́нчили институ́т неда́вно.",
-      "answer_ru_stressed": "У него́ две сестры́. О́бе они́ ко́нчили институ́т неда́вно.",
-      "answer_zh": "他有两个姐妹。她们俩不久前刚大学毕业。",
-      "grammar_note": "女性人物不能用 дво́е，第一空用 две сестры́；第二空表“她们两个都”用 о́бе они́（或 они́ о́бе / о́бе）。",
-      "linked_word_ids": [
-        "u11_obe_num"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u11_sb_gr15_04",
-      "unit": 11,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 250,
-      "title": "数词 2（два / дво́е / о́ба）综合辨析 15.4",
-      "prompt_text": "Зада́ние 15.4：В лаборато́рии рабо́тают _____ (2, мужчи́на) и _____ (2, же́нщина).",
-      "answer_ru_stressed": "В лаборато́рии рабо́тают дво́е мужчи́н и две же́нщины.",
-      "answer_zh": "实验室里有两名男子和两名女子在工作。",
-      "grammar_note": "男性人物可用 дво́е мужчи́н（或 два мужчи́ны）；女性人物只能用定量数词 две же́нщины（绝不能用 *дво́е же́нщин）。",
+      "section": "text",
+      "page_num": 234,
+      "title": "正文连词成句 3（主课文）",
+      "prompt_text": "Да, и, с, история, я, не, в, лад.",
+      "answer_ru_stressed": "Да и с исто́рией я не в лада́х.",
+      "answer_zh": "再说我跟历史也处不来。",
+      "grammar_note": "出自第 11 课主课文正文 · 重点考点：未完成体/完成体副动词构成与句法作用。请按原形词组还原完整句子的格、体与语序。",
       "linked_word_ids": [],
-      "audio_path": null
+      "audio_path": "audio/examples/u11_t1_08.mp3"
     },
     {
-      "id": "u11_sb_gr15_05",
+      "id": "u11_sb_txt_04",
       "unit": 11,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 250,
-      "title": "数词 2（два / дво́е / о́ба）综合辨析 15.5",
-      "prompt_text": "Зада́ние 15.5：Э́то Воло́дя и Са́ша. У _____ (2, ма́льчик) нет уче́бников.",
-      "answer_ru_stressed": "Э́то Воло́дя и Са́ша. У обо́их ма́льчиков нет уче́бников.",
-      "answer_zh": "这是沃洛佳和萨沙。两个男孩都没有课本。（也可用 У двои́х ма́льчиков / У двух ма́льчиков）",
-      "grammar_note": "前句已特指沃洛佳和萨沙两人，故最地道的是“两个男孩都” у обо́их ма́льчиков；用集合数词二格 у двои́х ма́льчиков 或定量数词 у двух ма́льчиков 语法亦通。",
-      "linked_word_ids": [
-        "u11_oba_num"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 235,
+      "title": "正文连词成句 4（主课文）",
+      "prompt_text": "Э́то, быть, очень, странный, ощущение, атмосфера, бу́дто, отбросить, меня, на, тысячелетие, назад.",
+      "answer_ru_stressed": "Э́то бы́ло о́чень стра́нное ощуще́ние: атмосфе́ра бу́дто отбро́сила меня́ на тысячеле́тия наза́д.",
+      "answer_zh": "那是一种非常奇妙的感觉：那里的氛围仿佛把我带回到了几千年前。",
+      "grammar_note": "出自第 11 课主课文正文 · 重点考点：未完成体/完成体副动词构成与句法作用。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u11_t1_11.mp3"
     },
     {
-      "id": "u11_sb_gr15_06",
+      "id": "u11_sb_txt_05",
       "unit": 11,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 250,
-      "title": "数词 2（два / дво́е / о́ба）综合辨析 15.6",
-      "prompt_text": "Зада́ние 15.6：В ко́мнату вошли́ де́вушка и юно́ша. _____ (2, они́) бы́ли в очка́х.",
-      "answer_ru_stressed": "В ко́мнату вошли́ де́вушка и юно́ша. О́ба они́ бы́ли в очка́х.",
-      "answer_zh": "一位姑娘和一位小伙子走进了房间。他们两人都戴着眼镜。",
-      "grammar_note": "男女混合的“他们两人”与代词 они́ 连用，只能用 о́ба（о́ба они́ / они́ о́ба）。",
-      "linked_word_ids": [
-        "u11_oba_num"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 235,
+      "title": "正文连词成句 5（主课文）",
+      "prompt_text": "В, нём, установить, большой, количество, памятник, мемориал, герой, и, известный, деятель, Россия.",
+      "answer_ru_stressed": "В нём устано́влено большо́е коли́чество па́мятников, мемориа́лов геро́ям и изве́стным де́ятелям Росси́и.",
+      "answer_zh": "城市里矗立着大量纪念俄罗斯英雄和著名活动家的纪念碑和纪念建筑。",
+      "grammar_note": "出自第 11 课主课文正文 · 重点考点：未完成体/完成体副动词构成与句法作用。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u11_t1_19.mp3"
+    },
+    {
+      "id": "u11_sb_txt_06",
+      "unit": 11,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 234,
+      "title": "正文连词成句 6（主课文）",
+      "prompt_text": "почему, не, в, кинотеатр, цирк, и́ли, аквапарк.",
+      "answer_ru_stressed": "Почему́ не в кинотеа́тр, цирк и́ли аквапа́рк? Заче́м идти́ в како́й-то ску́чный музе́й?",
+      "answer_zh": "为什么不去电影院、马戏团或水上乐园？干嘛要去什么无聊的博物馆呢？",
+      "grammar_note": "出自第 11 课主课文正文 · 重点考点：未完成体/完成体副动词构成与句法作用。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u11_t1_07.mp3"
+    },
+    {
+      "id": "u11_sb_txt_07",
+      "unit": 11,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 235,
+      "title": "正文连词成句 7（主课文）",
+      "prompt_text": "мы, получить, разрешение, походить, по, зал, самостоятельно.",
+      "answer_ru_stressed": "Мы получи́ли разреше́ние походи́ть по за́лам самостоя́тельно.",
+      "answer_zh": "我们得到了独自在展厅里参观的许可。",
+      "grammar_note": "出自第 11 课主课文正文 · 重点考点：未完成体/完成体副动词构成与句法作用。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u11_t1_14.mp3"
+    },
+    {
+      "id": "u11_sb_txt_08",
+      "unit": 11,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 235,
+      "title": "正文连词成句 8（主课文）",
+      "prompt_text": "многие, древний, предмет, быть, найти, при, археологический, раскопка.",
+      "answer_ru_stressed": "Мно́гие дре́вние предме́ты бы́ли на́йдены при археологи́ческих раско́пках. Э́то бы́ло поня́тно и интере́сно.",
+      "answer_zh": "许多古代器物都是在考古发掘中发现的。这既通俗易懂，又饶有趣味。",
+      "grammar_note": "出自第 11 课主课文正文 · 重点考点：未完成体/完成体副动词构成与句法作用。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u11_t1_13.mp3"
+    },
+    {
+      "id": "u11_rz_01",
+      "unit": 11,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 235,
+      "title": "课文俄译汉 1（主课文高频考点句）",
+      "prompt_text": "Э́та экску́рсия зажгла́ во мне интере́с к исто́рии. Мне да́же захоте́лось самому́ стать исто́риком и́ли архео́логом.",
+      "answer_ru_stressed": "Э́та экску́рсия зажгла́ во мне интере́с к исто́рии. Мне да́же захоте́лось самому́ стать исто́риком и́ли архео́логом.",
+      "answer_zh": "这次参观点燃了我对历史的兴趣。我甚至想自己成为一名历史学家或考古学家。",
+      "grammar_note": "第 11 课主课文重点句 · 关注：未完成体/完成体副动词构成与句法作用，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u11_t1_16.mp3"
+    },
+    {
+      "id": "u11_rz_02",
+      "unit": 11,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 235,
+      "title": "课文俄译汉 2（主课文高频考点句）",
+      "prompt_text": "С приближе́нием четверга́ недово́льство моё возросло́, и до́ма я посе́товал на предстоя́щее ску́чное мероприя́тие.",
+      "answer_ru_stressed": "С приближе́нием четверга́ недово́льство моё возросло́, и до́ма я посе́товал на предстоя́щее ску́чное мероприя́тие.",
+      "answer_zh": "随着周四临近，我的不满与日俱增，在家里我也抱怨起即将到来的无聊活动。",
+      "grammar_note": "第 11 课主课文重点句 · 关注：未完成体/完成体副动词构成与句法作用，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u11_t1_09.mp3"
+    },
+    {
+      "id": "u11_rz_03",
+      "unit": 11,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 235,
+      "title": "课文俄译汉 3（主课文高频考点句）",
+      "prompt_text": "Экскурсово́д расска́зывал нам всё об экспона́тах: к како́му вре́мени они́ отно́сятся и для чего́ предназнача́лись.",
+      "answer_ru_stressed": "Экскурсово́д расска́зывал нам всё об экспона́тах: к како́му вре́мени они́ отно́сятся и для чего́ предназнача́лись.",
+      "answer_zh": "讲解员向我们讲述有关展品的一切：它们属于什么时代，以及作何用途。",
+      "grammar_note": "第 11 课主课文重点句 · 关注：未完成体/完成体副动词构成与句法作用，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u11_t1_12.mp3"
+    },
+    {
+      "id": "u11_rz_04",
+      "unit": 11,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 234,
+      "title": "课文俄译汉 4（主课文高频考点句）",
+      "prompt_text": "Е́сли роди́тели э́того не де́лают, то в шко́ле посеще́ние таки́х заведе́ний вхо́дит в образова́тельно-воспита́тельную програ́мму.",
+      "answer_ru_stressed": "Е́сли роди́тели э́того не де́лают, то в шко́ле посеще́ние таки́х заведе́ний вхо́дит в образова́тельно-воспита́тельную програ́мму.",
+      "answer_zh": "如果父母不这么做，那么在学校里参观这类文化机构也会纳入教育培养计划。",
+      "grammar_note": "第 11 课主课文重点句 · 关注：未完成体/完成体副动词构成与句法作用，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u11_t1_04.mp3"
+    },
+    {
+      "id": "u11_rz_05",
+      "unit": 11,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 235,
+      "title": "课文俄译汉 5（主课文高频考点句）",
+      "prompt_text": "Мы получи́ли разреше́ние походи́ть по за́лам самостоя́тельно. Я ходи́л из за́ла в зал, рассма́тривал экспона́ты, чита́л на́дписи.",
+      "answer_ru_stressed": "Мы получи́ли разреше́ние походи́ть по за́лам самостоя́тельно. Я ходи́л из за́ла в зал, рассма́тривал экспона́ты, чита́л на́дписи.",
+      "answer_zh": "我们得到了独自在展厅里参观的许可。我从一个展厅走到另一个展厅，仔细端详展品，阅读说明文字。",
+      "grammar_note": "第 11 课主课文重点句 · 关注：未完成体/完成体副动词构成与句法作用，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u11_t1_14.mp3"
+    },
+    {
+      "id": "u11_rz_06",
+      "unit": 11,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 235,
+      "title": "课文俄译汉 6（主课文高频考点句）",
+      "prompt_text": "Сейча́с в свобо́дное от заня́тий вре́мя я рабо́таю в моско́вских музе́ях экскурсово́дом в ка́честве волонтёра.",
+      "answer_ru_stressed": "Сейча́с в свобо́дное от заня́тий вре́мя я рабо́таю в моско́вских музе́ях экскурсово́дом в ка́честве волонтёра.",
+      "answer_zh": "现在在课余时间，我在莫斯科的博物馆里担任志愿讲解员。",
+      "grammar_note": "第 11 课主课文重点句 · 关注：未完成体/完成体副动词构成与句法作用，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u11_t1_18.mp3"
+    },
+    {
+      "id": "u11_rz_07",
+      "unit": 11,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 235,
+      "title": "课文俄译汉 7（主课文高频考点句）",
+      "prompt_text": "Мно́гие дре́вние предме́ты бы́ли на́йдены при археологи́ческих раско́пках. Э́то бы́ло поня́тно и интере́сно.",
+      "answer_ru_stressed": "Мно́гие дре́вние предме́ты бы́ли на́йдены при археологи́ческих раско́пках. Э́то бы́ло поня́тно и интере́сно.",
+      "answer_zh": "许多古代器物都是在考古发掘中发现的。这既通俗易懂，又饶有趣味。",
+      "grammar_note": "第 11 课主课文重点句 · 关注：未完成体/完成体副动词构成与句法作用，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u11_t1_13.mp3"
+    },
+    {
+      "id": "u11_rz_08",
+      "unit": 11,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 234,
+      "title": "课文俄译汉 8（主课文高频考点句）",
+      "prompt_text": "Ма́ло таки́х люде́й, кто хоть раз в жи́зни не посети́л бы музе́й, хотя́ бы потому́, что челове́к с де́тства приобща́ется к культу́ре.",
+      "answer_ru_stressed": "Ма́ло таки́х люде́й, кто хоть раз в жи́зни не посети́л бы музе́й, хотя́ бы потому́, что челове́к с де́тства приобща́ется к культу́ре.",
+      "answer_zh": "很少有人一生中连一次博物馆都没去过，至少因为人从小就会接触和融入文化。",
+      "grammar_note": "第 11 课主课文重点句 · 关注：未完成体/完成体副动词构成与句法作用，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u11_t1_03.mp3"
+    },
+    {
+      "id": "u11_rz_09",
+      "unit": 11,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 235,
+      "title": "课文俄译汉 9（主课文高频考点句）",
+      "prompt_text": "В нём устано́влено большо́е коли́чество па́мятников, мемориа́лов геро́ям и изве́стным де́ятелям Росси́и.",
+      "answer_ru_stressed": "В нём устано́влено большо́е коли́чество па́мятников, мемориа́лов геро́ям и изве́стным де́ятелям Росси́и.",
+      "answer_zh": "城市里矗立着大量纪念俄罗斯英雄和著名活动家的纪念碑和纪念建筑。",
+      "grammar_note": "第 11 课主课文重点句 · 关注：未完成体/完成体副动词构成与句法作用，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u11_t1_19.mp3"
+    },
+    {
+      "id": "u11_rz_10",
+      "unit": 11,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 234,
+      "title": "课文俄译汉 10（主课文高频考点句）",
+      "prompt_text": "Объявле́ние кла́ссного руководи́теля о том, что в сле́дующий четве́рг мы всем кла́ссом пойдём в Истори́ческий музе́й, не вы́звало у меня́ восто́рга.",
+      "answer_ru_stressed": "Объявле́ние кла́ссного руководи́теля о том, что в сле́дующий четве́рг мы всем кла́ссом пойдём в Истори́ческий музе́й, не вы́звало у меня́ восто́рга.",
+      "answer_zh": "班主任宣布下周四全班一起去历史博物馆，这并没有让我感到兴奋。",
+      "grammar_note": "第 11 课主课文重点句 · 关注：未完成体/完成体副动词构成与句法作用，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u11_t1_06.mp3"
+    },
+    {
+      "id": "u11_rz_11",
+      "unit": 11,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 234,
+      "title": "课文俄译汉 11（主课文高频考点句）",
+      "prompt_text": "Музе́и возни́кли в те времена́, когда́ у челове́чества и о́бщества появи́лась потре́бность огляну́ться наза́д, а та́кже потре́бность в самопозна́нии.",
+      "answer_ru_stressed": "Музе́и возни́кли в те времена́, когда́ у челове́чества и о́бщества появи́лась потре́бность огляну́ться наза́д, а та́кже потре́бность в самопозна́нии.",
+      "answer_zh": "博物馆诞生于人类与社会产生回顾过往以及自我认知需求的那个时代。",
+      "grammar_note": "第 11 课主课文重点句 · 关注：未完成体/完成体副动词构成与句法作用，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u11_t1_01.mp3"
+    },
+    {
+      "id": "u11_rz_12",
+      "unit": 11,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 235,
+      "title": "课文俄译汉 12（主课文高频考点句）",
+      "prompt_text": "Они́ откры́ли мне уника́льный истори́ческий мир и произвели́ незабыва́емые впечатле́ния.",
+      "answer_ru_stressed": "Они́ откры́ли мне уника́льный истори́ческий мир и произвели́ незабыва́емые впечатле́ния.",
+      "answer_zh": "它们为我打开了一个独特的历史世界，给我留下了难忘的印象。",
+      "grammar_note": "第 11 课主课文重点句 · 关注：未完成体/完成体副动词构成与句法作用，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u11_t1_17.mp3"
     },
     {
       "id": "u11_tr_lex_01",

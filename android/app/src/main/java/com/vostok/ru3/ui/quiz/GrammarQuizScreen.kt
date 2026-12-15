@@ -92,9 +92,9 @@ fun GrammarQuizScreen(
     callbacks: VostokUiCallbacks,
     modifier: Modifier = Modifier
 ) {
-    // 0 = 单词精讲, 1 = 连词成句, 2 = 汉译俄, 3 = 词形测验, 4 = 语法精要
+    // 0 = 基俄考题, 1 = 词形测验, 2 = 语法精要
     var modeIndex by rememberSaveable { mutableIntStateOf(0) }
-    val modeLabels = listOf("单词精讲", "连词成句", "汉译俄", "词形测验", "语法精要")
+    val modeLabels = listOf("基俄考题", "词形测验", "语法精要")
 
     Box(modifier = modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
         Column(
@@ -111,11 +111,6 @@ fun GrammarQuizScreen(
 
             SectionTabs(modeLabels, modeIndex) { idx ->
                 modeIndex = idx
-                when (idx) {
-                    0 -> callbacks.onSelectExamDrillType(ExamDrillType.WORD_DEEP_DIVE)
-                    1 -> callbacks.onSelectExamDrillType(ExamDrillType.SENTENCE_BUILDER)
-                    2 -> callbacks.onSelectExamDrillType(ExamDrillType.ZH_TO_RU)
-                }
             }
 
             AnimatedContent(
@@ -133,13 +128,12 @@ fun GrammarQuizScreen(
                 label = "quizModeTransition"
             ) { activeMode ->
                 when (activeMode) {
-                    in 0..2 -> ExamDrillsList(
-                        drills = examState.drills,
-                        drillType = examState.selectedType,
+                    0 -> ExamDrillsSection(
+                        examState = examState,
                         showStress = showStress,
                         callbacks = callbacks
                     )
-                    3 -> InflectionQuizBody(
+                    1 -> InflectionQuizBody(
                         state = state,
                         showStress = showStress,
                         callbacks = callbacks
@@ -152,6 +146,38 @@ fun GrammarQuizScreen(
                 }
             }
         }
+    }
+}
+
+@Composable
+private fun ExamDrillsSection(
+    examState: ExamDrillsUiState,
+    showStress: Boolean,
+    callbacks: VostokUiCallbacks
+) {
+    Column(
+        modifier = Modifier.fillMaxSize(),
+        verticalArrangement = Arrangement.spacedBy(8.dp)
+    ) {
+        LazyRow(
+            contentPadding = PaddingValues(horizontal = 18.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            items(ExamDrillType.entries) { type ->
+                EditorialPill(
+                    text = type.shortTabZh,
+                    selected = examState.selectedType == type,
+                    onClick = { callbacks.onSelectExamDrillType(type) }
+                )
+            }
+        }
+
+        ExamDrillsList(
+            drills = examState.drills,
+            drillType = examState.selectedType,
+            showStress = showStress,
+            callbacks = callbacks
+        )
     }
 }
 
@@ -187,13 +213,13 @@ private fun ExamDrillsList(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    text = "共 ${drills.size} 道${drillType.labelZh}",
+                    text = drillType.specZh,
                     style = MaterialTheme.typography.labelMedium,
                     fontFamily = FontFamily.Serif,
                     color = colors.primary
                 )
                 Text(
-                    text = "点击关联词可直达词形表",
+                    text = "共 ${drills.size} 题",
                     style = MaterialTheme.typography.labelSmall,
                     color = colors.onSurfaceVariant
                 )
@@ -203,7 +229,8 @@ private fun ExamDrillsList(
             HorizontalDivider(color = colors.outlineVariant)
             ExamDrillEntry(
                 drill = drill,
-                defaultExpanded = drillType == ExamDrillType.WORD_DEEP_DIVE,
+                drillType = drillType,
+                defaultExpanded = false,
                 showStress = showStress,
                 callbacks = callbacks
             )
@@ -216,12 +243,14 @@ private fun ExamDrillsList(
 @Composable
 private fun ExamDrillEntry(
     drill: ExamDrill,
+    drillType: ExamDrillType,
     defaultExpanded: Boolean,
     showStress: Boolean,
     callbacks: VostokUiCallbacks
 ) {
     var revealed by remember(drill.id) { mutableStateOf(defaultExpanded) }
     val colors = MaterialTheme.colorScheme
+    val hideAudioBeforeReveal = drillType == ExamDrillType.PHRASE_TRANSLATION
 
     Column(
         modifier = Modifier
@@ -234,7 +263,11 @@ private fun ExamDrillEntry(
             horizontalArrangement = Arrangement.SpaceBetween,
             verticalAlignment = Alignment.CenterVertically
         ) {
-            val sec = if (drill.section == "lexics") "词汇精讲" else "语法专项"
+            val sec = when (drill.section) {
+                "lexics" -> "词汇"
+                "text" -> "正文/课文"
+                else -> "语法"
+            }
             val pageStr = drill.pageNum?.let { " · p.$it" } ?: ""
             Text(
                 text = "УРОК ${drill.unit.toString().padStart(2, '0')} · $sec$pageStr",
@@ -242,12 +275,14 @@ private fun ExamDrillEntry(
                 fontFamily = FontFamily.Serif,
                 color = colors.primary
             )
-            IconButton(onClick = { callbacks.onPlayAudio(drill.audioPath) }) {
-                Icon(
-                    imageVector = Icons.AutoMirrored.Filled.VolumeUp,
-                    contentDescription = "播放例句音频",
-                    tint = colors.primary
-                )
+            if (!hideAudioBeforeReveal) {
+                IconButton(onClick = { callbacks.onPlayAudio(drill.audioPath) }) {
+                    Icon(
+                        imageVector = Icons.AutoMirrored.Filled.VolumeUp,
+                        contentDescription = "播放音频",
+                        tint = colors.primary
+                    )
+                }
             }
         }
 
@@ -264,6 +299,11 @@ private fun ExamDrillEntry(
             showStress = showStress
         )
 
+        val revealLabel = when (drillType) {
+            ExamDrillType.RU_TO_ZH -> if (revealed) "收起参考译文与考点" else "核对参考译文与考点"
+            ExamDrillType.PHRASE_TRANSLATION -> if (revealed) "收起俄语短语与重音" else "核对俄语短语与重音"
+            else -> if (revealed) "收起标准答案与解析" else "核对标准答案与重音"
+        }
         OutlinedButton(
             onClick = { revealed = !revealed },
             shape = RoundedCornerShape(3.dp),
@@ -275,7 +315,7 @@ private fun ExamDrillEntry(
                 contentDescription = null
             )
             Spacer(modifier = Modifier.width(6.dp))
-            Text(if (revealed) "收起标准答案与解析" else "核对标准答案与重音")
+            Text(revealLabel)
         }
 
         AnimatedVisibility(
@@ -291,16 +331,40 @@ private fun ExamDrillEntry(
                     background = VostokColors.SuccessContainer.copy(alpha = 0.72f),
                     ruleColor = VostokColors.SuccessSage
                 ) {
-                    StressedRussianText(
-                        text = drill.answerRuStressed,
-                        style = MaterialTheme.typography.titleMedium.copy(fontFamily = FontFamily.Serif),
-                        showStress = showStress
-                    )
-                    Text(
-                        text = drill.answerZh,
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = colors.onSurfaceVariant
-                    )
+                    if (drillType == ExamDrillType.RU_TO_ZH) {
+                        Text(
+                            text = drill.answerZh,
+                            style = MaterialTheme.typography.titleMedium,
+                            color = colors.onSurface
+                        )
+                    } else {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            StressedRussianText(
+                                text = drill.answerRuStressed,
+                                style = MaterialTheme.typography.titleMedium.copy(fontFamily = FontFamily.Serif),
+                                showStress = showStress,
+                                modifier = Modifier.weight(1f)
+                            )
+                            if (hideAudioBeforeReveal) {
+                                IconButton(onClick = { callbacks.onPlayAudio(drill.audioPath) }) {
+                                    Icon(
+                                        imageVector = Icons.AutoMirrored.Filled.VolumeUp,
+                                        contentDescription = "播放短语音频",
+                                        tint = colors.primary
+                                    )
+                                }
+                            }
+                        }
+                        Text(
+                            text = drill.answerZh,
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = colors.onSurfaceVariant
+                        )
+                    }
                 }
 
                 if (!drill.grammarNote.isNullOrBlank()) {

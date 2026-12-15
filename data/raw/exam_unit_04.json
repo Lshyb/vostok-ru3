@@ -2,111 +2,505 @@
   "unit_number": 4,
   "drills": [
     {
-      "id": "u04_dd_posetit",
+      "id": "u04_pt_001",
       "unit": 4,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 72,
-      "title": "单词精讲：посеща́ть – посети́ть",
-      "prompt_text": "辨析 посеща́ть – посети́ть 的搭配对象与体用法（Зада́ние 4）",
-      "answer_ru_stressed": "посеща́ть – посети́ть знако́мого / родны́х / друзе́й; больно́го; музе́й / вы́ставку / истори́ческие места́; (то́лько в несоверше́нном ви́де) посеща́ть вече́рнюю шко́лу / университе́т.",
-      "answer_zh": "拜访熟人/亲人/朋友；探望病人；参观博物馆/展览/历史名胜；（仅未完成体）上夜校/上大学。",
-      "grammar_note": "及物动词（支配第四格 кого-что）。表示经常性就学、上课（вече́рнюю шко́лу, университе́т）时只能用未完成体 посеща́ть。",
+      "page_num": null,
+      "title": "积极短语翻译 1（对话 · 课件第38页）",
+      "prompt_text": "旅行社，旅游公司",
+      "answer_ru_stressed": "туристи́ческая фи́рма",
+      "answer_zh": "旅行社，旅游公司",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u04_poseshchat_verb",
-        "u04_posetit_verb"
+        "u04_turist_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u04_ap_001.mp3"
     },
     {
-      "id": "u04_dd_osmotret",
+      "id": "u04_pt_002",
       "unit": 4,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 72,
-      "title": "单词精讲：осма́тривать – осмотре́ть",
-      "prompt_text": "辨析 осма́тривать – осмотре́ть 的语义与常见搭配（Зада́ние 4）",
-      "answer_ru_stressed": "осма́тривать – осмотре́ть кого́ с головы́ до ног / моде́ль со всех сторо́н; вы́ставку / го́род / достопримеча́тельности; больно́го / ра́ну.",
-      "answer_zh": "从头到脚打量某人 / 从各个角度审视模型；参观游览展览 / 城市 / 名胜古迹；检查病人 / 伤口。",
-      "grammar_note": "强调仔细地、从头到尾地查看或游览（посеща́ть 侧重“去某地/造访”，осма́тривать 侧重“细看、游览全貌、检查”）。",
+      "page_num": null,
+      "title": "积极短语翻译 2（对话 · 课件第38页）",
+      "prompt_text": "为期两周的旅行",
+      "answer_ru_stressed": "тур на две неде́ли",
+      "answer_zh": "为期两周的旅行",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u04_osmatrivat_verb",
-        "u04_osmotret_verb"
+        "u04_tur_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u04_ap_002.mp3"
     },
     {
-      "id": "u04_dd_napomnit_1",
+      "id": "u04_pt_003",
       "unit": 4,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 78,
-      "title": "单词精讲：напомина́ть – напо́мнить（提醒）",
-      "prompt_text": "掌握 напомина́ть – напо́мнить（кому́ о ком-чём）的提醒义项与例句（Зада́ние 11）",
-      "answer_ru_stressed": "1. Не забу́дьте напо́мнить ребя́там о собра́нии! 2. Сно́ва пришло́сь напомина́ть ему́, что мы с ним хоти́м встре́титься. 3. Здесь я хочу́ напо́мнить чита́телям о том, что бы́ло расска́зано в одно́й из предыду́щих глав.",
-      "answer_zh": "1. 别忘了提醒同学们开会！ 2. 只好再次提醒他，我们想和他见个面。 3. 在此我想让读者回想起前面某一章中讲过的内容。",
-      "grammar_note": "支配第三格 + о 第六格：напомина́ть – напо́мнить кому́ о ком-чём（或接带 что 的说明从句）。",
+      "page_num": null,
+      "title": "积极短语翻译 3（对话 · 课件第38页）",
+      "prompt_text": "住宾馆",
+      "answer_ru_stressed": "остана́вливаться/останови́ться в гости́нице",
+      "answer_zh": "住宾馆",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u04_napominat_verb",
-        "u04_napomnit_verb"
+        "u04_v_tom_chisle_phrase"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u04_ap_003.mp3"
     },
     {
-      "id": "u04_dd_napomnit_2",
+      "id": "u04_pt_004",
       "unit": 4,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 78,
-      "title": "单词精讲：напомина́ть（与……相似）",
-      "prompt_text": "掌握 напомина́ть（что，仅未完成体）表示“与……相似、令人联想到”的用法（Зада́ние 11）",
-      "answer_ru_stressed": "1. И всё ста́ло напомина́ть волше́бную ска́зку. 2. Заседа́ния всё бо́льше ста́ли напомина́ть суде́бный проце́сс. 3. Издалека́ го́род напомина́ет ска́зочный за́мок.",
-      "answer_zh": "1. 一切都变得宛如童话般。 2. 会议越来越像法庭审理。 3. 远远望去，这座城市仿佛童话里的城堡。",
-      "grammar_note": "表示“与……相似、像……”时只能使用未完成体 напомина́ть，直接支配第四格（что / кого-что）。",
+      "page_num": null,
+      "title": "积极短语翻译 4（对话 · 课件第38页）",
+      "prompt_text": "五星级酒店",
+      "answer_ru_stressed": "гости́ница – 5 звёзд",
+      "answer_zh": "五星级酒店",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u04_napominat_verb",
-        "u04_skazochnyi_adj"
+        "u04_zvezda_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u04_ap_004.mp3"
     },
     {
-      "id": "u04_dd_izvestnyi",
+      "id": "u04_pt_005",
       "unit": 4,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 78,
-      "title": "单词精讲：изве́стный",
-      "prompt_text": "掌握 изве́стный（кому́-чему́; кем-чем）的接格关系与例句（Зада́ние 11）",
-      "answer_ru_stressed": "1. В Нанки́не нахо́дится изве́стная всей стране́ обсервато́рия. 2. Наш наро́д с дре́вних времён изве́стен свои́м трудолю́бием. 3. Среди́ друзе́й Пётр Васи́льевич изве́стен как люби́тель хоро́шей ку́хни. 4. Неда́ром у́тка по-пеки́нски изве́стна как одно́ из са́мых вку́сных блюд кита́йской ку́хни. 5. Ми́ша был изве́стен всем учителя́м тем, что постоя́нно опа́здывал на уро́ки.",
-      "answer_zh": "1. 南京有一座全国闻名的天文台。 2. 我们民族自古以来就以勤劳著称。 3. 在朋友中间，彼得·瓦西里耶维奇素以美食爱好者闻名。 4. 难怪北京烤鸭被公认为中国菜最美味的佳肴之一。 5. 米沙在所有老师那里都以经常上课迟到而出了名。",
-      "grammar_note": "常见接格：изве́стен кому́-чему́（为……所知，第三格）；изве́стен кем-чем（以……著名，第五格）；изве́стен как кто-что（作为……而闻名）。",
+      "page_num": null,
+      "title": "积极短语翻译 5（对话 · 课件第38页）",
+      "prompt_text": "美容院",
+      "answer_ru_stressed": "сало́н красоты́",
+      "answer_zh": "美容院",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u04_izvestnyi_adj"
+        "u04_salon_krasoty_phrase"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u04_ap_005.mp3"
     },
     {
-      "id": "u04_dd_polzovatsya",
+      "id": "u04_pt_006",
       "unit": 4,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 78,
-      "title": "单词精讲：испо́льзоваться 与 по́льзоваться",
-      "prompt_text": "辨析 испо́льзоваться（被使用）与 по́льзоваться（使用/享有）的语义与格支配（Зада́ние 12）",
-      "answer_ru_stressed": "испо́льзоваться (для чего́) — э́та ко́мната испо́льзуется для хране́ния проду́ктов; по́льзоваться (чем) — кита́йцы по́льзуются па́лочками; писа́тель по́льзуется большо́й популя́рностью.",
-      "answer_zh": "испо́льзоваться 表示“（某物）被使用/用来……”（如：这间屋子用来存放食品）；по́льзоваться 支配第五格，表示“使用（工具）”或“享有（欢迎/声誉）”（如：中国人用筷子；作家深受喜爱）。",
-      "grammar_note": "主语是人且主动使用某物或享有某声誉时用 по́льзоваться + 第五格；主语是物且表被利用/被采用时用 испо́льзоваться。",
+      "page_num": null,
+      "title": "积极短语翻译 6（对话 · 课件第38页）",
+      "prompt_text": "高铁票",
+      "answer_ru_stressed": "биле́т на высокоскоростно́й по́езд",
+      "answer_zh": "高铁票",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u04_ispolzovatsya_verb",
-        "u04_polzovatsya_verb",
-        "u04_populyarnyi_adj"
+        "u04_vysokoskorostnoi_adj"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u04_ap_006.mp3"
+    },
+    {
+      "id": "u04_pt_007",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 7（对话 · 课件第38页）",
+      "prompt_text": "详细的计划",
+      "answer_ru_stressed": "подро́бная програ́мма",
+      "answer_zh": "详细的计划",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u04_programma_noun"
+      ],
+      "audio_path": "audio/phrases/u04_ap_007.mp3"
+    },
+    {
+      "id": "u04_pt_008",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 8（对话 · 课件第38页）",
+      "prompt_text": "沿伏尔加河旅行",
+      "answer_ru_stressed": "проплы́ть по Во́лге",
+      "answer_zh": "沿伏尔加河旅行",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u04_proplyt_verb"
+      ],
+      "audio_path": "audio/phrases/u04_ap_008.mp3"
+    },
+    {
+      "id": "u04_pt_009",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 9（对话 · 课件第38页）",
+      "prompt_text": "画廊",
+      "answer_ru_stressed": "карти́нная галере́я",
+      "answer_zh": "画廊",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u04_galereya_noun"
+      ],
+      "audio_path": "audio/phrases/u04_ap_009.mp3"
+    },
+    {
+      "id": "u04_pt_010",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 10（对话 · 课件第38页）",
+      "prompt_text": "历史名胜古迹",
+      "answer_ru_stressed": "истори́ческие достопримеча́тельности",
+      "answer_zh": "历史名胜古迹",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u04_dostoprimechatelnost_noun"
+      ],
+      "audio_path": "audio/phrases/u04_ap_010.mp3"
+    },
+    {
+      "id": "u04_pt_011",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 11（对话 · 课件第38页）",
+      "prompt_text": "更喜欢大自然",
+      "answer_ru_stressed": "предпочита́ть приро́ду",
+      "answer_zh": "更喜欢大自然",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u04_predpochitat_verb"
+      ],
+      "audio_path": "audio/phrases/u04_ap_011.mp3"
+    },
+    {
+      "id": "u04_pt_012",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 12（课文 · 课件第73页）",
+      "prompt_text": "欧洲最美城市之一",
+      "answer_ru_stressed": "оди́н из са́мых краси́вых городо́в в Евро́пе",
+      "answer_zh": "欧洲最美城市之一",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_v_tom_chisle_phrase"
+      ],
+      "audio_path": "audio/phrases/u04_ap_012.mp3"
+    },
+    {
+      "id": "u04_pt_013",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 13（课文 · 课件第73页）",
+      "prompt_text": "位于涅瓦河畔",
+      "answer_ru_stressed": "находи́ться на реке́ Неве́",
+      "answer_zh": "位于涅瓦河畔",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_neva_noun"
+      ],
+      "audio_path": "audio/phrases/u04_ap_013.mp3"
+    },
+    {
+      "id": "u04_pt_014",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 14（课文 · 课件第73页）",
+      "prompt_text": "来自世界各地的游客",
+      "answer_ru_stressed": "тури́сты со всего́ ми́ра",
+      "answer_zh": "来自世界各地的游客",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_turist_noun"
+      ],
+      "audio_path": "audio/phrases/u04_ap_014.mp3"
+    },
+    {
+      "id": "u04_pt_015",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 15（课文 · 课件第73页）",
+      "prompt_text": "有趣迷人的地方",
+      "answer_ru_stressed": "интере́сное и привлека́тельное ме́сто",
+      "answer_zh": "有趣迷人的地方",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_privlekatelnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u04_ap_015.mp3"
+    },
+    {
+      "id": "u04_pt_016",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 16（课文 · 课件第73页）",
+      "prompt_text": "独特的氛围",
+      "answer_ru_stressed": "неповтори́мая атмосфе́ра",
+      "answer_zh": "独特的氛围",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_atmosfera_noun"
+      ],
+      "audio_path": "audio/phrases/u04_ap_016.mp3"
+    },
+    {
+      "id": "u04_pt_017",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 17（课文 · 课件第73页）",
+      "prompt_text": "全年",
+      "answer_ru_stressed": "кру́глый год",
+      "answer_zh": "全年",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_agent_noun"
+      ],
+      "audio_path": "audio/phrases/u04_ap_017.mp3"
+    },
+    {
+      "id": "u04_pt_018",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 18（课文 · 课件第73页）",
+      "prompt_text": "白夜",
+      "answer_ru_stressed": "бе́лые но́чи",
+      "answer_zh": "白夜",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_turisticheskii_adj"
+      ],
+      "audio_path": "audio/phrases/u04_ap_018.mp3"
+    },
+    {
+      "id": "u04_pt_019",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 19（课文 · 课件第73页）",
+      "prompt_text": "雪景",
+      "answer_ru_stressed": "пейза́ж под сне́гом",
+      "answer_zh": "雪景",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_predlozhenie_noun"
+      ],
+      "audio_path": "audio/phrases/u04_ap_019.mp3"
+    },
+    {
+      "id": "u04_pt_020",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 20（课文 · 课件第73页）",
+      "prompt_text": "历史和文化遗迹",
+      "answer_ru_stressed": "па́мятники исто́рии и культу́ры",
+      "answer_zh": "历史和文化遗迹",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_semidnevnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u04_ap_020.mp3"
+    },
+    {
+      "id": "u04_pt_021",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 21（课文 · 课件第73页）",
+      "prompt_text": "文化遗产",
+      "answer_ru_stressed": "культу́рное насле́дие",
+      "answer_zh": "文化遗产",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_nasledie_noun"
+      ],
+      "audio_path": "audio/phrases/u04_ap_021.mp3"
+    },
+    {
+      "id": "u04_pt_022",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 22（课文 · 课件第73页）",
+      "prompt_text": "城市风貌",
+      "answer_ru_stressed": "о́блик го́рода",
+      "answer_zh": "城市风貌",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_oblik_noun"
+      ],
+      "audio_path": "audio/phrases/u04_ap_022.mp3"
+    },
+    {
+      "id": "u04_pt_023",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 23（课文 · 课件第74页）",
+      "prompt_text": "宽阔的街道",
+      "answer_ru_stressed": "широ́кие у́лицы",
+      "answer_zh": "宽阔的街道",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_shiroko_adv"
+      ],
+      "audio_path": "audio/phrases/u04_ap_023.mp3"
+    },
+    {
+      "id": "u04_pt_024",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 24（课文 · 课件第74页）",
+      "prompt_text": "和谐的结合",
+      "answer_ru_stressed": "гармони́чное сочета́ние",
+      "answer_zh": "和谐的结合",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_sochetanie_noun"
+      ],
+      "audio_path": "audio/phrases/u04_ap_024.mp3"
+    },
+    {
+      "id": "u04_pt_025",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 25（课文 · 课件第74页）",
+      "prompt_text": "不同时代和风格的建筑",
+      "answer_ru_stressed": "архитекту́ры ра́зных эпо́х и сти́лей",
+      "answer_zh": "不同时代和风格的建筑",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_arkhitektura_noun"
+      ],
+      "audio_path": "audio/phrases/u04_ap_025.mp3"
+    },
+    {
+      "id": "u04_pt_026",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 26（课文 · 课件第74页）",
+      "prompt_text": "浪漫风貌",
+      "answer_ru_stressed": "романти́ческий о́блик",
+      "answer_zh": "浪漫风貌",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_romanticheskii_adj"
+      ],
+      "audio_path": "audio/phrases/u04_ap_026.mp3"
+    },
+    {
+      "id": "u04_pt_027",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 27（课文 · 课件第74页）",
+      "prompt_text": "旅游路线",
+      "answer_ru_stressed": "туристи́ческий маршру́т",
+      "answer_zh": "旅游路线",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_marshrut_noun"
+      ],
+      "audio_path": "audio/phrases/u04_ap_027.mp3"
+    },
+    {
+      "id": "u04_pt_028",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 28（课文 · 课件第74页）",
+      "prompt_text": "各种各样的联欢节",
+      "answer_ru_stressed": "разнообра́зные фестива́ли",
+      "answer_zh": "各种各样的联欢节",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_desyatidnevnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u04_ap_028.mp3"
+    },
+    {
+      "id": "u04_pt_029",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 29（课文 · 课件第74页）",
+      "prompt_text": "民间游园会",
+      "answer_ru_stressed": "наро́дные гуля́нья",
+      "answer_zh": "民间游园会",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_narodnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u04_ap_029.mp3"
+    },
+    {
+      "id": "u04_pt_030",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 30（课文 · 课件第74页）",
+      "prompt_text": "广泛应用",
+      "answer_ru_stressed": "широко́ испо́льзоваться",
+      "answer_zh": "广泛应用",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_ispolzovatsya_verb"
+      ],
+      "audio_path": "audio/phrases/u04_ap_030.mp3"
+    },
+    {
+      "id": "u04_pt_031",
+      "unit": 4,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 31（课文 · 课件第74页）",
+      "prompt_text": "在…中广受欢迎",
+      "answer_ru_stressed": "по́льзоваться осо́бой популя́рностью у кого́",
+      "answer_zh": "在…中广受欢迎",
+      "grammar_note": "出自第 4 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u04_polzovatsya_verb"
+      ],
+      "audio_path": "audio/phrases/u04_ap_031.mp3"
     },
     {
       "id": "u04_sb_lex10_01",
       "unit": 4,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 77,
       "title": "句型组句（填空与变格）10.1",
@@ -122,7 +516,7 @@
     {
       "id": "u04_sb_lex10_02",
       "unit": 4,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 77,
       "title": "句型组句（填空与变格）10.2",
@@ -138,7 +532,7 @@
     {
       "id": "u04_sb_lex10_03",
       "unit": 4,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 77,
       "title": "句型组句（填空与变格）10.3",
@@ -155,7 +549,7 @@
     {
       "id": "u04_sb_lex10_04",
       "unit": 4,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 77,
       "title": "句型组句（填空与变格）10.4",
@@ -169,7 +563,7 @@
     {
       "id": "u04_sb_lex10_05",
       "unit": 4,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 77,
       "title": "句型组句（填空与变格）10.5",
@@ -185,7 +579,7 @@
     {
       "id": "u04_sb_lex10_06",
       "unit": 4,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 77,
       "title": "句型组句（填空与变格）10.6",
@@ -199,7 +593,7 @@
     {
       "id": "u04_sb_lex10_07",
       "unit": 4,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 78,
       "title": "句型组句（填空与变格）10.7",
@@ -211,6 +605,204 @@
         "u04_dannye_noun",
         "u04_kolichestvo_noun",
         "u04_turist_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u04_sb_gr08_01",
+      "unit": 4,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 86,
+      "title": "不定代词格形填空 8.1",
+      "prompt_text": "用带 -то, -нибу́дь 或 ко́е- 的不定代词填空（必要时加前置词）：Я нашёл в аудито́рии ___ (чей) уче́бник.",
+      "answer_ru_stressed": "Я нашёл в аудито́рии че́й-то уче́бник.",
+      "answer_zh": "我在教室里捡到了不知谁的课本。",
+      "grammar_note": "陈述句中表示客观存在但不确定归属，用 че́й-то。",
+      "linked_word_ids": [
+        "u04_chei_to_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u04_sb_gr08_02",
+      "unit": 4,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 86,
+      "title": "不定代词格形填空 8.2",
+      "prompt_text": "用带 -то, -нибу́дь 或 ко́е- 的不定代词填空（必要时加前置词）：Е́сли ___ (кто) ну́жен э́тот журна́л, возьми́те его́.",
+      "answer_ru_stressed": "Е́сли кому́-нибу́дь ну́жен э́тот журна́л, возьми́те его́.",
+      "answer_zh": "如果谁需要这本杂志，就拿去吧。",
+      "grammar_note": "条件句中泛指任何人，用第三格 кому́-нибу́дь。",
+      "linked_word_ids": [
+        "u04_kto_nibud_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u04_sb_gr08_03",
+      "unit": 4,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 86,
+      "title": "不定代词格形填空 8.3",
+      "prompt_text": "用带 -то, -нибу́дь 或 ко́е- 的不定代词填空（必要时加前置词）：Мне на́до ещё поду́мать ___ (како́й) вопро́сами.",
+      "answer_ru_stressed": "Мне на́до ещё поду́мать ко́е над каки́ми вопро́сами.",
+      "answer_zh": "我还需要再考虑一下某些问题。",
+      "grammar_note": "поду́мать над чем（第五格）；带 ко́е- 的代词与前置词连用时，前置词一般置于 ко́е- 与疑问代词之间（ко́е над каки́ми вопро́сами）。",
+      "linked_word_ids": [
+        "u04_koe_kakoi_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u04_sb_gr08_04",
+      "unit": 4,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 86,
+      "title": "不定代词格形填空 8.4",
+      "prompt_text": "用带 -то, -нибу́дь 或 ко́е- 的不定代词填空（必要时加前置词）：Извини́, я оста́влю тебя́ на мину́ту, мне на́до ___ (кто) поговори́ть.",
+      "answer_ru_stressed": "Извини́, я оста́влю тебя́ на мину́ту, мне на́до ко́е с кем поговори́ть.",
+      "answer_zh": "抱歉，我失陪一下，我得和某个人谈谈。",
+      "grammar_note": "说话人确知对象但不便明说，用 ко́е-кто；与前置词 с 连用时前置词放在中间：ко́е с кем。",
+      "linked_word_ids": [
+        "u04_koe_kto_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u04_sb_gr08_05",
+      "unit": 4,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 86,
+      "title": "不定代词格形填空 8.5",
+      "prompt_text": "用带 -то, -нибу́дь 或 ко́е- 的不定代词填空（必要时加前置词）：По-мо́ему, у него́ бы́ли ___ (како́й) пробле́мы с ви́зой.",
+      "answer_ru_stressed": "По-мо́ему, у него́ бы́ли каки́е-то пробле́мы с ви́зой.",
+      "answer_zh": "依我看，他的签证出了点什么问题。",
+      "grammar_note": "推测已发生的事实但不清楚具体情况，用复数 каки́е-то。",
+      "linked_word_ids": [
+        "u04_kakoi_to_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u04_sb_gr08_06",
+      "unit": 4,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 86,
+      "title": "不定代词格形填空 8.6",
+      "prompt_text": "用带 -то, -нибу́дь 或 ко́е- 的不定代词填空（必要时加前置词）：Дава́й споём ___ (что). Ну, кака́я у вас люби́мая пе́сня?",
+      "answer_ru_stressed": "Дава́й споём что́-нибу́дь. Ну, кака́я у вас люби́мая пе́сня?",
+      "answer_zh": "咱们随便唱首歌吧。对了，您最喜欢哪首歌？",
+      "grammar_note": "祈使句表示提议、尚未确定唱哪首，用 что́-нибу́дь。",
+      "linked_word_ids": [
+        "u04_chto_nibud_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u04_dd_posetit",
+      "unit": 4,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 72,
+      "title": "单词精讲：посеща́ть – посети́ть",
+      "prompt_text": "辨析 посеща́ть – посети́ть 的搭配对象与体用法（Зада́ние 4）",
+      "answer_ru_stressed": "посеща́ть – посети́ть знако́мого / родны́х / друзе́й; больно́го; музе́й / вы́ставку / истори́ческие места́; (то́лько в несоверше́нном ви́де) посеща́ть вече́рнюю шко́лу / университе́т.",
+      "answer_zh": "拜访熟人/亲人/朋友；探望病人；参观博物馆/展览/历史名胜；（仅未完成体）上夜校/上大学。",
+      "grammar_note": "及物动词（支配第四格 кого-что）。表示经常性就学、上课（вече́рнюю шко́лу, университе́т）时只能用未完成体 посеща́ть。",
+      "linked_word_ids": [
+        "u04_poseshchat_verb",
+        "u04_posetit_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u04_dd_osmotret",
+      "unit": 4,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 72,
+      "title": "单词精讲：осма́тривать – осмотре́ть",
+      "prompt_text": "辨析 осма́тривать – осмотре́ть 的语义与常见搭配（Зада́ние 4）",
+      "answer_ru_stressed": "осма́тривать – осмотре́ть кого́ с головы́ до ног / моде́ль со всех сторо́н; вы́ставку / го́род / достопримеча́тельности; больно́го / ра́ну.",
+      "answer_zh": "从头到脚打量某人 / 从各个角度审视模型；参观游览展览 / 城市 / 名胜古迹；检查病人 / 伤口。",
+      "grammar_note": "强调仔细地、从头到尾地查看或游览（посеща́ть 侧重“去某地/造访”，осма́тривать 侧重“细看、游览全貌、检查”）。",
+      "linked_word_ids": [
+        "u04_osmatrivat_verb",
+        "u04_osmotret_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u04_dd_napomnit_1",
+      "unit": 4,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 78,
+      "title": "单词精讲：напомина́ть – напо́мнить（提醒）",
+      "prompt_text": "掌握 напомина́ть – напо́мнить（кому́ о ком-чём）的提醒义项与例句（Зада́ние 11）",
+      "answer_ru_stressed": "1. Не забу́дьте напо́мнить ребя́там о собра́нии! 2. Сно́ва пришло́сь напомина́ть ему́, что мы с ним хоти́м встре́титься. 3. Здесь я хочу́ напо́мнить чита́телям о том, что бы́ло расска́зано в одно́й из предыду́щих глав.",
+      "answer_zh": "1. 别忘了提醒同学们开会！ 2. 只好再次提醒他，我们想和他见个面。 3. 在此我想让读者回想起前面某一章中讲过的内容。",
+      "grammar_note": "支配第三格 + о 第六格：напомина́ть – напо́мнить кому́ о ком-чём（或接带 что 的说明从句）。",
+      "linked_word_ids": [
+        "u04_napominat_verb",
+        "u04_napomnit_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u04_dd_napomnit_2",
+      "unit": 4,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 78,
+      "title": "单词精讲：напомина́ть（与……相似）",
+      "prompt_text": "掌握 напомина́ть（что，仅未完成体）表示“与……相似、令人联想到”的用法（Зада́ние 11）",
+      "answer_ru_stressed": "1. И всё ста́ло напомина́ть волше́бную ска́зку. 2. Заседа́ния всё бо́льше ста́ли напомина́ть суде́бный проце́сс. 3. Издалека́ го́род напомина́ет ска́зочный за́мок.",
+      "answer_zh": "1. 一切都变得宛如童话般。 2. 会议越来越像法庭审理。 3. 远远望去，这座城市仿佛童话里的城堡。",
+      "grammar_note": "表示“与……相似、像……”时只能使用未完成体 напомина́ть，直接支配第四格（что / кого-что）。",
+      "linked_word_ids": [
+        "u04_napominat_verb",
+        "u04_skazochnyi_adj"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u04_dd_izvestnyi",
+      "unit": 4,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 78,
+      "title": "单词精讲：изве́стный",
+      "prompt_text": "掌握 изве́стный（кому́-чему́; кем-чем）的接格关系与例句（Зада́ние 11）",
+      "answer_ru_stressed": "1. В Нанки́не нахо́дится изве́стная всей стране́ обсервато́рия. 2. Наш наро́д с дре́вних времён изве́стен свои́м трудолю́бием. 3. Среди́ друзе́й Пётр Васи́льевич изве́стен как люби́тель хоро́шей ку́хни. 4. Неда́ром у́тка по-пеки́нски изве́стна как одно́ из са́мых вку́сных блюд кита́йской ку́хни. 5. Ми́ша был изве́стен всем учителя́м тем, что постоя́нно опа́здывал на уро́ки.",
+      "answer_zh": "1. 南京有一座全国闻名的天文台。 2. 我们民族自古以来就以勤劳著称。 3. 在朋友中间，彼得·瓦西里耶维奇素以美食爱好者闻名。 4. 难怪北京烤鸭被公认为中国菜最美味的佳肴之一。 5. 米沙在所有老师那里都以经常上课迟到而出了名。",
+      "grammar_note": "常见接格：изве́стен кому́-чему́（为……所知，第三格）；изве́стен кем-чем（以……著名，第五格）；изве́стен как кто-что（作为……而闻名）。",
+      "linked_word_ids": [
+        "u04_izvestnyi_adj"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u04_dd_polzovatsya",
+      "unit": 4,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 78,
+      "title": "单词精讲：испо́льзоваться 与 по́льзоваться",
+      "prompt_text": "辨析 испо́льзоваться（被使用）与 по́льзоваться（使用/享有）的语义与格支配（Зада́ние 12）",
+      "answer_ru_stressed": "испо́льзоваться (для чего́) — э́та ко́мната испо́льзуется для хране́ния проду́ктов; по́льзоваться (чем) — кита́йцы по́льзуются па́лочками; писа́тель по́льзуется большо́й популя́рностью.",
+      "answer_zh": "испо́льзоваться 表示“（某物）被使用/用来……”（如：这间屋子用来存放食品）；по́льзоваться 支配第五格，表示“使用（工具）”或“享有（欢迎/声誉）”（如：中国人用筷子；作家深受喜爱）。",
+      "grammar_note": "主语是人且主动使用某物或享有某声誉时用 по́льзоваться + 第五格；主语是物且表被利用/被采用时用 испо́льзоваться。",
+      "linked_word_ids": [
+        "u04_ispolzovatsya_verb",
+        "u04_polzovatsya_verb",
+        "u04_populyarnyi_adj"
       ],
       "audio_path": null
     },
@@ -307,102 +899,6 @@
       "grammar_note": "кто́-то + 过去时阳性单数（откры́л）。",
       "linked_word_ids": [
         "u04_kto_to_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr08_01",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 86,
-      "title": "不定代词格形填空 8.1",
-      "prompt_text": "用带 -то, -нибу́дь 或 ко́е- 的不定代词填空（必要时加前置词）：Я нашёл в аудито́рии ___ (чей) уче́бник.",
-      "answer_ru_stressed": "Я нашёл в аудито́рии че́й-то уче́бник.",
-      "answer_zh": "我在教室里捡到了不知谁的课本。",
-      "grammar_note": "陈述句中表示客观存在但不确定归属，用 че́й-то。",
-      "linked_word_ids": [
-        "u04_chei_to_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr08_02",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 86,
-      "title": "不定代词格形填空 8.2",
-      "prompt_text": "用带 -то, -нибу́дь 或 ко́е- 的不定代词填空（必要时加前置词）：Е́сли ___ (кто) ну́жен э́тот журна́л, возьми́те его́.",
-      "answer_ru_stressed": "Е́сли кому́-нибу́дь ну́жен э́тот журна́л, возьми́те его́.",
-      "answer_zh": "如果谁需要这本杂志，就拿去吧。",
-      "grammar_note": "条件句中泛指任何人，用第三格 кому́-нибу́дь。",
-      "linked_word_ids": [
-        "u04_kto_nibud_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr08_03",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 86,
-      "title": "不定代词格形填空 8.3",
-      "prompt_text": "用带 -то, -нибу́дь 或 ко́е- 的不定代词填空（必要时加前置词）：Мне на́до ещё поду́мать ___ (како́й) вопро́сами.",
-      "answer_ru_stressed": "Мне на́до ещё поду́мать ко́е над каки́ми вопро́сами.",
-      "answer_zh": "我还需要再考虑一下某些问题。",
-      "grammar_note": "поду́мать над чем（第五格）；带 ко́е- 的代词与前置词连用时，前置词一般置于 ко́е- 与疑问代词之间（ко́е над каки́ми вопро́сами）。",
-      "linked_word_ids": [
-        "u04_koe_kakoi_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr08_04",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 86,
-      "title": "不定代词格形填空 8.4",
-      "prompt_text": "用带 -то, -нибу́дь 或 ко́е- 的不定代词填空（必要时加前置词）：Извини́, я оста́влю тебя́ на мину́ту, мне на́до ___ (кто) поговори́ть.",
-      "answer_ru_stressed": "Извини́, я оста́влю тебя́ на мину́ту, мне на́до ко́е с кем поговори́ть.",
-      "answer_zh": "抱歉，我失陪一下，我得和某个人谈谈。",
-      "grammar_note": "说话人确知对象但不便明说，用 ко́е-кто；与前置词 с 连用时前置词放在中间：ко́е с кем。",
-      "linked_word_ids": [
-        "u04_koe_kto_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr08_05",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 86,
-      "title": "不定代词格形填空 8.5",
-      "prompt_text": "用带 -то, -нибу́дь 或 ко́е- 的不定代词填空（必要时加前置词）：По-мо́ему, у него́ бы́ли ___ (како́й) пробле́мы с ви́зой.",
-      "answer_ru_stressed": "По-мо́ему, у него́ бы́ли каки́е-то пробле́мы с ви́зой.",
-      "answer_zh": "依我看，他的签证出了点什么问题。",
-      "grammar_note": "推测已发生的事实但不清楚具体情况，用复数 каки́е-то。",
-      "linked_word_ids": [
-        "u04_kakoi_to_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u04_sb_gr08_06",
-      "unit": 4,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 86,
-      "title": "不定代词格形填空 8.6",
-      "prompt_text": "用带 -то, -нибу́дь 或 ко́е- 的不定代词填空（必要时加前置词）：Дава́й споём ___ (что). Ну, кака́я у вас люби́мая пе́сня?",
-      "answer_ru_stressed": "Дава́й споём что́-нибу́дь. Ну, кака́я у вас люби́мая пе́сня?",
-      "answer_zh": "咱们随便唱首歌吧。对了，您最喜欢哪首歌？",
-      "grammar_note": "祈使句表示提议、尚未确定唱哪首，用 что́-нибу́дь。",
-      "linked_word_ids": [
-        "u04_chto_nibud_pron"
       ],
       "audio_path": null
     },
@@ -1115,6 +1611,286 @@
         "u04_kavychki_noun"
       ],
       "audio_path": null
+    },
+    {
+      "id": "u04_sb_txt_01",
+      "unit": 4,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 74,
+      "title": "正文连词成句 1（主课文）",
+      "prompt_text": "Санкт-петербург, один, из, самый, красивый, город, в, Европа.",
+      "answer_ru_stressed": "Санкт-Петербу́рг — оди́н из са́мых краси́вых городо́в в Евро́пе.",
+      "answer_zh": "圣彼得堡是欧洲最美丽的城市之一。",
+      "grammar_note": "出自第 4 课主课文正文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_t1_01.mp3"
+    },
+    {
+      "id": "u04_sb_txt_02",
+      "unit": 4,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 74,
+      "title": "正文连词成句 2（主课文）",
+      "prompt_text": "Санкт-петербург, находиться, на, остров, поэтому, его, часто, называть, северный, Венеция.",
+      "answer_ru_stressed": "Санкт-Петербу́рг нахо́дится на 105 острова́х, поэ́тому его́ ча́сто называ́ют «Се́верной Вене́цией».",
+      "answer_zh": "圣彼得堡坐落在105个岛屿上，因此常被称为“北方威尼斯”。",
+      "grammar_note": "出自第 4 课主课文正文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_t1_08.mp3"
+    },
+    {
+      "id": "u04_sb_txt_03",
+      "unit": 4,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 75,
+      "title": "正文连词成句 3（主课文）",
+      "prompt_text": "В, э́то, время, проходить, разнообразный, фестиваль, и, народный, гуляние.",
+      "answer_ru_stressed": "В э́то вре́мя прохо́дят разнообра́зные фестива́ли и наро́дные гуля́нья.",
+      "answer_zh": "在此期间会举办各种艺术节和民间游艺活动。",
+      "grammar_note": "出自第 4 课主课文正文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_t1_14.mp3"
+    },
+    {
+      "id": "u04_sb_txt_04",
+      "unit": 4,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 74,
+      "title": "正文连词成句 4（主课文）",
+      "prompt_text": "другой, важный, тема, для, экскурсия, и, знакомство, с, город, Петербург, литературный.",
+      "answer_ru_stressed": "Друга́я ва́жная те́ма для экску́рсии и знако́мства с го́родом — Петербу́рг литерату́рный.",
+      "answer_zh": "另一个游览和认识这座城市的重要主题是“文学彼得堡”。",
+      "grammar_note": "出自第 4 课主课文正文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_t1_12.mp3"
+    },
+    {
+      "id": "u04_sb_txt_05",
+      "unit": 4,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 82,
+      "title": "正文连词成句 5（主课文）",
+      "prompt_text": "хотеть, узнать, человек, совершить, с, ним, путешествие.",
+      "answer_ru_stressed": "Хо́чешь узна́ть челове́ка — соверши́ с ним путеше́ствие.",
+      "answer_zh": "欲知其人，同游方晓。",
+      "grammar_note": "出自第 4 课主课文正文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_ex_43.mp3"
+    },
+    {
+      "id": "u04_sb_txt_06",
+      "unit": 4,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 75,
+      "title": "正文连词成句 6（主课文）",
+      "prompt_text": "северный, столица, Россия, пользоваться, особый, популярность, у, посетитель.",
+      "answer_ru_stressed": "Се́верная столи́ца Росси́и по́льзуется осо́бой популя́рностью у посети́телей.",
+      "answer_zh": "俄罗斯的“北方之都”深受游客欢迎。",
+      "grammar_note": "出自第 4 课主课文正文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_ex_40.mp3"
+    },
+    {
+      "id": "u04_sb_txt_07",
+      "unit": 4,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 75,
+      "title": "正文连词成句 7（主课文）",
+      "prompt_text": "По, данные, юнеско, город, войти, в, восьмёрка, наиболее, привлекательный, для, турист, город, мир.",
+      "answer_ru_stressed": "По да́нным ЮНЕ́СКО, го́род вошёл в восьмёрку наибо́лее привлека́тельных для тури́стов городо́в ми́ра.",
+      "answer_zh": "根据联合国教科文组织的数据，这座城市跻身世界八大最具旅游吸引力的城市之列。",
+      "grammar_note": "出自第 4 课主课文正文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_t1_16.mp3"
+    },
+    {
+      "id": "u04_sb_txt_08",
+      "unit": 4,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 75,
+      "title": "正文连词成句 8（主课文）",
+      "prompt_text": "один, из, символ, Санкт-петербург, являться, белые, ночь.",
+      "answer_ru_stressed": "Одни́м из си́мволов Санкт-Петербу́рга явля́ются бе́лые но́чи.",
+      "answer_zh": "圣彼得堡的象征之一是白夜。",
+      "grammar_note": "出自第 4 课主课文正文 · 重点考点：不定代词/不定副词与直接引语转间接引语。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_t1_13.mp3"
+    },
+    {
+      "id": "u04_rz_01",
+      "unit": 4,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 75,
+      "title": "课文俄译汉 1（主课文高频考点句）",
+      "prompt_text": "Одни́м из си́мволов Санкт-Петербу́рга явля́ются бе́лые но́чи. В пери́од с 11 ию́ня по 2 ию́ля в го́роде светло́ почти́ кру́глые су́тки.",
+      "answer_ru_stressed": "Одни́м из си́мволов Санкт-Петербу́рга явля́ются бе́лые но́чи. В пери́од с 11 ию́ня по 2 ию́ля в го́роде светло́ почти́ кру́глые су́тки.",
+      "answer_zh": "圣彼得堡的象征之一是白夜。每年6月11日至7月2日期间，城里几乎一昼夜都很明亮。",
+      "grammar_note": "第 4 课主课文重点句 · 关注：不定代词/不定副词与直接引语转间接引语，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_t1_13.mp3"
+    },
+    {
+      "id": "u04_rz_02",
+      "unit": 4,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 74,
+      "title": "课文俄译汉 2（主课文高频考点句）",
+      "prompt_text": "Для тури́стов со всего́ ми́ра Петербу́рг явля́ется одни́м из са́мых интере́сных и привлека́тельных мест.",
+      "answer_ru_stressed": "Для тури́стов со всего́ ми́ра Петербу́рг явля́ется одни́м из са́мых интере́сных и привлека́тельных мест.",
+      "answer_zh": "对世界各地的游客来说，彼得堡是最有趣、最引人入胜的地方之一。",
+      "grammar_note": "第 4 课主课文重点句 · 关注：不定代词/不定副词与直接引语转间接引语，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_t1_02.mp3"
+    },
+    {
+      "id": "u04_rz_03",
+      "unit": 4,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 74,
+      "title": "课文俄译汉 3（主课文高频考点句）",
+      "prompt_text": "Мно́гим о́блик го́рода напомина́ет Вене́цию и́ли Пари́ж, одна́ко у него́ есть и своё лицо́. Архитекту́ра Петербу́рга — настоя́щая поэ́ма.",
+      "answer_ru_stressed": "Мно́гим о́блик го́рода напомина́ет Вене́цию и́ли Пари́ж, одна́ко у него́ есть и своё лицо́. Архитекту́ра Петербу́рга — настоя́щая поэ́ма.",
+      "answer_zh": "在许多人看来，这座城市的风貌令人联想到威尼斯或巴黎，不过它也有自己的特色。彼得堡的建筑是一首真正的诗篇。",
+      "grammar_note": "第 4 课主课文重点句 · 关注：不定代词/不定副词与直接引语转间接引语，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_t1_06.mp3"
+    },
+    {
+      "id": "u04_rz_04",
+      "unit": 4,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 75,
+      "title": "课文俄译汉 4（主课文高频考点句）",
+      "prompt_text": "В э́то вре́мя прохо́дят разнообра́зные фестива́ли и наро́дные гуля́нья. О́браз «бе́лых ноче́й» широко́ испо́льзуется в иску́сстве и литерату́ре.",
+      "answer_ru_stressed": "В э́то вре́мя прохо́дят разнообра́зные фестива́ли и наро́дные гуля́нья. О́браз «бе́лых ноче́й» широко́ испо́льзуется в иску́сстве и литерату́ре.",
+      "answer_zh": "在此期间会举办各种艺术节和民间游艺活动。“白夜”的意象在艺术和文学中被广泛运用。",
+      "grammar_note": "第 4 课主课文重点句 · 关注：不定代词/不定副词与直接引语转间接引语，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_t1_14.mp3"
+    },
+    {
+      "id": "u04_rz_05",
+      "unit": 4,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 74,
+      "title": "课文俄译汉 5（主课文高频考点句）",
+      "prompt_text": "Весно́й — цвете́ние тюльпа́нов, ле́том — бе́лые но́чи и фонта́ны, о́сенью — зо́лото при́городных па́рков, зимо́й — ска́зочный городско́й пейза́ж под сне́гом.",
+      "answer_ru_stressed": "Весно́й — цвете́ние тюльпа́нов, ле́том — бе́лые но́чи и фонта́ны, о́сенью — зо́лото при́городных па́рков, зимо́й — ска́зочный городско́й пейза́ж под сне́гом.",
+      "answer_zh": "春天有郁金香盛开，夏天有白夜和喷泉，秋天有郊区公园的金秋胜景，冬天则是白雪覆盖下童话般的城市风光。",
+      "grammar_note": "第 4 课主课文重点句 · 关注：不定代词/不定副词与直接引语转间接引语，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_t1_04.mp3"
+    },
+    {
+      "id": "u04_rz_06",
+      "unit": 4,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 81,
+      "title": "课文俄译汉 6（主课文高频考点句）",
+      "prompt_text": "Для мно́гих люде́й путеше́ствие по ми́ру — э́то хо́бби и да́же о́браз жи́зни.",
+      "answer_ru_stressed": "Для мно́гих люде́й путеше́ствие по ми́ру — э́то хо́бби и да́же о́браз жи́зни.",
+      "answer_zh": "对许多人来说，周游世界是一种爱好，甚至是一种生活方式。",
+      "grammar_note": "第 4 课主课文重点句 · 关注：不定代词/不定副词与直接引语转间接引语，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_ex_28.mp3"
+    },
+    {
+      "id": "u04_rz_07",
+      "unit": 4,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 75,
+      "title": "课文俄译汉 7（主课文高频考点句）",
+      "prompt_text": "Се́верная столи́ца Росси́и по́льзуется осо́бой популя́рностью у посети́телей.",
+      "answer_ru_stressed": "Се́верная столи́ца Росси́и по́льзуется осо́бой популя́рностью у посети́телей.",
+      "answer_zh": "俄罗斯的“北方之都”深受游客欢迎。",
+      "grammar_note": "第 4 课主课文重点句 · 关注：不定代词/不定副词与直接引语转间接引语，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_ex_40.mp3"
+    },
+    {
+      "id": "u04_rz_08",
+      "unit": 4,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 74,
+      "title": "课文俄译汉 8（主课文高频考点句）",
+      "prompt_text": "Санкт-Петербу́рг нахо́дится на 105 острова́х, поэ́тому его́ ча́сто называ́ют «Се́верной Вене́цией». Э́то го́род мосто́в, иногда́ его́ да́же называ́ют музе́ем мосто́в.",
+      "answer_ru_stressed": "Санкт-Петербу́рг нахо́дится на 105 острова́х, поэ́тому его́ ча́сто называ́ют «Се́верной Вене́цией». Э́то го́род мосто́в, иногда́ его́ да́же называ́ют музе́ем мосто́в.",
+      "answer_zh": "圣彼得堡坐落在105个岛屿上，因此常被称为“北方威尼斯”。这是一座桥梁之城，有时人们甚至称它为“桥梁博物馆”。",
+      "grammar_note": "第 4 课主课文重点句 · 关注：不定代词/不定副词与直接引语转间接引语，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_t1_08.mp3"
+    },
+    {
+      "id": "u04_rz_09",
+      "unit": 4,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 74,
+      "title": "课文俄译汉 9（主课文高频考点句）",
+      "prompt_text": "Архитекту́рные па́мятники Петербу́рга, его́ музе́и — Ру́сский музе́й, Эрмита́ж — изве́стны не то́лько в Росси́и. Ежего́дно ты́сячи тури́стов быва́ют в Санкт-Петербу́рге.",
+      "answer_ru_stressed": "Архитекту́рные па́мятники Петербу́рга, его́ музе́и — Ру́сский музе́й, Эрмита́ж — изве́стны не то́лько в Росси́и. Ежего́дно ты́сячи тури́стов быва́ют в Санкт-Петербу́рге.",
+      "answer_zh": "彼得堡的建筑古迹以及它的博物馆——俄罗斯博物馆、艾尔米塔什博物馆——不仅在俄罗斯闻名。每年都有成千上万的游客来到圣彼得堡。",
+      "grammar_note": "第 4 课主课文重点句 · 关注：不定代词/不定副词与直接引语转间接引语，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_t1_10.mp3"
+    },
+    {
+      "id": "u04_rz_10",
+      "unit": 4,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 74,
+      "title": "课文俄译汉 10（主课文高频考点句）",
+      "prompt_text": "Санкт-Петербу́рг — оди́н из са́мых краси́вых городо́в в Евро́пе. Он нахо́дится на се́веро-за́паде Росси́и на реке́ Неве́. Основа́л э́тот го́род ру́сский царь Пётр I в 1703 году́.",
+      "answer_ru_stressed": "Санкт-Петербу́рг — оди́н из са́мых краси́вых городо́в в Евро́пе. Он нахо́дится на се́веро-за́паде Росси́и на реке́ Неве́. Основа́л э́тот го́род ру́сский царь Пётр I в 1703 году́.",
+      "answer_zh": "圣彼得堡是欧洲最美丽的城市之一。它位于俄罗斯西北部的涅瓦河畔。俄国沙皇彼得一世于1703年创建了这座城市。",
+      "grammar_note": "第 4 课主课文重点句 · 关注：不定代词/不定副词与直接引语转间接引语，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_t1_01.mp3"
+    },
+    {
+      "id": "u04_rz_11",
+      "unit": 4,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 82,
+      "title": "课文俄译汉 11（主课文高频考点句）",
+      "prompt_text": "Хо́чешь узна́ть челове́ка — соверши́ с ним путеше́ствие.",
+      "answer_ru_stressed": "Хо́чешь узна́ть челове́ка — соверши́ с ним путеше́ствие.",
+      "answer_zh": "欲知其人，同游方晓。",
+      "grammar_note": "第 4 课主课文重点句 · 关注：不定代词/不定副词与直接引语转间接引语，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_ex_43.mp3"
+    },
+    {
+      "id": "u04_rz_12",
+      "unit": 4,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 79,
+      "title": "课文俄译汉 12（主课文高频考点句）",
+      "prompt_text": "Любо́й го́род, люба́я страна́, любо́е ме́сто, к пое́здке в кото́рые вы не подгото́вились, — неинтере́сны и ску́чны. Но е́сли вы зна́ете исто́рию ме́ста, она́ стано́вится в де́сять раз интере́снее.",
+      "answer_ru_stressed": "Любо́й го́род, люба́я страна́, любо́е ме́сто, к пое́здке в кото́рые вы не подгото́вились, — неинтере́сны и ску́чны. Но е́сли вы зна́ете исто́рию ме́ста, она́ стано́вится в де́сять раз интере́снее.",
+      "answer_zh": "任何城市、任何国家、任何地方，如果你没有为前往那里的旅行做好准备，都是索然无味的。但如果你了解那个地方的历史，它就会变得有趣十倍。",
+      "grammar_note": "第 4 课主课文重点句 · 关注：不定代词/不定副词与直接引语转间接引语，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u04_ex_29.mp3"
     },
     {
       "id": "u04_tr_lex_01",

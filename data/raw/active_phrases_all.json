@@ -1,0 +1,4335 @@
+{
+  "total": 433,
+  "phrases": [
+    {
+      "id": "u01_ap_001",
+      "unit": 1,
+      "slide_num": 26,
+      "ru_stressed": "К тебе́ заходи́ли \\ приходи́ли.",
+      "zh": "有人来找过你。",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u01_ap_001.mp3",
+      "word_id": "u01_vneshnost_noun"
+    },
+    {
+      "id": "u01_ap_002",
+      "unit": 1,
+      "slide_num": 26,
+      "ru_stressed": "Кто бы э́то мог быть?",
+      "zh": "有可能会是谁呢？",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u01_ap_002.mp3",
+      "word_id": "u01_rost_noun"
+    },
+    {
+      "id": "u01_ap_003",
+      "unit": 1,
+      "slide_num": 26,
+      "ru_stressed": "Кто сре́днего ро́ста.",
+      "zh": "某人中等个子。",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u01_ap_003.mp3",
+      "word_id": "u01_rost_noun"
+    },
+    {
+      "id": "u01_ap_004",
+      "unit": 1,
+      "slide_num": 26,
+      "ru_stressed": "стро́йная фигу́ра",
+      "zh": "匀称的身材",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u01_ap_004.mp3",
+      "word_id": "u01_stroinyi_adj"
+    },
+    {
+      "id": "u01_ap_005",
+      "unit": 1,
+      "slide_num": 26,
+      "ru_stressed": "не жена́т",
+      "zh": "未婚",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u01_ap_005.mp3",
+      "word_id": "u01_khudoi_adj"
+    },
+    {
+      "id": "u01_ap_006",
+      "unit": 1,
+      "slide_num": 26,
+      "ru_stressed": "па́рень в джи́нсах",
+      "zh": "穿着牛仔裤的小伙子",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u01_ap_006.mp3",
+      "word_id": "u01_paren_noun"
+    },
+    {
+      "id": "u01_ap_007",
+      "unit": 1,
+      "slide_num": 26,
+      "ru_stressed": "двою́родный брат",
+      "zh": "堂兄弟",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u01_ap_007.mp3",
+      "word_id": "u01_dvoyurodnyi_adj"
+    },
+    {
+      "id": "u01_ap_008",
+      "unit": 1,
+      "slide_num": 55,
+      "ru_stressed": "глубо́кие глаза́",
+      "zh": "深邃的眼睛",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_008.mp3",
+      "word_id": "u01_polnyi_adj"
+    },
+    {
+      "id": "u01_ap_009",
+      "unit": 1,
+      "slide_num": 55,
+      "ru_stressed": "густы́е ресни́цы",
+      "zh": "浓密的睫毛",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_009.mp3",
+      "word_id": "u01_resnitsy_noun"
+    },
+    {
+      "id": "u01_ap_010",
+      "unit": 1,
+      "slide_num": 55,
+      "ru_stressed": "во́лосы кашта́нового цве́та",
+      "zh": "栗色头发",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_010.mp3",
+      "word_id": "u01_volosy_noun"
+    },
+    {
+      "id": "u01_ap_011",
+      "unit": 1,
+      "slide_num": 55,
+      "ru_stressed": "ви́деть наскво́зь",
+      "zh": "看透",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_011.mp3",
+      "word_id": "u01_naskvoz_adv"
+    },
+    {
+      "id": "u01_ap_012",
+      "unit": 1,
+      "slide_num": 55,
+      "ru_stressed": "широ́кие пле́чи",
+      "zh": "宽阔的肩膀",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_012.mp3",
+      "word_id": "u01_plecho_noun"
+    },
+    {
+      "id": "u01_ap_013",
+      "unit": 1,
+      "slide_num": 55,
+      "ru_stressed": "одева́ться со вку́сом",
+      "zh": "穿着有品位",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_013.mp3",
+      "word_id": "u01_odevatsya_verb"
+    },
+    {
+      "id": "u01_ap_014",
+      "unit": 1,
+      "slide_num": 55,
+      "ru_stressed": "жи́рная пи́ща",
+      "zh": "高脂肪食物",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_014.mp3",
+      "word_id": "u01_pishcha_noun"
+    },
+    {
+      "id": "u01_ap_015",
+      "unit": 1,
+      "slide_num": 55,
+      "ru_stressed": "по выходны́м и пра́здникам",
+      "zh": "每逢节假日",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_015.mp3",
+      "word_id": "u01_karii_adj"
+    },
+    {
+      "id": "u01_ap_016",
+      "unit": 1,
+      "slide_num": 55,
+      "ru_stressed": "следи́ть за пита́нием",
+      "zh": "关注饮食",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_016.mp3",
+      "word_id": "u01_sledit_verb"
+    },
+    {
+      "id": "u01_ap_017",
+      "unit": 1,
+      "slide_num": 55,
+      "ru_stressed": "я́ркий дневно́й све́т",
+      "zh": "耀眼的阳光",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_017.mp3",
+      "word_id": "u01_pravilnyi_adj"
+    },
+    {
+      "id": "u01_ap_018",
+      "unit": 1,
+      "slide_num": 55,
+      "ru_stressed": "Здоро́вье мо́жет сде́лать челове́ка счастли́вым.",
+      "zh": "健康使人幸福。",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_018.mp3",
+      "word_id": "u01_cherta_noun"
+    },
+    {
+      "id": "u01_ap_019",
+      "unit": 1,
+      "slide_num": 56,
+      "ru_stressed": "быть похо́жим на па́пу",
+      "zh": "像爸爸一样",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_019.mp3",
+      "word_id": "u01_pokhozhii_adj"
+    },
+    {
+      "id": "u01_ap_020",
+      "unit": 1,
+      "slide_num": 56,
+      "ru_stressed": "в па́смурную пого́ду",
+      "zh": "阴天（时）",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_020.mp3",
+      "word_id": "u01_pasmurnyi_adj"
+    },
+    {
+      "id": "u01_ap_021",
+      "unit": 1,
+      "slide_num": 56,
+      "ru_stressed": "великоле́пная борода́",
+      "zh": "浓密的络腮胡",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_021.mp3",
+      "word_id": "u01_boroda_noun"
+    },
+    {
+      "id": "u01_ap_022",
+      "unit": 1,
+      "slide_num": 56,
+      "ru_stressed": "Па́па но́сит коро́ткую стри́жку.",
+      "zh": "爸爸（总是）一头短发。",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_022.mp3",
+      "word_id": "u01_nosit_verb"
+    },
+    {
+      "id": "u01_ap_023",
+      "unit": 1,
+      "slide_num": 56,
+      "ru_stressed": "в де́тстве",
+      "zh": "小时候",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_023.mp3",
+      "word_id": "u01_vo_vsyakom_sluchae_phrase"
+    },
+    {
+      "id": "u01_ap_024",
+      "unit": 1,
+      "slide_num": 56,
+      "ru_stressed": "па́пины у́ши",
+      "zh": "爸爸的耳朵",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_024.mp3",
+      "word_id": "u01_tolstyi_adj"
+    },
+    {
+      "id": "u01_ap_025",
+      "unit": 1,
+      "slide_num": 56,
+      "ru_stressed": "спорти́вное телосложе́ние",
+      "zh": "体格健壮",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_025.mp3",
+      "word_id": "u01_teloslozhenie_noun"
+    },
+    {
+      "id": "u01_ap_026",
+      "unit": 1,
+      "slide_num": 56,
+      "ru_stressed": "любо́вь к физкульту́ре",
+      "zh": "热爱体育运动",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_026.mp3",
+      "word_id": "u01_fizkultura_noun"
+    },
+    {
+      "id": "u01_ap_027",
+      "unit": 1,
+      "slide_num": 56,
+      "ru_stressed": "здоро́вый о́браз жи́зни",
+      "zh": "健康生活（方式）",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_027.mp3",
+      "word_id": "u01_zdorovyi_adj"
+    },
+    {
+      "id": "u01_ap_028",
+      "unit": 1,
+      "slide_num": 56,
+      "ru_stressed": "гла́вные увлече́ния",
+      "zh": "主要的兴趣爱好",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_028.mp3",
+      "word_id": "u01_uvlechenie_noun"
+    },
+    {
+      "id": "u01_ap_029",
+      "unit": 1,
+      "slide_num": 56,
+      "ru_stressed": "игра́ть в бадминто́н",
+      "zh": "打羽毛球",
+      "source": "text",
+      "audio_path": "audio/phrases/u01_ap_029.mp3",
+      "word_id": "u01_vo_vsyakom_sluchae_phrase"
+    },
+    {
+      "id": "u02_ap_001",
+      "unit": 2,
+      "slide_num": 29,
+      "ru_stressed": "живо́й и общи́тельный хара́ктер",
+      "zh": "活泼和爱交际的性格",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u02_ap_001.mp3",
+      "word_id": "u02_kharakter_noun"
+    },
+    {
+      "id": "u02_ap_002",
+      "unit": 2,
+      "slide_num": 29,
+      "ru_stressed": "от э́того страда́ть",
+      "zh": "为此感到苦恼",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u02_ap_002.mp3",
+      "word_id": "u02_stradat_verb"
+    },
+    {
+      "id": "u02_ap_003",
+      "unit": 2,
+      "slide_num": 29,
+      "ru_stressed": "ра́зные по хара́ктеру",
+      "zh": "性格不同",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u02_ap_003.mp3",
+      "word_id": "u02_kharakter_noun"
+    },
+    {
+      "id": "u02_ap_004",
+      "unit": 2,
+      "slide_num": 29,
+      "ru_stressed": "(кому́) интере́сно с кем",
+      "zh": "和谁在一起有意思",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u02_ap_004.mp3",
+      "word_id": "u02_legkomyslennyi_adj"
+    },
+    {
+      "id": "u02_ap_005",
+      "unit": 2,
+      "slide_num": 29,
+      "ru_stressed": "(кто) недово́лен жи́знью",
+      "zh": "对生活不满",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u02_ap_005.mp3",
+      "word_id": "u02_nedovolnyi_adj"
+    },
+    {
+      "id": "u02_ap_006",
+      "unit": 2,
+      "slide_num": 29,
+      "ru_stressed": "ничего́ удиви́тельного",
+      "zh": "没什么惊讶的",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u02_ap_006.mp3",
+      "word_id": "u02_udivitelnyi_adj"
+    },
+    {
+      "id": "u02_ap_007",
+      "unit": 2,
+      "slide_num": 29,
+      "ru_stressed": "ни с кем не обща́ться",
+      "zh": "和谁都不交往",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u02_ap_007.mp3",
+      "word_id": "u02_obshchatsya_verb"
+    },
+    {
+      "id": "u02_ap_008",
+      "unit": 2,
+      "slide_num": 29,
+      "ru_stressed": "на рестора́н де́нег не хвата́ет",
+      "zh": "没钱去餐馆",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u02_ap_008.mp3",
+      "word_id": "u02_na_pervyi_vzglyad_phrase"
+    },
+    {
+      "id": "u02_ap_009",
+      "unit": 2,
+      "slide_num": 29,
+      "ru_stressed": "филосо́фия жи́зни",
+      "zh": "生活哲学",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u02_ap_009.mp3",
+      "word_id": "u02_filosofiya_noun"
+    },
+    {
+      "id": "u02_ap_010",
+      "unit": 2,
+      "slide_num": 63,
+      "ru_stressed": "смотре́ть на себя́ со стороны́",
+      "zh": "从侧面观察自己",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_010.mp3",
+      "word_id": "u02_na_pervyi_vzglyad_phrase"
+    },
+    {
+      "id": "u02_ap_011",
+      "unit": 2,
+      "slide_num": 63,
+      "ru_stressed": "ду́мать про себя́",
+      "zh": "暗自思忖",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_011.mp3",
+      "word_id": "u02_razgovorchivyi_adj"
+    },
+    {
+      "id": "u02_ap_012",
+      "unit": 2,
+      "slide_num": 63,
+      "ru_stressed": "представля́ть себе́",
+      "zh": "想象",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_012.mp3",
+      "word_id": "u02_predstavlyat_verb"
+    },
+    {
+      "id": "u02_ap_013",
+      "unit": 2,
+      "slide_num": 63,
+      "ru_stressed": "производи́ть на кого́ (како́е) впечатле́ние",
+      "zh": "给某人留下……印象",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_013.mp3",
+      "word_id": "u02_proizvodit_verb"
+    },
+    {
+      "id": "u02_ap_014",
+      "unit": 2,
+      "slide_num": 63,
+      "ru_stressed": "писа́ть диссерта́ции",
+      "zh": "写毕业论文",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_014.mp3",
+      "word_id": "u02_dissertatsiya_noun"
+    },
+    {
+      "id": "u02_ap_015",
+      "unit": 2,
+      "slide_num": 63,
+      "ru_stressed": "ре́дкие кни́ги",
+      "zh": "稀有书籍",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_015.mp3",
+      "word_id": "u02_redkii_adj"
+    },
+    {
+      "id": "u02_ap_016",
+      "unit": 2,
+      "slide_num": 63,
+      "ru_stressed": "как бу́дто",
+      "zh": "仿佛",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_016.mp3",
+      "word_id": "u02_skromnost_noun"
+    },
+    {
+      "id": "u02_ap_017",
+      "unit": 2,
+      "slide_num": 63,
+      "ru_stressed": "прожи́ть десятиле́тия",
+      "zh": "生活了数十年",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_017.mp3",
+      "word_id": "u02_desyatiletie_noun"
+    },
+    {
+      "id": "u02_ap_018",
+      "unit": 2,
+      "slide_num": 63,
+      "ru_stressed": "найти́ ну́жную кни́гу",
+      "zh": "找到需要的书",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_018.mp3",
+      "word_id": "u02_ukrashat_verb"
+    },
+    {
+      "id": "u02_ap_019",
+      "unit": 2,
+      "slide_num": 63,
+      "ru_stressed": "Госуда́рственная библиоте́ка",
+      "zh": "国家图书馆",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_019.mp3",
+      "word_id": "u02_ukrasit_verb"
+    },
+    {
+      "id": "u02_ap_020",
+      "unit": 2,
+      "slide_num": 63,
+      "ru_stressed": "вряд ли",
+      "zh": "未必",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_020.mp3",
+      "word_id": "u02_vryad_adv"
+    },
+    {
+      "id": "u02_ap_021",
+      "unit": 2,
+      "slide_num": 63,
+      "ru_stressed": "при́нято говори́ть шёпотом",
+      "zh": "习惯小声说话",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_021.mp3",
+      "word_id": "u02_shopotom_adv"
+    },
+    {
+      "id": "u02_ap_022",
+      "unit": 2,
+      "slide_num": 64,
+      "ru_stressed": "с кем случи́лось несча́стье",
+      "zh": "某人发生不幸",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_022.mp3",
+      "word_id": "u02_zastenchivost_noun"
+    },
+    {
+      "id": "u02_ap_023",
+      "unit": 2,
+      "slide_num": 64,
+      "ru_stressed": "заказа́ть па́мятник",
+      "zh": "定制墓碑",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_023.mp3",
+      "word_id": "u02_zakazat_verb"
+    },
+    {
+      "id": "u02_ap_024",
+      "unit": 2,
+      "slide_num": 64,
+      "ru_stressed": "на пе́рвый взгляд",
+      "zh": "乍一看",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_024.mp3",
+      "word_id": "u02_na_pervyi_vzglyad_phrase"
+    },
+    {
+      "id": "u02_ap_025",
+      "unit": 2,
+      "slide_num": 64,
+      "ru_stressed": "прийти́ к реше́нию",
+      "zh": "作出决定",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_025.mp3",
+      "word_id": "u02_priiti_verb"
+    },
+    {
+      "id": "u02_ap_026",
+      "unit": 2,
+      "slide_num": 64,
+      "ru_stressed": "у кого́ нет жела́ния сде́лать (что)",
+      "zh": "某人没有意愿做（什么）",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_026.mp3",
+      "word_id": "u02_zhelanie_noun"
+    },
+    {
+      "id": "u02_ap_027",
+      "unit": 2,
+      "slide_num": 64,
+      "ru_stressed": "библиографи́ческий отде́л",
+      "zh": "图书索引部",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_027.mp3",
+      "word_id": "u02_bibliograficheskii_adj"
+    },
+    {
+      "id": "u02_ap_028",
+      "unit": 2,
+      "slide_num": 64,
+      "ru_stressed": "Кни́ги занима́ют на по́лке ме́тра полтора́.",
+      "zh": "书占据了书架一米半的地方。",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_028.mp3",
+      "word_id": "u02_poltora_num"
+    },
+    {
+      "id": "u02_ap_029",
+      "unit": 2,
+      "slide_num": 64,
+      "ru_stressed": "на днях",
+      "zh": "近日",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_029.mp3",
+      "word_id": "u02_na_pervyi_vzglyad_phrase"
+    },
+    {
+      "id": "u02_ap_030",
+      "unit": 2,
+      "slide_num": 64,
+      "ru_stressed": "своевре́менно сообщи́ть кому́ о чём",
+      "zh": "及时告知某人某事",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_030.mp3",
+      "word_id": "u02_soobshchit_verb"
+    },
+    {
+      "id": "u02_ap_031",
+      "unit": 2,
+      "slide_num": 64,
+      "ru_stressed": "Со́тни учёных Москвы́ по́льзовались",
+      "zh": "成百上千名学者都得益于",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_031.mp3",
+      "word_id": "u02_sotnya_noun"
+    },
+    {
+      "id": "u02_ap_032",
+      "unit": 2,
+      "slide_num": 64,
+      "ru_stressed": "его́ тала́нтом, зна́ниями, трудолю́бием.",
+      "zh": "他的才华、知识和勤劳。",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_032.mp3",
+      "word_id": "u02_talant_noun"
+    },
+    {
+      "id": "u02_ap_033",
+      "unit": 2,
+      "slide_num": 64,
+      "ru_stressed": "при жи́зни",
+      "zh": "在世时，生前",
+      "source": "text",
+      "audio_path": "audio/phrases/u02_ap_033.mp3",
+      "word_id": "u02_molchalivyi_adj"
+    },
+    {
+      "id": "u03_ap_001",
+      "unit": 3,
+      "slide_num": 24,
+      "ru_stressed": "отнима́ть у кого́ сли́шком мно́го вре́мени",
+      "zh": "占用谁太多时间",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u03_ap_001.mp3",
+      "word_id": "u03_otnimat_verb"
+    },
+    {
+      "id": "u03_ap_002",
+      "unit": 3,
+      "slide_num": 24,
+      "ru_stressed": "с де́тства игра́ть в пинг-по́нг",
+      "zh": "从小就喜欢打乒乓球",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u03_ap_002.mp3",
+      "word_id": "u03_ping_pong_noun"
+    },
+    {
+      "id": "u03_ap_003",
+      "unit": 3,
+      "slide_num": 24,
+      "ru_stressed": "проводи́ть свободно́е вре́мя",
+      "zh": "度过空闲时间",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u03_ap_003.mp3",
+      "word_id": "u03_ravnodushnyi_adj"
+    },
+    {
+      "id": "u03_ap_004",
+      "unit": 3,
+      "slide_num": 24,
+      "ru_stressed": "проводи́ть выходны́е за просмо́тром люби́мого сериа́ла",
+      "zh": "周末看喜欢的电视剧",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u03_ap_004.mp3",
+      "word_id": "u03_prosmotr_noun"
+    },
+    {
+      "id": "u03_ap_005",
+      "unit": 3,
+      "slide_num": 24,
+      "ru_stressed": "электро́нная му́зыка",
+      "zh": "电子音乐",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u03_ap_005.mp3",
+      "word_id": "u03_otnyat_verb"
+    },
+    {
+      "id": "u03_ap_006",
+      "unit": 3,
+      "slide_num": 24,
+      "ru_stressed": "интере́се к коллекциони́рованию моне́т",
+      "zh": "对硬币收藏感兴趣",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u03_ap_006.mp3",
+      "word_id": "u03_interes_noun"
+    },
+    {
+      "id": "u03_ap_007",
+      "unit": 3,
+      "slide_num": 24,
+      "ru_stressed": "У нас с тобо́й есть о́бщий язы́к.",
+      "zh": "我和你有共同语言。",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u03_ap_007.mp3",
+      "word_id": "u03_obshchii_adj"
+    },
+    {
+      "id": "u03_ap_008",
+      "unit": 3,
+      "slide_num": 54,
+      "ru_stressed": "Че́рез увлече́ния челове́к выража́ет себя́, развива́ется.",
+      "zh": "通过爱好，一个人可以表达 自己，发展自己。",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_008.mp3",
+      "word_id": "u03_uvlechenie_noun"
+    },
+    {
+      "id": "u03_ap_009",
+      "unit": 3,
+      "slide_num": 54,
+      "ru_stressed": "забыва́ть о повседне́вных пробле́мах.",
+      "zh": "忘记日常的问题",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_009.mp3",
+      "word_id": "u03_zabyvat_verb"
+    },
+    {
+      "id": "u03_ap_010",
+      "unit": 3,
+      "slide_num": 54,
+      "ru_stressed": "стара́ться находи́ться на приро́де",
+      "zh": "努力身处大自然",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_010.mp3",
+      "word_id": "u03_poteryat_verb"
+    },
+    {
+      "id": "u03_ap_011",
+      "unit": 3,
+      "slide_num": 54,
+      "ru_stressed": "ката́ться на велосипе́дах по лесу́",
+      "zh": "在森林里骑自行车",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_011.mp3",
+      "word_id": "u03_velosiped_noun"
+    },
+    {
+      "id": "u03_ap_012",
+      "unit": 3,
+      "slide_num": 54,
+      "ru_stressed": "ста́вить пала́тки и ночева́ть в лесу́",
+      "zh": "在森林里露营和睡觉",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_012.mp3",
+      "word_id": "u03_nochevat_verb"
+    },
+    {
+      "id": "u03_ap_013",
+      "unit": 3,
+      "slide_num": 54,
+      "ru_stressed": "таки́е прогу́лки хорошо́ укрепля́ют се́рдце, трени́руют лёгкие",
+      "zh": "这些活动可以强心健肺",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_013.mp3",
+      "word_id": "u03_serdtse_noun"
+    },
+    {
+      "id": "u03_ap_014",
+      "unit": 3,
+      "slide_num": 54,
+      "ru_stressed": "просыпа́ется во́лчий аппети́т",
+      "zh": "食欲旺盛（胃口大开）",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_014.mp3",
+      "word_id": "u03_volchii_appetit_phrase"
+    },
+    {
+      "id": "u03_ap_015",
+      "unit": 3,
+      "slide_num": 54,
+      "ru_stressed": "сиде́ть в четырёх сте́нах",
+      "zh": "待在室内",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_015.mp3",
+      "word_id": "u03_v_zavisimosti_ot_phrase"
+    },
+    {
+      "id": "u03_ap_016",
+      "unit": 3,
+      "slide_num": 54,
+      "ru_stressed": "гора́здо ча́ще добива́ться успе́ха в жи́зни",
+      "zh": "更有可能在生活中取得成功",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_016.mp3",
+      "word_id": "u03_dobivatsya_verb"
+    },
+    {
+      "id": "u03_ap_017",
+      "unit": 3,
+      "slide_num": 54,
+      "ru_stressed": "Спорт тре́бует не то́лько регуля́рности трениро́вок, но и си́лы во́ли.",
+      "zh": "运动不仅需要定期训练， 还需要意志力。",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_017.mp3",
+      "word_id": "u03_trebovat_verb"
+    },
+    {
+      "id": "u03_ap_018",
+      "unit": 3,
+      "slide_num": 55,
+      "ru_stressed": "Мир увлече́ний безграни́чен.",
+      "zh": "兴趣爱好是广泛的。",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_018.mp3",
+      "word_id": "u03_bezgranichnyi_adj"
+    },
+    {
+      "id": "u03_ap_019",
+      "unit": 3,
+      "slide_num": 55,
+      "ru_stressed": "повседне́вные пробле́мы",
+      "zh": "日常烦恼",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_019.mp3",
+      "word_id": "u03_teryat_verb"
+    },
+    {
+      "id": "u03_ap_020",
+      "unit": 3,
+      "slide_num": 55,
+      "ru_stressed": "сиде́ть у костра́",
+      "zh": "坐在篝火旁",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_020.mp3",
+      "word_id": "u03_kostyor_noun"
+    },
+    {
+      "id": "u03_ap_021",
+      "unit": 3,
+      "slide_num": 55,
+      "ru_stressed": "вре́мя го́да",
+      "zh": "季节",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_021.mp3",
+      "word_id": "u03_otdavatsya_verb"
+    },
+    {
+      "id": "u03_ap_022",
+      "unit": 3,
+      "slide_num": 55,
+      "ru_stressed": "ходи́ть в похо́ды",
+      "zh": "徒步",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_022.mp3",
+      "word_id": "u03_pokhod_noun"
+    },
+    {
+      "id": "u03_ap_023",
+      "unit": 3,
+      "slide_num": 55,
+      "ru_stressed": "высо́кие го́ры",
+      "zh": "高山",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_023.mp3",
+      "word_id": "u03_otdatsya_verb"
+    },
+    {
+      "id": "u03_ap_024",
+      "unit": 3,
+      "slide_num": 55,
+      "ru_stressed": "любова́ться пейза́жем",
+      "zh": "欣赏美景",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_024.mp3",
+      "word_id": "u03_lyubovatsya_verb"
+    },
+    {
+      "id": "u03_ap_025",
+      "unit": 3,
+      "slide_num": 55,
+      "ru_stressed": "Движе́ние – э́то жизнь.",
+      "zh": "生命在于运动。",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_025.mp3",
+      "word_id": "u03_perestat_verb"
+    },
+    {
+      "id": "u03_ap_026",
+      "unit": 3,
+      "slide_num": 55,
+      "ru_stressed": "мра́чное настрое́ние",
+      "zh": "心情抑郁",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_026.mp3",
+      "word_id": "u03_mrachnyi_adj"
+    },
+    {
+      "id": "u03_ap_027",
+      "unit": 3,
+      "slide_num": 55,
+      "ru_stressed": "регуля́рная трениро́вка",
+      "zh": "规律锻炼",
+      "source": "text",
+      "audio_path": "audio/phrases/u03_ap_027.mp3",
+      "word_id": "u03_trenirovka_noun"
+    },
+    {
+      "id": "u04_ap_001",
+      "unit": 4,
+      "slide_num": 38,
+      "ru_stressed": "туристи́ческая фи́рма",
+      "zh": "旅行社，旅游公司",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u04_ap_001.mp3",
+      "word_id": "u04_turist_noun"
+    },
+    {
+      "id": "u04_ap_002",
+      "unit": 4,
+      "slide_num": 38,
+      "ru_stressed": "тур на две неде́ли",
+      "zh": "为期两周的旅行",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u04_ap_002.mp3",
+      "word_id": "u04_tur_noun"
+    },
+    {
+      "id": "u04_ap_003",
+      "unit": 4,
+      "slide_num": 38,
+      "ru_stressed": "остана́вливаться/останови́ться в гости́нице",
+      "zh": "住宾馆",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u04_ap_003.mp3",
+      "word_id": "u04_v_tom_chisle_phrase"
+    },
+    {
+      "id": "u04_ap_004",
+      "unit": 4,
+      "slide_num": 38,
+      "ru_stressed": "гости́ница – 5 звёзд",
+      "zh": "五星级酒店",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u04_ap_004.mp3",
+      "word_id": "u04_zvezda_noun"
+    },
+    {
+      "id": "u04_ap_005",
+      "unit": 4,
+      "slide_num": 38,
+      "ru_stressed": "сало́н красоты́",
+      "zh": "美容院",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u04_ap_005.mp3",
+      "word_id": "u04_salon_krasoty_phrase"
+    },
+    {
+      "id": "u04_ap_006",
+      "unit": 4,
+      "slide_num": 38,
+      "ru_stressed": "биле́т на высокоскоростно́й по́езд",
+      "zh": "高铁票",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u04_ap_006.mp3",
+      "word_id": "u04_vysokoskorostnoi_adj"
+    },
+    {
+      "id": "u04_ap_007",
+      "unit": 4,
+      "slide_num": 38,
+      "ru_stressed": "подро́бная програ́мма",
+      "zh": "详细的计划",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u04_ap_007.mp3",
+      "word_id": "u04_programma_noun"
+    },
+    {
+      "id": "u04_ap_008",
+      "unit": 4,
+      "slide_num": 38,
+      "ru_stressed": "проплы́ть по Во́лге",
+      "zh": "沿伏尔加河旅行",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u04_ap_008.mp3",
+      "word_id": "u04_proplyt_verb"
+    },
+    {
+      "id": "u04_ap_009",
+      "unit": 4,
+      "slide_num": 38,
+      "ru_stressed": "карти́нная галере́я",
+      "zh": "画廊",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u04_ap_009.mp3",
+      "word_id": "u04_galereya_noun"
+    },
+    {
+      "id": "u04_ap_010",
+      "unit": 4,
+      "slide_num": 38,
+      "ru_stressed": "истори́ческие достопримеча́тельности",
+      "zh": "历史名胜古迹",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u04_ap_010.mp3",
+      "word_id": "u04_dostoprimechatelnost_noun"
+    },
+    {
+      "id": "u04_ap_011",
+      "unit": 4,
+      "slide_num": 38,
+      "ru_stressed": "предпочита́ть приро́ду",
+      "zh": "更喜欢大自然",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u04_ap_011.mp3",
+      "word_id": "u04_predpochitat_verb"
+    },
+    {
+      "id": "u04_ap_012",
+      "unit": 4,
+      "slide_num": 73,
+      "ru_stressed": "оди́н из са́мых краси́вых городо́в в Евро́пе",
+      "zh": "欧洲最美城市之一",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_012.mp3",
+      "word_id": "u04_v_tom_chisle_phrase"
+    },
+    {
+      "id": "u04_ap_013",
+      "unit": 4,
+      "slide_num": 73,
+      "ru_stressed": "находи́ться на реке́ Неве́",
+      "zh": "位于涅瓦河畔",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_013.mp3",
+      "word_id": "u04_neva_noun"
+    },
+    {
+      "id": "u04_ap_014",
+      "unit": 4,
+      "slide_num": 73,
+      "ru_stressed": "тури́сты со всего́ ми́ра",
+      "zh": "来自世界各地的游客",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_014.mp3",
+      "word_id": "u04_turist_noun"
+    },
+    {
+      "id": "u04_ap_015",
+      "unit": 4,
+      "slide_num": 73,
+      "ru_stressed": "интере́сное и привлека́тельное ме́сто",
+      "zh": "有趣迷人的地方",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_015.mp3",
+      "word_id": "u04_privlekatelnyi_adj"
+    },
+    {
+      "id": "u04_ap_016",
+      "unit": 4,
+      "slide_num": 73,
+      "ru_stressed": "неповтори́мая атмосфе́ра",
+      "zh": "独特的氛围",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_016.mp3",
+      "word_id": "u04_atmosfera_noun"
+    },
+    {
+      "id": "u04_ap_017",
+      "unit": 4,
+      "slide_num": 73,
+      "ru_stressed": "кру́глый год",
+      "zh": "全年",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_017.mp3",
+      "word_id": "u04_agent_noun"
+    },
+    {
+      "id": "u04_ap_018",
+      "unit": 4,
+      "slide_num": 73,
+      "ru_stressed": "бе́лые но́чи",
+      "zh": "白夜",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_018.mp3",
+      "word_id": "u04_turisticheskii_adj"
+    },
+    {
+      "id": "u04_ap_019",
+      "unit": 4,
+      "slide_num": 73,
+      "ru_stressed": "пейза́ж под сне́гом",
+      "zh": "雪景",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_019.mp3",
+      "word_id": "u04_predlozhenie_noun"
+    },
+    {
+      "id": "u04_ap_020",
+      "unit": 4,
+      "slide_num": 73,
+      "ru_stressed": "па́мятники исто́рии и культу́ры",
+      "zh": "历史和文化遗迹",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_020.mp3",
+      "word_id": "u04_semidnevnyi_adj"
+    },
+    {
+      "id": "u04_ap_021",
+      "unit": 4,
+      "slide_num": 73,
+      "ru_stressed": "культу́рное насле́дие",
+      "zh": "文化遗产",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_021.mp3",
+      "word_id": "u04_nasledie_noun"
+    },
+    {
+      "id": "u04_ap_022",
+      "unit": 4,
+      "slide_num": 73,
+      "ru_stressed": "о́блик го́рода",
+      "zh": "城市风貌",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_022.mp3",
+      "word_id": "u04_oblik_noun"
+    },
+    {
+      "id": "u04_ap_023",
+      "unit": 4,
+      "slide_num": 74,
+      "ru_stressed": "широ́кие у́лицы",
+      "zh": "宽阔的街道",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_023.mp3",
+      "word_id": "u04_shiroko_adv"
+    },
+    {
+      "id": "u04_ap_024",
+      "unit": 4,
+      "slide_num": 74,
+      "ru_stressed": "гармони́чное сочета́ние",
+      "zh": "和谐的结合",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_024.mp3",
+      "word_id": "u04_sochetanie_noun"
+    },
+    {
+      "id": "u04_ap_025",
+      "unit": 4,
+      "slide_num": 74,
+      "ru_stressed": "архитекту́ры ра́зных эпо́х и сти́лей",
+      "zh": "不同时代和风格的建筑",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_025.mp3",
+      "word_id": "u04_arkhitektura_noun"
+    },
+    {
+      "id": "u04_ap_026",
+      "unit": 4,
+      "slide_num": 74,
+      "ru_stressed": "романти́ческий о́блик",
+      "zh": "浪漫风貌",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_026.mp3",
+      "word_id": "u04_romanticheskii_adj"
+    },
+    {
+      "id": "u04_ap_027",
+      "unit": 4,
+      "slide_num": 74,
+      "ru_stressed": "туристи́ческий маршру́т",
+      "zh": "旅游路线",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_027.mp3",
+      "word_id": "u04_marshrut_noun"
+    },
+    {
+      "id": "u04_ap_028",
+      "unit": 4,
+      "slide_num": 74,
+      "ru_stressed": "разнообра́зные фестива́ли",
+      "zh": "各种各样的联欢节",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_028.mp3",
+      "word_id": "u04_desyatidnevnyi_adj"
+    },
+    {
+      "id": "u04_ap_029",
+      "unit": 4,
+      "slide_num": 74,
+      "ru_stressed": "наро́дные гуля́нья",
+      "zh": "民间游园会",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_029.mp3",
+      "word_id": "u04_narodnyi_adj"
+    },
+    {
+      "id": "u04_ap_030",
+      "unit": 4,
+      "slide_num": 74,
+      "ru_stressed": "широко́ испо́льзоваться",
+      "zh": "广泛应用",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_030.mp3",
+      "word_id": "u04_ispolzovatsya_verb"
+    },
+    {
+      "id": "u04_ap_031",
+      "unit": 4,
+      "slide_num": 74,
+      "ru_stressed": "по́льзоваться осо́бой популя́рностью у кого́",
+      "zh": "在…中广受欢迎",
+      "source": "text",
+      "audio_path": "audio/phrases/u04_ap_031.mp3",
+      "word_id": "u04_polzovatsya_verb"
+    },
+    {
+      "id": "u05_ap_001",
+      "unit": 5,
+      "slide_num": 45,
+      "ru_stressed": "курсова́я рабо́та",
+      "zh": "课程论文",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_001.mp3",
+      "word_id": "u05_kursovaya_rabota_phrase"
+    },
+    {
+      "id": "u05_ap_002",
+      "unit": 5,
+      "slide_num": 45,
+      "ru_stressed": "дома́шняя библиоте́ка",
+      "zh": "家庭图书馆",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_002.mp3",
+      "word_id": "u05_klassika_noun"
+    },
+    {
+      "id": "u05_ap_003",
+      "unit": 5,
+      "slide_num": 45,
+      "ru_stressed": "ре́дкие кни́ги",
+      "zh": "珍稀书籍",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_003.mp3",
+      "word_id": "u05_perechityvat_verb"
+    },
+    {
+      "id": "u05_ap_004",
+      "unit": 5,
+      "slide_num": 45,
+      "ru_stressed": "Вообще́-то",
+      "zh": "一般说来",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_004.mp3",
+      "word_id": "u05_perechitat_verb"
+    },
+    {
+      "id": "u05_ap_005",
+      "unit": 5,
+      "slide_num": 45,
+      "ru_stressed": "худо́жественная литерату́ра",
+      "zh": "文艺\\文学作品",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_005.mp3",
+      "word_id": "u05_khudozhestvennaya_literatura_phrase"
+    },
+    {
+      "id": "u05_ap_006",
+      "unit": 5,
+      "slide_num": 45,
+      "ru_stressed": "кла́ссика",
+      "zh": "经典（名著）",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_006.mp3",
+      "word_id": "u05_klassika_noun"
+    },
+    {
+      "id": "u05_ap_007",
+      "unit": 5,
+      "slide_num": 45,
+      "ru_stressed": "кни́ги по специа́льности",
+      "zh": "专业书籍",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_007.mp3",
+      "word_id": "u05_po_nastoyashchemu_adv"
+    },
+    {
+      "id": "u05_ap_008",
+      "unit": 5,
+      "slide_num": 45,
+      "ru_stressed": "де́тские расска́зы",
+      "zh": "儿童故事",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_008.mp3",
+      "word_id": "u05_zamuchitsya_verb"
+    },
+    {
+      "id": "u05_ap_009",
+      "unit": 5,
+      "slide_num": 45,
+      "ru_stressed": "Кни́ги живу́т, когда́ их чита́ют.",
+      "zh": "书籍因阅读而生。",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_009.mp3",
+      "word_id": "u05_zamuchivatsya_verb"
+    },
+    {
+      "id": "u05_ap_010",
+      "unit": 5,
+      "slide_num": 45,
+      "ru_stressed": "бо́льше всего́",
+      "zh": "最……",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_010.mp3",
+      "word_id": "u05_registratsiya_noun"
+    },
+    {
+      "id": "u05_ap_011",
+      "unit": 5,
+      "slide_num": 45,
+      "ru_stressed": "Там чего́ то́лько нет!",
+      "zh": "那里无奇不有！",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_011.mp3",
+      "word_id": "u05_chitatelskii_bilet_phrase"
+    },
+    {
+      "id": "u05_ap_012",
+      "unit": 5,
+      "slide_num": 46,
+      "ru_stressed": "записа́ться в Ле́нинку",
+      "zh": "在列宁图书馆注册",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_012.mp3",
+      "word_id": "u05_v_etom_otnoshenii_phrase"
+    },
+    {
+      "id": "u05_ap_013",
+      "unit": 5,
+      "slide_num": 46,
+      "ru_stressed": "чита́тельский биле́т",
+      "zh": "借阅证",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_013.mp3",
+      "word_id": "u05_chitatelskii_bilet_phrase"
+    },
+    {
+      "id": "u05_ap_014",
+      "unit": 5,
+      "slide_num": 46,
+      "ru_stressed": "предъяви́ть докуме́нт",
+      "zh": "出示证件",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_014.mp3",
+      "word_id": "u05_predyavit_verb"
+    },
+    {
+      "id": "u05_ap_015",
+      "unit": 5,
+      "slide_num": 46,
+      "ru_stressed": "запи́сываться удалённо",
+      "zh": "远程注册",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_015.mp3",
+      "word_id": "u05_udalyonno_adv"
+    },
+    {
+      "id": "u05_ap_016",
+      "unit": 5,
+      "slide_num": 46,
+      "ru_stressed": "ко́пия докуме́нта",
+      "zh": "证件复印件",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_016.mp3",
+      "word_id": "u05_kopiya_noun"
+    },
+    {
+      "id": "u05_ap_017",
+      "unit": 5,
+      "slide_num": 46,
+      "ru_stressed": "Как удо́бно!",
+      "zh": "真方便！",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_017.mp3",
+      "word_id": "u05_vydavat_verb"
+    },
+    {
+      "id": "u05_ap_018",
+      "unit": 5,
+      "slide_num": 46,
+      "ru_stressed": "Разуме́ется!",
+      "zh": "当然！",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_018.mp3",
+      "word_id": "u05_razumeetsya_other"
+    },
+    {
+      "id": "u05_ap_019",
+      "unit": 5,
+      "slide_num": 46,
+      "ru_stressed": "электро́нный катало́г",
+      "zh": "电子目录",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_019.mp3",
+      "word_id": "u05_katalog_noun"
+    },
+    {
+      "id": "u05_ap_020",
+      "unit": 5,
+      "slide_num": 46,
+      "ru_stressed": "виртуа́льная спра́вочная слу́жба",
+      "zh": "虚拟咨询服务",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_020.mp3",
+      "word_id": "u05_spravochnaya_sluzhba_phrase"
+    },
+    {
+      "id": "u05_ap_021",
+      "unit": 5,
+      "slide_num": 46,
+      "ru_stressed": "На како́й срок выдаю́т кни́ги?",
+      "zh": "书籍能外借多长时间？",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_021.mp3",
+      "word_id": "u05_srok_noun"
+    },
+    {
+      "id": "u05_ap_022",
+      "unit": 5,
+      "slide_num": 46,
+      "ru_stressed": "продли́ть ещё на ме́сяц",
+      "zh": "再续借一个月",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u05_ap_022.mp3",
+      "word_id": "u05_prodlit_verb"
+    },
+    {
+      "id": "u05_ap_023",
+      "unit": 5,
+      "slide_num": 82,
+      "ru_stressed": "акти́вно обсужда́ть о чём",
+      "zh": "热烈/积极讨论",
+      "source": "text",
+      "audio_path": "audio/phrases/u05_ap_023.mp3",
+      "word_id": "u05_vydat_verb"
+    },
+    {
+      "id": "u05_ap_024",
+      "unit": 5,
+      "slide_num": 82,
+      "ru_stressed": "глубоко́ интересова́ться чем",
+      "zh": "对…深深着迷",
+      "source": "text",
+      "audio_path": "audio/phrases/u05_ap_024.mp3",
+      "word_id": "u05_glubokii_adj"
+    },
+    {
+      "id": "u05_ap_025",
+      "unit": 5,
+      "slide_num": 82,
+      "ru_stressed": "культу́рный челове́к",
+      "zh": "有涵养的人",
+      "source": "text",
+      "audio_path": "audio/phrases/u05_ap_025.mp3",
+      "word_id": "u05_predyavlyat_verb"
+    },
+    {
+      "id": "u05_ap_026",
+      "unit": 5,
+      "slide_num": 82,
+      "ru_stressed": "самостоя́тельно чита́ть",
+      "zh": "自主阅读",
+      "source": "text",
+      "audio_path": "audio/phrases/u05_ap_026.mp3",
+      "word_id": "u05_samostoyatelno_adv"
+    },
+    {
+      "id": "u05_ap_027",
+      "unit": 5,
+      "slide_num": 82,
+      "ru_stressed": "краси́вая обло́жка",
+      "zh": "漂亮的封页",
+      "source": "text",
+      "audio_path": "audio/phrases/u05_ap_027.mp3",
+      "word_id": "u05_oblozhka_noun"
+    },
+    {
+      "id": "u05_ap_028",
+      "unit": 5,
+      "slide_num": 82,
+      "ru_stressed": "ба́сни Крыло́ва",
+      "zh": "克雷洛夫寓言",
+      "source": "text",
+      "audio_path": "audio/phrases/u05_ap_028.mp3",
+      "word_id": "u05_basnya_noun"
+    },
+    {
+      "id": "u05_ap_029",
+      "unit": 5,
+      "slide_num": 82,
+      "ru_stressed": "о́тклик на что",
+      "zh": "对......的评论",
+      "source": "text",
+      "audio_path": "audio/phrases/u05_ap_029.mp3",
+      "word_id": "u05_otklik_noun"
+    },
+    {
+      "id": "u05_ap_030",
+      "unit": 5,
+      "slide_num": 82,
+      "ru_stressed": "отры́вки из пи́сем",
+      "zh": "信件片段/部分信件内容",
+      "source": "text",
+      "audio_path": "audio/phrases/u05_ap_030.mp3",
+      "word_id": "u05_otryvok_noun"
+    },
+    {
+      "id": "u05_ap_031",
+      "unit": 5,
+      "slide_num": 83,
+      "ru_stressed": "с ра́ннего де́тства",
+      "zh": "自幼年起",
+      "source": "text",
+      "audio_path": "audio/phrases/u05_ap_031.mp3",
+      "word_id": "u05_viza_noun"
+    },
+    {
+      "id": "u05_ap_032",
+      "unit": 5,
+      "slide_num": 83,
+      "ru_stressed": "зачита́ть до ды́р",
+      "zh": "把书读破",
+      "source": "text",
+      "audio_path": "audio/phrases/u05_ap_032.mp3",
+      "word_id": "u05_zachitat_do_dyr_phrase"
+    },
+    {
+      "id": "u05_ap_033",
+      "unit": 5,
+      "slide_num": 83,
+      "ru_stressed": "попа́сться на глаза́",
+      "zh": "（偶然）出现在眼前",
+      "source": "text",
+      "audio_path": "audio/phrases/u05_ap_033.mp3",
+      "word_id": "u05_popastsya_verb"
+    },
+    {
+      "id": "u05_ap_034",
+      "unit": 5,
+      "slide_num": 83,
+      "ru_stressed": "не́чего де́лать",
+      "zh": "无事可做",
+      "source": "text",
+      "audio_path": "audio/phrases/u05_ap_034.mp3",
+      "word_id": "u05_neobkhodimyi_adj"
+    },
+    {
+      "id": "u05_ap_035",
+      "unit": 5,
+      "slide_num": 83,
+      "ru_stressed": "в э́том отноше́нии",
+      "zh": "在这方面",
+      "source": "text",
+      "audio_path": "audio/phrases/u05_ap_035.mp3",
+      "word_id": "u05_v_etom_otnoshenii_phrase"
+    },
+    {
+      "id": "u05_ap_036",
+      "unit": 5,
+      "slide_num": 83,
+      "ru_stressed": "подава́ть кому́ приме́р",
+      "zh": "给......树立榜样",
+      "source": "text",
+      "audio_path": "audio/phrases/u05_ap_036.mp3",
+      "word_id": "u05_primer_noun"
+    },
+    {
+      "id": "u05_ap_037",
+      "unit": 5,
+      "slide_num": 83,
+      "ru_stressed": "в пе́рвую о́чередь",
+      "zh": "首先",
+      "source": "text",
+      "audio_path": "audio/phrases/u05_ap_037.mp3",
+      "word_id": "u05_v_pervuyu_ochered_phrase"
+    },
+    {
+      "id": "u05_ap_038",
+      "unit": 5,
+      "slide_num": 83,
+      "ru_stressed": "увлека́тельный мир литерату́ры",
+      "zh": "引人入胜的文学世界",
+      "source": "text",
+      "audio_path": "audio/phrases/u05_ap_038.mp3",
+      "word_id": "u05_uvlekatelnyi_adj"
+    },
+    {
+      "id": "u05_ap_039",
+      "unit": 5,
+      "slide_num": 83,
+      "ru_stressed": "раскры́ть малышу́ глаза́",
+      "zh": "打开孩子们的眼界",
+      "source": "text",
+      "audio_path": "audio/phrases/u05_ap_039.mp3",
+      "word_id": "u05_raskryt_verb"
+    },
+    {
+      "id": "u06_ap_001",
+      "unit": 6,
+      "slide_num": 38,
+      "ru_stressed": "де́ло в том, что...",
+      "zh": "问题在于……",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u06_ap_001.mp3",
+      "word_id": "u06_tem_bolee_phrase"
+    },
+    {
+      "id": "u06_ap_002",
+      "unit": 6,
+      "slide_num": 38,
+      "ru_stressed": "(учи́ться) в аспиранту́ре",
+      "zh": "博士在读",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u06_ap_002.mp3",
+      "word_id": "u06_aspirantura_noun"
+    },
+    {
+      "id": "u06_ap_003",
+      "unit": 6,
+      "slide_num": 38,
+      "ru_stressed": "Мне нужна́ тишина́.",
+      "zh": "我需要安静。",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u06_ap_003.mp3",
+      "word_id": "u06_tishina_noun"
+    },
+    {
+      "id": "u06_ap_004",
+      "unit": 6,
+      "slide_num": 38,
+      "ru_stressed": "совсе́м недалеко́ от кого́-чего́",
+      "zh": "距离……不远",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u06_ap_004.mp3",
+      "word_id": "u06_chemodan_noun"
+    },
+    {
+      "id": "u06_ap_005",
+      "unit": 6,
+      "slide_num": 38,
+      "ru_stressed": "тем бо́лее",
+      "zh": "尤其，况且， 何况",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u06_ap_005.mp3",
+      "word_id": "u06_tem_bolee_phrase"
+    },
+    {
+      "id": "u06_ap_006",
+      "unit": 6,
+      "slide_num": 38,
+      "ru_stressed": "С новосе́льем!",
+      "zh": "祝贺乔迁之喜!",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u06_ap_006.mp3",
+      "word_id": "u06_novosele_noun"
+    },
+    {
+      "id": "u06_ap_007",
+      "unit": 6,
+      "slide_num": 38,
+      "ru_stressed": "заброни́ровать станда́ртный но́мер",
+      "zh": "预订标准间",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u06_ap_007.mp3",
+      "word_id": "u06_zabronirovat_verb"
+    },
+    {
+      "id": "u06_ap_008",
+      "unit": 6,
+      "slide_num": 38,
+      "ru_stressed": "плати́ть нали́чными и́ли ка́ртой",
+      "zh": "现金支付或刷卡支付",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u06_ap_008.mp3",
+      "word_id": "u06_nalichnye_noun"
+    },
+    {
+      "id": "u06_ap_009",
+      "unit": 6,
+      "slide_num": 38,
+      "ru_stressed": "входи́ть во что",
+      "zh": "包含在……之中",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u06_ap_009.mp3",
+      "word_id": "u06_vkhodit_verb"
+    },
+    {
+      "id": "u06_ap_010",
+      "unit": 6,
+      "slide_num": 76,
+      "ru_stressed": "учи́ться в магистрату́ре",
+      "zh": "硕士在读",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_010.mp3",
+      "word_id": "u06_magistratura_noun"
+    },
+    {
+      "id": "u06_ap_011",
+      "unit": 6,
+      "slide_num": 76,
+      "ru_stressed": "никогда́ не",
+      "zh": "任何时候也(不)，永远(不)",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_011.mp3",
+      "word_id": "u06_syomnyi_adj"
+    },
+    {
+      "id": "u06_ap_012",
+      "unit": 6,
+      "slide_num": 76,
+      "ru_stressed": "хо́чешь не хо́чешь",
+      "zh": "不管喜不喜欢，不管愿不愿意",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_012.mp3",
+      "word_id": "u06_odnushka_noun"
+    },
+    {
+      "id": "u06_ap_013",
+      "unit": 6,
+      "slide_num": 76,
+      "ru_stressed": "по сравне́нию с кем-чем",
+      "zh": "与……进行对比，比较",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_013.mp3",
+      "word_id": "u06_sravnenie_noun"
+    },
+    {
+      "id": "u06_ap_014",
+      "unit": 6,
+      "slide_num": 76,
+      "ru_stressed": "поступле́ние в университе́т",
+      "zh": "考入大学",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_014.mp3",
+      "word_id": "u06_postuplenie_noun"
+    },
+    {
+      "id": "u06_ap_015",
+      "unit": 6,
+      "slide_num": 76,
+      "ru_stressed": "пода́ча заявле́ния",
+      "zh": "提交关于……的申请",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_015.mp3",
+      "word_id": "u06_podacha_noun"
+    },
+    {
+      "id": "u06_ap_016",
+      "unit": 6,
+      "slide_num": 76,
+      "ru_stressed": "официа́льный са́йт",
+      "zh": "官网",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_016.mp3",
+      "word_id": "u06_sait_noun"
+    },
+    {
+      "id": "u06_ap_017",
+      "unit": 6,
+      "slide_num": 76,
+      "ru_stressed": "пе́рвое представле́ние о ком-чём",
+      "zh": "对……的初步印象",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_017.mp3",
+      "word_id": "u06_pokidat_verb"
+    },
+    {
+      "id": "u06_ap_018",
+      "unit": 6,
+      "slide_num": 76,
+      "ru_stressed": "ознако́миться с чем",
+      "zh": "熟悉，得知，了解",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_018.mp3",
+      "word_id": "u06_oznakomitsya_verb"
+    },
+    {
+      "id": "u06_ap_019",
+      "unit": 6,
+      "slide_num": 77,
+      "ru_stressed": "принима́ть студе́нтов из ра́зных стран",
+      "zh": "招收来自各国的学生",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_019.mp3",
+      "word_id": "u06_pokinut_verb"
+    },
+    {
+      "id": "u06_ap_020",
+      "unit": 6,
+      "slide_num": 77,
+      "ru_stressed": "как..., так и...",
+      "zh": "既……又……",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_020.mp3",
+      "word_id": "u06_doiti_verb"
+    },
+    {
+      "id": "u06_ap_021",
+      "unit": 6,
+      "slide_num": 77,
+      "ru_stressed": "культу́рный обме́н",
+      "zh": "文化交流",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_021.mp3",
+      "word_id": "u06_obmen_noun"
+    },
+    {
+      "id": "u06_ap_022",
+      "unit": 6,
+      "slide_num": 77,
+      "ru_stressed": "электри́ческие пли́тки",
+      "zh": "电炉",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_022.mp3",
+      "word_id": "u06_elektricheskii_adj"
+    },
+    {
+      "id": "u06_ap_023",
+      "unit": 6,
+      "slide_num": 77,
+      "ru_stressed": "микрово́лновая пе́чь",
+      "zh": "微波炉",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_023.mp3",
+      "word_id": "u06_mikrovolnovaya_pech_phrase"
+    },
+    {
+      "id": "u06_ap_024",
+      "unit": 6,
+      "slide_num": 77,
+      "ru_stressed": "приготовле́ние национа́льных блю́д",
+      "zh": "烹饪民族菜肴",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_024.mp3",
+      "word_id": "u06_prigotovlenie_noun"
+    },
+    {
+      "id": "u06_ap_025",
+      "unit": 6,
+      "slide_num": 77,
+      "ru_stressed": "студе́нческие ка́мпусы",
+      "zh": "大学校园，大学城",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_025.mp3",
+      "word_id": "u06_kampus_noun"
+    },
+    {
+      "id": "u06_ap_026",
+      "unit": 6,
+      "slide_num": 77,
+      "ru_stressed": "в шагово́й досту́пности от",
+      "zh": "距离……步行可达",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_026.mp3",
+      "word_id": "u06_shagovyi_adj"
+    },
+    {
+      "id": "u06_ap_027",
+      "unit": 6,
+      "slide_num": 77,
+      "ru_stressed": "ря́дом с кем-чем",
+      "zh": "在……旁边",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_027.mp3",
+      "word_id": "u06_dokhodit_verb"
+    },
+    {
+      "id": "u06_ap_028",
+      "unit": 6,
+      "slide_num": 78,
+      "ru_stressed": "представля́ть собо́й",
+      "zh": "是",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_028.mp3",
+      "word_id": "u06_udobstvo_noun"
+    },
+    {
+      "id": "u06_ap_029",
+      "unit": 6,
+      "slide_num": 78,
+      "ru_stressed": "большо́е внима́ние уделя́ется чему́",
+      "zh": "特别关注，注重",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_029.mp3",
+      "word_id": "u06_udelyatsya_verb"
+    },
+    {
+      "id": "u06_ap_030",
+      "unit": 6,
+      "slide_num": 78,
+      "ru_stressed": "систе́ма видеонаблюде́ния",
+      "zh": "视频监控系统",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_030.mp3",
+      "word_id": "u06_videonablyudenie_noun"
+    },
+    {
+      "id": "u06_ap_031",
+      "unit": 6,
+      "slide_num": 78,
+      "ru_stressed": "входи́ть в зда́ние по пропуска́м/",
+      "zh": "凭通行证/",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_031.mp3",
+      "word_id": "u06_propusk_noun"
+    },
+    {
+      "id": "u06_ap_032",
+      "unit": 6,
+      "slide_num": 78,
+      "ru_stressed": "отпеча́ткам па́льцев",
+      "zh": "指纹进入大楼",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_032.mp3",
+      "word_id": "u06_otpechatki_paltsev_phrase"
+    },
+    {
+      "id": "u06_ap_033",
+      "unit": 6,
+      "slide_num": 78,
+      "ru_stressed": "систе́ма противопожа́рной безопа́сности",
+      "zh": "消防系统",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_033.mp3",
+      "word_id": "u06_protivopozharnyi_adj"
+    },
+    {
+      "id": "u06_ap_034",
+      "unit": 6,
+      "slide_num": 78,
+      "ru_stressed": "одни́м сло́вом",
+      "zh": "总之",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_034.mp3",
+      "word_id": "u06_agentstvo_noun"
+    },
+    {
+      "id": "u06_ap_035",
+      "unit": 6,
+      "slide_num": 78,
+      "ru_stressed": "стара́ться сде́лать всё, что́бы",
+      "zh": "尽一切可能",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_035.mp3",
+      "word_id": "u06_dvushka_noun"
+    },
+    {
+      "id": "u06_ap_036",
+      "unit": 6,
+      "slide_num": 78,
+      "ru_stressed": "рассма́триваться как",
+      "zh": "被视为，被看作",
+      "source": "text",
+      "audio_path": "audio/phrases/u06_ap_036.mp3",
+      "word_id": "u06_rassmatrivatsya_verb"
+    },
+    {
+      "id": "u07_ap_001",
+      "unit": 7,
+      "slide_num": 32,
+      "ru_stressed": "Как тебе́ даётся твой ру́сский язы́к?",
+      "zh": "你的俄语学得怎么样？",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u07_ap_001.mp3",
+      "word_id": "u07_davatsya_verb"
+    },
+    {
+      "id": "u07_ap_002",
+      "unit": 7,
+      "slide_num": 32,
+      "ru_stressed": "граммати́ческие пра́вила",
+      "zh": "语法规则",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u07_ap_002.mp3",
+      "word_id": "u07_grammaticheskii_adj"
+    },
+    {
+      "id": "u07_ap_003",
+      "unit": 7,
+      "slide_num": 32,
+      "ru_stressed": "обща́ться с носи́телями языка́",
+      "zh": "和母语者交流",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u07_ap_003.mp3",
+      "word_id": "u07_nositel_noun"
+    },
+    {
+      "id": "u07_ap_004",
+      "unit": 7,
+      "slide_num": 32,
+      "ru_stressed": "рекла́ма об образова́тельном ту́ре",
+      "zh": "游学广告",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u07_ap_004.mp3",
+      "word_id": "u07_reklama_noun"
+    },
+    {
+      "id": "u07_ap_005",
+      "unit": 7,
+      "slide_num": 32,
+      "ru_stressed": "слу́шать чи́стую ру́сскую речь",
+      "zh": "听纯正的俄语",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u07_ap_005.mp3",
+      "word_id": "u07_ustnaya_rech_phrase"
+    },
+    {
+      "id": "u07_ap_006",
+      "unit": 7,
+      "slide_num": 32,
+      "ru_stressed": "культу́рная програ́мма",
+      "zh": "文化参观，文化考察",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u07_ap_006.mp3",
+      "word_id": "u07_zapomnit_verb"
+    },
+    {
+      "id": "u07_ap_007",
+      "unit": 7,
+      "slide_num": 32,
+      "ru_stressed": "разгово́рная пра́ктика",
+      "zh": "口语实践",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u07_ap_007.mp3",
+      "word_id": "u07_razgovornyi_adj"
+    },
+    {
+      "id": "u07_ap_008",
+      "unit": 7,
+      "slide_num": 33,
+      "ru_stressed": "посмотре́ть достопримеча́тельности",
+      "zh": "参观名胜古迹",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u07_ap_008.mp3",
+      "word_id": "u07_zapominat_verb"
+    },
+    {
+      "id": "u07_ap_009",
+      "unit": 7,
+      "slide_num": 33,
+      "ru_stressed": "пробле́ма с произноше́нием",
+      "zh": "发音问题",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u07_ap_009.mp3",
+      "word_id": "u07_proiznoshenie_noun"
+    },
+    {
+      "id": "u07_ap_010",
+      "unit": 7,
+      "slide_num": 33,
+      "ru_stressed": "Чего́-нибу́дь успе́ла доби́ться?",
+      "zh": "你有什么收获吗？",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u07_ap_010.mp3",
+      "word_id": "u07_dobitsya_verb"
+    },
+    {
+      "id": "u07_ap_011",
+      "unit": 7,
+      "slide_num": 33,
+      "ru_stressed": "глаго́лы движе́ния",
+      "zh": "运动动词",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u07_ap_011.mp3",
+      "word_id": "u07_glagol_noun"
+    },
+    {
+      "id": "u07_ap_012",
+      "unit": 7,
+      "slide_num": 33,
+      "ru_stressed": "соверше́нный и несоверше́нный вид",
+      "zh": "完成体与未完成体",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u07_ap_012.mp3",
+      "word_id": "u07_sovershennyi_vid_phrase"
+    },
+    {
+      "id": "u07_ap_013",
+      "unit": 7,
+      "slide_num": 33,
+      "ru_stressed": "сде́лать просто́й вы́вод",
+      "zh": "得出简单的结论",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u07_ap_013.mp3",
+      "word_id": "u07_vyvod_noun"
+    },
+    {
+      "id": "u07_ap_014",
+      "unit": 7,
+      "slide_num": 33,
+      "ru_stressed": "год с ли́шним",
+      "zh": "一年多",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u07_ap_014.mp3",
+      "word_id": "u07_idti_v_nogu_so_vremenem_phrase"
+    },
+    {
+      "id": "u07_ap_015",
+      "unit": 7,
+      "slide_num": 77,
+      "ru_stressed": "тем не ме́нее",
+      "zh": "虽然....., 但是......; 然而",
+      "source": "text",
+      "audio_path": "audio/phrases/u07_ap_015.mp3",
+      "word_id": "u07_tem_ne_menee_phrase"
+    },
+    {
+      "id": "u07_ap_016",
+      "unit": 7,
+      "slide_num": 77,
+      "ru_stressed": "во всех смы́слах",
+      "zh": "在各方面",
+      "source": "text",
+      "audio_path": "audio/phrases/u07_ap_016.mp3",
+      "word_id": "u07_smysl_noun"
+    },
+    {
+      "id": "u07_ap_017",
+      "unit": 7,
+      "slide_num": 77,
+      "ru_stressed": "экономи́ческое чу́до",
+      "zh": "经济奇迹",
+      "source": "text",
+      "audio_path": "audio/phrases/u07_ap_017.mp3",
+      "word_id": "u07_chudo_noun"
+    },
+    {
+      "id": "u07_ap_018",
+      "unit": 7,
+      "slide_num": 77,
+      "ru_stressed": "бу́рное разви́тие",
+      "zh": "飞速发展",
+      "source": "text",
+      "audio_path": "audio/phrases/u07_ap_018.mp3",
+      "word_id": "u07_burnyi_adj"
+    },
+    {
+      "id": "u07_ap_019",
+      "unit": 7,
+      "slide_num": 77,
+      "ru_stressed": "удивля́ть весь мир",
+      "zh": "震惊全世界",
+      "source": "text",
+      "audio_path": "audio/phrases/u07_ap_019.mp3",
+      "word_id": "u07_progress_noun"
+    },
+    {
+      "id": "u07_ap_020",
+      "unit": 7,
+      "slide_num": 77,
+      "ru_stressed": "говори́ть на како́м языке́",
+      "zh": "讲…语言",
+      "source": "text",
+      "audio_path": "audio/phrases/u07_ap_020.mp3",
+      "word_id": "u07_obrazovatelnyi_adj"
+    },
+    {
+      "id": "u07_ap_021",
+      "unit": 7,
+      "slide_num": 77,
+      "ru_stressed": "а то и",
+      "zh": "甚至是",
+      "source": "text",
+      "audio_path": "audio/phrases/u07_ap_021.mp3",
+      "word_id": "u07_tem_ne_menee_phrase"
+    },
+    {
+      "id": "u07_ap_022",
+      "unit": 7,
+      "slide_num": 77,
+      "ru_stressed": "ка́ша в голове́",
+      "zh": "脑袋一团乱",
+      "source": "text",
+      "audio_path": "audio/phrases/u07_ap_022.mp3",
+      "word_id": "u07_kasha_v_golove_phrase"
+    },
+    {
+      "id": "u07_ap_023",
+      "unit": 7,
+      "slide_num": 77,
+      "ru_stressed": "оди́н в оди́н",
+      "zh": "一模一样",
+      "source": "text",
+      "audio_path": "audio/phrases/u07_ap_023.mp3",
+      "word_id": "u07_odin_v_odin_phrase"
+    },
+    {
+      "id": "u07_ap_024",
+      "unit": 7,
+      "slide_num": 78,
+      "ru_stressed": "таки́м о́бразом",
+      "zh": "这样一来，由此可见",
+      "source": "text",
+      "audio_path": "audio/phrases/u07_ap_024.mp3",
+      "word_id": "u07_prisoedinitsya_verb"
+    },
+    {
+      "id": "u07_ap_025",
+      "unit": 7,
+      "slide_num": 78,
+      "ru_stressed": "справля́ться-спра́виться с чем",
+      "zh": "能胜任......",
+      "source": "text",
+      "audio_path": "audio/phrases/u07_ap_025.mp3",
+      "word_id": "u07_spravlyatsya_verb"
+    },
+    {
+      "id": "u07_ap_026",
+      "unit": 7,
+      "slide_num": 78,
+      "ru_stressed": "учи́ть наизу́сть диало́ги и стихи́",
+      "zh": "背诵对话和诗歌",
+      "source": "text",
+      "audio_path": "audio/phrases/u07_ap_026.mp3",
+      "word_id": "u07_naizust_adv"
+    },
+    {
+      "id": "u07_ap_027",
+      "unit": 7,
+      "slide_num": 78,
+      "ru_stressed": "с нуля́",
+      "zh": "从零开始",
+      "source": "text",
+      "audio_path": "audio/phrases/u07_ap_027.mp3",
+      "word_id": "u07_s_nulya_phrase"
+    },
+    {
+      "id": "u07_ap_028",
+      "unit": 7,
+      "slide_num": 78,
+      "ru_stressed": "идти́ в но́гу со вре́менем",
+      "zh": "与时俱进",
+      "source": "text",
+      "audio_path": "audio/phrases/u07_ap_028.mp3",
+      "word_id": "u07_idti_v_nogu_so_vremenem_phrase"
+    },
+    {
+      "id": "u07_ap_029",
+      "unit": 7,
+      "slide_num": 78,
+      "ru_stressed": "не отстава́ть от чего́",
+      "zh": "不落后......",
+      "source": "text",
+      "audio_path": "audio/phrases/u07_ap_029.mp3",
+      "word_id": "u07_otstavat_verb"
+    },
+    {
+      "id": "u07_ap_030",
+      "unit": 7,
+      "slide_num": 78,
+      "ru_stressed": "привы́кнуть к чему́",
+      "zh": "习惯......",
+      "source": "text",
+      "audio_path": "audio/phrases/u07_ap_030.mp3",
+      "word_id": "u07_prisoedinyatsya_verb"
+    },
+    {
+      "id": "u07_ap_031",
+      "unit": 7,
+      "slide_num": 78,
+      "ru_stressed": "испра́вить акце́нт",
+      "zh": "纠正口音",
+      "source": "text",
+      "audio_path": "audio/phrases/u07_ap_031.mp3",
+      "word_id": "u07_ispravit_verb"
+    },
+    {
+      "id": "u07_ap_032",
+      "unit": 7,
+      "slide_num": 78,
+      "ru_stressed": "не сдава́ться",
+      "zh": "不放弃",
+      "source": "text",
+      "audio_path": "audio/phrases/u07_ap_032.mp3",
+      "word_id": "u07_sdavatsya_verb"
+    },
+    {
+      "id": "u07_ap_033",
+      "unit": 7,
+      "slide_num": 78,
+      "ru_stressed": "други́ми слова́ми",
+      "zh": "换句话说",
+      "source": "text",
+      "audio_path": "audio/phrases/u07_ap_033.mp3",
+      "word_id": "u07_shans_noun"
+    },
+    {
+      "id": "u08_ap_001",
+      "unit": 8,
+      "slide_num": 38,
+      "ru_stressed": "бана́льные сериа́лы",
+      "zh": "无聊乏味的连续剧",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u08_ap_001.mp3",
+      "word_id": "u08_serial_noun"
+    },
+    {
+      "id": "u08_ap_002",
+      "unit": 8,
+      "slide_num": 38,
+      "ru_stressed": "экраниза́ция класси́ческого произведе́ния",
+      "zh": "经典作品影视化",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u08_ap_002.mp3",
+      "word_id": "u08_ekranizatsiya_noun"
+    },
+    {
+      "id": "u08_ap_003",
+      "unit": 8,
+      "slide_num": 38,
+      "ru_stressed": "жить за счёт (чего́)",
+      "zh": "依靠……生活/生存",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u08_ap_003.mp3",
+      "word_id": "u08_za_schyot_phrase"
+    },
+    {
+      "id": "u08_ap_004",
+      "unit": 8,
+      "slide_num": 38,
+      "ru_stressed": "нау́чно-популя́рный и странове́дческий журна́л",
+      "zh": "科普和国情杂志",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u08_ap_004.mp3",
+      "word_id": "u08_stranovedcheskii_adj"
+    },
+    {
+      "id": "u08_ap_005",
+      "unit": 8,
+      "slide_num": 38,
+      "ru_stressed": "статьи́ с оригина́льным взгля́дом на истори́ческие собы́тия",
+      "zh": "对历史事件有独特见解的文章",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u08_ap_005.mp3",
+      "word_id": "u08_statya_noun"
+    },
+    {
+      "id": "u08_ap_006",
+      "unit": 8,
+      "slide_num": 38,
+      "ru_stressed": "электро́нной ве́рсии журна́ла",
+      "zh": "电子版杂志",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u08_ap_006.mp3",
+      "word_id": "u08_versiya_noun"
+    },
+    {
+      "id": "u08_ap_007",
+      "unit": 8,
+      "slide_num": 38,
+      "ru_stressed": "скача́ть на моби́льник приложе́ние",
+      "zh": "将应用下载到手机上",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u08_ap_007.mp3",
+      "word_id": "u08_skachat_verb"
+    },
+    {
+      "id": "u08_ap_008",
+      "unit": 8,
+      "slide_num": 38,
+      "ru_stressed": "составля́ть гла́вную страни́цу по свои́м предпочте́ниям",
+      "zh": "根据自己的喜好定制主页",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u08_ap_008.mp3",
+      "word_id": "u08_stranitsa_noun"
+    },
+    {
+      "id": "u08_ap_009",
+      "unit": 8,
+      "slide_num": 38,
+      "ru_stressed": "в любо́е вре́мя и в любо́м ме́сте",
+      "zh": "在任何时间和地点",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u08_ap_009.mp3",
+      "word_id": "u08_v_obshchikh_chertakh_phrase"
+    },
+    {
+      "id": "u08_ap_010",
+      "unit": 8,
+      "slide_num": 75,
+      "ru_stressed": "в о́бщих черта́х",
+      "zh": "总体来说",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_010.mp3",
+      "word_id": "u08_v_obshchikh_chertakh_phrase"
+    },
+    {
+      "id": "u08_ap_011",
+      "unit": 8,
+      "slide_num": 75,
+      "ru_stressed": "печа́тная проду́кция",
+      "zh": "印刷品，出版物",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_011.mp3",
+      "word_id": "u08_produktsiya_noun"
+    },
+    {
+      "id": "u08_ap_012",
+      "unit": 8,
+      "slide_num": 75,
+      "ru_stressed": "обши́рное поня́тие",
+      "zh": "广义（宽泛）的概念",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_012.mp3",
+      "word_id": "u08_obshirnyi_adj"
+    },
+    {
+      "id": "u08_ap_013",
+      "unit": 8,
+      "slide_num": 75,
+      "ru_stressed": "сре́дства коммуника́ции",
+      "zh": "传播媒体",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_013.mp3",
+      "word_id": "u08_sredstvo_noun"
+    },
+    {
+      "id": "u08_ap_014",
+      "unit": 8,
+      "slide_num": 75,
+      "ru_stressed": "спо́собы переда́чи информа́ции",
+      "zh": "信息传播方式",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_014.mp3",
+      "word_id": "u08_sposob_noun"
+    },
+    {
+      "id": "u08_ap_015",
+      "unit": 8,
+      "slide_num": 75,
+      "ru_stressed": "исто́чник информа́ции",
+      "zh": "信息来源",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_015.mp3",
+      "word_id": "u08_istochnik_noun"
+    },
+    {
+      "id": "u08_ap_016",
+      "unit": 8,
+      "slide_num": 75,
+      "ru_stressed": "выпи́сывать газе́ту",
+      "zh": "订报纸",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_016.mp3",
+      "word_id": "u08_vypisyvat_verb"
+    },
+    {
+      "id": "u08_ap_017",
+      "unit": 8,
+      "slide_num": 75,
+      "ru_stressed": "выполня́ть развлека́тельную фу́нкцию",
+      "zh": "承担娱乐功能",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_017.mp3",
+      "word_id": "u08_vypolnyat_verb"
+    },
+    {
+      "id": "u08_ap_018",
+      "unit": 8,
+      "slide_num": 75,
+      "ru_stressed": "познава́тельная фу́нкция",
+      "zh": "认知功能",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_018.mp3",
+      "word_id": "u08_funktsiya_noun"
+    },
+    {
+      "id": "u08_ap_019",
+      "unit": 8,
+      "slide_num": 75,
+      "ru_stressed": "раздава́ть рекла́мные листо́вки",
+      "zh": "分发广告传单",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_019.mp3",
+      "word_id": "u08_razdavat_verb"
+    },
+    {
+      "id": "u08_ap_020",
+      "unit": 8,
+      "slide_num": 76,
+      "ru_stressed": "получи́ть зарпла́ту",
+      "zh": "获得报酬",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_020.mp3",
+      "word_id": "u08_zarplata_noun"
+    },
+    {
+      "id": "u08_ap_021",
+      "unit": 8,
+      "slide_num": 76,
+      "ru_stressed": "высокоскоростно́й интерне́т",
+      "zh": "高速互联网",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_021.mp3",
+      "word_id": "u08_internet_noun"
+    },
+    {
+      "id": "u08_ap_022",
+      "unit": 8,
+      "slide_num": 76,
+      "ru_stressed": "интересу́ющая кого́ информа́ция",
+      "zh": "使（某人）感兴趣的信息",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_022.mp3",
+      "word_id": "u08_media_noun"
+    },
+    {
+      "id": "u08_ap_023",
+      "unit": 8,
+      "slide_num": 76,
+      "ru_stressed": "то́чка зре́ния",
+      "zh": "观点",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_023.mp3",
+      "word_id": "u08_tochka_zreniya_phrase"
+    },
+    {
+      "id": "u08_ap_024",
+      "unit": 8,
+      "slide_num": 76,
+      "ru_stressed": "подгото́вка к уро́кам",
+      "zh": "准备功课；备课",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_024.mp3",
+      "word_id": "u08_podgotovka_noun"
+    },
+    {
+      "id": "u08_ap_025",
+      "unit": 8,
+      "slide_num": 76,
+      "ru_stressed": "до́ступ к интерне́ту",
+      "zh": "进入（接入）互联网",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_025.mp3",
+      "word_id": "u08_dostup_noun"
+    },
+    {
+      "id": "u08_ap_026",
+      "unit": 8,
+      "slide_num": 76,
+      "ru_stressed": "сде́лать самостоя́тельный вы́бор",
+      "zh": "自主选择",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_026.mp3",
+      "word_id": "u08_banalnyi_adj"
+    },
+    {
+      "id": "u08_ap_027",
+      "unit": 8,
+      "slide_num": 76,
+      "ru_stressed": "пе́ред сном",
+      "zh": "睡前",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_027.mp3",
+      "word_id": "u08_son_noun"
+    },
+    {
+      "id": "u08_ap_028",
+      "unit": 8,
+      "slide_num": 76,
+      "ru_stressed": "сама́ себе́ хозя́йка",
+      "zh": "做自己的主人",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_028.mp3",
+      "word_id": "u08_klassicheskii_adj"
+    },
+    {
+      "id": "u08_ap_029",
+      "unit": 8,
+      "slide_num": 77,
+      "ru_stressed": "всеми́рная паути́на",
+      "zh": "全球互联网，万维网",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_029.mp3",
+      "word_id": "u08_pautina_noun"
+    },
+    {
+      "id": "u08_ap_030",
+      "unit": 8,
+      "slide_num": 77,
+      "ru_stressed": "забира́ть ма́ссу вре́мени",
+      "zh": "占据大量的时间",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_030.mp3",
+      "word_id": "u08_proizvedenie_noun"
+    },
+    {
+      "id": "u08_ap_031",
+      "unit": 8,
+      "slide_num": 77,
+      "ru_stressed": "тра́тить у́йму вре́мени на что",
+      "zh": "（在哪方面）花费大量时间",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_031.mp3",
+      "word_id": "u08_tratit_verb"
+    },
+    {
+      "id": "u08_ap_032",
+      "unit": 8,
+      "slide_num": 77,
+      "ru_stressed": "таки́м о́бразом",
+      "zh": "因此，由此可见",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_032.mp3",
+      "word_id": "u08_nadoest_verb"
+    },
+    {
+      "id": "u08_ap_033",
+      "unit": 8,
+      "slide_num": 77,
+      "ru_stressed": "игра́ть о́чень ва́жную роль",
+      "zh": "扮演着非常重要的角色",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_033.mp3",
+      "word_id": "u08_nadoedat_verb"
+    },
+    {
+      "id": "u08_ap_034",
+      "unit": 8,
+      "slide_num": 77,
+      "ru_stressed": "повседне́вная жи́знь",
+      "zh": "日常生活",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_034.mp3",
+      "word_id": "u08_beskonechnyi_adj"
+    },
+    {
+      "id": "u08_ap_035",
+      "unit": 8,
+      "slide_num": 77,
+      "ru_stressed": "ока́зывать влия́ние на что",
+      "zh": "对……产生影响",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_035.mp3",
+      "word_id": "u08_vliyanie_noun"
+    },
+    {
+      "id": "u08_ap_036",
+      "unit": 8,
+      "slide_num": 77,
+      "ru_stressed": "измени́ть свои́ взгля́ды на что",
+      "zh": "改变自己对……的看法（观点）",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_036.mp3",
+      "word_id": "u08_izmenit_verb"
+    },
+    {
+      "id": "u08_ap_037",
+      "unit": 8,
+      "slide_num": 77,
+      "ru_stressed": "остава́ться в по́лном неве́дении о чём",
+      "zh": "对……一无所知",
+      "source": "text",
+      "audio_path": "audio/phrases/u08_ap_037.mp3",
+      "word_id": "u08_nevedenie_noun"
+    },
+    {
+      "id": "u09_ap_001",
+      "unit": 9,
+      "slide_num": 40,
+      "ru_stressed": "наро́дные гуля́нья",
+      "zh": "公众庆祝活动/群众游园会",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_001.mp3",
+      "word_id": "u09_narodnye_gulyanya_phrase"
+    },
+    {
+      "id": "u09_ap_002",
+      "unit": 9,
+      "slide_num": 40,
+      "ru_stressed": "ката́ться на са́нках",
+      "zh": "滑雪橇",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_002.mp3",
+      "word_id": "u09_sanki_noun"
+    },
+    {
+      "id": "u09_ap_003",
+      "unit": 9,
+      "slide_num": 40,
+      "ru_stressed": "подро́бный расска́з",
+      "zh": "详细的叙述",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_003.mp3",
+      "word_id": "u09_provody_noun"
+    },
+    {
+      "id": "u09_ap_004",
+      "unit": 9,
+      "slide_num": 40,
+      "ru_stressed": "посмотре́ть свои́ми глаза́ми",
+      "zh": "亲眼看一看",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_004.mp3",
+      "word_id": "u09_proshchatsya_verb"
+    },
+    {
+      "id": "u09_ap_005",
+      "unit": 9,
+      "slide_num": 40,
+      "ru_stressed": "традицио́нный пра́здник",
+      "zh": "传统节日",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_005.mp3",
+      "word_id": "u09_prazdnik_noun"
+    },
+    {
+      "id": "u09_ap_006",
+      "unit": 9,
+      "slide_num": 40,
+      "ru_stressed": "пла́ны на зи́мние кани́кулы",
+      "zh": "寒假计划",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_006.mp3",
+      "word_id": "u09_poproshchatsya_verb"
+    },
+    {
+      "id": "u09_ap_007",
+      "unit": 9,
+      "slide_num": 40,
+      "ru_stressed": "бо́льшая часть вре́мени",
+      "zh": "大部分时间",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_007.mp3",
+      "word_id": "u09_gorka_noun"
+    },
+    {
+      "id": "u09_ap_008",
+      "unit": 9,
+      "slide_num": 40,
+      "ru_stressed": "пра́здник Весны́",
+      "zh": "春节",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_008.mp3",
+      "word_id": "u09_prazdnik_noun"
+    },
+    {
+      "id": "u09_ap_009",
+      "unit": 9,
+      "slide_num": 40,
+      "ru_stressed": "семе́йный пра́здник",
+      "zh": "家庭节日",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_009.mp3",
+      "word_id": "u09_semeinyi_adj"
+    },
+    {
+      "id": "u09_ap_010",
+      "unit": 9,
+      "slide_num": 40,
+      "ru_stressed": "встре́тить Но́вый год",
+      "zh": "迎接新年",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_010.mp3",
+      "word_id": "u09_blin_noun"
+    },
+    {
+      "id": "u09_ap_011",
+      "unit": 9,
+      "slide_num": 41,
+      "ru_stressed": "в семе́йном кругу́",
+      "zh": "在家庭范围内",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_011.mp3",
+      "word_id": "u09_krug_noun"
+    },
+    {
+      "id": "u09_ap_012",
+      "unit": 9,
+      "slide_num": 41,
+      "ru_stressed": "в кану́н пра́здника",
+      "zh": "节日前夕",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_012.mp3",
+      "word_id": "u09_kanun_noun"
+    },
+    {
+      "id": "u09_ap_013",
+      "unit": 9,
+      "slide_num": 41,
+      "ru_stressed": "гото́вить пельме́ни",
+      "zh": "包饺子",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_013.mp3",
+      "word_id": "u09_pelmeni_noun"
+    },
+    {
+      "id": "u09_ap_014",
+      "unit": 9,
+      "slide_num": 41,
+      "ru_stressed": "пуска́ть хлопу́шки",
+      "zh": "放鞭炮",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_014.mp3",
+      "word_id": "u09_puskat_verb"
+    },
+    {
+      "id": "u09_ap_015",
+      "unit": 9,
+      "slide_num": 41,
+      "ru_stressed": "устра́ивать фейерве́рки",
+      "zh": "放烟花",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_015.mp3",
+      "word_id": "u09_feierverk_noun"
+    },
+    {
+      "id": "u09_ap_016",
+      "unit": 9,
+      "slide_num": 41,
+      "ru_stressed": "с пе́рвого января́ по пятна́дцатое по лу́нному календарю́",
+      "zh": "农历的正月初一到十五",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_016.mp3",
+      "word_id": "u09_lunnyi_kalendar_phrase"
+    },
+    {
+      "id": "u09_ap_017",
+      "unit": 9,
+      "slide_num": 41,
+      "ru_stressed": "полюбова́ться луно́й",
+      "zh": "赏月",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_017.mp3",
+      "word_id": "u09_polyubovatsya_verb"
+    },
+    {
+      "id": "u09_ap_018",
+      "unit": 9,
+      "slide_num": 41,
+      "ru_stressed": "устра́ивать ло́дочные соревнова́ния",
+      "zh": "组织龙舟赛",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_018.mp3",
+      "word_id": "u09_lodochnyi_adj"
+    },
+    {
+      "id": "u09_ap_019",
+      "unit": 9,
+      "slide_num": 41,
+      "ru_stressed": "навеща́ть моги́лы родны́х",
+      "zh": "为亲人扫墓",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_019.mp3",
+      "word_id": "u09_mogila_noun"
+    },
+    {
+      "id": "u09_ap_020",
+      "unit": 9,
+      "slide_num": 41,
+      "ru_stressed": "вспомина́ть поко́йных",
+      "zh": "怀念逝者",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u09_ap_020.mp3",
+      "word_id": "u09_pokoinyi_noun"
+    },
+    {
+      "id": "u09_ap_021",
+      "unit": 9,
+      "slide_num": 69,
+      "ru_stressed": "отодви́нуть занаве́ску",
+      "zh": "拉开窗帘",
+      "source": "text",
+      "audio_path": "audio/phrases/u09_ap_021.mp3",
+      "word_id": "u09_otodvinut_verb"
+    },
+    {
+      "id": "u09_ap_022",
+      "unit": 9,
+      "slide_num": 69,
+      "ru_stressed": "в одно́ мгнове́ние",
+      "zh": "一瞬间",
+      "source": "text",
+      "audio_path": "audio/phrases/u09_ap_022.mp3",
+      "word_id": "u09_mgnovenie_noun"
+    },
+    {
+      "id": "u09_ap_023",
+      "unit": 9,
+      "slide_num": 69,
+      "ru_stressed": "пора́доваться я́ркому со́лнечному у́тру",
+      "zh": "享受阳光明媚的早晨",
+      "source": "text",
+      "audio_path": "audio/phrases/u09_ap_023.mp3",
+      "word_id": "u09_poradovatsya_verb"
+    },
+    {
+      "id": "u09_ap_024",
+      "unit": 9,
+      "slide_num": 69,
+      "ru_stressed": "Расцвета́ют цветы́.",
+      "zh": "鲜花盛开。",
+      "source": "text",
+      "audio_path": "audio/phrases/u09_ap_024.mp3",
+      "word_id": "u09_rastsvetat_verb"
+    },
+    {
+      "id": "u09_ap_025",
+      "unit": 9,
+      "slide_num": 69,
+      "ru_stressed": "гото́вить пра́здничный стол",
+      "zh": "准备节日餐桌（宴席）",
+      "source": "text",
+      "audio_path": "audio/phrases/u09_ap_025.mp3",
+      "word_id": "u09_prazdnichnyi_adj"
+    },
+    {
+      "id": "u09_ap_026",
+      "unit": 9,
+      "slide_num": 69,
+      "ru_stressed": "соскочи́ть с окна́",
+      "zh": "从窗台上跳下来",
+      "source": "text",
+      "audio_path": "audio/phrases/u09_ap_026.mp3",
+      "word_id": "u09_soskochit_verb"
+    },
+    {
+      "id": "u09_ap_027",
+      "unit": 9,
+      "slide_num": 69,
+      "ru_stressed": "Разда́лся звоно́к в дверь.",
+      "zh": "门铃响了。",
+      "source": "text",
+      "audio_path": "audio/phrases/u09_ap_027.mp3",
+      "word_id": "u09_zvonok_noun"
+    },
+    {
+      "id": "u09_ap_028",
+      "unit": 9,
+      "slide_num": 69,
+      "ru_stressed": "держа́ть в рука́х (что)",
+      "zh": "手里拿着……",
+      "source": "text",
+      "audio_path": "audio/phrases/u09_ap_028.mp3",
+      "word_id": "u09_derzhat_verb"
+    },
+    {
+      "id": "u09_ap_029",
+      "unit": 9,
+      "slide_num": 69,
+      "ru_stressed": "Поздравля́ем тебя́ с пра́здником 8 ма́рта!",
+      "zh": "祝你三八节快乐！",
+      "source": "text",
+      "audio_path": "audio/phrases/u09_ap_029.mp3",
+      "word_id": "u09_prazdnik_noun"
+    },
+    {
+      "id": "u09_ap_030",
+      "unit": 9,
+      "slide_num": 69,
+      "ru_stressed": "с э́того моме́нта",
+      "zh": "从这时起，此刻",
+      "source": "text",
+      "audio_path": "audio/phrases/u09_ap_030.mp3",
+      "word_id": "u09_moment_noun"
+    },
+    {
+      "id": "u09_ap_031",
+      "unit": 9,
+      "slide_num": 70,
+      "ru_stressed": "за окно́м в саду́",
+      "zh": "窗外的花园里",
+      "source": "text",
+      "audio_path": "audio/phrases/u09_ap_031.mp3",
+      "word_id": "u09_v_krugu_phrase"
+    },
+    {
+      "id": "u09_ap_032",
+      "unit": 9,
+      "slide_num": 70,
+      "ru_stressed": "ожи́ть от до́лгой зи́мней спя́чки",
+      "zh": "从漫长的冬眠中恢复了活力",
+      "source": "text",
+      "audio_path": "audio/phrases/u09_ap_032.mp3",
+      "word_id": "u09_ozhit_verb"
+    },
+    {
+      "id": "u09_ap_033",
+      "unit": 9,
+      "slide_num": 70,
+      "ru_stressed": "скуча́ть без вас",
+      "zh": "想念你们（表达了对某人不在身边的思念之情）",
+      "source": "text",
+      "audio_path": "audio/phrases/u09_ap_033.mp3",
+      "word_id": "u09_pogovorka_noun"
+    },
+    {
+      "id": "u09_ap_034",
+      "unit": 9,
+      "slide_num": 70,
+      "ru_stressed": "поздрави́тельная откры́тка",
+      "zh": "贺卡",
+      "source": "text",
+      "audio_path": "audio/phrases/u09_ap_034.mp3",
+      "word_id": "u09_otkrytka_noun"
+    },
+    {
+      "id": "u09_ap_035",
+      "unit": 9,
+      "slide_num": 70,
+      "ru_stressed": "обнима́ть дороги́х госте́й",
+      "zh": "拥抱亲爱的客人们",
+      "source": "text",
+      "audio_path": "audio/phrases/u09_ap_035.mp3",
+      "word_id": "u09_obnimat_verb"
+    },
+    {
+      "id": "u09_ap_036",
+      "unit": 9,
+      "slide_num": 70,
+      "ru_stressed": "бли́зкие лю́ди",
+      "zh": "亲近的人，亲朋好友",
+      "source": "text",
+      "audio_path": "audio/phrases/u09_ap_036.mp3",
+      "word_id": "u09_radovatsya_verb"
+    },
+    {
+      "id": "u09_ap_037",
+      "unit": 9,
+      "slide_num": 70,
+      "ru_stressed": "дари́ть друг дру́гу любо́вь",
+      "zh": "互相给予对方爱",
+      "source": "text",
+      "audio_path": "audio/phrases/u09_ap_037.mp3",
+      "word_id": "u09_provozhat_verb"
+    },
+    {
+      "id": "u09_ap_038",
+      "unit": 9,
+      "slide_num": 70,
+      "ru_stressed": "и тепло́ свои́х серде́ц",
+      "zh": "和心灵的温暖",
+      "source": "text",
+      "audio_path": "audio/phrases/u09_ap_038.mp3",
+      "word_id": "u09_provodit_verb"
+    },
+    {
+      "id": "u10_ap_001",
+      "unit": 10,
+      "slide_num": 33,
+      "ru_stressed": "ру́сская ку́хня",
+      "zh": "俄餐",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_001.mp3",
+      "word_id": "u10_kukhnya_noun"
+    },
+    {
+      "id": "u10_ap_002",
+      "unit": 10,
+      "slide_num": 33,
+      "ru_stressed": "большо́й вы́бор",
+      "zh": "选择丰富",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_002.mp3",
+      "word_id": "u10_menyu_noun"
+    },
+    {
+      "id": "u10_ap_003",
+      "unit": 10,
+      "slide_num": 33,
+      "ru_stressed": "ми́нимум со́ли",
+      "zh": "尽量少盐",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_003.mp3",
+      "word_id": "u10_minimum_noun"
+    },
+    {
+      "id": "u10_ap_004",
+      "unit": 10,
+      "slide_num": 33,
+      "ru_stressed": "апельси́новый со́к",
+      "zh": "橙汁",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_004.mp3",
+      "word_id": "u10_apelsinovy_adj"
+    },
+    {
+      "id": "u10_ap_005",
+      "unit": 10,
+      "slide_num": 33,
+      "ru_stressed": "Я за рулём.",
+      "zh": "我开车。",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_005.mp3",
+      "word_id": "u10_za_rulem_phrase"
+    },
+    {
+      "id": "u10_ap_006",
+      "unit": 10,
+      "slide_num": 33,
+      "ru_stressed": "Зака́з при́нят.",
+      "zh": "订单已接受。",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_006.mp3",
+      "word_id": "u10_zakaz_noun"
+    },
+    {
+      "id": "u10_ap_007",
+      "unit": 10,
+      "slide_num": 33,
+      "ru_stressed": "фи́рменное блю́до/фи́рменный реце́пт",
+      "zh": "招牌菜",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_007.mp3",
+      "word_id": "u10_firmennyi_adj"
+    },
+    {
+      "id": "u10_ap_008",
+      "unit": 10,
+      "slide_num": 33,
+      "ru_stressed": "горя́чее блю́до",
+      "zh": "热菜",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_008.mp3",
+      "word_id": "u10_blyudo_noun"
+    },
+    {
+      "id": "u10_ap_009",
+      "unit": 10,
+      "slide_num": 33,
+      "ru_stressed": "потребля́ть сла́дкого всё ме́ньше и ме́ньше",
+      "zh": "尽量少吃甜食",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_009.mp3",
+      "word_id": "u10_potreblyat_verb"
+    },
+    {
+      "id": "u10_ap_010",
+      "unit": 10,
+      "slide_num": 33,
+      "ru_stressed": "три ра́за в день",
+      "zh": "一天三次",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_010.mp3",
+      "word_id": "u10_stolichnyi_adj"
+    },
+    {
+      "id": "u10_ap_011",
+      "unit": 10,
+      "slide_num": 34,
+      "ru_stressed": "обеспе́чивать органи́зм белка́ми",
+      "zh": "给身体提供蛋白质",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_011.mp3",
+      "word_id": "u10_obespechivat_verb"
+    },
+    {
+      "id": "u10_ap_012",
+      "unit": 10,
+      "slide_num": 34,
+      "ru_stressed": "дать кому́ чу́вство удово́льствия",
+      "zh": "给某人带来愉悦感",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_012.mp3",
+      "word_id": "u10_solyanka_noun"
+    },
+    {
+      "id": "u10_ap_013",
+      "unit": 10,
+      "slide_num": 34,
+      "ru_stressed": "У́жинайте не по́зже 6 ве́чера.",
+      "zh": "不要晚于下午6点吃晚饭。",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_013.mp3",
+      "word_id": "u10_gribnoi_adj"
+    },
+    {
+      "id": "u10_ap_014",
+      "unit": 10,
+      "slide_num": 34,
+      "ru_stressed": "обожа́ть сла́дкое",
+      "zh": "酷爱甜食",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_014.mp3",
+      "word_id": "u10_obozhat_verb"
+    },
+    {
+      "id": "u10_ap_015",
+      "unit": 10,
+      "slide_num": 34,
+      "ru_stressed": "не мочь отказа́ться от кого́-чего́",
+      "zh": "无法拒绝……",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_015.mp3",
+      "word_id": "u10_otkazatsya_verb"
+    },
+    {
+      "id": "u10_ap_016",
+      "unit": 10,
+      "slide_num": 34,
+      "ru_stressed": "вре́дная привы́чка",
+      "zh": "坏习惯",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_016.mp3",
+      "word_id": "u10_privychka_noun"
+    },
+    {
+      "id": "u10_ap_017",
+      "unit": 10,
+      "slide_num": 34,
+      "ru_stressed": "Ка́чественный за́втрак означа́ет бо́дрость.",
+      "zh": "高质量的早餐意味着精力充沛。",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_017.mp3",
+      "word_id": "u10_kachestvennyi_adj"
+    },
+    {
+      "id": "u10_ap_018",
+      "unit": 10,
+      "slide_num": 34,
+      "ru_stressed": "в пе́рвой полови́не дня",
+      "zh": "上午",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_018.mp3",
+      "word_id": "u10_ukha_noun"
+    },
+    {
+      "id": "u10_ap_019",
+      "unit": 10,
+      "slide_num": 34,
+      "ru_stressed": "Мо́ре, ре́ки и озёра даю́т ка́чественный бело́к.",
+      "zh": "海洋、河流和湖泊的鱼类 会提供优质蛋白质。",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_019.mp3",
+      "word_id": "u10_belok_noun"
+    },
+    {
+      "id": "u10_ap_020",
+      "unit": 10,
+      "slide_num": 34,
+      "ru_stressed": "ми́нимум два ра́за в неде́лю",
+      "zh": "至少一周两次",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u10_ap_020.mp3",
+      "word_id": "u10_minimum_noun"
+    },
+    {
+      "id": "u10_ap_021",
+      "unit": 10,
+      "slide_num": 53,
+      "ru_stressed": "в пе́рвую о́чередь",
+      "zh": "首先",
+      "source": "text",
+      "audio_path": "audio/phrases/u10_ap_021.mp3",
+      "word_id": "u10_kotleta_noun"
+    },
+    {
+      "id": "u10_ap_022",
+      "unit": 10,
+      "slide_num": 53,
+      "ru_stressed": "привлека́ть (кого́) свои́м необыча́йным колори́том",
+      "zh": "以自己独特的风味吸引……",
+      "source": "text",
+      "audio_path": "audio/phrases/u10_ap_022.mp3",
+      "word_id": "u10_kolorit_noun"
+    },
+    {
+      "id": "u10_ap_023",
+      "unit": 10,
+      "slide_num": 53,
+      "ru_stressed": "к сожале́нию",
+      "zh": "遗憾的是，很遗憾",
+      "source": "text",
+      "audio_path": "audio/phrases/u10_ap_023.mp3",
+      "word_id": "u10_golubtsy_noun"
+    },
+    {
+      "id": "u10_ap_024",
+      "unit": 10,
+      "slide_num": 53,
+      "ru_stressed": "в лу́чшем слу́чае",
+      "zh": "至多; 在最好的情况下",
+      "source": "text",
+      "audio_path": "audio/phrases/u10_ap_024.mp3",
+      "word_id": "u10_shashlyk_noun"
+    },
+    {
+      "id": "u10_ap_025",
+      "unit": 10,
+      "slide_num": 53,
+      "ru_stressed": "прове́рьте са́ми",
+      "zh": "自己验证一下",
+      "source": "text",
+      "audio_path": "audio/phrases/u10_ap_025.mp3",
+      "word_id": "u10_osetrina_noun"
+    },
+    {
+      "id": "u10_ap_026",
+      "unit": 10,
+      "slide_num": 53,
+      "ru_stressed": "занима́ть осо́бое ме́сто",
+      "zh": "占据特别/特殊的地位",
+      "source": "text",
+      "audio_path": "audio/phrases/u10_ap_026.mp3",
+      "word_id": "u10_podozhdat_verb"
+    },
+    {
+      "id": "u10_ap_027",
+      "unit": 10,
+      "slide_num": 53,
+      "ru_stressed": "лу́чшие заку́ски к во́дке",
+      "zh": "最好的下酒菜",
+      "source": "text",
+      "audio_path": "audio/phrases/u10_ap_027.mp3",
+      "word_id": "u10_zakuska_noun"
+    },
+    {
+      "id": "u10_ap_028",
+      "unit": 10,
+      "slide_num": 53,
+      "ru_stressed": "фрукто́вое желе́",
+      "zh": "果冻",
+      "source": "text",
+      "audio_path": "audio/phrases/u10_ap_028.mp3",
+      "word_id": "u10_zhele_noun"
+    },
+    {
+      "id": "u10_ap_029",
+      "unit": 10,
+      "slide_num": 53,
+      "ru_stressed": "вызыва́ть (у кого́) отвраще́ние/удивле́ние",
+      "zh": "引起谁的讨厌/吃惊",
+      "source": "text",
+      "audio_path": "audio/phrases/u10_ap_029.mp3",
+      "word_id": "u10_vyzyvat_verb"
+    },
+    {
+      "id": "u10_ap_030",
+      "unit": 10,
+      "slide_num": 53,
+      "ru_stressed": "отзыва́ться неоднозна́чно",
+      "zh": "反应（评价）不一",
+      "source": "text",
+      "audio_path": "audio/phrases/u10_ap_030.mp3",
+      "word_id": "u10_otzyvatsya_verb"
+    },
+    {
+      "id": "u10_ap_031",
+      "unit": 10,
+      "slide_num": 54,
+      "ru_stressed": "тру́дно взять (что) в рот",
+      "zh": "很难入口",
+      "source": "text",
+      "audio_path": "audio/phrases/u10_ap_031.mp3",
+      "word_id": "u10_desert_noun"
+    },
+    {
+      "id": "u10_ap_032",
+      "unit": 10,
+      "slide_num": 54,
+      "ru_stressed": "приходи́ть в у́жас",
+      "zh": "感到恐怖; 觉得非常可怕",
+      "source": "text",
+      "audio_path": "audio/phrases/u10_ap_032.mp3",
+      "word_id": "u10_gruzinskii_adj"
+    },
+    {
+      "id": "u10_ap_033",
+      "unit": 10,
+      "slide_num": 54,
+      "ru_stressed": "визи́тная ка́рточка",
+      "zh": "名片",
+      "source": "text",
+      "audio_path": "audio/phrases/u10_ap_033.mp3",
+      "word_id": "u10_vizitnaya_kartochka_phrase"
+    },
+    {
+      "id": "u10_ap_034",
+      "unit": 10,
+      "slide_num": 54,
+      "ru_stressed": "относи́ться (к кому́-чему́) с предубежде́нием",
+      "zh": "对……带有偏见/成见",
+      "source": "text",
+      "audio_path": "audio/phrases/u10_ap_034.mp3",
+      "word_id": "u10_predubezhdenie_noun"
+    },
+    {
+      "id": "u10_ap_035",
+      "unit": 10,
+      "slide_num": 54,
+      "ru_stressed": "в после́дние го́ды",
+      "zh": "近年来，最近几年",
+      "source": "text",
+      "audio_path": "audio/phrases/u10_ap_035.mp3",
+      "word_id": "u10_sladkii_adj"
+    },
+    {
+      "id": "u10_ap_036",
+      "unit": 10,
+      "slide_num": 54,
+      "ru_stressed": "привыка́ть к о́стрым блю́дам",
+      "zh": "适应/习惯辛辣的菜肴",
+      "source": "text",
+      "audio_path": "audio/phrases/u10_ap_036.mp3",
+      "word_id": "u10_ostryi_adj"
+    },
+    {
+      "id": "u10_ap_037",
+      "unit": 10,
+      "slide_num": 54,
+      "ru_stressed": "горди́ться свое́й национа́льной ку́хней",
+      "zh": "以本民族的菜肴为荣/骄傲",
+      "source": "text",
+      "audio_path": "audio/phrases/u10_ap_037.mp3",
+      "word_id": "u10_gorditsya_verb"
+    },
+    {
+      "id": "u10_ap_038",
+      "unit": 10,
+      "slide_num": 54,
+      "ru_stressed": "кулина́рные привы́чки",
+      "zh": "烹饪/烹调习惯",
+      "source": "text",
+      "audio_path": "audio/phrases/u10_ap_038.mp3",
+      "word_id": "u10_kulinarnyi_adj"
+    },
+    {
+      "id": "u10_ap_039",
+      "unit": 10,
+      "slide_num": 54,
+      "ru_stressed": "узна́ть (что) по кни́гам и́ли понаслы́шке",
+      "zh": "通过书本或听说来了解……",
+      "source": "text",
+      "audio_path": "audio/phrases/u10_ap_039.mp3",
+      "word_id": "u10_ponaslyshke_adv"
+    },
+    {
+      "id": "u11_ap_001",
+      "unit": 11,
+      "slide_num": 33,
+      "ru_stressed": "Что э́то за число́?",
+      "zh": "这是一个什么日子？",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_001.mp3",
+      "word_id": "u11_besplatnyi_adj"
+    },
+    {
+      "id": "u11_ap_002",
+      "unit": 11,
+      "slide_num": 33,
+      "ru_stressed": "Междунаро́дный день музе́ев",
+      "zh": "国际博物馆日",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_002.mp3",
+      "word_id": "u11_dom_muzei_noun"
+    },
+    {
+      "id": "u11_ap_003",
+      "unit": 11,
+      "slide_num": 33,
+      "ru_stressed": "вход беспла́тный",
+      "zh": "免费进入",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_003.mp3",
+      "word_id": "u11_besplatnyi_adj"
+    },
+    {
+      "id": "u11_ap_004",
+      "unit": 11,
+      "slide_num": 33,
+      "ru_stressed": "больша́я о́чередь",
+      "zh": "排长队",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_004.mp3",
+      "word_id": "u11_poseshchaemyi_adj"
+    },
+    {
+      "id": "u11_ap_005",
+      "unit": 11,
+      "slide_num": 33,
+      "ru_stressed": "дом-музе́й",
+      "zh": "故居博物馆",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_005.mp3",
+      "word_id": "u11_dom_muzei_noun"
+    },
+    {
+      "id": "u11_ap_006",
+      "unit": 11,
+      "slide_num": 33,
+      "ru_stressed": "с нетерпе́нием ждать",
+      "zh": "迫不及待地等待/急切地期待",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_006.mp3",
+      "word_id": "u11_s_neterpeniem_phrase"
+    },
+    {
+      "id": "u11_ap_007",
+      "unit": 11,
+      "slide_num": 33,
+      "ru_stressed": "профессиона́льный пра́здник",
+      "zh": "职业节日/行业节日",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_007.mp3",
+      "word_id": "u11_professionalnyi_adj"
+    },
+    {
+      "id": "u11_ap_008",
+      "unit": 11,
+      "slide_num": 33,
+      "ru_stressed": "день откры́тых двере́й",
+      "zh": "开放日",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_008.mp3",
+      "word_id": "u11_krasavitsa_noun"
+    },
+    {
+      "id": "u11_ap_009",
+      "unit": 11,
+      "slide_num": 33,
+      "ru_stressed": "музе́й-запове́дник",
+      "zh": "文物保护区/自然保护区博物馆",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_009.mp3",
+      "word_id": "u11_muzei_zapovednik_noun"
+    },
+    {
+      "id": "u11_ap_010",
+      "unit": 11,
+      "slide_num": 33,
+      "ru_stressed": "ката́ться на велосипе́де",
+      "zh": "骑自行车",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_010.mp3",
+      "word_id": "u11_venchanie_noun"
+    },
+    {
+      "id": "u11_ap_011",
+      "unit": 11,
+      "slide_num": 34,
+      "ru_stressed": "в черте́ Москвы́",
+      "zh": "在莫斯科市区",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_011.mp3",
+      "word_id": "u11_cherta_noun"
+    },
+    {
+      "id": "u11_ap_012",
+      "unit": 11,
+      "slide_num": 34,
+      "ru_stressed": "приобрести́ э́ту террито́рию",
+      "zh": "拥有这片领地",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_012.mp3",
+      "word_id": "u11_priobresti_verb"
+    },
+    {
+      "id": "u11_ap_013",
+      "unit": 11,
+      "slide_num": 34,
+      "ru_stressed": "импера́торская уса́дьба",
+      "zh": "皇家庄园",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_013.mp3",
+      "word_id": "u11_usadba_noun"
+    },
+    {
+      "id": "u11_ap_014",
+      "unit": 11,
+      "slide_num": 34,
+      "ru_stressed": "занима́ть большу́ю пло́щадь",
+      "zh": "占据大片面积",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_014.mp3",
+      "word_id": "u11_skulptura_noun"
+    },
+    {
+      "id": "u11_ap_015",
+      "unit": 11,
+      "slide_num": 34,
+      "ru_stressed": "В запове́дник вхо́дит це́лый дворцо́во-",
+      "zh": "保护区包括整个宫殿",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_015.mp3",
+      "word_id": "u11_dvortsovo_parkovyi_adj"
+    },
+    {
+      "id": "u11_ap_016",
+      "unit": 11,
+      "slide_num": 34,
+      "ru_stressed": "па́рковый анса́мбль.",
+      "zh": "和公园建筑群。",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_016.mp3",
+      "word_id": "u11_ansambl_noun"
+    },
+    {
+      "id": "u11_ap_017",
+      "unit": 11,
+      "slide_num": 34,
+      "ru_stressed": "само́ собо́й",
+      "zh": "当然可以",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_017.mp3",
+      "word_id": "u11_samo_soboi_phrase"
+    },
+    {
+      "id": "u11_ap_018",
+      "unit": 11,
+      "slide_num": 34,
+      "ru_stressed": "провести́ выходно́й день",
+      "zh": "度过休息日/过周末",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_018.mp3",
+      "word_id": "u11_molodozheny_noun"
+    },
+    {
+      "id": "u11_ap_019",
+      "unit": 11,
+      "slide_num": 34,
+      "ru_stressed": "устра́ивать вы́ставки",
+      "zh": "举办展览会",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_019.mp3",
+      "word_id": "u11_ustraivat_verb"
+    },
+    {
+      "id": "u11_ap_020",
+      "unit": 11,
+      "slide_num": 34,
+      "ru_stressed": "в па́мяти пото́мков",
+      "zh": "在后代的记忆中",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_020.mp3",
+      "word_id": "u11_potomok_noun"
+    },
+    {
+      "id": "u11_ap_021",
+      "unit": 11,
+      "slide_num": 34,
+      "ru_stressed": "280-ле́тие со дня рожде́ния императри́цы",
+      "zh": "女皇诞辰280周年",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u11_ap_021.mp3",
+      "word_id": "u11_imperatritsa_noun"
+    },
+    {
+      "id": "u11_ap_022",
+      "unit": 11,
+      "slide_num": 64,
+      "ru_stressed": "огляну́ться наза́д",
+      "zh": "回望/回头看",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_022.mp3",
+      "word_id": "u11_oglyanutsya_verb"
+    },
+    {
+      "id": "u11_ap_023",
+      "unit": 11,
+      "slide_num": 64,
+      "ru_stressed": "потре́бность в самопозна́нии",
+      "zh": "自我认知的需要",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_023.mp3",
+      "word_id": "u11_potrebnost_noun"
+    },
+    {
+      "id": "u11_ap_024",
+      "unit": 11,
+      "slide_num": 64,
+      "ru_stressed": "приобща́ться к культу́ре",
+      "zh": "接触文化/融入文化",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_024.mp3",
+      "word_id": "u11_priobshchatsya_verb"
+    },
+    {
+      "id": "u11_ap_025",
+      "unit": 11,
+      "slide_num": 64,
+      "ru_stressed": "входи́ть в образова́тельно-воспита́тельную програ́мму",
+      "zh": "列入教育大纲",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_025.mp3",
+      "word_id": "u11_vospitatelnyi_adj"
+    },
+    {
+      "id": "u11_ap_026",
+      "unit": 11,
+      "slide_num": 64,
+      "ru_stressed": "кла́ссный руководи́тель",
+      "zh": "班主任",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_026.mp3",
+      "word_id": "u11_svadba_noun"
+    },
+    {
+      "id": "u11_ap_027",
+      "unit": 11,
+      "slide_num": 64,
+      "ru_stressed": "вы́звать у кого́ восто́рг",
+      "zh": "令（某人）感到高兴",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_027.mp3",
+      "word_id": "u11_vostorg_noun"
+    },
+    {
+      "id": "u11_ap_028",
+      "unit": 11,
+      "slide_num": 64,
+      "ru_stressed": "с исто́рией не в лада́х",
+      "zh": "历史学得不怎么样",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_028.mp3",
+      "word_id": "u11_ne_v_ladakh_phrase"
+    },
+    {
+      "id": "u11_ap_029",
+      "unit": 11,
+      "slide_num": 64,
+      "ru_stressed": "пло́хо укла́дываться в голове́",
+      "zh": "难以记住/难以理解",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_029.mp3",
+      "word_id": "u11_ukladyvatsya_verb"
+    },
+    {
+      "id": "u11_ap_030",
+      "unit": 11,
+      "slide_num": 65,
+      "ru_stressed": "с приближе́нием четверга́",
+      "zh": "随着周四的临近",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_030.mp3",
+      "word_id": "u11_priblizhenie_noun"
+    },
+    {
+      "id": "u11_ap_031",
+      "unit": 11,
+      "slide_num": 65,
+      "ru_stressed": "у вхо́да в музе́й",
+      "zh": "博物馆入口处",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_031.mp3",
+      "word_id": "u11_muzei_zapovednik_noun"
+    },
+    {
+      "id": "u11_ap_032",
+      "unit": 11,
+      "slide_num": 65,
+      "ru_stressed": "стра́нное ощуще́ние",
+      "zh": "奇怪的感觉",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_032.mp3",
+      "word_id": "u11_oshchushchenie_noun"
+    },
+    {
+      "id": "u11_ap_033",
+      "unit": 11,
+      "slide_num": 65,
+      "ru_stressed": "фигу́ры дре́вних люде́й в по́лный рост",
+      "zh": "真人大小的古代人物塑像",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_033.mp3",
+      "word_id": "u11_figura_noun"
+    },
+    {
+      "id": "u11_ap_034",
+      "unit": 11,
+      "slide_num": 65,
+      "ru_stressed": "к како́му вре́мени относи́ться",
+      "zh": "属于哪一时代",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_034.mp3",
+      "word_id": "u11_izobrazitelnyi_adj"
+    },
+    {
+      "id": "u11_ap_035",
+      "unit": 11,
+      "slide_num": 65,
+      "ru_stressed": "при археологи́ческих раско́пках",
+      "zh": "在考古挖掘的时候",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_035.mp3",
+      "word_id": "u11_arkheolog_noun"
+    },
+    {
+      "id": "u11_ap_036",
+      "unit": 11,
+      "slide_num": 65,
+      "ru_stressed": "получи́ть разреше́ние",
+      "zh": "得到许可/允许",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_036.mp3",
+      "word_id": "u11_razreshenie_noun"
+    },
+    {
+      "id": "u11_ap_037",
+      "unit": 11,
+      "slide_num": 65,
+      "ru_stressed": "почу́вствовать свою́ ли́чную прича́стность к про́шлому",
+      "zh": "感受到自己与过去的联系",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_037.mp3",
+      "word_id": "u11_prichastnost_noun"
+    },
+    {
+      "id": "u11_ap_038",
+      "unit": 11,
+      "slide_num": 66,
+      "ru_stressed": "в запреде́льной да́ли",
+      "zh": "在遥不可及的远方",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_038.mp3",
+      "word_id": "u11_zapredelnyi_adj"
+    },
+    {
+      "id": "u11_ap_039",
+      "unit": 11,
+      "slide_num": 66,
+      "ru_stressed": "протяну́ть ру́ку",
+      "zh": "伸出手",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_039.mp3",
+      "word_id": "u11_protyanut_verb"
+    },
+    {
+      "id": "u11_ap_040",
+      "unit": 11,
+      "slide_num": 66,
+      "ru_stressed": "заже́чь во мне интере́с к исто́рии",
+      "zh": "点燃了我对历史的兴趣",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_040.mp3",
+      "word_id": "u11_zazhech_verb"
+    },
+    {
+      "id": "u11_ap_041",
+      "unit": 11,
+      "slide_num": 66,
+      "ru_stressed": "е́здить в путеше́ствия",
+      "zh": "去旅行",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_041.mp3",
+      "word_id": "u11_v_chest_phrase"
+    },
+    {
+      "id": "u11_ap_042",
+      "unit": 11,
+      "slide_num": 66,
+      "ru_stressed": "произвести́ незабыва́емые впечатле́ния",
+      "zh": "产生难忘的印象",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_042.mp3",
+      "word_id": "u11_nezabyvaemyi_adj"
+    },
+    {
+      "id": "u11_ap_043",
+      "unit": 11,
+      "slide_num": 66,
+      "ru_stressed": "в свобо́дное от заня́тий вре́мя",
+      "zh": "课余时间",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_043.mp3",
+      "word_id": "u11_v_kachestve_phrase"
+    },
+    {
+      "id": "u11_ap_044",
+      "unit": 11,
+      "slide_num": 66,
+      "ru_stressed": "Го́род бога́т свое́й истори́ческой культу́рой.",
+      "zh": "这座城市拥有丰富的历史文化。",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_044.mp3",
+      "word_id": "u11_meropriyatie_noun"
+    },
+    {
+      "id": "u11_ap_045",
+      "unit": 11,
+      "slide_num": 66,
+      "ru_stressed": "доста́вить ко́му большо́е удово́льствие",
+      "zh": "给（某人）带来很大的快乐",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_045.mp3",
+      "word_id": "u11_dostavit_verb"
+    },
+    {
+      "id": "u11_ap_046",
+      "unit": 11,
+      "slide_num": 66,
+      "ru_stressed": "предста́вить себе́ бу́дущее",
+      "zh": "想象未来",
+      "source": "text",
+      "audio_path": "audio/phrases/u11_ap_046.mp3",
+      "word_id": "u11_samo_soboi_phrase"
+    },
+    {
+      "id": "u12_ap_001",
+      "unit": 12,
+      "slide_num": 33,
+      "ru_stressed": "Фестива́ль росси́йского кино́",
+      "zh": "俄罗斯电影节",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_001.mp3",
+      "word_id": "u12_tseremoniya_noun"
+    },
+    {
+      "id": "u12_ap_002",
+      "unit": 12,
+      "slide_num": 33,
+      "ru_stressed": "церемо́ния откры́тия",
+      "zh": "开幕式",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_002.mp3",
+      "word_id": "u12_tseremoniya_noun"
+    },
+    {
+      "id": "u12_ap_003",
+      "unit": 12,
+      "slide_num": 33,
+      "ru_stressed": "с уча́стием руководи́телей мэ́рии",
+      "zh": "市政府领导参加",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_003.mp3",
+      "word_id": "u12_uchastie_noun"
+    },
+    {
+      "id": "u12_ap_004",
+      "unit": 12,
+      "slide_num": 33,
+      "ru_stressed": "Го́ды культу́ры Росси́и и Кита́я",
+      "zh": "中俄文化年",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_004.mp3",
+      "word_id": "u12_otkrytie_noun"
+    },
+    {
+      "id": "u12_ap_005",
+      "unit": 12,
+      "slide_num": 33,
+      "ru_stressed": "Пеки́нский междунаро́дный кинофестива́ль",
+      "zh": "北京国际电影节",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_005.mp3",
+      "word_id": "u12_meriya_noun"
+    },
+    {
+      "id": "u12_ap_006",
+      "unit": 12,
+      "slide_num": 33,
+      "ru_stressed": "худо́жественная ле́нта",
+      "zh": "故事片",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_006.mp3",
+      "word_id": "u12_provedenie_noun"
+    },
+    {
+      "id": "u12_ap_007",
+      "unit": 12,
+      "slide_num": 33,
+      "ru_stressed": "хохота́ть без конца́",
+      "zh": "笑个不停",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_007.mp3",
+      "word_id": "u12_hohotat_verb"
+    },
+    {
+      "id": "u12_ap_008",
+      "unit": 12,
+      "slide_num": 33,
+      "ru_stressed": "вызыва́ть интере́с у зри́телей",
+      "zh": "引起观众的兴趣",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_008.mp3",
+      "word_id": "u12_zritel_noun"
+    },
+    {
+      "id": "u12_ap_009",
+      "unit": 12,
+      "slide_num": 33,
+      "ru_stressed": "попа́сть на встре́чу",
+      "zh": "遇上/碰上见面会",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_009.mp3",
+      "word_id": "u12_na_protyazhenii_phrase"
+    },
+    {
+      "id": "u12_ap_010",
+      "unit": 12,
+      "slide_num": 33,
+      "ru_stressed": "представи́тели Посо́льства РФ",
+      "zh": "俄罗斯使馆代表",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_010.mp3",
+      "word_id": "u12_predstavitel_noun"
+    },
+    {
+      "id": "u12_ap_011",
+      "unit": 12,
+      "slide_num": 34,
+      "ru_stressed": "Росси́йский культу́рный це́нтр",
+      "zh": "俄罗斯文化中心",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_011.mp3",
+      "word_id": "u12_kinematograf_noun"
+    },
+    {
+      "id": "u12_ap_012",
+      "unit": 12,
+      "slide_num": 34,
+      "ru_stressed": "годовщи́на побе́ды во Второ́й мирово́й войне́",
+      "zh": "二战胜利纪念日",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_012.mp3",
+      "word_id": "u12_godovshchina_noun"
+    },
+    {
+      "id": "u12_ap_013",
+      "unit": 12,
+      "slide_num": 34,
+      "ru_stressed": "юбиле́й побе́ды в Вели́кой Оте́чественной войне́",
+      "zh": "卫国战争胜利纪念日",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_013.mp3",
+      "word_id": "u12_yubilei_noun"
+    },
+    {
+      "id": "u12_ap_014",
+      "unit": 12,
+      "slide_num": 34,
+      "ru_stressed": "по́льзоваться больши́м успе́хом",
+      "zh": "取得巨大成功",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_014.mp3",
+      "word_id": "u12_ogon_noun"
+    },
+    {
+      "id": "u12_ap_015",
+      "unit": 12,
+      "slide_num": 34,
+      "ru_stressed": "афи́ша на Но́вый год",
+      "zh": "新年节目海报",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_015.mp3",
+      "word_id": "u12_afisha_noun"
+    },
+    {
+      "id": "u12_ap_016",
+      "unit": 12,
+      "slide_num": 34,
+      "ru_stressed": "биле́ты на нового́дние представле́ния",
+      "zh": "新年演出票",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_016.mp3",
+      "word_id": "u12_na_protyazhenii_phrase"
+    },
+    {
+      "id": "u12_ap_017",
+      "unit": 12,
+      "slide_num": 34,
+      "ru_stressed": "как мо́жно бли́же к сце́не",
+      "zh": "尽量靠近舞台",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_017.mp3",
+      "word_id": "u12_stsena_noun"
+    },
+    {
+      "id": "u12_ap_018",
+      "unit": 12,
+      "slide_num": 34,
+      "ru_stressed": "выступле́ние под живо́й орке́стр",
+      "zh": "现场乐队伴奏的演出",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_018.mp3",
+      "word_id": "u12_vystuplenie_noun"
+    },
+    {
+      "id": "u12_ap_019",
+      "unit": 12,
+      "slide_num": 34,
+      "ru_stressed": "электро́нные биле́ты",
+      "zh": "电子票",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_019.mp3",
+      "word_id": "u12_lyod_noun"
+    },
+    {
+      "id": "u12_ap_020",
+      "unit": 12,
+      "slide_num": 34,
+      "ru_stressed": "по́льзоваться большо́й популя́рностью",
+      "zh": "广受欢迎",
+      "source": "dialogue",
+      "audio_path": "audio/phrases/u12_ap_020.mp3",
+      "word_id": "u12_populyarnost_noun"
+    },
+    {
+      "id": "u12_ap_021",
+      "unit": 12,
+      "slide_num": 76,
+      "ru_stressed": "относи́ться к жа́нру иску́сству",
+      "zh": "属于艺术体裁",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_021.mp3",
+      "word_id": "u12_zhanr_noun"
+    },
+    {
+      "id": "u12_ap_022",
+      "unit": 12,
+      "slide_num": 76,
+      "ru_stressed": "обожа́ть о́ба ви́да иску́сства",
+      "zh": "热爱两种艺术类型",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_022.mp3",
+      "word_id": "u12_obozhat_verb"
+    },
+    {
+      "id": "u12_ap_023",
+      "unit": 12,
+      "slide_num": 76,
+      "ru_stressed": "углуби́ться в вопро́с",
+      "zh": "深入问题",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_023.mp3",
+      "word_id": "u12_uglubitsya_verb"
+    },
+    {
+      "id": "u12_ap_024",
+      "unit": 12,
+      "slide_num": 76,
+      "ru_stressed": "Чем отлича́ется теа́тр от кино́?",
+      "zh": "戏剧和电影的区别是什么？",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_024.mp3",
+      "word_id": "u12_otlichatsya_verb"
+    },
+    {
+      "id": "u12_ap_025",
+      "unit": 12,
+      "slide_num": 76,
+      "ru_stressed": "не уступа́ть свои́ пози́ции кому́-чему́",
+      "zh": "不让位于/不逊色于……",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_025.mp3",
+      "word_id": "u12_ustupat_verb"
+    },
+    {
+      "id": "u12_ap_026",
+      "unit": 12,
+      "slide_num": 76,
+      "ru_stressed": "наблюда́ть за игро́й актёров",
+      "zh": "观看演员的表演",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_026.mp3",
+      "word_id": "u12_aktyor_noun"
+    },
+    {
+      "id": "u12_ap_027",
+      "unit": 12,
+      "slide_num": 76,
+      "ru_stressed": "испыта́ть си́льные чу́вства",
+      "zh": "感受到/体验到强烈的情感",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_027.mp3",
+      "word_id": "u12_ispytat_verb"
+    },
+    {
+      "id": "u12_ap_028",
+      "unit": 12,
+      "slide_num": 76,
+      "ru_stressed": "приёмная анте́нна",
+      "zh": "接收天线",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_028.mp3",
+      "word_id": "u12_antenna_noun"
+    },
+    {
+      "id": "u12_ap_029",
+      "unit": 12,
+      "slide_num": 76,
+      "ru_stressed": "утира́ть слёзы",
+      "zh": "擦拭眼泪",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_029.mp3",
+      "word_id": "u12_utirat_verb"
+    },
+    {
+      "id": "u12_ap_030",
+      "unit": 12,
+      "slide_num": 77,
+      "ru_stressed": "Ка́ждый найдёт себе́ что́-то по вку́су.",
+      "zh": "每个人都能找到符合自己品味的东西。",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_030.mp3",
+      "word_id": "u12_sebya_pron"
+    },
+    {
+      "id": "u12_ap_031",
+      "unit": 12,
+      "slide_num": 77,
+      "ru_stressed": "театра́льная постано́вка",
+      "zh": "戏剧演出/上演戏剧",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_031.mp3",
+      "word_id": "u12_postanovka_noun"
+    },
+    {
+      "id": "u12_ap_032",
+      "unit": 12,
+      "slide_num": 77,
+      "ru_stressed": "вызыва́ть абсолю́тно но́вые ощуще́ния",
+      "zh": "激发出全新的感觉",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_032.mp3",
+      "word_id": "u12_absolyutno_adv"
+    },
+    {
+      "id": "u12_ap_033",
+      "unit": 12,
+      "slide_num": 77,
+      "ru_stressed": "настро́й от подбо́ра наря́дного пла́тья",
+      "zh": "挑选盛装的心情",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_033.mp3",
+      "word_id": "u12_nastroi_noun"
+    },
+    {
+      "id": "u12_ap_034",
+      "unit": 12,
+      "slide_num": 77,
+      "ru_stressed": "тем не ме́нее",
+      "zh": "即便如此; 然而",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_034.mp3",
+      "word_id": "u12_drakon_noun"
+    },
+    {
+      "id": "u12_ap_035",
+      "unit": 12,
+      "slide_num": 77,
+      "ru_stressed": "снима́ть ве́рхнюю оде́жду",
+      "zh": "脱去外衣",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_035.mp3",
+      "word_id": "u12_snimatsya_verb"
+    },
+    {
+      "id": "u12_ap_036",
+      "unit": 12,
+      "slide_num": 77,
+      "ru_stressed": "в э́том отноше́нии",
+      "zh": "在这方面/在这点上",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_036.mp3",
+      "word_id": "u12_v_polnoi_mere_phrase"
+    },
+    {
+      "id": "u12_ap_037",
+      "unit": 12,
+      "slide_num": 77,
+      "ru_stressed": "истори́ческие панора́мы",
+      "zh": "历史全景",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_037.mp3",
+      "word_id": "u12_panorama_noun"
+    },
+    {
+      "id": "u12_ap_038",
+      "unit": 12,
+      "slide_num": 78,
+      "ru_stressed": "фантасти́ческие сюже́ты",
+      "zh": "幻想的情节",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_038.mp3",
+      "word_id": "u12_syuzhet_noun"
+    },
+    {
+      "id": "u12_ap_039",
+      "unit": 12,
+      "slide_num": 78,
+      "ru_stressed": "балл в по́льзу кино́",
+      "zh": "电影得分/电影胜出",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_039.mp3",
+      "word_id": "u12_ball_noun"
+    },
+    {
+      "id": "u12_ap_040",
+      "unit": 12,
+      "slide_num": 78,
+      "ru_stressed": "компью́терная те́хника",
+      "zh": "电脑技术",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_040.mp3",
+      "word_id": "u12_snyatsya_verb"
+    },
+    {
+      "id": "u12_ap_041",
+      "unit": 12,
+      "slide_num": 78,
+      "ru_stressed": "масшта́бные би́твы",
+      "zh": "大规模的战役",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_041.mp3",
+      "word_id": "u12_bitva_noun"
+    },
+    {
+      "id": "u12_ap_042",
+      "unit": 12,
+      "slide_num": 78,
+      "ru_stressed": "облада́ть больши́м набо́ром техни́ческих сре́дств",
+      "zh": "具有/拥有大量的技术手段",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_042.mp3",
+      "word_id": "u12_obladat_verb"
+    },
+    {
+      "id": "u12_ap_043",
+      "unit": 12,
+      "slide_num": 78,
+      "ru_stressed": "в по́лной ме́ре",
+      "zh": "最大程度上/完全",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_043.mp3",
+      "word_id": "u12_v_polnoi_mere_phrase"
+    },
+    {
+      "id": "u12_ap_044",
+      "unit": 12,
+      "slide_num": 78,
+      "ru_stressed": "зави́сеть от настрое́ния",
+      "zh": "取决于心情",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_044.mp3",
+      "word_id": "u12_kinokomediya_noun"
+    },
+    {
+      "id": "u12_ap_045",
+      "unit": 12,
+      "slide_num": 78,
+      "ru_stressed": "удовлетворя́ть духо́вные потре́бности",
+      "zh": "满足精神需要/需求",
+      "source": "text",
+      "audio_path": "audio/phrases/u12_ap_045.mp3",
+      "word_id": "u12_udovletvoryat_verb"
+    }
+  ]
+}

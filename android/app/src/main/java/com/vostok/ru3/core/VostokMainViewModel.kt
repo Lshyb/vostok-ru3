@@ -17,6 +17,7 @@ import com.vostok.ru3.core.quiz.QuizEngine
 import com.vostok.ru3.core.review.QuizMode
 import com.vostok.ru3.core.review.Rating
 import com.vostok.ru3.core.review.advanceStudyQueue
+import com.vostok.ru3.ui.ActivePhraseItem
 import com.vostok.ru3.ui.ExamDrillType
 import com.vostok.ru3.ui.ExamDrillsUiState
 import com.vostok.ru3.ui.FsrsRating
@@ -356,10 +357,32 @@ class VostokMainViewModel(application: Application) : AndroidViewModel(applicati
         val state = vocab.value
         searchJob = runTask {
             val unitFilter = if (state.selectedUnit == 0) null else state.selectedUnit
-            val hits = if (state.query.isBlank()) pool()
+            val scopedPool = pool()
+            val hits = if (state.query.isBlank()) scopedPool
             else reader?.search(state.query, unitFilter, 500).orEmpty()
             val filtered = hits.filter { state.selectedPos == null || it.pos == state.selectedPos }
-            vocab.update { it.copy(words = filtered) }
+            val needle = state.query.trim().lowercase().replace("\u0301", "").replace('ё', 'е')
+            val phrases = scopedPool
+                .asSequence()
+                .flatMap { w ->
+                    w.phrases.asSequence().map { p ->
+                        ActivePhraseItem(
+                            phrase = p,
+                            wordId = w.id,
+                            wordLemmaStressed = w.lemmaStressed,
+                            unit = w.unit
+                        )
+                    }
+                }
+                .filter { item ->
+                    needle.isEmpty() ||
+                        item.phrase.ruStressed.lowercase().replace("\u0301", "").replace('ё', 'е').contains(needle) ||
+                        item.phrase.zh.lowercase().contains(needle) ||
+                        item.wordLemmaStressed.lowercase().replace("\u0301", "").replace('ё', 'е').contains(needle)
+                }
+                .sortedBy { it.phrase.id }
+                .toList()
+            vocab.update { it.copy(words = filtered, activePhrases = phrases) }
         }
     }
 

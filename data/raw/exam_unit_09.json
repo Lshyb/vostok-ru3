@@ -2,539 +2,617 @@
   "unit_number": 9,
   "drills": [
     {
-      "id": "u09_dd_otmechat_s1_00",
+      "id": "u09_pt_001",
       "unit": 9,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 190,
-      "title": "多义词精讲：отмеча́ть – отме́тить（义项1：指出，强调）搭配总览",
-      "prompt_text": "Зада́ние 8：请掌握 отмеча́ть – отме́тить（指出；强调，着重谈论；提醒注意 что）的核心搭配。",
-      "answer_ru_stressed": "Отмеча́ть – отме́тить успе́хи, тру́дности, заслу́ги, интере́с, черты́ хара́ктера, ва́жность э́той рабо́ты, значе́ние э́того пра́здника.",
-      "answer_zh": "指出、强调（+第四格）：成绩、困难、功绩、兴趣、性格特点、这项工作的重要性、这个节日的意义。",
-      "grammar_note": "动词 отмеча́ть（несов.）/ отме́тить（сов.）义项1：指出、强调、着重谈论 что（直接接第四格）。",
+      "page_num": null,
+      "title": "积极短语翻译 1（对话 · 课件第40页）",
+      "prompt_text": "公众庆祝活动/群众游园会",
+      "answer_ru_stressed": "наро́дные гуля́нья",
+      "answer_zh": "公众庆祝活动/群众游园会",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u09_otmechat_verb",
-        "u09_otmetit_verb"
+        "u09_narodnye_gulyanya_phrase"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_001.mp3"
     },
     {
-      "id": "u09_dd_otmechat_s1_01",
+      "id": "u09_pt_002",
       "unit": 9,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 190,
-      "title": "多义词精讲：отмеча́ть – отме́тить（义项1：指出，强调）例句 1",
-      "prompt_text": "Зада́ние 8：请翻译含有 отме́тить（指出，强调）的例句 1。",
-      "answer_ru_stressed": "Поздравля́я на́ших преподава́телей с профессиона́льным пра́здником, хоте́лось бы осо́бо отме́тить их заслу́ги в подгото́вке хоро́ших специали́стов по ру́сскому языку́.",
-      "answer_zh": "在祝贺我们老师们职业节日快乐之际，我想特别强调他们在培养优秀俄语专业人才方面所作出的贡献。",
-      "grammar_note": "① осо́бо отме́тить что（第四格 их заслу́ги）：特别指出/强调他们的功绩；② поздравля́я（副动词）кого́ с чем；③ специали́ст по кому́-чему́（第三格 по ру́сскому языку́）。",
+      "page_num": null,
+      "title": "积极短语翻译 2（对话 · 课件第40页）",
+      "prompt_text": "滑雪橇",
+      "answer_ru_stressed": "ката́ться на са́нках",
+      "answer_zh": "滑雪橇",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u09_otmetit_verb",
-        "u09_pozdravlyat_verb",
-        "u09_professionalnyi_adj"
+        "u09_sanki_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_002.mp3"
     },
     {
-      "id": "u09_dd_otmechat_s1_02",
+      "id": "u09_pt_003",
       "unit": 9,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 190,
-      "title": "多义词精讲：отмеча́ть – отме́тить（义项1：指出，强调）例句 2",
-      "prompt_text": "Зада́ние 8：请翻译含有 отме́тить（指出，强调）的例句 2。",
-      "answer_ru_stressed": "Когда́ мы говори́м об обы́чаях и тради́циях э́того наро́да, нельзя́ не отме́тить его́ интере́сную ку́хню.",
-      "answer_zh": "当我们谈到这个民族的风俗习惯和传统时，不能不提到它别具特色的饮食文化。",
-      "grammar_note": "① нельзя́ не отме́тить что（不能不指出/提到……，双重否定表强调，后接完成体不定式 отме́тить）；② говори́ть о чём（об обы́чаях и тради́циях，第六格）。",
+      "page_num": null,
+      "title": "积极短语翻译 3（对话 · 课件第40页）",
+      "prompt_text": "详细的叙述",
+      "answer_ru_stressed": "подро́бный расска́з",
+      "answer_zh": "详细的叙述",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u09_otmetit_verb",
-        "u09_obychai_noun",
-        "u09_traditsiya_noun"
+        "u09_provody_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_003.mp3"
     },
     {
-      "id": "u09_dd_otmechat_s2_00",
+      "id": "u09_pt_004",
       "unit": 9,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 190,
-      "title": "多义词精讲：отмеча́ть – отме́тить（义项2：庆祝，纪念）搭配总览",
-      "prompt_text": "Зада́ние 8：请掌握 отмеча́ть – отме́тить（庆祝；纪念 что）的核心搭配。",
-      "answer_ru_stressed": "Отмеча́ть – отме́тить пра́здник, годовщи́ну, день рожде́ния, побе́ду.",
-      "answer_zh": "庆祝、纪念（+第四格）：节日、周年纪念日、生日、胜利。",
-      "grammar_note": "动词 отмеча́ть / отме́тить 义项2：庆祝、纪念 что（第四格）。既可用于喜庆节日（пра́здник, день рожде́ния），也可用于庄重纪念日（годовщи́на, день оконча́ния войны́）。",
+      "page_num": null,
+      "title": "积极短语翻译 4（对话 · 课件第40页）",
+      "prompt_text": "亲眼看一看",
+      "answer_ru_stressed": "посмотре́ть свои́ми глаза́ми",
+      "answer_zh": "亲眼看一看",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u09_otmechat_verb",
-        "u09_otmetit_verb",
+        "u09_proshchatsya_verb"
+      ],
+      "audio_path": "audio/phrases/u09_ap_004.mp3"
+    },
+    {
+      "id": "u09_pt_005",
+      "unit": 9,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 5（对话 · 课件第40页）",
+      "prompt_text": "传统节日",
+      "answer_ru_stressed": "традицио́нный пра́здник",
+      "answer_zh": "传统节日",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
         "u09_prazdnik_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_005.mp3"
     },
     {
-      "id": "u09_dd_otmechat_s2_01",
+      "id": "u09_pt_006",
       "unit": 9,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 190,
-      "title": "多义词精讲：отмеча́ть – отме́тить（义项2：庆祝，纪念）例句 1",
-      "prompt_text": "Зада́ние 8：请翻译含有 отме́тить（庆祝）的例句 1。",
-      "answer_ru_stressed": "В э́том году́ жи́тели, как всегда́, собрали́сь на э́той пло́щади, отме́тили свой пра́здник – День основа́ния го́рода.",
-      "answer_zh": "今年，居民们像往常一样聚集在这个广场上，庆祝了自己的节日——建城日。",
-      "grammar_note": "отме́тили свой пра́здник（完成体过去时 + 第四格）：庆祝了自己的节日；День основа́ния го́рода（建城日，同位语）。",
+      "page_num": null,
+      "title": "积极短语翻译 6（对话 · 课件第40页）",
+      "prompt_text": "寒假计划",
+      "answer_ru_stressed": "пла́ны на зи́мние кани́кулы",
+      "answer_zh": "寒假计划",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u09_otmetit_verb",
+        "u09_poproshchatsya_verb"
+      ],
+      "audio_path": "audio/phrases/u09_ap_006.mp3"
+    },
+    {
+      "id": "u09_pt_007",
+      "unit": 9,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 7（对话 · 课件第40页）",
+      "prompt_text": "大部分时间",
+      "answer_ru_stressed": "бо́льшая часть вре́мени",
+      "answer_zh": "大部分时间",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u09_gorka_noun"
+      ],
+      "audio_path": "audio/phrases/u09_ap_007.mp3"
+    },
+    {
+      "id": "u09_pt_008",
+      "unit": 9,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 8（对话 · 课件第40页）",
+      "prompt_text": "春节",
+      "answer_ru_stressed": "пра́здник Весны́",
+      "answer_zh": "春节",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
         "u09_prazdnik_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_008.mp3"
     },
     {
-      "id": "u09_dd_otmechat_s2_02",
+      "id": "u09_pt_009",
       "unit": 9,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 190,
-      "title": "多义词精讲：отмеча́ть – отме́тить（义项2：庆祝，纪念）例句 2",
-      "prompt_text": "Зада́ние 8：请翻译含有 отмеча́ть（纪念）的例句 2。",
-      "answer_ru_stressed": "Во всём ми́ре торже́ственно отмеча́ют день оконча́ния Второ́й мирово́й войны́.",
-      "answer_zh": "全世界都隆重纪念第二次世界大战结束日。",
-      "grammar_note": "торже́ственно отмеча́ют（不定人称句，第三人称复数表示人们普遍纪念）；день оконча́ния Второ́й мирово́й войны́（二战结束日）。",
+      "page_num": null,
+      "title": "积极短语翻译 9（对话 · 课件第40页）",
+      "prompt_text": "家庭节日",
+      "answer_ru_stressed": "семе́йный пра́здник",
+      "answer_zh": "家庭节日",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u09_otmechat_verb",
-        "u09_torzhestvennyi_adj",
-        "u09_okonchanie_noun"
+        "u09_semeinyi_adj"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_009.mp3"
     },
     {
-      "id": "u09_dd_prinimat_s1_00",
+      "id": "u09_pt_010",
       "unit": 9,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 190,
-      "title": "多义词精讲：принима́ть – приня́ть（义项1：接受，接住）搭配总览",
-      "prompt_text": "Зада́ние 8：请掌握 принима́ть – приня́ть（接受；接住 что）的核心搭配。",
-      "answer_ru_stressed": "Принима́ть – приня́ть пода́рок, поздравле́ние, посы́лки, зака́з, телегра́мму, мяч.",
-      "answer_zh": "接受、接住（+第四格）：礼物、祝贺、包裹、订单、电报、球。",
-      "grammar_note": "动词 принима́ть（несов.）/ приня́ть（сов.）义项1：接受、收下、接住 что（第四格），也可指电视/收音机“接收信号/频道”。",
+      "page_num": null,
+      "title": "积极短语翻译 10（对话 · 课件第40页）",
+      "prompt_text": "迎接新年",
+      "answer_ru_stressed": "встре́тить Но́вый год",
+      "answer_zh": "迎接新年",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u09_prinimat_verb",
-        "u09_prinyat_verb",
-        "u09_pozdravlenie_noun"
+        "u09_blin_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_010.mp3"
     },
     {
-      "id": "u09_dd_prinimat_s1_01",
+      "id": "u09_pt_011",
       "unit": 9,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 190,
-      "title": "多义词精讲：принима́ть – приня́ть（义项1：接受）例句 1",
-      "prompt_text": "Зада́ние 8：请翻译含有 принима́ть（接受）的例句 1。",
-      "answer_ru_stressed": "Я принима́ю ва́ши извине́ния и сам прошу́ извини́ть меня́.",
-      "answer_zh": "我接受您的道歉，同时也请您原谅我。",
-      "grammar_note": "принима́ть извине́ния（接受道歉，第四格复数）；проси́ть + 不定式（прошу́ извини́ть меня́）。",
+      "page_num": null,
+      "title": "积极短语翻译 11（对话 · 课件第41页）",
+      "prompt_text": "在家庭范围内",
+      "answer_ru_stressed": "в семе́йном кругу́",
+      "answer_zh": "在家庭范围内",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u09_prinimat_verb"
+        "u09_krug_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_011.mp3"
     },
     {
-      "id": "u09_dd_prinimat_s1_02",
+      "id": "u09_pt_012",
       "unit": 9,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 190,
-      "title": "多义词精讲：принима́ть – приня́ть（义项1：接收信号/频道）例句 2",
-      "prompt_text": "Зада́ние 8：请翻译含有 принима́ть（接收节目）的例句 2。",
-      "answer_ru_stressed": "Наш телеви́зор принима́ет 60 програ́мм.",
-      "answer_zh": "我们的电视能接收60个频道。",
-      "grammar_note": "принима́ть програ́ммы / переда́чи（接收电视节目/频道）。注意 60 后接复数第二格 програ́мм。",
+      "page_num": null,
+      "title": "积极短语翻译 12（对话 · 课件第41页）",
+      "prompt_text": "节日前夕",
+      "answer_ru_stressed": "в кану́н пра́здника",
+      "answer_zh": "节日前夕",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u09_prinimat_verb"
+        "u09_kanun_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_012.mp3"
     },
     {
-      "id": "u09_dd_prinimat_s1_03",
+      "id": "u09_pt_013",
       "unit": 9,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 190,
-      "title": "多义词精讲：принима́ть – приня́ть（义项1：接受祝愿）例句 3",
-      "prompt_text": "Зада́ние 8：请翻译含有 приня́ть（接受祝愿）的例句 3。",
-      "answer_ru_stressed": "Прими́те наилу́чшие пожела́ния в связи́ с юбиле́ем ва́шего университе́та.",
-      "answer_zh": "值此贵校校庆之际，请接受最美好的祝愿。",
-      "grammar_note": "① прими́те（приня́ть 的命令式复数）наилу́чшие пожела́ния（请接受最美好的祝愿）；② в связи́ с чем（第五格）：值此……之际。",
+      "page_num": null,
+      "title": "积极短语翻译 13（对话 · 课件第41页）",
+      "prompt_text": "包饺子",
+      "answer_ru_stressed": "гото́вить пельме́ни",
+      "answer_zh": "包饺子",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u09_prinyat_verb",
-        "u09_pozhelanie_noun"
+        "u09_pelmeni_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_013.mp3"
     },
     {
-      "id": "u09_dd_prinimat_s2_00",
+      "id": "u09_pt_014",
       "unit": 9,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 190,
-      "title": "多义词精讲：принима́ть – приня́ть（义项2：接收，接见，接待，接诊）搭配总览",
-      "prompt_text": "Зада́ние 8：请掌握 принима́ть – приня́ть（接收；接见，接待；接诊 кого́-что куда́）的核心搭配。",
-      "answer_ru_stressed": "Принима́ть – приня́ть госте́й, посети́телей, больны́х, пассажи́ров, дете́й, студе́нтов в институ́т, выпускнико́в на рабо́ту.",
-      "answer_zh": "接待、接见、接诊、录取/录用（+第四格，方向куда́用в/на+四格）：客人、来访者、病人、乘客、孩子、招收大学生进学院、录用毕业生工作。",
-      "grammar_note": "动词 принима́ть / приня́ть 义项2：接待、接见、接诊、招收/录用 кого́-что（动物名词第四格同第二格）куда́（в институ́т, на рабо́ту）。",
+      "page_num": null,
+      "title": "积极短语翻译 14（对话 · 课件第41页）",
+      "prompt_text": "放鞭炮",
+      "answer_ru_stressed": "пуска́ть хлопу́шки",
+      "answer_zh": "放鞭炮",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u09_prinimat_verb",
-        "u09_prinyat_verb"
+        "u09_puskat_verb"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_014.mp3"
     },
     {
-      "id": "u09_dd_prinimat_s2_01",
+      "id": "u09_pt_015",
       "unit": 9,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 190,
-      "title": "多义词精讲：принима́ть – приня́ть（义项2：接待客人）例句 1",
-      "prompt_text": "Зада́ние 8：请翻译含有 принима́ть（接待）的例句 1。",
-      "answer_ru_stressed": "«Хозя́ин, принима́й госте́й!» – закрича́л с поро́га Пётр Никола́евич.",
-      "answer_zh": "“主人，快迎客啦！”彼得·尼古拉耶维奇在门口大声喊道。",
-      "grammar_note": "принима́й госте́й（命令式 + 复数动物名词第四格 госте́й）；с поро́га（从门口/一进门）。",
+      "page_num": null,
+      "title": "积极短语翻译 15（对话 · 课件第41页）",
+      "prompt_text": "放烟花",
+      "answer_ru_stressed": "устра́ивать фейерве́рки",
+      "answer_zh": "放烟花",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u09_prinimat_verb",
-        "u09_porog_noun"
+        "u09_feierverk_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_015.mp3"
     },
     {
-      "id": "u09_dd_prinimat_s2_02",
+      "id": "u09_pt_016",
       "unit": 9,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 190,
-      "title": "多义词精讲：принима́ть – приня́ть（义项2：接诊病人）例句 2",
-      "prompt_text": "Зада́ние 8：请翻译含有 принима́ть（接诊）的例句 2。",
-      "answer_ru_stressed": "Врач принима́ет больны́х по среда́м и пя́тницам.",
-      "answer_zh": "医生每周三和周五接诊病人。",
-      "grammar_note": "принима́ть больны́х（接诊病人）；по среда́м и пя́тницам（по + 复数第三格，表示每逢周三、周五）。",
+      "page_num": null,
+      "title": "积极短语翻译 16（对话 · 课件第41页）",
+      "prompt_text": "农历的正月初一到十五",
+      "answer_ru_stressed": "с пе́рвого января́ по пятна́дцатое по лу́нному календарю́",
+      "answer_zh": "农历的正月初一到十五",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u09_prinimat_verb"
+        "u09_lunnyi_kalendar_phrase"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_016.mp3"
     },
     {
-      "id": "u09_dd_prinimat_s2_03",
+      "id": "u09_pt_017",
       "unit": 9,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 190,
-      "title": "多义词精讲：принима́ть – приня́ть（义项2：接见代表团）例句 3",
-      "prompt_text": "Зада́ние 8：请翻译含有 приня́ть（接见）的例句 3。",
-      "answer_ru_stressed": "Делега́цию худо́жников при́нял мини́стр культу́ры.",
-      "answer_zh": "文化部长接见了艺术家代表团。",
-      "grammar_note": "приня́ть кого́-что（при́нял делега́цию худо́жников，第四格前置强调宾语，主语 мини́стр культу́ры 后置）；注意过去时阳性重音在词头 при́нял。",
+      "page_num": null,
+      "title": "积极短语翻译 17（对话 · 课件第41页）",
+      "prompt_text": "赏月",
+      "answer_ru_stressed": "полюбова́ться луно́й",
+      "answer_zh": "赏月",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u09_prinyat_verb"
+        "u09_polyubovatsya_verb"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_017.mp3"
     },
     {
-      "id": "u09_dd_prinimat_s3_01",
+      "id": "u09_pt_018",
       "unit": 9,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 190,
-      "title": "多义词精讲：принима́ть – приня́ть（义项3：服用，吃药）例句 1",
-      "prompt_text": "Зада́ние 8：请翻译含有 принима́ть（服药）的例句 1。",
-      "answer_ru_stressed": "Табле́тки принима́йте два ра́за в день – у́тром и ве́чером.",
-      "answer_zh": "药片每天服用两次——早晚各一次。",
-      "grammar_note": "义项3：服用、吃（药）что（принима́йте табле́тки）；два ра́за в день（每天两次）。",
+      "page_num": null,
+      "title": "积极短语翻译 18（对话 · 课件第41页）",
+      "prompt_text": "组织龙舟赛",
+      "answer_ru_stressed": "устра́ивать ло́дочные соревнова́ния",
+      "answer_zh": "组织龙舟赛",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u09_prinimat_verb"
+        "u09_lodochnyi_adj"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_018.mp3"
     },
     {
-      "id": "u09_dd_prinimat_s3_02",
+      "id": "u09_pt_019",
       "unit": 9,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 190,
-      "title": "多义词精讲：принима́ть – приня́ть（义项3：服用，吃药）例句 2",
-      "prompt_text": "Зада́ние 8：请翻译含有 принима́ть（服药）的例句 2。",
-      "answer_ru_stressed": "Э́то лека́рство принима́йте при необходи́мости.",
-      "answer_zh": "这种药在必要时服用。",
-      "grammar_note": "принима́ть лека́рство（服药）；при необходи́мости（在必要时，при + 第六格）。",
+      "page_num": null,
+      "title": "积极短语翻译 19（对话 · 课件第41页）",
+      "prompt_text": "为亲人扫墓",
+      "answer_ru_stressed": "навеща́ть моги́лы родны́х",
+      "answer_zh": "为亲人扫墓",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u09_prinimat_verb"
+        "u09_mogila_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_019.mp3"
     },
     {
-      "id": "u09_dd_gr01_01",
+      "id": "u09_pt_020",
       "unit": 9,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 198,
-      "title": "主动形动词现在时构成 1.1（第一变位法 -а-/-я-/-ова-/-ева- 词干）",
-      "prompt_text": "Зада́ние 1.1：将下列第一变位法动词变成现在时主动形动词：получа́ть, изуча́ть, покупа́ть, отвеча́ть, слу́шать, ду́мать, разгова́ривать, возвраща́ться, фотографи́ровать, испо́льзовать, танцева́ть, ра́доваться。",
-      "answer_ru_stressed": "получа́ющий, изуча́ющий, покупа́ющий, отвеча́ющий, слу́шающий, ду́мающий, разгова́ривающий, возвраща́ющийся, фотографи́рующий, испо́льзующий, танцу́ющий, ра́дующийся.",
-      "answer_zh": "正在获得/学习/购买/回答/听/想/交谈/返回/拍照/使用/跳舞/高兴的（现在时主动形动词）。",
-      "grammar_note": "第一变位法未完成体动词去掉现在时复数第三人称词尾 -ут/-ют，加上后缀 -ущ-/-ющ- 及词尾 -ий。带 -ся 动词 -ся 保留在词尾且不变（возвраща́ющийся, ра́дующийся）；-ова-/-ева- 变为 -у-/-ю-（танцу́ющий, ра́дующийся）。",
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 20（对话 · 课件第41页）",
+      "prompt_text": "怀念逝者",
+      "answer_ru_stressed": "вспомина́ть поко́йных",
+      "answer_zh": "怀念逝者",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u09_prichastie_noun",
-        "u09_radovatsya_verb"
+        "u09_pokoinyi_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_020.mp3"
     },
     {
-      "id": "u09_dd_gr01_02",
+      "id": "u09_pt_021",
       "unit": 9,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 198,
-      "title": "主动形动词现在时构成 1.2（带后缀 -ва- 的第一变位法动词）",
-      "prompt_text": "Зада́ние 1.2：将下列带 -ва- 的动词变成现在时主动形动词：дава́ть, передава́ть, создава́ть, признава́ть, узнава́ть, встава́ть。",
-      "answer_ru_stressed": "даю́щий, передаю́щий, создаю́щий, признаю́щий, узнаю́щий, встаю́щий.",
-      "answer_zh": "给予的、转交的、创造的、承认的、认出的、起立的。",
-      "grammar_note": "以 -дава́ть, -знава́ть, -става́ть 结尾的动词，虽然在构成副动词时保留 -ва-（дава́я），但在构成现在时主动形动词时与现在时变位一致，脱落 -ва-（даю́т → даю́щий, передаю́щий, создаю́щий, признаю́щий, узнаю́щий, встаю́щий）。",
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 21（课文 · 课件第69页）",
+      "prompt_text": "拉开窗帘",
+      "answer_ru_stressed": "отодви́нуть занаве́ску",
+      "answer_zh": "拉开窗帘",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
       "linked_word_ids": [
-        "u09_prichastie_noun"
+        "u09_otodvinut_verb"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_021.mp3"
     },
     {
-      "id": "u09_dd_gr01_03",
+      "id": "u09_pt_022",
       "unit": 9,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 198,
-      "title": "主动形动词现在时构成 1.3（单音节词根交替：пить, лить, шить, бить, мыть, петь）",
-      "prompt_text": "Зада́ние 1.3：将下列单音节第一变位法动词变成现在时主动形动词：пить, лить, шить, бить, мыть, петь。",
-      "answer_ru_stressed": "пью́щий, лью́щий, шью́щий, бью́щий, мо́ющий, пою́щий.",
-      "answer_zh": "喝的、倒的、缝制的、打的、洗的、唱的。",
-      "grammar_note": "依据现在时复数第三人称词干（пью-т, лью-т, шью-т, бью-т, мо́-ют, по-ю́т）加 -ющ-ий 构成，重音与复数第三人称相同（мо́ют → мо́ющий, пою́т → пою́щий）。",
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 22（课文 · 课件第69页）",
+      "prompt_text": "一瞬间",
+      "answer_ru_stressed": "в одно́ мгнове́ние",
+      "answer_zh": "一瞬间",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
       "linked_word_ids": [
-        "u09_prichastie_noun"
+        "u09_mgnovenie_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_022.mp3"
     },
     {
-      "id": "u09_dd_gr01_04",
+      "id": "u09_pt_023",
       "unit": 9,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 198,
-      "title": "主动形动词现在时构成 1.4（辅音交替/插入词干：жить, плыть, писа́ть, ждать, брать, иска́ть, пла́кать）",
-      "prompt_text": "Зада́ние 1.4：将下列动词变成现在时主动形动词：жить, плыть, писа́ть, ждать, брать, иска́ть, пла́кать。",
-      "answer_ru_stressed": "живу́щий, плыву́щий, пи́шущий, жду́щий, беру́щий, и́щущий, пла́чущий.",
-      "answer_zh": "居住的、游泳的、写的、等待的、拿的、寻找的、哭泣的。",
-      "grammar_note": "现在时主动形动词严格使用现在时复数第三人称词干与重音：живу́т → живу́щий；пи́шут → пи́шущий；и́щут → и́щущий；пла́чут → пла́чущий（注意重音移动与辅音交替）。",
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 23（课文 · 课件第69页）",
+      "prompt_text": "享受阳光明媚的早晨",
+      "answer_ru_stressed": "пора́доваться я́ркому со́лнечному у́тру",
+      "answer_zh": "享受阳光明媚的早晨",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
       "linked_word_ids": [
-        "u09_prichastie_noun"
+        "u09_poradovatsya_verb"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_023.mp3"
     },
     {
-      "id": "u09_dd_gr01_05",
+      "id": "u09_pt_024",
       "unit": 9,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 198,
-      "title": "主动形动词现在时构成 1.5（运动动词与特殊动词：идти́, нести́, вести́, расти́, бежа́ть, е́хать）",
-      "prompt_text": "Зада́ние 1.5：将下列动词变成现在时主动形动词：идти́, нести́, вести́, расти́, бежа́ть, е́хать。",
-      "answer_ru_stressed": "иду́щий, несу́щий, веду́щий, расту́щий, бегу́щий, е́дущий.",
-      "answer_zh": "走着的、拿着的、带领的、生长着的、跑着的、乘车去的。",
-      "grammar_note": "注意 бежа́ть 为混合变位动词，复数第三人称为 бегу́т，故其现在时主动形动词为 бегу́щий（不是 бежа́щий）；е́хать → е́дут → е́дущий。",
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 24（课文 · 课件第69页）",
+      "prompt_text": "鲜花盛开。",
+      "answer_ru_stressed": "Расцвета́ют цветы́.",
+      "answer_zh": "鲜花盛开。",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
       "linked_word_ids": [
-        "u09_prichastie_noun"
+        "u09_rastsvetat_verb"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_024.mp3"
     },
     {
-      "id": "u09_dd_gr01_06",
+      "id": "u09_pt_025",
       "unit": 9,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 198,
-      "title": "主动形动词现在时构成 1.6（第二变位法 -и-/-е- 动词）",
-      "prompt_text": "Зада́ние 1.6：将下列第二变位法动词变成现在时主动形动词：говори́ть, смотре́ть, гото́вить, ви́деть, по́мнить, е́здить, стро́ить, спать, зави́сеть。",
-      "answer_ru_stressed": "говоря́щий, смотря́щий, гото́вящий, ви́дящий, по́мнящий, е́здящий, стро́ящий, спя́щий, зави́сящий.",
-      "answer_zh": "说话的、看的、准备的、看见的、记得的、常乘车去的、建造的、睡觉的、依赖的。",
-      "grammar_note": "第二变位法加后缀 -ащ-/-ящ-。注意重音规则：带 -ащ-/-ящ- 的形动词重音通常与动词不定式相同（смотреть → смотря́щий，尽管 они смо́трят！）。另注意 гото́вят/спят → гото́вящий/спя́щий（不保留唇音插入的 л）。",
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 25（课文 · 课件第69页）",
+      "prompt_text": "准备节日餐桌（宴席）",
+      "answer_ru_stressed": "гото́вить пра́здничный стол",
+      "answer_zh": "准备节日餐桌（宴席）",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
       "linked_word_ids": [
-        "u09_prichastie_noun"
+        "u09_prazdnichnyi_adj"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_025.mp3"
     },
     {
-      "id": "u09_dd_gr01_07",
+      "id": "u09_pt_026",
       "unit": 9,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 198,
-      "title": "主动形动词现在时构成 1.7（第二变位法重音例外及嘘音后 -ащ-）",
-      "prompt_text": "Зада́ние 1.7：将下列第二变位法动词变成现在时主动形动词：люби́ть, забо́титься, находи́ться; лежа́ть, держа́ть, крича́ть, слы́шать。",
-      "answer_ru_stressed": "лю́бящий, забо́тящийся, находя́щийся; лежа́щий, держа́щий, крича́щий, слы́шащий.",
-      "answer_zh": "爱着的、关心的、位于的；躺着的、拿着的、喊叫的、听见的。",
-      "grammar_note": "① люби́ть → лю́бящий（少数随复数第三人称 лю́бят 移重的第二变位法动词），而 находи́ться → находя́щийся 仍随不定式重音；② 嘘音 ж, ч, ш, щ 后只能写 -ащ-（лежа́щий, держа́щий, крича́щий, слы́шащий）。",
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 26（课文 · 课件第69页）",
+      "prompt_text": "从窗台上跳下来",
+      "answer_ru_stressed": "соскочи́ть с окна́",
+      "answer_zh": "从窗台上跳下来",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
       "linked_word_ids": [
-        "u09_prichastie_noun",
+        "u09_soskochit_verb"
+      ],
+      "audio_path": "audio/phrases/u09_ap_026.mp3"
+    },
+    {
+      "id": "u09_pt_027",
+      "unit": 9,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 27（课文 · 课件第69页）",
+      "prompt_text": "门铃响了。",
+      "answer_ru_stressed": "Разда́лся звоно́к в дверь.",
+      "answer_zh": "门铃响了。",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u09_zvonok_noun"
+      ],
+      "audio_path": "audio/phrases/u09_ap_027.mp3"
+    },
+    {
+      "id": "u09_pt_028",
+      "unit": 9,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 28（课文 · 课件第69页）",
+      "prompt_text": "手里拿着……",
+      "answer_ru_stressed": "держа́ть в рука́х (что)",
+      "answer_zh": "手里拿着……",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
         "u09_derzhat_verb"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_028.mp3"
     },
     {
-      "id": "u09_dd_gr02_01",
+      "id": "u09_pt_029",
       "unit": 9,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 198,
-      "title": "主动形动词过去时构成 2.1（元音结尾过去时词干 + -вш-）",
-      "prompt_text": "Зада́ние 2.1：将下列动词变成过去时主动形动词：зако́нчить, выполня́ть, создава́ть, дать, ви́деть, мыть, ждать, интересова́ться, верну́ться, вспо́мнить, освободи́ть, победи́ть。",
-      "answer_ru_stressed": "зако́нчивший, выполня́вший, создава́вший, да́вший, ви́девший, мы́вший, жда́вший, интересова́вшийся, верну́вшийся, вспо́мнивший, освободи́вший, победи́вший.",
-      "answer_zh": "完成了的、执行了的、创造了的、给予了的、看见了的、洗了的、等过的、感兴趣过的、回来了的、想起的、解放了的、战胜了的。",
-      "grammar_note": "以元音结尾的过去时词干（未完成体或完成体均可）加后缀 -вш- + -ий；带 -ся 动词 -ся 保留在词尾且不变（верну́вшийся）。重音一般与过去时相同。",
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 29（课文 · 课件第69页）",
+      "prompt_text": "祝你三八节快乐！",
+      "answer_ru_stressed": "Поздравля́ем тебя́ с пра́здником 8 ма́рта!",
+      "answer_zh": "祝你三八节快乐！",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
       "linked_word_ids": [
-        "u09_prichastie_noun"
+        "u09_prazdnik_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_029.mp3"
     },
     {
-      "id": "u09_dd_gr02_02",
+      "id": "u09_pt_030",
       "unit": 9,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 198,
-      "title": "主动形动词过去时构成 2.2（辅音结尾过去时词干 + -ш-）",
-      "prompt_text": "Зада́ние 2.2：将下列动词变成过去时主动形动词：принести́, умере́ть, расти́, унести́, увле́чься。",
-      "answer_ru_stressed": "принёсший, у́мерший, ро́сший, унёсший, увлёкшийся.",
-      "answer_zh": "带来的、去世了的、长大了的、拿走了的、迷恋上的。",
-      "grammar_note": "过去时阳性形式不以 -л 结尾、而以辅音结尾时（принёс, у́мер, рос, унёс, увлёкся），加后缀 -ш- + -ий。注意 рос → ро́сший, принёс → принёсший, увлёкся → увлёкшийся。",
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 30（课文 · 课件第69页）",
+      "prompt_text": "从这时起，此刻",
+      "answer_ru_stressed": "с э́того моме́нта",
+      "answer_zh": "从这时起，此刻",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
       "linked_word_ids": [
-        "u09_prichastie_noun"
+        "u09_moment_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_030.mp3"
     },
     {
-      "id": "u09_dd_gr02_03",
+      "id": "u09_pt_031",
       "unit": 9,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 198,
-      "title": "主动形动词过去时构成 2.3（идти́ / вести́ 类特殊词干 -шед- / -вед-）",
-      "prompt_text": "Зада́ние 2.3：将下列动词变成过去时主动形动词：пройти́, прийти́, уйти́, привести́, провести́。",
-      "answer_ru_stressed": "проше́дший, прише́дший, уше́дший, приве́дший, прове́дший.",
-      "answer_zh": "经过的、来到的、离开的、带来的、度过的/举办过的。",
-      "grammar_note": "特殊构成：идти́ 及其前缀词使用 -шед- + -ш-（проше́дший, прише́дший, уше́дший）；вести́ 及其前缀词使用 -вед- + -ш-（приве́дший, прове́дший，与过去时 вёл 不同，注意还原 д 且重音在 е 上）。",
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 31（课文 · 课件第70页）",
+      "prompt_text": "窗外的花园里",
+      "answer_ru_stressed": "за окно́м в саду́",
+      "answer_zh": "窗外的花园里",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
       "linked_word_ids": [
-        "u09_prichastie_noun"
+        "u09_v_krugu_phrase"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_031.mp3"
     },
     {
-      "id": "u09_dd_gr11_01",
+      "id": "u09_pt_032",
       "unit": 9,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 203,
-      "title": "集合数词辨析与翻译 11.1（дво́е мужчи́н）",
-      "prompt_text": "Зада́ние 11.1：找出句中的集合数词并译成汉语：Навстре́чу иду́т дво́е мужчи́н.",
-      "answer_ru_stressed": "Дво́е — Навстре́чу иду́т дво́е мужчи́н.",
-      "answer_zh": "迎面走来两个男人。",
-      "grammar_note": "集合数词 дво́е 与表示男人的阳性名词复数第二格 мужчи́н 连用。",
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 32（课文 · 课件第70页）",
+      "prompt_text": "从漫长的冬眠中恢复了活力",
+      "answer_ru_stressed": "ожи́ть от до́лгой зи́мней спя́чки",
+      "answer_zh": "从漫长的冬眠中恢复了活力",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
       "linked_word_ids": [
-        "u09_dvoe_num"
+        "u09_ozhit_verb"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_032.mp3"
     },
     {
-      "id": "u09_dd_gr11_02",
+      "id": "u09_pt_033",
       "unit": 9,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 203,
-      "title": "集合数词辨析与翻译 11.2（дво́е су́ток）",
-      "prompt_text": "Зада́ние 11.2：找出句中的集合数词并译成汉语：Он ушёл и пропада́л на стро́йке почти́ дво́е су́ток.",
-      "answer_ru_stressed": "Дво́е — Он ушёл и пропада́л на стро́йке почти́ дво́е су́ток.",
-      "answer_zh": "他出门后在工地上待了将近两昼夜没回来。",
-      "grammar_note": "集合数词 дво́е 与只有复数形式的名词 су́тки（复数第二格 су́ток）连用。",
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 33（课文 · 课件第70页）",
+      "prompt_text": "想念你们（表达了对某人不在身边的思念之情）",
+      "answer_ru_stressed": "скуча́ть без вас",
+      "answer_zh": "想念你们（表达了对某人不在身边的思念之情）",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
       "linked_word_ids": [
-        "u09_dvoe_num",
-        "u09_sutki_noun"
+        "u09_pogovorka_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_033.mp3"
     },
     {
-      "id": "u09_dd_gr11_03",
+      "id": "u09_pt_034",
       "unit": 9,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 203,
-      "title": "集合数词辨析与翻译 11.3（тро́е 单独使用）",
-      "prompt_text": "Зада́ние 11.3：找出句中的集合数词并译成汉语：Пассажи́ров в маши́не бы́ло тро́е.",
-      "answer_ru_stressed": "Тро́е — Пассажи́ров в маши́не бы́ло тро́е.",
-      "answer_zh": "车里的乘客有三个人。",
-      "grammar_note": "集合数词 тро́е 单独作数量表语表示人数（系词 бы́ло 用中性单数）。",
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 34（课文 · 课件第70页）",
+      "prompt_text": "贺卡",
+      "answer_ru_stressed": "поздрави́тельная откры́тка",
+      "answer_zh": "贺卡",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
       "linked_word_ids": [
-        "u09_troe_num"
+        "u09_otkrytka_noun"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_034.mp3"
     },
     {
-      "id": "u09_dd_gr11_04",
+      "id": "u09_pt_035",
       "unit": 9,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 203,
-      "title": "集合数词辨析与翻译 11.4（пя́теро 单独使用）",
-      "prompt_text": "Зада́ние 11.4：找出句中的集合数词并译成汉语：На собра́нии вы́ступили пя́теро.",
-      "answer_ru_stressed": "Пя́теро — На собра́нии вы́ступили пя́теро.",
-      "answer_zh": "在会上有五个人发了言。",
-      "grammar_note": "集合数词 пя́теро 单独作主语表示“五个人”，过去时谓语可用复数 вы́ступили（也可用中性单数 вы́ступило）。",
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 35（课文 · 课件第70页）",
+      "prompt_text": "拥抱亲爱的客人们",
+      "answer_ru_stressed": "обнима́ть дороги́х госте́й",
+      "answer_zh": "拥抱亲爱的客人们",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
       "linked_word_ids": [
-        "u09_pyatero_num"
+        "u09_obnimat_verb"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_035.mp3"
     },
     {
-      "id": "u09_dd_gr11_05",
+      "id": "u09_pt_036",
       "unit": 9,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 203,
-      "title": "集合数词辨析与翻译 11.5（нас че́тверо）",
-      "prompt_text": "Зада́ние 11.5：找出句中的集合数词并译成汉语：Мы выхо́дим на у́лицу. Нас че́тверо: мой прия́тель с де́вушкой, Ли́ля и я.",
-      "answer_ru_stressed": "Че́тверо — Мы выхо́дим на у́лицу. Нас че́тверо: мой прия́тель с де́вушкой, Ли́ля и я.",
-      "answer_zh": "我们走上街头。我们一共有四个人：我朋友和他的女朋友、莉莉还有我。",
-      "grammar_note": "代词 мы 与集合数词 че́тверо 连用构成同格/数量结构（нас че́тверо），即便包含女性成员，代词+集合数词仍可用。",
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 36（课文 · 课件第70页）",
+      "prompt_text": "亲近的人，亲朋好友",
+      "answer_ru_stressed": "бли́зкие лю́ди",
+      "answer_zh": "亲近的人，亲朋好友",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
       "linked_word_ids": [
-        "u09_chetvero_num"
+        "u09_radovatsya_verb"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_036.mp3"
     },
     {
-      "id": "u09_dd_gr11_06",
+      "id": "u09_pt_037",
       "unit": 9,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 203,
-      "title": "集合数词辨析与翻译 11.6（нам четверы́м 间接格）",
-      "prompt_text": "Зада́ние 11.6：找出句中的集合数词并译成汉语：Нам четверы́м пришло́сь пойти́ домо́й пешко́м.",
-      "answer_ru_stressed": "Четверы́м — Нам четверы́м пришло́сь пойти́ домо́й пешко́м.",
-      "answer_zh": "我们四个人只好步行回家。",
-      "grammar_note": "代词 мы 与集合数词 че́тверо 同处于第三格（нам четверы́м + пришло́сь + 不定式）。注意 че́тверо 的第三格为 четверы́м。",
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 37（课文 · 课件第70页）",
+      "prompt_text": "互相给予对方爱",
+      "answer_ru_stressed": "дари́ть друг дру́гу любо́вь",
+      "answer_zh": "互相给予对方爱",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
       "linked_word_ids": [
-        "u09_chetvero_num"
+        "u09_provozhat_verb"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u09_ap_037.mp3"
+    },
+    {
+      "id": "u09_pt_038",
+      "unit": 9,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 38（课文 · 课件第70页）",
+      "prompt_text": "和心灵的温暖",
+      "answer_ru_stressed": "и тепло́ свои́х серде́ц",
+      "answer_zh": "和心灵的温暖",
+      "grammar_note": "出自第 9 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u09_provodit_verb"
+      ],
+      "audio_path": "audio/phrases/u09_ap_038.mp3"
     },
     {
       "id": "u09_sb_lex02_01",
       "unit": 9,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 185,
       "title": "微对话补全 2.1（поздравля́ть 应答）",
@@ -550,7 +628,7 @@
     {
       "id": "u09_sb_lex02_02",
       "unit": 9,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 185,
       "title": "微对话补全 2.2（поздравля́ть 尊称应答）",
@@ -564,7 +642,7 @@
     {
       "id": "u09_sb_lex02_03",
       "unit": 9,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 185,
       "title": "微对话补全 2.3（жела́ть 应答）",
@@ -580,7 +658,7 @@
     {
       "id": "u09_sb_lex02_04",
       "unit": 9,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 185,
       "title": "微对话补全 2.4（жела́ть 尊称应答）",
@@ -596,7 +674,7 @@
     {
       "id": "u09_sb_lex02_05",
       "unit": 9,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 185,
       "title": "微对话补全 2.5（поздра́вить + пожела́ть 应答）",
@@ -614,7 +692,7 @@
     {
       "id": "u09_sb_lex02_06",
       "unit": 9,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 185,
       "title": "微对话补全 2.6（反推祝愿语）",
@@ -631,7 +709,7 @@
     {
       "id": "u09_sb_lex02_07",
       "unit": 9,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 185,
       "title": "微对话补全 2.7（询问祝愿内容）",
@@ -647,7 +725,7 @@
     {
       "id": "u09_sb_lex02_08",
       "unit": 9,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 185,
       "title": "微对话补全 2.8（反推祝贺语）",
@@ -665,7 +743,7 @@
     {
       "id": "u09_sb_lex02_09",
       "unit": 9,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 185,
       "title": "微对话补全 2.9（简短祝贺）",
@@ -679,7 +757,7 @@
     {
       "id": "u09_sb_lex02_10",
       "unit": 9,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 185,
       "title": "微对话补全 2.10（简短祝愿）",
@@ -695,7 +773,7 @@
     {
       "id": "u09_sb_lex03_01",
       "unit": 9,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 185,
       "title": "近义动词续句 3.1（отмеча́ть 纪念诞辰）",
@@ -712,7 +790,7 @@
     {
       "id": "u09_sb_lex03_02",
       "unit": 9,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 185,
       "title": "近义动词续句 3.2（встреча́ть 迎接新年）",
@@ -728,7 +806,7 @@
     {
       "id": "u09_sb_lex03_03",
       "unit": 9,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 185,
       "title": "近义动词续句 3.3（пра́здновать / отмеча́ть 寿辰）",
@@ -745,7 +823,7 @@
     {
       "id": "u09_sb_lex03_04",
       "unit": 9,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 185,
       "title": "近义动词续句 3.4（пра́здновать / отмеча́ть 胜利日）",
@@ -762,7 +840,7 @@
     {
       "id": "u09_sb_lex03_05",
       "unit": 9,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 185,
       "title": "近义动词续句 3.5（пра́здновать / отмеча́ть 国庆节）",
@@ -780,7 +858,7 @@
     {
       "id": "u09_sb_lex03_06",
       "unit": 9,
-      "drill_type": "sentence_builder",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 185,
       "title": "近义动词续句 3.6（отмеча́ть 青年节）",
@@ -791,6 +869,1163 @@
       "linked_word_ids": [
         "u09_otmechat_verb",
         "u09_prazdnik_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr04_1_1",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "形动词短语变格续句 4.1.1（阳性一格）",
+      "prompt_text": "Зада́ние 4.1.1（将 а) жить в но́вой гости́нице / б) посети́ть наш го́род 变成形动词短语续句）：Э́то иностра́нный тури́ст, _____.",
+      "answer_ru_stressed": "Э́то иностра́нный тури́ст, живу́щий в но́вой гости́нице.",
+      "answer_zh": "这是一位住在新宾馆里的外国游客。",
+      "grammar_note": "тури́ст 为阳性第一格，故形动词用 живу́щий（а）或 посети́вший наш го́род（б，参观过我们城市的）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr04_1_2",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "形动词短语变格续句 4.1.2（阳性二格）",
+      "prompt_text": "Зада́ние 4.1.2（将 а) жить в но́вой гости́нице / б) посети́ть наш го́род 变成形动词短语续句）：Мы бы́ли у тури́ста, _____.",
+      "answer_ru_stressed": "Мы бы́ли у тури́ста, живу́щего в но́вой гости́нице.",
+      "answer_zh": "我们去了那位住在新宾馆里的游客那里。",
+      "grammar_note": "у тури́ста 为阳性第二格，故形动词用 живу́щего（或 посети́вшего наш го́род）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr04_1_3",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "形动词短语变格续句 4.1.3（阳性三格）",
+      "prompt_text": "Зада́ние 4.1.3（将 а) жить в но́вой гости́нице / б) посети́ть наш го́род 变成形动词短语续句）：Он дал ка́рту го́рода тури́сту, _____.",
+      "answer_ru_stressed": "Он дал ка́рту го́рода тури́сту, живу́щему в но́вой гости́нице.",
+      "answer_zh": "他把城市地图给了那位住在新宾馆里的游客。",
+      "grammar_note": "тури́сту 为阳性第三格，故形动词用 живу́щему（或 посети́вшему наш го́род）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr04_1_4",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "形动词短语变格续句 4.1.4（阳性动物四格）",
+      "prompt_text": "Зада́ние 4.1.4（将 а) жить в но́вой гости́нице / б) посети́ть наш го́род 变成形动词短语续句）：Он встре́тил тури́ста, _____.",
+      "answer_ru_stressed": "Он встре́тил тури́ста, посети́вшего наш го́род.",
+      "answer_zh": "他遇到了那位来访我们城市的游客。",
+      "grammar_note": "тури́ста 为阳性动物名词第四格（同第二格），故形动词用 посети́вшего（或 живу́щего в но́вой гости́нице）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr04_1_5",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "形动词短语变格续句 4.1.5（阳性五格）",
+      "prompt_text": "Зада́ние 4.1.5（将 а) жить в но́вой гости́нице / б) посети́ть наш го́род 变成形动词短语续句）：Мы поздоро́вались с тури́стом, _____.",
+      "answer_ru_stressed": "Мы поздоро́вались с тури́стом, живу́щим в но́вой гости́нице.",
+      "answer_zh": "我们和住在新宾馆里的那位游客打了招呼。",
+      "grammar_note": "с тури́стом 为阳性第五格，故形动词用 живу́щим（或 посети́вшим наш го́род）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr04_1_6",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "形动词短语变格续句 4.1.6（阳性六格）",
+      "prompt_text": "Зада́ние 4.1.6（将 а) жить в но́вой гости́нице / б) посети́ть наш го́род 变成形动词短语续句）：Мы говори́ли о тури́сте, _____.",
+      "answer_ru_stressed": "Мы говори́ли о тури́сте, посети́вшем наш го́род.",
+      "answer_zh": "我们谈到了那位来访我们城市的游客。",
+      "grammar_note": "о тури́сте 为阳性第六格，故形动词用 посети́вшем（或 живу́щем в но́вой гости́нице）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr04_2_1",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "形动词短语变格续句 4.2.1（阴性一格）",
+      "prompt_text": "Зада́ние 4.2.1（将 а) рабо́тать в поликли́нике / б) приезжа́ть к нему́ неда́вно 变成形动词短语续句）：В Москве́ живёт его́ сестра́, _____.",
+      "answer_ru_stressed": "В Москве́ живёт его́ сестра́, рабо́тающая в поликли́нике.",
+      "answer_zh": "在莫斯科住着他的姐姐，她在门诊部工作。",
+      "grammar_note": "сестра́ 为阴性第一格，故形动词用 рабо́тающая（或 приезжа́вшая к нему́ неда́вно）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr04_2_2",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "形动词短语变格续句 4.2.2（阴性二格）",
+      "prompt_text": "Зада́ние 4.2.2（将 а) рабо́тать в поликли́нике / б) приезжа́ть к нему́ неда́вно 变成形动词短语续句）：Он получи́л письмо́ от сестры́, _____.",
+      "answer_ru_stressed": "Он получи́л письмо́ от сестры́, рабо́тающей в поликли́нике.",
+      "answer_zh": "他收到了在门诊部工作的姐姐寄来的信。",
+      "grammar_note": "от сестры́ 为阴性第二格，故形动词用 рабо́тающей（或 приезжа́вшей к нему́ неда́вно）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr04_2_3",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "形动词短语变格续句 4.2.3（阴性三格）",
+      "prompt_text": "Зада́ние 4.2.3（将 а) рабо́тать в поликли́нике / б) приезжа́ть к нему́ неда́вно 变成形动词短语续句）：Вчера́ он звони́л свое́й сестре́, _____.",
+      "answer_ru_stressed": "Вчера́ он звони́л свое́й сестре́, рабо́тающей в поликли́нике.",
+      "answer_zh": "昨天他给在门诊部工作的姐姐打了电话。",
+      "grammar_note": "свое́й сестре́ 为阴性第三格，故形动词用 рабо́тающей（或 приезжа́вшей к нему́ неда́вно）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr04_2_4",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "形动词短语变格续句 4.2.4（阴性四格）",
+      "prompt_text": "Зада́ние 4.2.4（将 а) рабо́тать в поликли́нике / б) приезжа́ть к нему́ неда́вно 变成形动词短语续句）：Я зна́ю его́ сестру́, _____.",
+      "answer_ru_stressed": "Я зна́ю его́ сестру́, приезжа́вшую к нему́ неда́вно.",
+      "answer_zh": "我认识不久前来过他这儿的那位姐姐。",
+      "grammar_note": "его́ сестру́ 为阴性第四格，故形动词用 приезжа́вшую（或 рабо́тающую в поликли́нике）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr04_2_5",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "形动词短语变格续句 4.2.5（阴性五格）",
+      "prompt_text": "Зада́ние 4.2.5（将 а) рабо́тать в поликли́нике / б) приезжа́ть к нему́ неда́вно 变成形动词短语续句）：Он познако́мил меня́ с сестро́й, _____.",
+      "answer_ru_stressed": "Он познако́мил меня́ с сестро́й, приезжа́вшей к нему́ неда́вно.",
+      "answer_zh": "他把我介绍给了不久前来过他这儿的姐姐。",
+      "grammar_note": "с сестро́й 为阴性第五格，故形动词用 приезжа́вшей（或 рабо́тающей в поликли́нике）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr04_2_6",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "形动词短语变格续句 4.2.6（阴性六格）",
+      "prompt_text": "Зада́ние 4.2.6（将 а) рабо́тать в поликли́нике / б) приезжа́ть к нему́ неда́вно 变成形动词短语续句）：Он рассказа́л мне о свое́й сестре́, _____.",
+      "answer_ru_stressed": "Он рассказа́л мне о свое́й сестре́, рабо́тающей в поликли́нике.",
+      "answer_zh": "他向我讲述了他那位在门诊部工作的姐姐。",
+      "grammar_note": "о свое́й сестре́ 为阴性第六格，故形动词用 рабо́тающей（或 приезжа́вшей к нему́ неда́вно）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr05_1_1",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "合并句子 5.1.1（дом стоя́щий 六格）",
+      "prompt_text": "Зада́ние 5.1.1（合并句子）：Дом стои́т на берегу́ реки́. + Мы живём в до́ме, _____.",
+      "answer_ru_stressed": "Мы живём в до́ме, стоя́щем на берегу́ реки́.",
+      "answer_zh": "我们住在坐落于河岸上的那栋房子里。",
+      "grammar_note": "стои́т → стоя́щий；в до́ме 为阳性第六格，故用 стоя́щем。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr05_1_2",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "合并句子 5.1.2（дом стоя́щий 三格）",
+      "prompt_text": "Зада́ние 5.1.2（合并句子）：Дом стои́т на берегу́ реки́. + Мы пошли́ к до́му, _____.",
+      "answer_ru_stressed": "Мы пошли́ к до́му, стоя́щему на берегу́ реки́.",
+      "answer_zh": "我们朝着坐落于河岸上的那栋房子走去。",
+      "grammar_note": "к до́му 为阳性第三格，故用 стоя́щему。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr05_1_3",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "合并句子 5.1.3（дом стоя́щий 二格）",
+      "prompt_text": "Зада́ние 5.1.3（合并句子）：Дом стои́т на берегу́ реки́. + Из о́кон до́ма, _____, открыва́ется прекра́сный вид.",
+      "answer_ru_stressed": "Из о́кон до́ма, стоя́щего на берегу́ реки́, открыва́ется прекра́сный вид.",
+      "answer_zh": "从坐落于河岸上的那栋房子的窗户望出去，风景美极了。",
+      "grammar_note": "до́ма 为阳性第二格，故用 стоя́щего；插在句中的形动词短语前后均加逗号。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr05_2_1",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "合并句子 5.2.1（де́вушки поднима́вшиеся 复二）",
+      "prompt_text": "Зада́ние 5.2.1（合并句子）：Де́вушки поднима́лись по ле́стнице. + Мы услы́шали голоса́ де́вушек, _____.",
+      "answer_ru_stressed": "Мы услы́шали голоса́ де́вушек, поднима́вшихся по ле́стнице.",
+      "answer_zh": "我们听到了正顺着楼梯往上走的姑娘们的声音。",
+      "grammar_note": "поднима́лись（过去时）→ поднима́вшиеся；де́вушек 为复数第二格，故用 поднима́вшихся。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr05_2_2",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "合并句子 5.2.2（де́вушки поднима́вшиеся 复五）",
+      "prompt_text": "Зада́ние 5.2.2（合并句子）：Де́вушки поднима́лись по ле́стнице. + Мы поздоро́вались с де́вушками, _____.",
+      "answer_ru_stressed": "Мы поздоро́вались с де́вушками, поднима́вшимися по ле́стнице.",
+      "answer_zh": "我们和正沿着楼梯上楼的姑娘们打了招呼。",
+      "grammar_note": "с де́вушками 为复数第五格，故用 поднима́вшимися。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr05_2_3",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "合并句子 5.2.3（де́вушки поднима́вшиеся 复三）",
+      "prompt_text": "Зада́ние 5.2.3（合并句子）：Де́вушки поднима́лись по ле́стнице. + Я пошёл вниз, навстре́чу де́вушкам, _____.",
+      "answer_ru_stressed": "Я пошёл вниз, навстре́чу де́вушкам, поднима́вшимся по ле́стнице.",
+      "answer_zh": "我朝楼下走去，迎着正顺着楼梯往上走的姑娘们。",
+      "grammar_note": "навстре́чу де́вушкам 为复数第三格，故用 поднима́вшимся。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr05_3_1",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "合并句子 5.3.1（профе́ссор чита́ющий 阳三）",
+      "prompt_text": "Зада́ние 5.3.1（合并句子）：Профе́ссор чита́ет ле́кции в институ́те. + Вчера́ я звони́л профе́ссору, _____.",
+      "answer_ru_stressed": "Вчера́ я звони́л профе́ссору, чита́ющему ле́кции в институ́те.",
+      "answer_zh": "昨天我给在学院讲课的教授打了电话。",
+      "grammar_note": "профе́ссору 为阳性第三格，чита́ет → чита́ющему。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr05_3_2",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "合并句子 5.3.2（профе́ссор чита́ющий 阳五）",
+      "prompt_text": "Зада́ние 5.3.2（合并句子）：Профе́ссор чита́ет ле́кции в институ́те. + Он познако́мил меня́ с профе́ссором, _____.",
+      "answer_ru_stressed": "Он познако́мил меня́ с профе́ссором, чита́ющим ле́кции в институ́те.",
+      "answer_zh": "他把我介绍给了在学院讲课的教授。",
+      "grammar_note": "с профе́ссором 为阳性第五格，故用 чита́ющим。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr05_3_3",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 199,
+      "title": "合并句子 5.3.3（профе́ссор чита́ющий 阳六）",
+      "prompt_text": "Зада́ние 5.3.3（合并句子）：Профе́ссор чита́ет ле́кции в институ́те. + Она́ рассказа́ла мне о профе́ссоре, _____.",
+      "answer_ru_stressed": "Она́ рассказа́ла мне о профе́ссоре, чита́ющем ле́кции в институ́те.",
+      "answer_zh": "她向我介绍了那位在学院讲课的教授。",
+      "grammar_note": "о профе́ссоре 为阳性第六格，故用 чита́ющем。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr06_01",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 200,
+      "title": "括号动词变形动词填空 6.1（выпи́сывать）",
+      "prompt_text": "Зада́ние 6.1：Мои́ сосе́ди, _____ (выпи́сывать) все основны́е экономи́ческие журна́лы, хорошо́ зна́ют состоя́ние на́шей эконо́мики.",
+      "answer_ru_stressed": "Мои́ сосе́ди, выпи́сывающие все основны́е экономи́ческие журна́лы, хорошо́ зна́ют состоя́ние на́шей эконо́мики.",
+      "answer_zh": "我的邻居们订阅所有主要的经济杂志，很了解我国的经济状况。",
+      "grammar_note": "主句谓语 зна́ют 为现在时，说明动作同时进行，выпи́сывать（I 变位未完成体）→ 复数第一格 выпи́сывающие。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr06_02",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 200,
+      "title": "括号动词变形动词填空 6.2（уходи́ть + крича́ть）",
+      "prompt_text": "Зада́ние 6.2：Из окна́ _____ (уходи́ть) по́езда я ви́жу ро́дственников, что́-то _____ (крича́ть) мне вслед, но разобра́ть уже́ ничего́ не могу́.",
+      "answer_ru_stressed": "Из окна́ уходя́щего по́езда я ви́жу ро́дственников, что́-то крича́щих мне вслед, но разобра́ть уже́ ничего́ не могу́.",
+      "answer_zh": "从正在驶离的火车车窗望去，我看到亲人们在后面朝我喊着什么，但我已经什么也听不清了。",
+      "grammar_note": "① по́езда 为阳性第二格 → уходя́щего（现在时主动形动词）；② ро́дственников 为复数动物名词第四格（同第二格）→ крича́щих（II 变位嘘音后用 -ащ-）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr06_03",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 200,
+      "title": "括号动词变形动词填空 6.3（писа́ть）",
+      "prompt_text": "Зада́ние 6.3：Я знако́м с не́сколькими студе́нтами на́шего институ́та, _____ (писа́ть) хоро́шие стихи́.",
+      "answer_ru_stressed": "Я знако́м с не́сколькими студе́нтами на́шего институ́та, пи́шущими хоро́шие стихи́.",
+      "answer_zh": "我认识我们学院几位会写好诗的大学生。",
+      "grammar_note": "с не́сколькими студе́нтами 为复数第五格，писа́ть（пи́шут）→ пи́шущими。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr06_04",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 200,
+      "title": "括号动词变形动词填空 6.4（сиде́ть）",
+      "prompt_text": "Зада́ние 6.4：Челове́к, _____ (сиде́ть) у окна́, прие́хал вчера́ из Ло́ндона.",
+      "answer_ru_stressed": "Челове́к, сиде́вший у окна́, прие́хал вчера́ из Ло́ндона.",
+      "answer_zh": "昨天从伦敦来的那个曾坐在窗边的人（或：坐在窗边的人昨天刚从伦敦回来）。",
+      "grammar_note": "прие́хал вчера́ 表明背景动作发生在过去，用过去时主动形动词 сиде́вший（若指此刻仍坐在窗边也可用 сидя́щий）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr06_05",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 200,
+      "title": "括号动词变形动词填空 6.5（подъе́хать）",
+      "prompt_text": "Зада́ние 6.5：Из маши́ны, _____ (подъе́хать) к до́му, вы́шли дво́е.",
+      "answer_ru_stressed": "Из маши́ны, подъе́хавшей к до́му, вы́шли дво́е.",
+      "answer_zh": "从开到房子跟前的汽车里走出来两个人。",
+      "grammar_note": "подъе́хать 为完成体，只能构成过去时主动形动词；из маши́ны 为阴性第二格 → подъе́хавшей。",
+      "linked_word_ids": [
+        "u09_prichastie_noun",
+        "u09_dvoe_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr06_06",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 200,
+      "title": "括号动词变形动词填空 6.6（установи́ться）",
+      "prompt_text": "Зада́ние 6.6：Все ра́довались прекра́сной пого́де, _____ (установи́ться) в нача́ле ма́я.",
+      "answer_ru_stressed": "Все ра́довались прекра́сной пого́де, установи́вшейся в нача́ле ма́я.",
+      "answer_zh": "大家都为五月初稳定下来的好天气而高兴。",
+      "grammar_note": "установи́ться 为完成体，ра́довались чему́（阴性第三格 прекра́сной пого́де）→ установи́вшейся。",
+      "linked_word_ids": [
+        "u09_prichastie_noun",
+        "u09_radovatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr07_01",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 200,
+      "title": "形动词体对比填空 7.1（стро́ить – постро́ить）",
+      "prompt_text": "Зада́ние 7.1（选用未完成体或完成体构成形动词）：Рабо́чие, _____ (стро́ить – постро́ить) доро́гу, уе́хали в друго́е ме́сто.",
+      "answer_ru_stressed": "Рабо́чие, постро́ившие доро́гу, уе́хали в друго́е ме́сто.",
+      "answer_zh": "修完路的工人们去别的地方了。",
+      "grammar_note": "修路完工后才离开前往别处，强调结果完成，用完成体过去时主动形动词 постро́ившие（若仅指此前修路的人也可用 стро́ившие）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr07_02",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 200,
+      "title": "形动词体对比填空 7.2（издава́ться – изда́ться）",
+      "prompt_text": "Зада́ние 7.2（选用未完成体或完成体构成形动词）：Мно́гие литерату́рные журна́лы, _____ (издава́ться – изда́ться) в СССР, переста́ли печа́таться.",
+      "answer_ru_stressed": "Мно́гие литерату́рные журна́лы, издава́вшиеся в СССР, переста́ли печа́таться.",
+      "answer_zh": "许多曾在苏联出版发行的文学杂志停刊了。",
+      "grammar_note": "杂志在苏联时期长期、多次出版发行，表示经常/持续动作，用未完成体过去时主动形动词 издава́вшиеся。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr07_03",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 200,
+      "title": "形动词体对比填空 7.3（де́лать – сде́лать）",
+      "prompt_text": "Зада́ние 7.3（选用未完成体或完成体构成形动词）：Врач, _____ (де́лать – сде́лать) опера́цию за два часа́, о́чень уста́л.",
+      "answer_ru_stressed": "Врач, сде́лавший опера́цию за два часа́, о́чень уста́л.",
+      "answer_zh": "用两小时做完手术的医生非常疲惫。",
+      "grammar_note": "за два часа́（在两小时内完成）表示动作已圆满完成，必须用完成体 сде́лавший。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr07_04",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 200,
+      "title": "形动词体对比填空 7.4（возвраща́ться – возврати́ться）",
+      "prompt_text": "Зада́ние 7.4（选用未完成体或完成体构成形动词）：В авто́бусе я встре́тил дру́га, _____ (возвраща́ться – возврати́ться) с рабо́ты.",
+      "answer_ru_stressed": "В авто́бусе я встре́тил дру́га, возвраща́вшегося с рабо́ты.",
+      "answer_zh": "在公交车上我遇到了正下班回家的朋友。",
+      "grammar_note": "遇到朋友时他正处于下班回家的过程之中，用未完成体过去时主动形动词 возвраща́вшегося（阳性动物第四格）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr07_05",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 200,
+      "title": "形动词体对比填空 7.5（приезжа́ть – прие́хать）",
+      "prompt_text": "Зада́ние 7.5（选用未完成体或完成体构成形动词）：Друзья́, _____ (приезжа́ть – прие́хать) ко мне в го́сти, уе́хали в 5 часо́в.",
+      "answer_ru_stressed": "Друзья́, прие́хавшие ко мне в го́сти, уе́хали в 5 часо́в.",
+      "answer_zh": "来我家做客的朋友们五点钟走了。",
+      "grammar_note": "客人先“来到”做客，之后在五点离开，强调一次到达的结果，用完成体 прие́хавшие。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr07_06",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 200,
+      "title": "形动词体对比填空 7.6（ви́деть – уви́деть）",
+      "prompt_text": "Зада́ние 7.6（选用未完成体或完成体构成形动词）：Оте́ц и сын, два́дцать лет не _____ (ви́деть – уви́деть) друг дру́га, с волне́нием жда́ли встре́чи.",
+      "answer_ru_stressed": "Оте́ц и сын, два́дцать лет не ви́девшие друг дру́га, с волне́нием жда́ли встре́чи.",
+      "answer_zh": "二十年没见面的父子怀着激动的心情等待着重逢。",
+      "grammar_note": "два́дцать лет（持续二十年未曾见面）表示长时间持续的否定状态，用未完成体 не ви́девшие。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr12_01",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 203,
+      "title": "集合数词选择与格搭配 12.1（студе́нт / студе́нтка）",
+      "prompt_text": "Зада́ние 12.1（把数字读作词，在可能处使用集合数词）：На вы́ставку из на́шей гру́ппы пое́хали 3 _____ (студе́нт) и 2 _____ (студе́нтка).",
+      "answer_ru_stressed": "На вы́ставку из на́шей гру́ппы пое́хали тро́е студе́нтов и две студе́нтки.",
+      "answer_zh": "我们班有三名男大学生和两名女大学生去参观了展览。",
+      "grammar_note": "① студе́нт 为阳性人员名词，可用集合数词 тро́е + 复数第二格 студе́нтов；② студе́нтка 为阴性名词，不能用集合数词，必须用 две + 单数第二格 студе́нтки。",
+      "linked_word_ids": [
+        "u09_troe_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr12_02",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 203,
+      "title": "集合数词选择与格搭配 12.2（рабо́чий）",
+      "prompt_text": "Зада́ние 12.2（把数字读作词，在可能处使用集合数词）：Ми́мо нас проходи́ли 3 _____ (рабо́чий) и о чём-то горячо́ спо́рили.",
+      "answer_ru_stressed": "Ми́мо нас проходи́ли тро́е рабо́чих и о чём-то горячо́ спо́рили.",
+      "answer_zh": "三个工人从我们身旁走过，正热烈地争论着什么。",
+      "grammar_note": "рабо́чий 是由形容词转化而来的名词，可用集合数词 тро́е + 复数第二格 рабо́чих。",
+      "linked_word_ids": [
+        "u09_troe_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr12_03",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 203,
+      "title": "集合数词选择与格搭配 12.3（вое́нный）",
+      "prompt_text": "Зада́ние 12.3（把数字读作词，在可能处使用集合数词）：В конце́ коридо́ра показа́лись 4 _____ (вое́нный) и пря́мо напра́вились в декана́т.",
+      "answer_ru_stressed": "В конце́ коридо́ра показа́лись че́тверо вое́нных и пря́мо напра́вились в декана́т.",
+      "answer_zh": "走廊尽头出现了四名军人，径直走向系办公室。",
+      "grammar_note": "вое́нный 是形容词转化名词，可用集合数词 че́тверо + 复数第二格 вое́нных。",
+      "linked_word_ids": [
+        "u09_chetvero_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr12_04",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 203,
+      "title": "集合数词选择与格搭配 12.4（стару́ха / шко́льник）",
+      "prompt_text": "Зада́ние 12.4（把数字读作词，在可能处使用集合数词）：Впереди́ меня́ в о́череди стоя́ли 2 _____ (стару́ха), а позади́ – 3 _____ (шко́льник).",
+      "answer_ru_stressed": "Впереди́ меня́ в о́череди стоя́ли две стару́хи, а позади́ – тро́е шко́льников.",
+      "answer_zh": "队伍里排在我前面的是两位老奶奶，后面是三个男中学生。",
+      "grammar_note": "стару́ха 为阴性，必须用数量数词 две стару́хи；шко́льник 为阳性，可用集合数词 тро́е шко́льников。",
+      "linked_word_ids": [
+        "u09_troe_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr12_05",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 203,
+      "title": "集合数词选择与格搭配 12.5（су́тки）",
+      "prompt_text": "Зада́ние 12.5（把数字读作词，在可能处使用集合数词）：Он про́жил в гости́нице 4 _____ (су́тки).",
+      "answer_ru_stressed": "Он про́жил в гости́нице че́тверо су́ток.",
+      "answer_zh": "他在宾馆住了四昼夜。",
+      "grammar_note": "су́тки 只有复数形式，第一、四格与集合数词 че́тверо 连用：че́тверо су́ток。",
+      "linked_word_ids": [
+        "u09_chetvero_num",
+        "u09_sutki_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_sb_gr12_06",
+      "unit": 9,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 203,
+      "title": "集合数词选择与格搭配 12.6（де́ти）",
+      "prompt_text": "Зада́ние 12.6（把数字读作词，在可能处使用集合数词）：Всего́ в семье́ бы́ло 4 _____ (де́ти): Ири́на, Ли́дия, Фёдор и Татья́на.",
+      "answer_ru_stressed": "Всего́ в семье́ бы́ло че́тверо дете́й: Ири́на, Ли́дия, Фёдор и Татья́на.",
+      "answer_zh": "家里一共有四个孩子：伊琳娜、莉季娅、费奥多尔和塔季扬娜。",
+      "grammar_note": "де́ти 习惯与集合数词连用（че́тверо дете́й），即使其中包含女孩也不受限制。",
+      "linked_word_ids": [
+        "u09_chetvero_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_otmechat_s1_00",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 190,
+      "title": "多义词精讲：отмеча́ть – отме́тить（义项1：指出，强调）搭配总览",
+      "prompt_text": "Зада́ние 8：请掌握 отмеча́ть – отме́тить（指出；强调，着重谈论；提醒注意 что）的核心搭配。",
+      "answer_ru_stressed": "Отмеча́ть – отме́тить успе́хи, тру́дности, заслу́ги, интере́с, черты́ хара́ктера, ва́жность э́той рабо́ты, значе́ние э́того пра́здника.",
+      "answer_zh": "指出、强调（+第四格）：成绩、困难、功绩、兴趣、性格特点、这项工作的重要性、这个节日的意义。",
+      "grammar_note": "动词 отмеча́ть（несов.）/ отме́тить（сов.）义项1：指出、强调、着重谈论 что（直接接第四格）。",
+      "linked_word_ids": [
+        "u09_otmechat_verb",
+        "u09_otmetit_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_otmechat_s1_01",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 190,
+      "title": "多义词精讲：отмеча́ть – отме́тить（义项1：指出，强调）例句 1",
+      "prompt_text": "Зада́ние 8：请翻译含有 отме́тить（指出，强调）的例句 1。",
+      "answer_ru_stressed": "Поздравля́я на́ших преподава́телей с профессиона́льным пра́здником, хоте́лось бы осо́бо отме́тить их заслу́ги в подгото́вке хоро́ших специали́стов по ру́сскому языку́.",
+      "answer_zh": "在祝贺我们老师们职业节日快乐之际，我想特别强调他们在培养优秀俄语专业人才方面所作出的贡献。",
+      "grammar_note": "① осо́бо отме́тить что（第四格 их заслу́ги）：特别指出/强调他们的功绩；② поздравля́я（副动词）кого́ с чем；③ специали́ст по кому́-чему́（第三格 по ру́сскому языку́）。",
+      "linked_word_ids": [
+        "u09_otmetit_verb",
+        "u09_pozdravlyat_verb",
+        "u09_professionalnyi_adj"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_otmechat_s1_02",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 190,
+      "title": "多义词精讲：отмеча́ть – отме́тить（义项1：指出，强调）例句 2",
+      "prompt_text": "Зада́ние 8：请翻译含有 отме́тить（指出，强调）的例句 2。",
+      "answer_ru_stressed": "Когда́ мы говори́м об обы́чаях и тради́циях э́того наро́да, нельзя́ не отме́тить его́ интере́сную ку́хню.",
+      "answer_zh": "当我们谈到这个民族的风俗习惯和传统时，不能不提到它别具特色的饮食文化。",
+      "grammar_note": "① нельзя́ не отме́тить что（不能不指出/提到……，双重否定表强调，后接完成体不定式 отме́тить）；② говори́ть о чём（об обы́чаях и тради́циях，第六格）。",
+      "linked_word_ids": [
+        "u09_otmetit_verb",
+        "u09_obychai_noun",
+        "u09_traditsiya_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_otmechat_s2_00",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 190,
+      "title": "多义词精讲：отмеча́ть – отме́тить（义项2：庆祝，纪念）搭配总览",
+      "prompt_text": "Зада́ние 8：请掌握 отмеча́ть – отме́тить（庆祝；纪念 что）的核心搭配。",
+      "answer_ru_stressed": "Отмеча́ть – отме́тить пра́здник, годовщи́ну, день рожде́ния, побе́ду.",
+      "answer_zh": "庆祝、纪念（+第四格）：节日、周年纪念日、生日、胜利。",
+      "grammar_note": "动词 отмеча́ть / отме́тить 义项2：庆祝、纪念 что（第四格）。既可用于喜庆节日（пра́здник, день рожде́ния），也可用于庄重纪念日（годовщи́на, день оконча́ния войны́）。",
+      "linked_word_ids": [
+        "u09_otmechat_verb",
+        "u09_otmetit_verb",
+        "u09_prazdnik_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_otmechat_s2_01",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 190,
+      "title": "多义词精讲：отмеча́ть – отме́тить（义项2：庆祝，纪念）例句 1",
+      "prompt_text": "Зада́ние 8：请翻译含有 отме́тить（庆祝）的例句 1。",
+      "answer_ru_stressed": "В э́том году́ жи́тели, как всегда́, собрали́сь на э́той пло́щади, отме́тили свой пра́здник – День основа́ния го́рода.",
+      "answer_zh": "今年，居民们像往常一样聚集在这个广场上，庆祝了自己的节日——建城日。",
+      "grammar_note": "отме́тили свой пра́здник（完成体过去时 + 第四格）：庆祝了自己的节日；День основа́ния го́рода（建城日，同位语）。",
+      "linked_word_ids": [
+        "u09_otmetit_verb",
+        "u09_prazdnik_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_otmechat_s2_02",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 190,
+      "title": "多义词精讲：отмеча́ть – отме́тить（义项2：庆祝，纪念）例句 2",
+      "prompt_text": "Зада́ние 8：请翻译含有 отмеча́ть（纪念）的例句 2。",
+      "answer_ru_stressed": "Во всём ми́ре торже́ственно отмеча́ют день оконча́ния Второ́й мирово́й войны́.",
+      "answer_zh": "全世界都隆重纪念第二次世界大战结束日。",
+      "grammar_note": "торже́ственно отмеча́ют（不定人称句，第三人称复数表示人们普遍纪念）；день оконча́ния Второ́й мирово́й войны́（二战结束日）。",
+      "linked_word_ids": [
+        "u09_otmechat_verb",
+        "u09_torzhestvennyi_adj",
+        "u09_okonchanie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_prinimat_s1_00",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 190,
+      "title": "多义词精讲：принима́ть – приня́ть（义项1：接受，接住）搭配总览",
+      "prompt_text": "Зада́ние 8：请掌握 принима́ть – приня́ть（接受；接住 что）的核心搭配。",
+      "answer_ru_stressed": "Принима́ть – приня́ть пода́рок, поздравле́ние, посы́лки, зака́з, телегра́мму, мяч.",
+      "answer_zh": "接受、接住（+第四格）：礼物、祝贺、包裹、订单、电报、球。",
+      "grammar_note": "动词 принима́ть（несов.）/ приня́ть（сов.）义项1：接受、收下、接住 что（第四格），也可指电视/收音机“接收信号/频道”。",
+      "linked_word_ids": [
+        "u09_prinimat_verb",
+        "u09_prinyat_verb",
+        "u09_pozdravlenie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_prinimat_s1_01",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 190,
+      "title": "多义词精讲：принима́ть – приня́ть（义项1：接受）例句 1",
+      "prompt_text": "Зада́ние 8：请翻译含有 принима́ть（接受）的例句 1。",
+      "answer_ru_stressed": "Я принима́ю ва́ши извине́ния и сам прошу́ извини́ть меня́.",
+      "answer_zh": "我接受您的道歉，同时也请您原谅我。",
+      "grammar_note": "принима́ть извине́ния（接受道歉，第四格复数）；проси́ть + 不定式（прошу́ извини́ть меня́）。",
+      "linked_word_ids": [
+        "u09_prinimat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_prinimat_s1_02",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 190,
+      "title": "多义词精讲：принима́ть – приня́ть（义项1：接收信号/频道）例句 2",
+      "prompt_text": "Зада́ние 8：请翻译含有 принима́ть（接收节目）的例句 2。",
+      "answer_ru_stressed": "Наш телеви́зор принима́ет 60 програ́мм.",
+      "answer_zh": "我们的电视能接收60个频道。",
+      "grammar_note": "принима́ть програ́ммы / переда́чи（接收电视节目/频道）。注意 60 后接复数第二格 програ́мм。",
+      "linked_word_ids": [
+        "u09_prinimat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_prinimat_s1_03",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 190,
+      "title": "多义词精讲：принима́ть – приня́ть（义项1：接受祝愿）例句 3",
+      "prompt_text": "Зада́ние 8：请翻译含有 приня́ть（接受祝愿）的例句 3。",
+      "answer_ru_stressed": "Прими́те наилу́чшие пожела́ния в связи́ с юбиле́ем ва́шего университе́та.",
+      "answer_zh": "值此贵校校庆之际，请接受最美好的祝愿。",
+      "grammar_note": "① прими́те（приня́ть 的命令式复数）наилу́чшие пожела́ния（请接受最美好的祝愿）；② в связи́ с чем（第五格）：值此……之际。",
+      "linked_word_ids": [
+        "u09_prinyat_verb",
+        "u09_pozhelanie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_prinimat_s2_00",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 190,
+      "title": "多义词精讲：принима́ть – приня́ть（义项2：接收，接见，接待，接诊）搭配总览",
+      "prompt_text": "Зада́ние 8：请掌握 принима́ть – приня́ть（接收；接见，接待；接诊 кого́-что куда́）的核心搭配。",
+      "answer_ru_stressed": "Принима́ть – приня́ть госте́й, посети́телей, больны́х, пассажи́ров, дете́й, студе́нтов в институ́т, выпускнико́в на рабо́ту.",
+      "answer_zh": "接待、接见、接诊、录取/录用（+第四格，方向куда́用в/на+四格）：客人、来访者、病人、乘客、孩子、招收大学生进学院、录用毕业生工作。",
+      "grammar_note": "动词 принима́ть / приня́ть 义项2：接待、接见、接诊、招收/录用 кого́-что（动物名词第四格同第二格）куда́（в институ́т, на рабо́ту）。",
+      "linked_word_ids": [
+        "u09_prinimat_verb",
+        "u09_prinyat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_prinimat_s2_01",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 190,
+      "title": "多义词精讲：принима́ть – приня́ть（义项2：接待客人）例句 1",
+      "prompt_text": "Зада́ние 8：请翻译含有 принима́ть（接待）的例句 1。",
+      "answer_ru_stressed": "«Хозя́ин, принима́й госте́й!» – закрича́л с поро́га Пётр Никола́евич.",
+      "answer_zh": "“主人，快迎客啦！”彼得·尼古拉耶维奇在门口大声喊道。",
+      "grammar_note": "принима́й госте́й（命令式 + 复数动物名词第四格 госте́й）；с поро́га（从门口/一进门）。",
+      "linked_word_ids": [
+        "u09_prinimat_verb",
+        "u09_porog_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_prinimat_s2_02",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 190,
+      "title": "多义词精讲：принима́ть – приня́ть（义项2：接诊病人）例句 2",
+      "prompt_text": "Зада́ние 8：请翻译含有 принима́ть（接诊）的例句 2。",
+      "answer_ru_stressed": "Врач принима́ет больны́х по среда́м и пя́тницам.",
+      "answer_zh": "医生每周三和周五接诊病人。",
+      "grammar_note": "принима́ть больны́х（接诊病人）；по среда́м и пя́тницам（по + 复数第三格，表示每逢周三、周五）。",
+      "linked_word_ids": [
+        "u09_prinimat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_prinimat_s2_03",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 190,
+      "title": "多义词精讲：принима́ть – приня́ть（义项2：接见代表团）例句 3",
+      "prompt_text": "Зада́ние 8：请翻译含有 приня́ть（接见）的例句 3。",
+      "answer_ru_stressed": "Делега́цию худо́жников при́нял мини́стр культу́ры.",
+      "answer_zh": "文化部长接见了艺术家代表团。",
+      "grammar_note": "приня́ть кого́-что（при́нял делега́цию худо́жников，第四格前置强调宾语，主语 мини́стр культу́ры 后置）；注意过去时阳性重音在词头 при́нял。",
+      "linked_word_ids": [
+        "u09_prinyat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_prinimat_s3_01",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 190,
+      "title": "多义词精讲：принима́ть – приня́ть（义项3：服用，吃药）例句 1",
+      "prompt_text": "Зада́ние 8：请翻译含有 принима́ть（服药）的例句 1。",
+      "answer_ru_stressed": "Табле́тки принима́йте два ра́за в день – у́тром и ве́чером.",
+      "answer_zh": "药片每天服用两次——早晚各一次。",
+      "grammar_note": "义项3：服用、吃（药）что（принима́йте табле́тки）；два ра́за в день（每天两次）。",
+      "linked_word_ids": [
+        "u09_prinimat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_prinimat_s3_02",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 190,
+      "title": "多义词精讲：принима́ть – приня́ть（义项3：服用，吃药）例句 2",
+      "prompt_text": "Зада́ние 8：请翻译含有 принима́ть（服药）的例句 2。",
+      "answer_ru_stressed": "Э́то лека́рство принима́йте при необходи́мости.",
+      "answer_zh": "这种药在必要时服用。",
+      "grammar_note": "принима́ть лека́рство（服药）；при необходи́мости（在必要时，при + 第六格）。",
+      "linked_word_ids": [
+        "u09_prinimat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_gr01_01",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 198,
+      "title": "主动形动词现在时构成 1.1（第一变位法 -а-/-я-/-ова-/-ева- 词干）",
+      "prompt_text": "Зада́ние 1.1：将下列第一变位法动词变成现在时主动形动词：получа́ть, изуча́ть, покупа́ть, отвеча́ть, слу́шать, ду́мать, разгова́ривать, возвраща́ться, фотографи́ровать, испо́льзовать, танцева́ть, ра́доваться。",
+      "answer_ru_stressed": "получа́ющий, изуча́ющий, покупа́ющий, отвеча́ющий, слу́шающий, ду́мающий, разгова́ривающий, возвраща́ющийся, фотографи́рующий, испо́льзующий, танцу́ющий, ра́дующийся.",
+      "answer_zh": "正在获得/学习/购买/回答/听/想/交谈/返回/拍照/使用/跳舞/高兴的（现在时主动形动词）。",
+      "grammar_note": "第一变位法未完成体动词去掉现在时复数第三人称词尾 -ут/-ют，加上后缀 -ущ-/-ющ- 及词尾 -ий。带 -ся 动词 -ся 保留在词尾且不变（возвраща́ющийся, ра́дующийся）；-ова-/-ева- 变为 -у-/-ю-（танцу́ющий, ра́дующийся）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun",
+        "u09_radovatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_gr01_02",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 198,
+      "title": "主动形动词现在时构成 1.2（带后缀 -ва- 的第一变位法动词）",
+      "prompt_text": "Зада́ние 1.2：将下列带 -ва- 的动词变成现在时主动形动词：дава́ть, передава́ть, создава́ть, признава́ть, узнава́ть, встава́ть。",
+      "answer_ru_stressed": "даю́щий, передаю́щий, создаю́щий, признаю́щий, узнаю́щий, встаю́щий.",
+      "answer_zh": "给予的、转交的、创造的、承认的、认出的、起立的。",
+      "grammar_note": "以 -дава́ть, -знава́ть, -става́ть 结尾的动词，虽然在构成副动词时保留 -ва-（дава́я），但在构成现在时主动形动词时与现在时变位一致，脱落 -ва-（даю́т → даю́щий, передаю́щий, создаю́щий, признаю́щий, узнаю́щий, встаю́щий）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_gr01_03",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 198,
+      "title": "主动形动词现在时构成 1.3（单音节词根交替：пить, лить, шить, бить, мыть, петь）",
+      "prompt_text": "Зада́ние 1.3：将下列单音节第一变位法动词变成现在时主动形动词：пить, лить, шить, бить, мыть, петь。",
+      "answer_ru_stressed": "пью́щий, лью́щий, шью́щий, бью́щий, мо́ющий, пою́щий.",
+      "answer_zh": "喝的、倒的、缝制的、打的、洗的、唱的。",
+      "grammar_note": "依据现在时复数第三人称词干（пью-т, лью-т, шью-т, бью-т, мо́-ют, по-ю́т）加 -ющ-ий 构成，重音与复数第三人称相同（мо́ют → мо́ющий, пою́т → пою́щий）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_gr01_04",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 198,
+      "title": "主动形动词现在时构成 1.4（辅音交替/插入词干：жить, плыть, писа́ть, ждать, брать, иска́ть, пла́кать）",
+      "prompt_text": "Зада́ние 1.4：将下列动词变成现在时主动形动词：жить, плыть, писа́ть, ждать, брать, иска́ть, пла́кать。",
+      "answer_ru_stressed": "живу́щий, плыву́щий, пи́шущий, жду́щий, беру́щий, и́щущий, пла́чущий.",
+      "answer_zh": "居住的、游泳的、写的、等待的、拿的、寻找的、哭泣的。",
+      "grammar_note": "现在时主动形动词严格使用现在时复数第三人称词干与重音：живу́т → живу́щий；пи́шут → пи́шущий；и́щут → и́щущий；пла́чут → пла́чущий（注意重音移动与辅音交替）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_gr01_05",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 198,
+      "title": "主动形动词现在时构成 1.5（运动动词与特殊动词：идти́, нести́, вести́, расти́, бежа́ть, е́хать）",
+      "prompt_text": "Зада́ние 1.5：将下列动词变成现在时主动形动词：идти́, нести́, вести́, расти́, бежа́ть, е́хать。",
+      "answer_ru_stressed": "иду́щий, несу́щий, веду́щий, расту́щий, бегу́щий, е́дущий.",
+      "answer_zh": "走着的、拿着的、带领的、生长着的、跑着的、乘车去的。",
+      "grammar_note": "注意 бежа́ть 为混合变位动词，复数第三人称为 бегу́т，故其现在时主动形动词为 бегу́щий（不是 бежа́щий）；е́хать → е́дут → е́дущий。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_gr01_06",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 198,
+      "title": "主动形动词现在时构成 1.6（第二变位法 -и-/-е- 动词）",
+      "prompt_text": "Зада́ние 1.6：将下列第二变位法动词变成现在时主动形动词：говори́ть, смотре́ть, гото́вить, ви́деть, по́мнить, е́здить, стро́ить, спать, зави́сеть。",
+      "answer_ru_stressed": "говоря́щий, смотря́щий, гото́вящий, ви́дящий, по́мнящий, е́здящий, стро́ящий, спя́щий, зави́сящий.",
+      "answer_zh": "说话的、看的、准备的、看见的、记得的、常乘车去的、建造的、睡觉的、依赖的。",
+      "grammar_note": "第二变位法加后缀 -ащ-/-ящ-。注意重音规则：带 -ащ-/-ящ- 的形动词重音通常与动词不定式相同（смотреть → смотря́щий，尽管 они смо́трят！）。另注意 гото́вят/спят → гото́вящий/спя́щий（不保留唇音插入的 л）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_gr01_07",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 198,
+      "title": "主动形动词现在时构成 1.7（第二变位法重音例外及嘘音后 -ащ-）",
+      "prompt_text": "Зада́ние 1.7：将下列第二变位法动词变成现在时主动形动词：люби́ть, забо́титься, находи́ться; лежа́ть, держа́ть, крича́ть, слы́шать。",
+      "answer_ru_stressed": "лю́бящий, забо́тящийся, находя́щийся; лежа́щий, держа́щий, крича́щий, слы́шащий.",
+      "answer_zh": "爱着的、关心的、位于的；躺着的、拿着的、喊叫的、听见的。",
+      "grammar_note": "① люби́ть → лю́бящий（少数随复数第三人称 лю́бят 移重的第二变位法动词），而 находи́ться → находя́щийся 仍随不定式重音；② 嘘音 ж, ч, ш, щ 后只能写 -ащ-（лежа́щий, держа́щий, крича́щий, слы́шащий）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun",
+        "u09_derzhat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_gr02_01",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 198,
+      "title": "主动形动词过去时构成 2.1（元音结尾过去时词干 + -вш-）",
+      "prompt_text": "Зада́ние 2.1：将下列动词变成过去时主动形动词：зако́нчить, выполня́ть, создава́ть, дать, ви́деть, мыть, ждать, интересова́ться, верну́ться, вспо́мнить, освободи́ть, победи́ть。",
+      "answer_ru_stressed": "зако́нчивший, выполня́вший, создава́вший, да́вший, ви́девший, мы́вший, жда́вший, интересова́вшийся, верну́вшийся, вспо́мнивший, освободи́вший, победи́вший.",
+      "answer_zh": "完成了的、执行了的、创造了的、给予了的、看见了的、洗了的、等过的、感兴趣过的、回来了的、想起的、解放了的、战胜了的。",
+      "grammar_note": "以元音结尾的过去时词干（未完成体或完成体均可）加后缀 -вш- + -ий；带 -ся 动词 -ся 保留在词尾且不变（верну́вшийся）。重音一般与过去时相同。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_gr02_02",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 198,
+      "title": "主动形动词过去时构成 2.2（辅音结尾过去时词干 + -ш-）",
+      "prompt_text": "Зада́ние 2.2：将下列动词变成过去时主动形动词：принести́, умере́ть, расти́, унести́, увле́чься。",
+      "answer_ru_stressed": "принёсший, у́мерший, ро́сший, унёсший, увлёкшийся.",
+      "answer_zh": "带来的、去世了的、长大了的、拿走了的、迷恋上的。",
+      "grammar_note": "过去时阳性形式不以 -л 结尾、而以辅音结尾时（принёс, у́мер, рос, унёс, увлёкся），加后缀 -ш- + -ий。注意 рос → ро́сший, принёс → принёсший, увлёкся → увлёкшийся。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_gr02_03",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 198,
+      "title": "主动形动词过去时构成 2.3（идти́ / вести́ 类特殊词干 -шед- / -вед-）",
+      "prompt_text": "Зада́ние 2.3：将下列动词变成过去时主动形动词：пройти́, прийти́, уйти́, привести́, провести́。",
+      "answer_ru_stressed": "проше́дший, прише́дший, уше́дший, приве́дший, прове́дший.",
+      "answer_zh": "经过的、来到的、离开的、带来的、度过的/举办过的。",
+      "grammar_note": "特殊构成：идти́ 及其前缀词使用 -шед- + -ш-（проше́дший, прише́дший, уше́дший）；вести́ 及其前缀词使用 -вед- + -ш-（приве́дший, прове́дший，与过去时 вёл 不同，注意还原 д 且重音在 е 上）。",
+      "linked_word_ids": [
+        "u09_prichastie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_gr11_01",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 203,
+      "title": "集合数词辨析与翻译 11.1（дво́е мужчи́н）",
+      "prompt_text": "Зада́ние 11.1：找出句中的集合数词并译成汉语：Навстре́чу иду́т дво́е мужчи́н.",
+      "answer_ru_stressed": "Дво́е — Навстре́чу иду́т дво́е мужчи́н.",
+      "answer_zh": "迎面走来两个男人。",
+      "grammar_note": "集合数词 дво́е 与表示男人的阳性名词复数第二格 мужчи́н 连用。",
+      "linked_word_ids": [
+        "u09_dvoe_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_gr11_02",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 203,
+      "title": "集合数词辨析与翻译 11.2（дво́е су́ток）",
+      "prompt_text": "Зада́ние 11.2：找出句中的集合数词并译成汉语：Он ушёл и пропада́л на стро́йке почти́ дво́е су́ток.",
+      "answer_ru_stressed": "Дво́е — Он ушёл и пропада́л на стро́йке почти́ дво́е су́ток.",
+      "answer_zh": "他出门后在工地上待了将近两昼夜没回来。",
+      "grammar_note": "集合数词 дво́е 与只有复数形式的名词 су́тки（复数第二格 су́ток）连用。",
+      "linked_word_ids": [
+        "u09_dvoe_num",
+        "u09_sutki_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_gr11_03",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 203,
+      "title": "集合数词辨析与翻译 11.3（тро́е 单独使用）",
+      "prompt_text": "Зада́ние 11.3：找出句中的集合数词并译成汉语：Пассажи́ров в маши́не бы́ло тро́е.",
+      "answer_ru_stressed": "Тро́е — Пассажи́ров в маши́не бы́ло тро́е.",
+      "answer_zh": "车里的乘客有三个人。",
+      "grammar_note": "集合数词 тро́е 单独作数量表语表示人数（系词 бы́ло 用中性单数）。",
+      "linked_word_ids": [
+        "u09_troe_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_gr11_04",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 203,
+      "title": "集合数词辨析与翻译 11.4（пя́теро 单独使用）",
+      "prompt_text": "Зада́ние 11.4：找出句中的集合数词并译成汉语：На собра́нии вы́ступили пя́теро.",
+      "answer_ru_stressed": "Пя́теро — На собра́нии вы́ступили пя́теро.",
+      "answer_zh": "在会上有五个人发了言。",
+      "grammar_note": "集合数词 пя́теро 单独作主语表示“五个人”，过去时谓语可用复数 вы́ступили（也可用中性单数 вы́ступило）。",
+      "linked_word_ids": [
+        "u09_pyatero_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_gr11_05",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 203,
+      "title": "集合数词辨析与翻译 11.5（нас че́тверо）",
+      "prompt_text": "Зада́ние 11.5：找出句中的集合数词并译成汉语：Мы выхо́дим на у́лицу. Нас че́тверо: мой прия́тель с де́вушкой, Ли́ля и я.",
+      "answer_ru_stressed": "Че́тверо — Мы выхо́дим на у́лицу. Нас че́тверо: мой прия́тель с де́вушкой, Ли́ля и я.",
+      "answer_zh": "我们走上街头。我们一共有四个人：我朋友和他的女朋友、莉莉还有我。",
+      "grammar_note": "代词 мы 与集合数词 че́тверо 连用构成同格/数量结构（нас че́тверо），即便包含女性成员，代词+集合数词仍可用。",
+      "linked_word_ids": [
+        "u09_chetvero_num"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u09_dd_gr11_06",
+      "unit": 9,
+      "drill_type": "sentence_making",
+      "section": "grammar",
+      "page_num": 203,
+      "title": "集合数词辨析与翻译 11.6（нам четверы́м 间接格）",
+      "prompt_text": "Зада́ние 11.6：找出句中的集合数词并译成汉语：Нам четверы́м пришло́сь пойти́ домо́й пешко́м.",
+      "answer_ru_stressed": "Четверы́м — Нам четверы́м пришло́сь пойти́ домо́й пешко́м.",
+      "answer_zh": "我们四个人只好步行回家。",
+      "grammar_note": "代词 мы 与集合数词 че́тверо 同处于第三格（нам четверы́м + пришло́сь + 不定式）。注意 че́тверо 的第三格为 четверы́м。",
+      "linked_word_ids": [
+        "u09_chetvero_num"
       ],
       "audio_path": null
     },
@@ -885,536 +2120,6 @@
       "answer_ru_stressed": "Ни́на, переве́дшая стихи́ за три дня",
       "answer_zh": "三天内译完诗的妮娜",
       "grammar_note": "перевести́ → перевела́（词根 -вед-）→ 阴性过去时主动形动词 переве́дшая。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr04_1_1",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "形动词短语变格续句 4.1.1（阳性一格）",
-      "prompt_text": "Зада́ние 4.1.1（将 а) жить в но́вой гости́нице / б) посети́ть наш го́род 变成形动词短语续句）：Э́то иностра́нный тури́ст, _____.",
-      "answer_ru_stressed": "Э́то иностра́нный тури́ст, живу́щий в но́вой гости́нице.",
-      "answer_zh": "这是一位住在新宾馆里的外国游客。",
-      "grammar_note": "тури́ст 为阳性第一格，故形动词用 живу́щий（а）或 посети́вший наш го́род（б，参观过我们城市的）。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr04_1_2",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "形动词短语变格续句 4.1.2（阳性二格）",
-      "prompt_text": "Зада́ние 4.1.2（将 а) жить в но́вой гости́нице / б) посети́ть наш го́род 变成形动词短语续句）：Мы бы́ли у тури́ста, _____.",
-      "answer_ru_stressed": "Мы бы́ли у тури́ста, живу́щего в но́вой гости́нице.",
-      "answer_zh": "我们去了那位住在新宾馆里的游客那里。",
-      "grammar_note": "у тури́ста 为阳性第二格，故形动词用 живу́щего（或 посети́вшего наш го́род）。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr04_1_3",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "形动词短语变格续句 4.1.3（阳性三格）",
-      "prompt_text": "Зада́ние 4.1.3（将 а) жить в но́вой гости́нице / б) посети́ть наш го́род 变成形动词短语续句）：Он дал ка́рту го́рода тури́сту, _____.",
-      "answer_ru_stressed": "Он дал ка́рту го́рода тури́сту, живу́щему в но́вой гости́нице.",
-      "answer_zh": "他把城市地图给了那位住在新宾馆里的游客。",
-      "grammar_note": "тури́сту 为阳性第三格，故形动词用 живу́щему（或 посети́вшему наш го́род）。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr04_1_4",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "形动词短语变格续句 4.1.4（阳性动物四格）",
-      "prompt_text": "Зада́ние 4.1.4（将 а) жить в но́вой гости́нице / б) посети́ть наш го́род 变成形动词短语续句）：Он встре́тил тури́ста, _____.",
-      "answer_ru_stressed": "Он встре́тил тури́ста, посети́вшего наш го́род.",
-      "answer_zh": "他遇到了那位来访我们城市的游客。",
-      "grammar_note": "тури́ста 为阳性动物名词第四格（同第二格），故形动词用 посети́вшего（或 живу́щего в но́вой гости́нице）。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr04_1_5",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "形动词短语变格续句 4.1.5（阳性五格）",
-      "prompt_text": "Зада́ние 4.1.5（将 а) жить в но́вой гости́нице / б) посети́ть наш го́род 变成形动词短语续句）：Мы поздоро́вались с тури́стом, _____.",
-      "answer_ru_stressed": "Мы поздоро́вались с тури́стом, живу́щим в но́вой гости́нице.",
-      "answer_zh": "我们和住在新宾馆里的那位游客打了招呼。",
-      "grammar_note": "с тури́стом 为阳性第五格，故形动词用 живу́щим（或 посети́вшим наш го́род）。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr04_1_6",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "形动词短语变格续句 4.1.6（阳性六格）",
-      "prompt_text": "Зада́ние 4.1.6（将 а) жить в но́вой гости́нице / б) посети́ть наш го́род 变成形动词短语续句）：Мы говори́ли о тури́сте, _____.",
-      "answer_ru_stressed": "Мы говори́ли о тури́сте, посети́вшем наш го́род.",
-      "answer_zh": "我们谈到了那位来访我们城市的游客。",
-      "grammar_note": "о тури́сте 为阳性第六格，故形动词用 посети́вшем（或 живу́щем в но́вой гости́нице）。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr04_2_1",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "形动词短语变格续句 4.2.1（阴性一格）",
-      "prompt_text": "Зада́ние 4.2.1（将 а) рабо́тать в поликли́нике / б) приезжа́ть к нему́ неда́вно 变成形动词短语续句）：В Москве́ живёт его́ сестра́, _____.",
-      "answer_ru_stressed": "В Москве́ живёт его́ сестра́, рабо́тающая в поликли́нике.",
-      "answer_zh": "在莫斯科住着他的姐姐，她在门诊部工作。",
-      "grammar_note": "сестра́ 为阴性第一格，故形动词用 рабо́тающая（或 приезжа́вшая к нему́ неда́вно）。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr04_2_2",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "形动词短语变格续句 4.2.2（阴性二格）",
-      "prompt_text": "Зада́ние 4.2.2（将 а) рабо́тать в поликли́нике / б) приезжа́ть к нему́ неда́вно 变成形动词短语续句）：Он получи́л письмо́ от сестры́, _____.",
-      "answer_ru_stressed": "Он получи́л письмо́ от сестры́, рабо́тающей в поликли́нике.",
-      "answer_zh": "他收到了在门诊部工作的姐姐寄来的信。",
-      "grammar_note": "от сестры́ 为阴性第二格，故形动词用 рабо́тающей（或 приезжа́вшей к нему́ неда́вно）。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr04_2_3",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "形动词短语变格续句 4.2.3（阴性三格）",
-      "prompt_text": "Зада́ние 4.2.3（将 а) рабо́тать в поликли́нике / б) приезжа́ть к нему́ неда́вно 变成形动词短语续句）：Вчера́ он звони́л свое́й сестре́, _____.",
-      "answer_ru_stressed": "Вчера́ он звони́л свое́й сестре́, рабо́тающей в поликли́нике.",
-      "answer_zh": "昨天他给在门诊部工作的姐姐打了电话。",
-      "grammar_note": "свое́й сестре́ 为阴性第三格，故形动词用 рабо́тающей（或 приезжа́вшей к нему́ неда́вно）。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr04_2_4",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "形动词短语变格续句 4.2.4（阴性四格）",
-      "prompt_text": "Зада́ние 4.2.4（将 а) рабо́тать в поликли́нике / б) приезжа́ть к нему́ неда́вно 变成形动词短语续句）：Я зна́ю его́ сестру́, _____.",
-      "answer_ru_stressed": "Я зна́ю его́ сестру́, приезжа́вшую к нему́ неда́вно.",
-      "answer_zh": "我认识不久前来过他这儿的那位姐姐。",
-      "grammar_note": "его́ сестру́ 为阴性第四格，故形动词用 приезжа́вшую（或 рабо́тающую в поликли́нике）。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr04_2_5",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "形动词短语变格续句 4.2.5（阴性五格）",
-      "prompt_text": "Зада́ние 4.2.5（将 а) рабо́тать в поликли́нике / б) приезжа́ть к нему́ неда́вно 变成形动词短语续句）：Он познако́мил меня́ с сестро́й, _____.",
-      "answer_ru_stressed": "Он познако́мил меня́ с сестро́й, приезжа́вшей к нему́ неда́вно.",
-      "answer_zh": "他把我介绍给了不久前来过他这儿的姐姐。",
-      "grammar_note": "с сестро́й 为阴性第五格，故形动词用 приезжа́вшей（或 рабо́тающей в поликли́нике）。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr04_2_6",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "形动词短语变格续句 4.2.6（阴性六格）",
-      "prompt_text": "Зада́ние 4.2.6（将 а) рабо́тать в поликли́нике / б) приезжа́ть к нему́ неда́вно 变成形动词短语续句）：Он рассказа́л мне о свое́й сестре́, _____.",
-      "answer_ru_stressed": "Он рассказа́л мне о свое́й сестре́, рабо́тающей в поликли́нике.",
-      "answer_zh": "他向我讲述了他那位在门诊部工作的姐姐。",
-      "grammar_note": "о свое́й сестре́ 为阴性第六格，故形动词用 рабо́тающей（或 приезжа́вшей к нему́ неда́вно）。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr05_1_1",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "合并句子 5.1.1（дом стоя́щий 六格）",
-      "prompt_text": "Зада́ние 5.1.1（合并句子）：Дом стои́т на берегу́ реки́. + Мы живём в до́ме, _____.",
-      "answer_ru_stressed": "Мы живём в до́ме, стоя́щем на берегу́ реки́.",
-      "answer_zh": "我们住在坐落于河岸上的那栋房子里。",
-      "grammar_note": "стои́т → стоя́щий；в до́ме 为阳性第六格，故用 стоя́щем。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr05_1_2",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "合并句子 5.1.2（дом стоя́щий 三格）",
-      "prompt_text": "Зада́ние 5.1.2（合并句子）：Дом стои́т на берегу́ реки́. + Мы пошли́ к до́му, _____.",
-      "answer_ru_stressed": "Мы пошли́ к до́му, стоя́щему на берегу́ реки́.",
-      "answer_zh": "我们朝着坐落于河岸上的那栋房子走去。",
-      "grammar_note": "к до́му 为阳性第三格，故用 стоя́щему。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr05_1_3",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "合并句子 5.1.3（дом стоя́щий 二格）",
-      "prompt_text": "Зада́ние 5.1.3（合并句子）：Дом стои́т на берегу́ реки́. + Из о́кон до́ма, _____, открыва́ется прекра́сный вид.",
-      "answer_ru_stressed": "Из о́кон до́ма, стоя́щего на берегу́ реки́, открыва́ется прекра́сный вид.",
-      "answer_zh": "从坐落于河岸上的那栋房子的窗户望出去，风景美极了。",
-      "grammar_note": "до́ма 为阳性第二格，故用 стоя́щего；插在句中的形动词短语前后均加逗号。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr05_2_1",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "合并句子 5.2.1（де́вушки поднима́вшиеся 复二）",
-      "prompt_text": "Зада́ние 5.2.1（合并句子）：Де́вушки поднима́лись по ле́стнице. + Мы услы́шали голоса́ де́вушек, _____.",
-      "answer_ru_stressed": "Мы услы́шали голоса́ де́вушек, поднима́вшихся по ле́стнице.",
-      "answer_zh": "我们听到了正顺着楼梯往上走的姑娘们的声音。",
-      "grammar_note": "поднима́лись（过去时）→ поднима́вшиеся；де́вушек 为复数第二格，故用 поднима́вшихся。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr05_2_2",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "合并句子 5.2.2（де́вушки поднима́вшиеся 复五）",
-      "prompt_text": "Зада́ние 5.2.2（合并句子）：Де́вушки поднима́лись по ле́стнице. + Мы поздоро́вались с де́вушками, _____.",
-      "answer_ru_stressed": "Мы поздоро́вались с де́вушками, поднима́вшимися по ле́стнице.",
-      "answer_zh": "我们和正沿着楼梯上楼的姑娘们打了招呼。",
-      "grammar_note": "с де́вушками 为复数第五格，故用 поднима́вшимися。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr05_2_3",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "合并句子 5.2.3（де́вушки поднима́вшиеся 复三）",
-      "prompt_text": "Зада́ние 5.2.3（合并句子）：Де́вушки поднима́лись по ле́стнице. + Я пошёл вниз, навстре́чу де́вушкам, _____.",
-      "answer_ru_stressed": "Я пошёл вниз, навстре́чу де́вушкам, поднима́вшимся по ле́стнице.",
-      "answer_zh": "我朝楼下走去，迎着正顺着楼梯往上走的姑娘们。",
-      "grammar_note": "навстре́чу де́вушкам 为复数第三格，故用 поднима́вшимся。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr05_3_1",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "合并句子 5.3.1（профе́ссор чита́ющий 阳三）",
-      "prompt_text": "Зада́ние 5.3.1（合并句子）：Профе́ссор чита́ет ле́кции в институ́те. + Вчера́ я звони́л профе́ссору, _____.",
-      "answer_ru_stressed": "Вчера́ я звони́л профе́ссору, чита́ющему ле́кции в институ́те.",
-      "answer_zh": "昨天我给在学院讲课的教授打了电话。",
-      "grammar_note": "профе́ссору 为阳性第三格，чита́ет → чита́ющему。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr05_3_2",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "合并句子 5.3.2（профе́ссор чита́ющий 阳五）",
-      "prompt_text": "Зада́ние 5.3.2（合并句子）：Профе́ссор чита́ет ле́кции в институ́те. + Он познако́мил меня́ с профе́ссором, _____.",
-      "answer_ru_stressed": "Он познако́мил меня́ с профе́ссором, чита́ющим ле́кции в институ́те.",
-      "answer_zh": "他把我介绍给了在学院讲课的教授。",
-      "grammar_note": "с профе́ссором 为阳性第五格，故用 чита́ющим。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr05_3_3",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 199,
-      "title": "合并句子 5.3.3（профе́ссор чита́ющий 阳六）",
-      "prompt_text": "Зада́ние 5.3.3（合并句子）：Профе́ссор чита́ет ле́кции в институ́те. + Она́ рассказа́ла мне о профе́ссоре, _____.",
-      "answer_ru_stressed": "Она́ рассказа́ла мне о профе́ссоре, чита́ющем ле́кции в институ́те.",
-      "answer_zh": "她向我介绍了那位在学院讲课的教授。",
-      "grammar_note": "о профе́ссоре 为阳性第六格，故用 чита́ющем。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr06_01",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 200,
-      "title": "括号动词变形动词填空 6.1（выпи́сывать）",
-      "prompt_text": "Зада́ние 6.1：Мои́ сосе́ди, _____ (выпи́сывать) все основны́е экономи́ческие журна́лы, хорошо́ зна́ют состоя́ние на́шей эконо́мики.",
-      "answer_ru_stressed": "Мои́ сосе́ди, выпи́сывающие все основны́е экономи́ческие журна́лы, хорошо́ зна́ют состоя́ние на́шей эконо́мики.",
-      "answer_zh": "我的邻居们订阅所有主要的经济杂志，很了解我国的经济状况。",
-      "grammar_note": "主句谓语 зна́ют 为现在时，说明动作同时进行，выпи́сывать（I 变位未完成体）→ 复数第一格 выпи́сывающие。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr06_02",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 200,
-      "title": "括号动词变形动词填空 6.2（уходи́ть + крича́ть）",
-      "prompt_text": "Зада́ние 6.2：Из окна́ _____ (уходи́ть) по́езда я ви́жу ро́дственников, что́-то _____ (крича́ть) мне вслед, но разобра́ть уже́ ничего́ не могу́.",
-      "answer_ru_stressed": "Из окна́ уходя́щего по́езда я ви́жу ро́дственников, что́-то крича́щих мне вслед, но разобра́ть уже́ ничего́ не могу́.",
-      "answer_zh": "从正在驶离的火车车窗望去，我看到亲人们在后面朝我喊着什么，但我已经什么也听不清了。",
-      "grammar_note": "① по́езда 为阳性第二格 → уходя́щего（现在时主动形动词）；② ро́дственников 为复数动物名词第四格（同第二格）→ крича́щих（II 变位嘘音后用 -ащ-）。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr06_03",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 200,
-      "title": "括号动词变形动词填空 6.3（писа́ть）",
-      "prompt_text": "Зада́ние 6.3：Я знако́м с не́сколькими студе́нтами на́шего институ́та, _____ (писа́ть) хоро́шие стихи́.",
-      "answer_ru_stressed": "Я знако́м с не́сколькими студе́нтами на́шего институ́та, пи́шущими хоро́шие стихи́.",
-      "answer_zh": "我认识我们学院几位会写好诗的大学生。",
-      "grammar_note": "с не́сколькими студе́нтами 为复数第五格，писа́ть（пи́шут）→ пи́шущими。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr06_04",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 200,
-      "title": "括号动词变形动词填空 6.4（сиде́ть）",
-      "prompt_text": "Зада́ние 6.4：Челове́к, _____ (сиде́ть) у окна́, прие́хал вчера́ из Ло́ндона.",
-      "answer_ru_stressed": "Челове́к, сиде́вший у окна́, прие́хал вчера́ из Ло́ндона.",
-      "answer_zh": "昨天从伦敦来的那个曾坐在窗边的人（或：坐在窗边的人昨天刚从伦敦回来）。",
-      "grammar_note": "прие́хал вчера́ 表明背景动作发生在过去，用过去时主动形动词 сиде́вший（若指此刻仍坐在窗边也可用 сидя́щий）。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr06_05",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 200,
-      "title": "括号动词变形动词填空 6.5（подъе́хать）",
-      "prompt_text": "Зада́ние 6.5：Из маши́ны, _____ (подъе́хать) к до́му, вы́шли дво́е.",
-      "answer_ru_stressed": "Из маши́ны, подъе́хавшей к до́му, вы́шли дво́е.",
-      "answer_zh": "从开到房子跟前的汽车里走出来两个人。",
-      "grammar_note": "подъе́хать 为完成体，只能构成过去时主动形动词；из маши́ны 为阴性第二格 → подъе́хавшей。",
-      "linked_word_ids": [
-        "u09_prichastie_noun",
-        "u09_dvoe_num"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr06_06",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 200,
-      "title": "括号动词变形动词填空 6.6（установи́ться）",
-      "prompt_text": "Зада́ние 6.6：Все ра́довались прекра́сной пого́де, _____ (установи́ться) в нача́ле ма́я.",
-      "answer_ru_stressed": "Все ра́довались прекра́сной пого́де, установи́вшейся в нача́ле ма́я.",
-      "answer_zh": "大家都为五月初稳定下来的好天气而高兴。",
-      "grammar_note": "установи́ться 为完成体，ра́довались чему́（阴性第三格 прекра́сной пого́де）→ установи́вшейся。",
-      "linked_word_ids": [
-        "u09_prichastie_noun",
-        "u09_radovatsya_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr07_01",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 200,
-      "title": "形动词体对比填空 7.1（стро́ить – постро́ить）",
-      "prompt_text": "Зада́ние 7.1（选用未完成体或完成体构成形动词）：Рабо́чие, _____ (стро́ить – постро́ить) доро́гу, уе́хали в друго́е ме́сто.",
-      "answer_ru_stressed": "Рабо́чие, постро́ившие доро́гу, уе́хали в друго́е ме́сто.",
-      "answer_zh": "修完路的工人们去别的地方了。",
-      "grammar_note": "修路完工后才离开前往别处，强调结果完成，用完成体过去时主动形动词 постро́ившие（若仅指此前修路的人也可用 стро́ившие）。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr07_02",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 200,
-      "title": "形动词体对比填空 7.2（издава́ться – изда́ться）",
-      "prompt_text": "Зада́ние 7.2（选用未完成体或完成体构成形动词）：Мно́гие литерату́рные журна́лы, _____ (издава́ться – изда́ться) в СССР, переста́ли печа́таться.",
-      "answer_ru_stressed": "Мно́гие литерату́рные журна́лы, издава́вшиеся в СССР, переста́ли печа́таться.",
-      "answer_zh": "许多曾在苏联出版发行的文学杂志停刊了。",
-      "grammar_note": "杂志在苏联时期长期、多次出版发行，表示经常/持续动作，用未完成体过去时主动形动词 издава́вшиеся。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr07_03",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 200,
-      "title": "形动词体对比填空 7.3（де́лать – сде́лать）",
-      "prompt_text": "Зада́ние 7.3（选用未完成体或完成体构成形动词）：Врач, _____ (де́лать – сде́лать) опера́цию за два часа́, о́чень уста́л.",
-      "answer_ru_stressed": "Врач, сде́лавший опера́цию за два часа́, о́чень уста́л.",
-      "answer_zh": "用两小时做完手术的医生非常疲惫。",
-      "grammar_note": "за два часа́（在两小时内完成）表示动作已圆满完成，必须用完成体 сде́лавший。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr07_04",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 200,
-      "title": "形动词体对比填空 7.4（возвраща́ться – возврати́ться）",
-      "prompt_text": "Зада́ние 7.4（选用未完成体或完成体构成形动词）：В авто́бусе я встре́тил дру́га, _____ (возвраща́ться – возврати́ться) с рабо́ты.",
-      "answer_ru_stressed": "В авто́бусе я встре́тил дру́га, возвраща́вшегося с рабо́ты.",
-      "answer_zh": "在公交车上我遇到了正下班回家的朋友。",
-      "grammar_note": "遇到朋友时他正处于下班回家的过程之中，用未完成体过去时主动形动词 возвраща́вшегося（阳性动物第四格）。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr07_05",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 200,
-      "title": "形动词体对比填空 7.5（приезжа́ть – прие́хать）",
-      "prompt_text": "Зада́ние 7.5（选用未完成体或完成体构成形动词）：Друзья́, _____ (приезжа́ть – прие́хать) ко мне в го́сти, уе́хали в 5 часо́в.",
-      "answer_ru_stressed": "Друзья́, прие́хавшие ко мне в го́сти, уе́хали в 5 часо́в.",
-      "answer_zh": "来我家做客的朋友们五点钟走了。",
-      "grammar_note": "客人先“来到”做客，之后在五点离开，强调一次到达的结果，用完成体 прие́хавшие。",
-      "linked_word_ids": [
-        "u09_prichastie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr07_06",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 200,
-      "title": "形动词体对比填空 7.6（ви́деть – уви́деть）",
-      "prompt_text": "Зада́ние 7.6（选用未完成体或完成体构成形动词）：Оте́ц и сын, два́дцать лет не _____ (ви́деть – уви́деть) друг дру́га, с волне́нием жда́ли встре́чи.",
-      "answer_ru_stressed": "Оте́ц и сын, два́дцать лет не ви́девшие друг дру́га, с волне́нием жда́ли встре́чи.",
-      "answer_zh": "二十年没见面的父子怀着激动的心情等待着重逢。",
-      "grammar_note": "два́дцать лет（持续二十年未曾见面）表示长时间持续的否定状态，用未完成体 не ви́девшие。",
       "linked_word_ids": [
         "u09_prichastie_noun"
       ],
@@ -1613,103 +2318,6 @@
       "audio_path": null
     },
     {
-      "id": "u09_sb_gr12_01",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 203,
-      "title": "集合数词选择与格搭配 12.1（студе́нт / студе́нтка）",
-      "prompt_text": "Зада́ние 12.1（把数字读作词，在可能处使用集合数词）：На вы́ставку из на́шей гру́ппы пое́хали 3 _____ (студе́нт) и 2 _____ (студе́нтка).",
-      "answer_ru_stressed": "На вы́ставку из на́шей гру́ппы пое́хали тро́е студе́нтов и две студе́нтки.",
-      "answer_zh": "我们班有三名男大学生和两名女大学生去参观了展览。",
-      "grammar_note": "① студе́нт 为阳性人员名词，可用集合数词 тро́е + 复数第二格 студе́нтов；② студе́нтка 为阴性名词，不能用集合数词，必须用 две + 单数第二格 студе́нтки。",
-      "linked_word_ids": [
-        "u09_troe_num"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr12_02",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 203,
-      "title": "集合数词选择与格搭配 12.2（рабо́чий）",
-      "prompt_text": "Зада́ние 12.2（把数字读作词，在可能处使用集合数词）：Ми́мо нас проходи́ли 3 _____ (рабо́чий) и о чём-то горячо́ спо́рили.",
-      "answer_ru_stressed": "Ми́мо нас проходи́ли тро́е рабо́чих и о чём-то горячо́ спо́рили.",
-      "answer_zh": "三个工人从我们身旁走过，正热烈地争论着什么。",
-      "grammar_note": "рабо́чий 是由形容词转化而来的名词，可用集合数词 тро́е + 复数第二格 рабо́чих。",
-      "linked_word_ids": [
-        "u09_troe_num"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr12_03",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 203,
-      "title": "集合数词选择与格搭配 12.3（вое́нный）",
-      "prompt_text": "Зада́ние 12.3（把数字读作词，在可能处使用集合数词）：В конце́ коридо́ра показа́лись 4 _____ (вое́нный) и пря́мо напра́вились в декана́т.",
-      "answer_ru_stressed": "В конце́ коридо́ра показа́лись че́тверо вое́нных и пря́мо напра́вились в декана́т.",
-      "answer_zh": "走廊尽头出现了四名军人，径直走向系办公室。",
-      "grammar_note": "вое́нный 是形容词转化名词，可用集合数词 че́тверо + 复数第二格 вое́нных。",
-      "linked_word_ids": [
-        "u09_chetvero_num"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr12_04",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 203,
-      "title": "集合数词选择与格搭配 12.4（стару́ха / шко́льник）",
-      "prompt_text": "Зада́ние 12.4（把数字读作词，在可能处使用集合数词）：Впереди́ меня́ в о́череди стоя́ли 2 _____ (стару́ха), а позади́ – 3 _____ (шко́льник).",
-      "answer_ru_stressed": "Впереди́ меня́ в о́череди стоя́ли две стару́хи, а позади́ – тро́е шко́льников.",
-      "answer_zh": "队伍里排在我前面的是两位老奶奶，后面是三个男中学生。",
-      "grammar_note": "стару́ха 为阴性，必须用数量数词 две стару́хи；шко́льник 为阳性，可用集合数词 тро́е шко́льников。",
-      "linked_word_ids": [
-        "u09_troe_num"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr12_05",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 203,
-      "title": "集合数词选择与格搭配 12.5（су́тки）",
-      "prompt_text": "Зада́ние 12.5（把数字读作词，在可能处使用集合数词）：Он про́жил в гости́нице 4 _____ (су́тки).",
-      "answer_ru_stressed": "Он про́жил в гости́нице че́тверо су́ток.",
-      "answer_zh": "他在宾馆住了四昼夜。",
-      "grammar_note": "су́тки 只有复数形式，第一、四格与集合数词 че́тверо 连用：че́тверо су́ток。",
-      "linked_word_ids": [
-        "u09_chetvero_num",
-        "u09_sutki_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u09_sb_gr12_06",
-      "unit": 9,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 203,
-      "title": "集合数词选择与格搭配 12.6（де́ти）",
-      "prompt_text": "Зада́ние 12.6（把数字读作词，在可能处使用集合数词）：Всего́ в семье́ бы́ло 4 _____ (де́ти): Ири́на, Ли́дия, Фёдор и Татья́на.",
-      "answer_ru_stressed": "Всего́ в семье́ бы́ло че́тверо дете́й: Ири́на, Ли́дия, Фёдор и Татья́на.",
-      "answer_zh": "家里一共有四个孩子：伊琳娜、莉季娅、费奥多尔和塔季扬娜。",
-      "grammar_note": "де́ти 习惯与集合数词连用（че́тверо дете́й），即使其中包含女孩也不受限制。",
-      "linked_word_ids": [
-        "u09_chetvero_num"
-      ],
-      "audio_path": null
-    },
-    {
       "id": "u09_sb_gr13_01",
       "unit": 9,
       "drill_type": "sentence_builder",
@@ -1898,6 +2506,286 @@
         "u09_dvoe_num"
       ],
       "audio_path": null
+    },
+    {
+      "id": "u09_sb_txt_01",
+      "unit": 9,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 186,
+      "title": "正文连词成句 1（主课文）",
+      "prompt_text": "наступить, утро.",
+      "answer_ru_stressed": "Наступи́ло у́тро. Ба́бушка отодви́нула на окне́ занаве́ску и ра́достно улыбну́лась.",
+      "answer_zh": "早晨来临了。奶奶拉开窗户上的窗帘，欣喜地笑了。",
+      "grammar_note": "出自第 9 课主课文正文 · 重点考点：主动形动词构成与用法、集合数词。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_01.mp3"
+    },
+    {
+      "id": "u09_sb_txt_02",
+      "unit": 9,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 187,
+      "title": "正文连词成句 2（主课文）",
+      "prompt_text": "С, этого, момент, приподнять, праздничный, настроение, охватить, весь, Бабушкин, дом.",
+      "answer_ru_stressed": "С э́того моме́нта припо́днятое пра́здничное настрое́ние охвати́ло весь ба́бушкин дом!",
+      "answer_zh": "从这一刻起，欢欣鼓舞的节日气氛笼罩了奶奶家的每一个角落！",
+      "grammar_note": "出自第 9 课主课文正文 · 重点考点：主动形动词构成与用法、集合数词。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_13.mp3"
+    },
+    {
+      "id": "u09_sb_txt_03",
+      "unit": 9,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 187,
+      "title": "正文连词成句 3（主课文）",
+      "prompt_text": "А, за, твой, окно, в, сад, скоро, расцвести, вишня, заметить, внучка.",
+      "answer_ru_stressed": "А за твои́м окно́м, в саду́, ско́ро расцветёт ви́шня, – заме́тила вну́чка.",
+      "answer_zh": "“而你窗外的花园里，樱桃树很快就要开花了，”孙女说道。",
+      "grammar_note": "出自第 9 课主课文正文 · 重点考点：主动形动词构成与用法、集合数词。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_17.mp3"
+    },
+    {
+      "id": "u09_sb_txt_04",
+      "unit": 9,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 187,
+      "title": "正文连词成句 4（主课文）",
+      "prompt_text": "А, мы, приехать, к, тебе, в, гость.",
+      "answer_ru_stressed": "А мы прие́дем к тебе́ в го́сти!",
+      "answer_zh": "“到时候我们来你这儿做客！",
+      "grammar_note": "出自第 9 课主课文正文 · 重点考点：主动形动词构成与用法、集合数词。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_18.mp3"
+    },
+    {
+      "id": "u09_sb_txt_05",
+      "unit": 9,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 187,
+      "title": "正文连词成句 5（主课文）",
+      "prompt_text": "Как, хорошо, что, сегодня, солнышко, на, небо, все, тучка, уйти.",
+      "answer_ru_stressed": "Как хорошо́, что сего́дня со́лнышко на не́бе, все ту́чки ушли́! – воскли́кнула ба́бушка.",
+      "answer_zh": "“真好呀，今天天上有太阳，乌云全都散去了！”奶奶感叹道。",
+      "grammar_note": "出自第 9 课主课文正文 · 重点考点：主动形动词构成与用法、集合数词。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_03.mp3"
+    },
+    {
+      "id": "u09_sb_txt_06",
+      "unit": 9,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 187,
+      "title": "正文连词成句 6（主课文）",
+      "prompt_text": "На, её, поздравительный, открытка, красоваться, больший, цифра, восемь, два, маленький, кружочек, соединить, вместе.",
+      "answer_ru_stressed": "На её поздрави́тельной откры́тке красова́лась больша́я ци́фра во́семь: два ма́леньких кружо́чка, соединённые вме́сте.",
+      "answer_zh": "在她的贺卡上醒目地印着一个大大的数字“8”：两个连接在一起的小圆圈。",
+      "grammar_note": "出自第 9 课主课文正文 · 重点考点：主动形动词构成与用法、集合数词。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_19.mp3"
+    },
+    {
+      "id": "u09_sb_txt_07",
+      "unit": 9,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 186,
+      "title": "正文连词成句 7（主课文）",
+      "prompt_text": "На, чистый, голубой, небо, сиять, солнце.",
+      "answer_ru_stressed": "На чи́стом голубо́м не́бе сия́ло со́лнце!",
+      "answer_zh": "在晴朗的蓝天上，太阳闪耀着光芒！",
+      "grammar_note": "出自第 9 课主课文正文 · 重点考点：主动形动词构成与用法、集合数词。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_02.mp3"
+    },
+    {
+      "id": "u09_sb_txt_08",
+      "unit": 9,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 188,
+      "title": "正文连词成句 8（主课文）",
+      "prompt_text": "Наве́рное, поэтому, близкий, человек, сло́вно, этот, кружочек, в, волшебный, день, март, соединяться, вместе.",
+      "answer_ru_stressed": "Наве́рное, поэ́тому бли́зкие лю́ди, сло́вно э́ти кружо́чки, в волше́бный день 8 Ма́рта соединя́ются вме́сте.",
+      "answer_zh": "也许正因如此，亲近的人们就像这两个小圆圈一样，在神奇的三八节这天团聚在一起。",
+      "grammar_note": "出自第 9 课主课文正文 · 重点考点：主动形动词构成与用法、集合数词。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_20.mp3"
+    },
+    {
+      "id": "u09_rz_01",
+      "unit": 9,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 187,
+      "title": "课文俄译汉 1（主课文高频考点句）",
+      "prompt_text": "– Му́рка! Пошли́ на ку́хню! Нам ну́жно гото́вить пра́здничный стол. Ско́ро прие́дут го́сти! – сказа́ла ба́бушка ко́шке.",
+      "answer_ru_stressed": "– Му́рка! Пошли́ на ку́хню! Нам ну́жно гото́вить пра́здничный стол. Ско́ро прие́дут го́сти! – сказа́ла ба́бушка ко́шке.",
+      "answer_zh": "“穆尔卡！我们去厨房吧！我们得准备节日餐桌了。客人很快就要来了！”奶奶对小猫说。",
+      "grammar_note": "第 9 课主课文重点句 · 关注：主动形动词构成与用法、集合数词，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_09.mp3"
+    },
+    {
+      "id": "u09_rz_02",
+      "unit": 9,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 187,
+      "title": "课文俄译汉 2（主课文高频考点句）",
+      "prompt_text": "На её поздрави́тельной откры́тке красова́лась больша́я ци́фра во́семь: два ма́леньких кружо́чка, соединённые вме́сте.",
+      "answer_ru_stressed": "На её поздрави́тельной откры́тке красова́лась больша́я ци́фра во́семь: два ма́леньких кружо́чка, соединённые вме́сте.",
+      "answer_zh": "在她的贺卡上醒目地印着一个大大的数字“8”：两个连接在一起的小圆圈。",
+      "grammar_note": "第 9 课主课文重点句 · 关注：主动形动词构成与用法、集合数词，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_19.mp3"
+    },
+    {
+      "id": "u09_rz_03",
+      "unit": 9,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 187,
+      "title": "课文俄译汉 3（主课文高频考点句）",
+      "prompt_text": "– Ба́бушка! Твой пиро́г вкусне́е са́мого дорого́го то́рта! – сказа́л внук. – Спаси́бо, Са́шенька! – поблагодари́ла его́ ба́бушка.",
+      "answer_ru_stressed": "– Ба́бушка! Твой пиро́г вкусне́е са́мого дорого́го то́рта! – сказа́л внук. – Спаси́бо, Са́шенька! – поблагодари́ла его́ ба́бушка.",
+      "answer_zh": "“奶奶！您做的馅饼比最贵的蛋糕还要好吃！”孙子说。“谢谢你，小萨沙！”奶奶感谢他。",
+      "grammar_note": "第 9 课主课文重点句 · 关注：主动形动词构成与用法、集合数词，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_16.mp3"
+    },
+    {
+      "id": "u09_rz_04",
+      "unit": 9,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 187,
+      "title": "课文俄译汉 4（主课文高频考点句）",
+      "prompt_text": "На поро́ге стоя́ли её дороги́е внуча́та и держа́ли в рука́х большо́й буке́т цвето́в и коро́бку с то́ртом.",
+      "answer_ru_stressed": "На поро́ге стоя́ли её дороги́е внуча́та и держа́ли в рука́х большо́й буке́т цвето́в и коро́бку с то́ртом.",
+      "answer_zh": "站在门槛上的是她亲爱的孙子孙女，手里捧着一大束鲜花和一盒蛋糕。",
+      "grammar_note": "第 9 课主课文重点句 · 关注：主动形动词构成与用法、集合数词，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_11.mp3"
+    },
+    {
+      "id": "u09_rz_05",
+      "unit": 9,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 187,
+      "title": "课文俄译汉 5（主课文高频考点句）",
+      "prompt_text": "За окно́м в саду́ трава́ и дере́вья, ожи́вшие от до́лгой зи́мней спя́чки, отогрева́лись на со́лнышке.",
+      "answer_ru_stressed": "За окно́м в саду́ трава́ и дере́вья, ожи́вшие от до́лгой зи́мней спя́чки, отогрева́лись на со́лнышке.",
+      "answer_zh": "窗外的花园里，从漫长冬眠中苏醒过来的青草和树木正晒着太阳暖和起来。",
+      "grammar_note": "第 9 课主课文重点句 · 关注：主动形动词构成与用法、集合数词，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_15.mp3"
+    },
+    {
+      "id": "u09_rz_06",
+      "unit": 9,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 187,
+      "title": "课文俄译汉 6（主课文高频考点句）",
+      "prompt_text": "– А за твои́м окно́м, в саду́, ско́ро расцветёт ви́шня, – заме́тила вну́чка. – И тогда́ в твой сад прилетя́т пчёлы и ба́бочки, – сказа́л внук.",
+      "answer_ru_stressed": "– А за твои́м окно́м, в саду́, ско́ро расцветёт ви́шня, – заме́тила вну́чка. – И тогда́ в твой сад прилетя́т пчёлы и ба́бочки, – сказа́л внук.",
+      "answer_zh": "“而你窗外的花园里，樱桃树很快就要开花了，”孙女说道。“到那时，蜜蜂和蝴蝶就会飞进你的花园，”孙子说。",
+      "grammar_note": "第 9 课主课文重点句 · 关注：主动形动词构成与用法、集合数词，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_17.mp3"
+    },
+    {
+      "id": "u09_rz_07",
+      "unit": 9,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 187,
+      "title": "课文俄译汉 7（主课文高频考点句）",
+      "prompt_text": "Ко́шка соскочи́ла с окна́ и побежа́ла за ба́бушкой на ку́хню. А вско́ре разда́лся звоно́к в дверь.",
+      "answer_ru_stressed": "Ко́шка соскочи́ла с окна́ и побежа́ла за ба́бушкой на ку́хню. А вско́ре разда́лся звоно́к в дверь.",
+      "answer_zh": "小猫从窗台上跳下来，跟着奶奶跑进厨房。不久，门铃响了。",
+      "grammar_note": "第 9 课主课文重点句 · 关注：主动形动词构成与用法、集合数词，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_10.mp3"
+    },
+    {
+      "id": "u09_rz_08",
+      "unit": 9,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 187,
+      "title": "课文俄译汉 8（主课文高频考点句）",
+      "prompt_text": "– Как хорошо́, что сего́дня со́лнышко на не́бе, все ту́чки ушли́! – воскли́кнула ба́бушка.",
+      "answer_ru_stressed": "– Как хорошо́, что сего́дня со́лнышко на не́бе, все ту́чки ушли́! – воскли́кнула ба́бушка.",
+      "answer_zh": "“真好呀，今天天上有太阳，乌云全都散去了！”奶奶感叹道。",
+      "grammar_note": "第 9 课主课文重点句 · 关注：主动形动词构成与用法、集合数词，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_03.mp3"
+    },
+    {
+      "id": "u09_rz_09",
+      "unit": 9,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 187,
+      "title": "课文俄译汉 9（主课文高频考点句）",
+      "prompt_text": "С э́того моме́нта припо́днятое пра́здничное настрое́ние охвати́ло весь ба́бушкин дом!",
+      "answer_ru_stressed": "С э́того моме́нта припо́днятое пра́здничное настрое́ние охвати́ло весь ба́бушкин дом!",
+      "answer_zh": "从这一刻起，欢欣鼓舞的节日气氛笼罩了奶奶家的每一个角落！",
+      "grammar_note": "第 9 课主课文重点句 · 关注：主动形动词构成与用法、集合数词，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_13.mp3"
+    },
+    {
+      "id": "u09_rz_10",
+      "unit": 9,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 187,
+      "title": "课文俄译汉 10（主课文高频考点句）",
+      "prompt_text": "Э́тот исключи́тельный день отмеча́ют везде́. Все у́лицы, па́рки, бульва́ры городо́в и посёлков ра́довались вме́сте с людьми́ пе́рвому весе́ннему пра́зднику.",
+      "answer_ru_stressed": "Э́тот исключи́тельный день отмеча́ют везде́. Все у́лицы, па́рки, бульва́ры городо́в и посёлков ра́довались вме́сте с людьми́ пе́рвому весе́ннему пра́зднику.",
+      "answer_zh": "这个独一无二的日子到处都在庆祝。城市和村镇的所有街道、公园、林荫道都和人们一起为这第一个春天的节日而欣喜。",
+      "grammar_note": "第 9 课主课文重点句 · 关注：主动形动词构成与用法、集合数词，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_06.mp3"
+    },
+    {
+      "id": "u09_rz_11",
+      "unit": 9,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 186,
+      "title": "课文俄译汉 11（主课文高频考点句）",
+      "prompt_text": "Наступи́ло у́тро. Ба́бушка отодви́нула на окне́ занаве́ску и ра́достно улыбну́лась.",
+      "answer_ru_stressed": "Наступи́ло у́тро. Ба́бушка отодви́нула на окне́ занаве́ску и ра́достно улыбну́лась.",
+      "answer_zh": "早晨来临了。奶奶拉开窗户上的窗帘，欣喜地笑了。",
+      "grammar_note": "第 9 课主课文重点句 · 关注：主动形动词构成与用法、集合数词，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_01.mp3"
+    },
+    {
+      "id": "u09_rz_12",
+      "unit": 9,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 187,
+      "title": "课文俄译汉 12（主课文高频考点句）",
+      "prompt_text": "Каза́лось, я́ркие тюльпа́ны и нарци́ссы, оказа́вшись в краси́вой хруста́льной ва́зе на столе́, то́же бы́ли ра́ды, что попа́ли в тако́й до́брый и све́тлый дом.",
+      "answer_ru_stressed": "Каза́лось, я́ркие тюльпа́ны и нарци́ссы, оказа́вшись в краси́вой хруста́льной ва́зе на столе́, то́же бы́ли ра́ды, что попа́ли в тако́й до́брый и све́тлый дом.",
+      "answer_zh": "似乎桌子上漂亮水晶花瓶里插着的鲜艳郁金香和水仙花，也很高兴能来到这样一个善良而明亮的家里。",
+      "grammar_note": "第 9 课主课文重点句 · 关注：主动形动词构成与用法、集合数词，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u09_t1_14.mp3"
     },
     {
       "id": "u09_tr_lex_01",

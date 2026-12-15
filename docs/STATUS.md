@@ -29,6 +29,29 @@
 
 ## 3. 最近一次交接记录
 
+### 2026-12-15 · Antigravity · `v2.2.0`：12 课官方 PPTX 积极短语全替换 + 《基俄》期末 5 大题型考题体系重构
+
+- **完成方**：Antigravity (Pro)
+- **完成内容**：
+  1. **12 课精读课件 `Акти́вные слова́ и выраже́ния` 积极词汇短语全量替换**：
+     - 新增 [extract_pptx_phrases.py](../pipeline/scripts/extract_pptx_phrases.py)，从 `C:\Users\Jinbao\Downloads\Compressed` 全部 12 份官方教学课件提取 **46 页** `Акти́вные слова́ и выраже́ния`，处理 7 处跨行折行、同形拉丁字母与重音校验，提取并写入 [active_phrases_all.json](../data/raw/active_phrases_all.json)（共 **433 条**官方积极短语，覆盖 U01–U12：`29/33/27/31/39/36/33/37/38/39/46/45`）；
+     - 完全替换 `data/raw/unit_01..12.json` 中的旧 `phrases`（保留全部现有 `word_id` 与词性以确保 `user_progress.db` 学习进度无缝继承），并通过 `enrich_morphology.py` 与 `validate_unit.py` 校验（12 课 **1,742 词 / 433 条积极短语**零报错）。
+     - 清除 2,240 条（data+assets 共 4,480 份）废弃旧短语音频，仅重新合成 433 条新积极短语与 40 条新增填空题共 **473 份 MP3**，复用 3,857 份已有缓存/官方原声切片。
+  2. **按《基俄》期末蓝图重构 6 大考题分类（共 2,076 道题，全 12 课每课均 6 类题型齐备）**：
+     - 扩展 [exam_drills.schema.json](../schema/exam_drills.schema.json)、[validate_exam_drills.py](../pipeline/scripts/validate_exam_drills.py)、[SCHEMA.md](SCHEMA.md)、[build_sqlite.py](../pipeline/scripts/build_sqlite.py) 与 [generate_audio.py](../pipeline/scripts/generate_audio.py)，新增 [rebuild_exam_drills.py](../pipeline/scripts/rebuild_exam_drills.py) 并从扫描页补提第 1 课（18 道）与第 3 课（22 道）括号填空原题：
+       - **一、短语翻译（`phrase_translation`，汉→俄 · 10×2 共20分）**：433 题（100% 对应 PPTX 积极词汇，中文提示、俄语带重音答案 + 音频）；
+       - **二、填空（`fill_blank`，括号适当形式/前置词 · 5×3 共15分）**：437 题（原题归类 + 第 1、3 课课本括号填空补全）；
+       - **三、造句（`sentence_making`，词汇详解 5–6词 · 3×5 共15分）**：342 题（各课核心精讲词用法与示范句）；
+       - **四、连词成句（`sentence_builder`，课本内容/正文部分 · 5×5 共25分）**：473 题（含每课 8 道精选课文/对话正文词根连词成句）；
+       - **五、互译 · 俄译汉（`ru_to_zh`，课文精选 · 5×2.5 共12.5分）**：144 题（每课 12 句高考试概率主课文/对话句，直接复用官方录音）；
+       - **五、互译 · 汉译俄（`zh_to_ru`，课后题目 · 5×2.5 共12.5分）**：247 题（保留全书课后汉译俄练习）。
+  3. **Android UI 与词库升级（`v2.2.0` / `versionCode = 4`）**：
+     - [UnitVocabScreen.kt](../android/app/src/main/java/com/vostok/ru3/ui/vocab/UnitVocabScreen.kt)、[VostokMainViewModel.kt](../android/app/src/main/java/com/vostok/ru3/core/VostokMainViewModel.kt) 与 [MorphologySheet.kt](../android/app/src/main/java/com/vostok/ru3/ui/components/MorphologySheet.kt)：“短语”筛选项升级为 **“积极短语”**（展示当前单元/全书全部 433 条 PPTX 积极短语，可搜词、播音、直达关联词形表）；
+     - [GrammarQuizScreen.kt](../android/app/src/main/java/com/vostok/ru3/ui/quiz/GrammarQuizScreen.kt) 与 [VostokUiState.kt](../android/app/src/main/java/com/vostok/ru3/ui/VostokUiState.kt)：顶部精简为 **“基俄考题 / 词形测验 / 语法精要”** 3 栏，内置 6 大考题分类横滑药丸（标注题号与分值），针对“短语翻译”防提前剧透、“俄译汉”突出中文参考译文与考点、“正文/课文”来源标记专项优化。
+  4. **全量验证结果**：
+     - Python `unittest` **29 项全过**；SQLite 核查 `words=1742`、`phrases=433`、`exam_drills=2076`、`grammar_guides=24`、`word_relations=3216`，数据库引用 MP3 缺失 `0` 个；
+     - Android `.\gradlew.bat testDebugUnitTest compileDebugAndroidTestKotlin assembleDebug` 通过（**29 项**单元测试 `0` 失败 `0` 跳过），`aapt2 dump badging` 确认 `com.vostok.ru3` `versionCode='4'` / `versionName='2.2.0'`，输出安装包 [app-debug.apk](../android/app/build/outputs/apk/debug/app-debug.apk)（**147.96 MB**，直接覆盖安装保留本地学习记录）。
+
 ### 2026-12-12 · Antigravity · `v2.1.0`：无限续学下一轮、同反形近词直达释义、升级数据继承与本地进度备份恢复
 
 - **完成方**：Antigravity (Pro)

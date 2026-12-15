@@ -48,7 +48,7 @@ private val POS_FILTERS = listOf(
     "noun" to "名词",
     "adj" to "形容词",
     "adv" to "副词",
-    "phrase" to "短语"
+    "phrase" to "积极短语"
 )
 
 @Composable
@@ -59,6 +59,7 @@ fun UnitVocabScreen(
     modifier: Modifier = Modifier
 ) {
     val displayWords = state.words
+    val showingActivePhrases = state.selectedPos == "phrase"
     val colors = MaterialTheme.colorScheme
     val maxUnit = state.loadedUnits.maxOrNull() ?: 12
 
@@ -120,14 +121,66 @@ fun UnitVocabScreen(
                 color = colors.primary
             )
             Text(
-                text = "共 ${displayWords.size} 词",
+                text = if (showingActivePhrases) "共 ${state.activePhrases.size} 条积极短语" else "共 ${displayWords.size} 词",
                 style = MaterialTheme.typography.labelMedium,
                 fontFamily = FontFamily.Serif,
                 color = colors.onSurfaceVariant
             )
         }
 
-        if (displayWords.isEmpty()) {
+        if (showingActivePhrases) {
+            if (state.activePhrases.isEmpty()) {
+                Box(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .padding(24.dp),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Text(
+                        text = if (state.query.isBlank()) "当前范围暂无积极短语。" else "没有匹配的积极短语。",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = colors.onSurfaceVariant
+                    )
+                }
+            } else {
+                LazyColumn(contentPadding = PaddingValues(horizontal = 18.dp, vertical = 4.dp)) {
+                    items(state.activePhrases, key = { it.phrase.id }) { item ->
+                        HorizontalDivider(color = colors.outlineVariant)
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clickable { callbacks.onOpenWordById(item.wordId) }
+                                .padding(vertical = 12.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Column(Modifier.weight(1f)) {
+                                val srcZh = if (item.phrase.source == "dialogue") "对话" else "课文"
+                                val unitPrefix = if (state.selectedUnit == 0) "第 ${item.unit} 课 · " else ""
+                                Text(
+                                    text = "${unitPrefix}积极短语（$srcZh）· 关联：${item.wordLemmaStressed}",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = colors.primary
+                                )
+                                StressedRussianText(
+                                    item.phrase.ruStressed,
+                                    style = MaterialTheme.typography.titleMedium.copy(fontSize = 19.sp),
+                                    showStress = showStress
+                                )
+                                Spacer(Modifier.height(3.dp))
+                                Text(
+                                    item.phrase.zh,
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    color = colors.onSurfaceVariant
+                                )
+                            }
+                            IconButton(onClick = { callbacks.onPlayAudio(item.phrase.audioPath) }) {
+                                Icon(Icons.AutoMirrored.Filled.VolumeUp, "播放短语发音", tint = colors.primary)
+                            }
+                        }
+                    }
+                }
+            }
+        } else if (displayWords.isEmpty()) {
             Box(
                 modifier = Modifier
                     .fillMaxSize()

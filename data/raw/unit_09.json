@@ -47,10 +47,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p001",
-          "ru_stressed": "про́воды зимы́",
-          "zh": "送冬节（送别冬天）",
-          "audio_path": null,
+          "id": "u09_ap_003",
+          "ru_stressed": "подро́бный расска́з",
+          "zh": "详细的叙述",
+          "audio_path": "audio/phrases/u09_ap_003.mp3",
           "source": "dialogue"
         }
       ],
@@ -91,10 +91,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p002",
-          "ru_stressed": "проща́ться с зимо́й",
-          "zh": "告别冬天",
-          "audio_path": null,
+          "id": "u09_ap_004",
+          "ru_stressed": "посмотре́ть свои́ми глаза́ми",
+          "zh": "亲眼看一看",
+          "audio_path": "audio/phrases/u09_ap_004.mp3",
           "source": "dialogue"
         }
       ],
@@ -135,18 +135,11 @@
       },
       "phrases": [
         {
-          "id": "u09_p003",
-          "ru_stressed": "попроща́ться с зимо́й",
-          "zh": "向冬天告别",
-          "audio_path": null,
-          "source": "wordlist"
-        },
-        {
-          "id": "u09_p004",
-          "ru_stressed": "попроща́ться с гостя́ми",
-          "zh": "向客人们道别",
-          "audio_path": null,
-          "source": "wordlist"
+          "id": "u09_ap_006",
+          "ru_stressed": "пла́ны на зи́мние кани́кулы",
+          "zh": "寒假计划",
+          "audio_path": "audio/phrases/u09_ap_006.mp3",
+          "source": "dialogue"
         }
       ],
       "examples": [
@@ -179,17 +172,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p005",
+          "id": "u09_ap_002",
           "ru_stressed": "ката́ться на са́нках",
-          "zh": "坐雪橇滑行",
-          "audio_path": null,
-          "source": "dialogue"
-        },
-        {
-          "id": "u09_p006",
-          "ru_stressed": "ката́ться на са́нках с го́рки",
-          "zh": "坐雪橇从山坡滑下",
-          "audio_path": null,
+          "zh": "滑雪橇",
+          "audio_path": "audio/phrases/u09_ap_002.mp3",
           "source": "dialogue"
         }
       ],
@@ -223,10 +209,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p007",
-          "ru_stressed": "ката́ться с го́рки",
-          "zh": "从山坡滑下",
-          "audio_path": null,
+          "id": "u09_ap_007",
+          "ru_stressed": "бо́льшая часть вре́мени",
+          "zh": "大部分时间",
+          "audio_path": "audio/phrases/u09_ap_007.mp3",
           "source": "dialogue"
         }
       ],
@@ -260,17 +246,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p008",
-          "ru_stressed": "есть блины́",
-          "zh": "吃煎饼",
-          "audio_path": null,
-          "source": "dialogue"
-        },
-        {
-          "id": "u09_p009",
-          "ru_stressed": "без блино́в не Ма́сленица",
-          "zh": "没有煎饼就不算谢肉节",
-          "audio_path": null,
+          "id": "u09_ap_010",
+          "ru_stressed": "встре́тить Но́вый год",
+          "zh": "迎接新年",
+          "audio_path": "audio/phrases/u09_ap_010.mp3",
           "source": "dialogue"
         }
       ],
@@ -306,15 +285,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p010",
-          "ru_stressed": "почему́ едя́т и́менно блины́",
-          "zh": "为什么偏偏吃煎饼",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d1_07",
@@ -345,11 +316,11 @@
       },
       "phrases": [
         {
-          "id": "u09_p011",
-          "ru_stressed": "слы́шать таку́ю погово́рку",
-          "zh": "听过这样一句俗语",
-          "audio_path": null,
-          "source": "dialogue"
+          "id": "u09_ap_033",
+          "ru_stressed": "скуча́ть без вас",
+          "zh": "想念你们（表达了对某人不在身边的思念之情）",
+          "audio_path": "audio/phrases/u09_ap_033.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -389,17 +360,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p012",
-          "ru_stressed": "ра́доваться со́лнцу и весне́",
-          "zh": "欢庆太阳和春天",
-          "audio_path": null,
-          "source": "dialogue"
-        },
-        {
-          "id": "u09_p013",
-          "ru_stressed": "ра́доваться пе́рвому весе́ннему пра́зднику",
-          "zh": "为第一个春天的节日而欣喜",
-          "audio_path": null,
+          "id": "u09_ap_036",
+          "ru_stressed": "бли́зкие лю́ди",
+          "zh": "亲近的人，亲朋好友",
+          "audio_path": "audio/phrases/u09_ap_036.mp3",
           "source": "text"
         }
       ],
@@ -449,10 +413,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p014",
+          "id": "u09_ap_023",
           "ru_stressed": "пора́доваться я́ркому со́лнечному у́тру",
-          "zh": "欢庆明亮晴朗的早晨",
-          "audio_path": null,
+          "zh": "享受阳光明媚的早晨",
+          "audio_path": "audio/phrases/u09_ap_023.mp3",
           "source": "text"
         }
       ],
@@ -493,11 +457,11 @@
       },
       "phrases": [
         {
-          "id": "u09_p015",
-          "ru_stressed": "провожа́ть до́лгую зи́му",
-          "zh": "送走漫长的冬天",
-          "audio_path": null,
-          "source": "dialogue"
+          "id": "u09_ap_037",
+          "ru_stressed": "дари́ть друг дру́гу любо́вь",
+          "zh": "互相给予对方爱",
+          "audio_path": "audio/phrases/u09_ap_037.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -537,11 +501,11 @@
       },
       "phrases": [
         {
-          "id": "u09_p016",
-          "ru_stressed": "проводи́ть госте́й до две́ри",
-          "zh": "把客人送到门口",
-          "audio_path": null,
-          "source": "wordlist"
+          "id": "u09_ap_038",
+          "ru_stressed": "и тепло́ свои́х серде́ц",
+          "zh": "和心灵的温暖",
+          "audio_path": "audio/phrases/u09_ap_038.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -579,22 +543,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p017",
-          "ru_stressed": "отмеча́ть пра́здник",
-          "zh": "庆祝节日",
-          "audio_path": null,
-          "source": "dialogue"
-        },
-        {
-          "id": "u09_p018",
-          "ru_stressed": "торже́ственно отмеча́ть",
-          "zh": "隆重纪念",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d1_z2",
@@ -648,22 +597,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p019",
-          "ru_stressed": "отме́тить заслу́ги преподава́телей",
-          "zh": "着重指出教师们的功绩",
-          "audio_path": null,
-          "source": "exercise"
-        },
-        {
-          "id": "u09_p020",
-          "ru_stressed": "отме́тить свой пра́здник",
-          "zh": "庆祝自己的节日",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_02",
@@ -699,15 +633,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p021",
-          "ru_stressed": "пра́здновать Но́вый год",
-          "zh": "庆祝新年",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d1_z3",
@@ -743,15 +669,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p022",
-          "ru_stressed": "отпра́здновать побе́ду",
-          "zh": "庆祝胜利",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d1_z3",
@@ -782,18 +700,11 @@
       },
       "phrases": [
         {
-          "id": "u09_p023",
+          "id": "u09_ap_011",
           "ru_stressed": "в семе́йном кругу́",
-          "zh": "在家庭团聚之中",
-          "audio_path": null,
+          "zh": "在家庭范围内",
+          "audio_path": "audio/phrases/u09_ap_011.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u09_p024",
-          "ru_stressed": "в кругу́ семьи́, друзе́й и бли́зких",
-          "zh": "在家人、朋友和亲友之中",
-          "audio_path": null,
-          "source": "exercise"
         }
       ],
       "examples": [
@@ -830,18 +741,11 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u09_p025",
-          "ru_stressed": "в кругу́ семьи́",
-          "zh": "在家人中间，与家人一起",
-          "audio_path": null,
-          "source": "dialogue"
-        },
-        {
-          "id": "u09_p026",
-          "ru_stressed": "встре́тить Но́вый год в семе́йном кругу́",
-          "zh": "与家人团聚迎接新年",
-          "audio_path": null,
-          "source": "dialogue"
+          "id": "u09_ap_031",
+          "ru_stressed": "за окно́м в саду́",
+          "zh": "窗外的花园里",
+          "audio_path": "audio/phrases/u09_ap_031.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -874,10 +778,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p027",
-          "ru_stressed": "кану́н Но́вого го́да",
-          "zh": "除夕，新年前夜",
-          "audio_path": null,
+          "id": "u09_ap_012",
+          "ru_stressed": "в кану́н пра́здника",
+          "zh": "节日前夕",
+          "audio_path": "audio/phrases/u09_ap_012.mp3",
           "source": "dialogue"
         }
       ],
@@ -913,22 +817,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p028",
-          "ru_stressed": "в кану́н пра́здника",
-          "zh": "在节日前夕",
-          "audio_path": null,
-          "source": "dialogue"
-        },
-        {
-          "id": "u09_p029",
-          "ru_stressed": "в кану́н Но́вого го́да",
-          "zh": "在新年前夕",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d2_06",
@@ -959,10 +848,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p030",
+          "id": "u09_ap_013",
           "ru_stressed": "гото́вить пельме́ни",
           "zh": "包饺子",
-          "audio_path": null,
+          "audio_path": "audio/phrases/u09_ap_013.mp3",
           "source": "dialogue"
         }
       ],
@@ -1003,10 +892,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p031",
+          "id": "u09_ap_014",
           "ru_stressed": "пуска́ть хлопу́шки",
           "zh": "放鞭炮",
-          "audio_path": null,
+          "audio_path": "audio/phrases/u09_ap_014.mp3",
           "source": "dialogue"
         }
       ],
@@ -1045,15 +934,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p032",
-          "ru_stressed": "пусти́ть фейерве́рк",
-          "zh": "放烟花",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d2_06",
@@ -1082,15 +963,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p033",
-          "ru_stressed": "пуска́ть хлопу́шки",
-          "zh": "放鞭炮",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d2_06",
@@ -1121,10 +994,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p034",
+          "id": "u09_ap_015",
           "ru_stressed": "устра́ивать фейерве́рки",
-          "zh": "放烟火、燃放礼花",
-          "audio_path": null,
+          "zh": "放烟花",
+          "audio_path": "audio/phrases/u09_ap_015.mp3",
           "source": "dialogue"
         }
       ],
@@ -1151,22 +1024,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p035",
-          "ru_stressed": "по лу́нному календарю́",
-          "zh": "按农历",
-          "audio_path": null,
-          "source": "dialogue"
-        },
-        {
-          "id": "u09_p036",
-          "ru_stressed": "лу́нные пря́ники",
-          "zh": "月饼",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d2_08",
@@ -1195,15 +1053,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p037",
-          "ru_stressed": "лу́нный календа́рь",
-          "zh": "农历，阴历",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d2_08",
@@ -1229,10 +1079,10 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u09_p038",
-          "ru_stressed": "по лу́нному календарю́",
-          "zh": "按农历、阴历",
-          "audio_path": null,
+          "id": "u09_ap_016",
+          "ru_stressed": "с пе́рвого января́ по пятна́дцатое по лу́нному календарю́",
+          "zh": "农历的正月初一到十五",
+          "audio_path": "audio/phrases/u09_ap_016.mp3",
           "source": "dialogue"
         }
       ],
@@ -1259,15 +1109,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p039",
-          "ru_stressed": "плюс ещё кану́н Но́вого го́да",
-          "zh": "再加上除夕",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d2_08",
@@ -1291,15 +1133,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p040",
-          "ru_stressed": "итого́ 16 дней",
-          "zh": "共计16天",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d2_08",
@@ -1323,15 +1157,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p041",
-          "ru_stressed": "пра́здник большо́й и торже́ственный",
-          "zh": "盛大而隆重的节日",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d2_09",
@@ -1369,22 +1195,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p042",
-          "ru_stressed": "любова́ться луно́й",
-          "zh": "赏月",
-          "audio_path": null,
-          "source": "dialogue"
-        },
-        {
-          "id": "u09_p043",
-          "ru_stressed": "по́лная луна́",
-          "zh": "满月",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d2_z2",
@@ -1417,22 +1228,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p044",
-          "ru_stressed": "я́ркая и краси́вая луна́",
-          "zh": "明亮美丽的月亮",
-          "audio_path": null,
-          "source": "dialogue"
-        },
-        {
-          "id": "u09_p045",
-          "ru_stressed": "я́ркое со́лнечное у́тро",
-          "zh": "明亮晴朗的早晨",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d2_z2",
@@ -1479,10 +1275,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p046",
+          "id": "u09_ap_017",
           "ru_stressed": "полюбова́ться луно́й",
-          "zh": "赏一会儿月",
-          "audio_path": null,
+          "zh": "赏月",
+          "audio_path": "audio/phrases/u09_ap_017.mp3",
           "source": "dialogue"
         }
       ],
@@ -1521,15 +1317,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p047",
-          "ru_stressed": "любова́ться по́лной луно́й",
-          "zh": "观赏满月",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_10",
@@ -1558,15 +1346,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p048",
-          "ru_stressed": "лу́нные пря́ники",
-          "zh": "月饼",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d2_z2",
@@ -1602,15 +1382,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p049",
-          "ru_stressed": "пря́ники, кото́рые изобража́ют луну́",
-          "zh": "呈月亮形状的饼干（月饼）",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d2_z2",
@@ -1646,15 +1418,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p050",
-          "ru_stressed": "изобрази́ть геро́я на карти́не",
-          "zh": "在画中描绘出主人公",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d2_z2",
@@ -1678,15 +1442,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p051",
-          "ru_stressed": "ри́совые пирожки́ «цзу́нцзы»",
-          "zh": "米糕点“粽子”",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d2_z3",
@@ -1712,10 +1468,10 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u09_p052",
-          "ru_stressed": "ло́дочные соревнова́ния",
-          "zh": "划船比赛（龙舟赛）",
-          "audio_path": null,
+          "id": "u09_ap_018",
+          "ru_stressed": "устра́ивать ло́дочные соревнова́ния",
+          "zh": "组织龙舟赛",
+          "audio_path": "audio/phrases/u09_ap_018.mp3",
           "source": "dialogue"
         }
       ],
@@ -1749,10 +1505,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p053",
+          "id": "u09_ap_019",
           "ru_stressed": "навеща́ть моги́лы родны́х",
-          "zh": "给亲人扫墓",
-          "audio_path": null,
+          "zh": "为亲人扫墓",
+          "audio_path": "audio/phrases/u09_ap_019.mp3",
           "source": "dialogue"
         }
       ],
@@ -1803,10 +1559,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p054",
+          "id": "u09_ap_020",
           "ru_stressed": "вспомина́ть поко́йных",
-          "zh": "缅怀逝者",
-          "audio_path": null,
+          "zh": "怀念逝者",
+          "audio_path": "audio/phrases/u09_ap_020.mp3",
           "source": "dialogue"
         }
       ],
@@ -1838,22 +1594,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p055",
-          "ru_stressed": "сего́дня Ма́сленица",
-          "zh": "今天是谢肉节",
-          "audio_path": null,
-          "source": "dialogue"
-        },
-        {
-          "id": "u09_p056",
-          "ru_stressed": "без блино́в не Ма́сленица",
-          "zh": "没有煎饼就不算谢肉节",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d1_02",
@@ -1918,10 +1659,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p057",
+          "id": "u09_ap_021",
           "ru_stressed": "отодви́нуть занаве́ску",
           "zh": "拉开窗帘",
-          "audio_path": null,
+          "audio_path": "audio/phrases/u09_ap_021.mp3",
           "source": "text"
         }
       ],
@@ -1960,15 +1701,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p058",
-          "ru_stressed": "отодвига́ть срок",
-          "zh": "推迟期限",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_01",
@@ -1997,15 +1730,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p059",
-          "ru_stressed": "отодви́нуть на окне́ занаве́ску",
-          "zh": "拉开窗户上的窗帘",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_01",
@@ -2041,15 +1766,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p060",
-          "ru_stressed": "ра́достно улыбну́ться",
-          "zh": "欣喜地微笑",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_01",
@@ -2094,15 +1811,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p061",
-          "ru_stressed": "улыба́ться гостя́м",
-          "zh": "向客人微笑",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_12",
@@ -2131,15 +1840,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p062",
-          "ru_stressed": "на чи́стом голубо́м не́бе",
-          "zh": "在晴朗的蓝天上",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_02",
@@ -2178,15 +1879,7 @@
           "government": []
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p063",
-          "ru_stressed": "сия́ло со́лнце",
-          "zh": "太阳闪耀着光芒",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_02",
@@ -2215,15 +1908,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p064",
-          "ru_stressed": "все ту́чки ушли́",
-          "zh": "乌云全都散去了",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_03",
@@ -2253,15 +1938,7 @@
           "government": []
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p065",
-          "ru_stressed": "воскли́кнула ба́бушка",
-          "zh": "奶奶感叹道",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_03",
@@ -2300,15 +1977,7 @@
           "government": []
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p066",
-          "ru_stressed": "ра́достно восклица́ть",
-          "zh": "高兴地感叹",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_03",
@@ -2332,15 +2001,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p067",
-          "ru_stressed": "пуши́стая ры́женькая ко́шечка",
-          "zh": "毛茸茸的小橘猫",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_04",
@@ -2364,15 +2025,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p068",
-          "ru_stressed": "ры́женькая ко́шечка",
-          "zh": "橘黄色的小猫咪",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_04",
@@ -2401,15 +2054,7 @@
           "animacy": "animate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p069",
-          "ru_stressed": "пуши́стая ры́женькая ко́шечка",
-          "zh": "毛茸茸的小橘猫",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_04",
@@ -2440,10 +2085,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p070",
+          "id": "u09_ap_022",
           "ru_stressed": "в одно́ мгнове́ние",
-          "zh": "在一瞬间",
-          "audio_path": null,
+          "zh": "一瞬间",
+          "audio_path": "audio/phrases/u09_ap_022.mp3",
           "source": "text"
         }
       ],
@@ -2470,15 +2115,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p071",
-          "ru_stressed": "э́тот исключи́тельный день",
-          "zh": "这个独一无二的日子",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_06",
@@ -2507,15 +2144,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p072",
-          "ru_stressed": "у́лицы, па́рки, бульва́ры",
-          "zh": "街道、公园、林荫道",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_06",
@@ -2544,15 +2173,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p073",
-          "ru_stressed": "города́ и посёлки",
-          "zh": "城市与村镇",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_06",
@@ -2584,10 +2205,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p074",
-          "ru_stressed": "расцвета́ет мно́го цвето́в",
-          "zh": "许多花朵盛开",
-          "audio_path": null,
+          "id": "u09_ap_024",
+          "ru_stressed": "Расцвета́ют цветы́.",
+          "zh": "鲜花盛开。",
+          "audio_path": "audio/phrases/u09_ap_024.mp3",
           "source": "text"
         }
       ],
@@ -2620,15 +2241,7 @@
           "government": []
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p075",
-          "ru_stressed": "ско́ро расцветёт ви́шня",
-          "zh": "樱桃树很快就要开花了",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_17",
@@ -2657,15 +2270,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p076",
-          "ru_stressed": "тюльпа́ны и нарци́ссы",
-          "zh": "郁金香和水仙",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_07",
@@ -2703,15 +2308,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p077",
-          "ru_stressed": "ро́зы и гвозди́ки",
-          "zh": "玫瑰和康乃馨",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_07",
@@ -2740,15 +2337,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p078",
-          "ru_stressed": "буке́т гвозди́к",
-          "zh": "一束康乃馨",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_07",
@@ -2777,15 +2366,7 @@
           "animacy": "animate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p079",
-          "ru_stressed": "сын с неве́сткой",
-          "zh": "儿子和儿媳",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_08",
@@ -2823,10 +2404,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p080",
+          "id": "u09_ap_026",
           "ru_stressed": "соскочи́ть с окна́",
-          "zh": "从窗台跳下",
-          "audio_path": null,
+          "zh": "从窗台上跳下来",
+          "audio_path": "audio/phrases/u09_ap_026.mp3",
           "source": "text"
         }
       ],
@@ -2865,15 +2446,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p081",
-          "ru_stressed": "соска́кивать с подоко́нника",
-          "zh": "从窗台上跳下来",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_10",
@@ -2903,15 +2476,7 @@
           "government": []
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p082",
-          "ru_stressed": "разда́лся звоно́к в дверь",
-          "zh": "门铃响了",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_10",
@@ -2941,15 +2506,7 @@
           "government": []
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p083",
-          "ru_stressed": "раздаю́тся весёлые голоса́",
-          "zh": "传来欢快的声音",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_10",
@@ -2980,10 +2537,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p084",
-          "ru_stressed": "звоно́к в дверь",
-          "zh": "门铃声",
-          "audio_path": null,
+          "id": "u09_ap_027",
+          "ru_stressed": "Разда́лся звоно́к в дверь.",
+          "zh": "门铃响了。",
+          "audio_path": "audio/phrases/u09_ap_027.mp3",
           "source": "text"
         }
       ],
@@ -3015,22 +2572,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p085",
-          "ru_stressed": "стоя́ть на поро́ге",
-          "zh": "站在门槛上",
-          "audio_path": null,
-          "source": "text"
-        },
-        {
-          "id": "u09_p086",
-          "ru_stressed": "крича́ть с поро́га",
-          "zh": "在门口大喊",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_11",
@@ -3077,10 +2619,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p087",
-          "ru_stressed": "держа́ть в рука́х",
-          "zh": "手里拿着",
-          "audio_path": null,
+          "id": "u09_ap_028",
+          "ru_stressed": "держа́ть в рука́х (что)",
+          "zh": "手里拿着……",
+          "audio_path": "audio/phrases/u09_ap_028.mp3",
           "source": "text"
         }
       ],
@@ -3112,15 +2654,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p088",
-          "ru_stressed": "большо́й буке́т цвето́в",
-          "zh": "一大束鲜花",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_11",
@@ -3156,15 +2690,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p089",
-          "ru_stressed": "подтверди́ли их роди́тели",
-          "zh": "他们的父母附和确认道",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_12",
@@ -3200,15 +2726,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p090",
-          "ru_stressed": "подтвержда́ть слова́",
-          "zh": "证实这些话",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_12",
@@ -3239,10 +2757,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p091",
+          "id": "u09_ap_030",
           "ru_stressed": "с э́того моме́нта",
-          "zh": "从这一刻起",
-          "audio_path": null,
+          "zh": "从这时起，此刻",
+          "audio_path": "audio/phrases/u09_ap_030.mp3",
           "source": "text"
         }
       ],
@@ -3269,15 +2787,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p092",
-          "ru_stressed": "припо́днятое пра́здничное настрое́ние",
-          "zh": "欢欣鼓舞的节日气氛",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_13",
@@ -3313,15 +2823,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p093",
-          "ru_stressed": "настрое́ние охвати́ло весь дом",
-          "zh": "气氛笼罩了整个屋子",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_13",
@@ -3357,15 +2859,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p094",
-          "ru_stressed": "охва́тывать взгля́дом",
-          "zh": "一眼望尽",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_13",
@@ -3389,15 +2883,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p095",
-          "ru_stressed": "краси́вая хруста́льная ва́за",
-          "zh": "漂亮的水晶花瓶",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_14",
@@ -3426,15 +2912,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p096",
-          "ru_stressed": "в хруста́льной ва́зе на столе́",
-          "zh": "在桌子上的水晶花瓶里",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_14",
@@ -3463,15 +2941,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p097",
-          "ru_stressed": "трава́ и дере́вья в саду́",
-          "zh": "花园里的青草和树木",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_15",
@@ -3503,10 +2973,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p098",
+          "id": "u09_ap_032",
           "ru_stressed": "ожи́ть от до́лгой зи́мней спя́чки",
-          "zh": "从漫长的冬眠中苏醒",
-          "audio_path": null,
+          "zh": "从漫长的冬眠中恢复了活力",
+          "audio_path": "audio/phrases/u09_ap_032.mp3",
           "source": "text"
         }
       ],
@@ -3539,15 +3009,7 @@
           "government": []
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p099",
-          "ru_stressed": "весно́й приро́да ожива́ет",
-          "zh": "春天大自然复苏",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_15",
@@ -3576,15 +3038,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p100",
-          "ru_stressed": "от до́лгой зи́мней спя́чки",
-          "zh": "从漫长的冬眠中",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_15",
@@ -3614,15 +3068,7 @@
           "government": []
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p101",
-          "ru_stressed": "отогрева́лись на со́лнышке",
-          "zh": "晒着太阳暖和起来",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_15",
@@ -3652,15 +3098,7 @@
           "government": []
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p102",
-          "ru_stressed": "отогре́ться у ками́на",
-          "zh": "在壁炉边暖和过来",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_15",
@@ -3689,15 +3127,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p103",
-          "ru_stressed": "без пирога́ не пра́здник",
-          "zh": "没有馅饼就不算过节",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_16",
@@ -3726,15 +3156,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p104",
-          "ru_stressed": "ско́ро расцветёт ви́шня",
-          "zh": "樱桃树很快就要开花了",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_17",
@@ -3763,15 +3185,7 @@
           "animacy": "animate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p105",
-          "ru_stressed": "прилетя́т пчёлы и ба́бочки",
-          "zh": "蜜蜂和蝴蝶会飞来",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_17",
@@ -3800,15 +3214,7 @@
           "animacy": "animate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p106",
-          "ru_stressed": "пчёлы и ба́бочки",
-          "zh": "蜜蜂和蝴蝶",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_17",
@@ -3846,10 +3252,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p107",
-          "ru_stressed": "обнима́я свои́х дороги́х госте́й",
-          "zh": "拥抱着自己亲爱的客人们",
-          "audio_path": null,
+          "id": "u09_ap_035",
+          "ru_stressed": "обнима́ть дороги́х госте́й",
+          "zh": "拥抱亲爱的客人们",
+          "audio_path": "audio/phrases/u09_ap_035.mp3",
           "source": "text"
         }
       ],
@@ -3888,15 +3294,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p108",
-          "ru_stressed": "кре́пко обня́ть ба́бушку",
-          "zh": "紧紧拥抱奶奶",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_18",
@@ -3932,15 +3330,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p109",
-          "ru_stressed": "красова́лась больша́я ци́фра во́семь",
-          "zh": "醒目地印着一个大大的数字“8”",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_19",
@@ -3969,15 +3359,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p110",
-          "ru_stressed": "больша́я ци́фра во́семь",
-          "zh": "大大的数字8",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_19",
@@ -4006,15 +3388,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p111",
-          "ru_stressed": "два ма́леньких кружо́чка",
-          "zh": "两个小圆圈",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_19",
@@ -4047,15 +3421,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p112",
-          "ru_stressed": "сло́вно э́ти кружо́чки",
-          "zh": "就像这两个小圆圈一样",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_20",
@@ -4079,15 +3445,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p113",
-          "ru_stressed": "волше́бный день 8 Ма́рта",
-          "zh": "神奇的三八节",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_20",
@@ -4117,15 +3475,7 @@
           "government": []
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p114",
-          "ru_stressed": "соединя́ются вме́сте",
-          "zh": "联结在一起",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_20",
@@ -4155,15 +3505,7 @@
           "government": []
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p115",
-          "ru_stressed": "два кружо́чка, соединённые вме́сте",
-          "zh": "连接在一起的两个小圆圈",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_19",
@@ -4194,18 +3536,25 @@
       },
       "phrases": [
         {
-          "id": "u09_p116",
-          "ru_stressed": "большо́й наро́дный пра́здник",
-          "zh": "盛大的民间节日",
-          "audio_path": null,
+          "id": "u09_ap_005",
+          "ru_stressed": "традицио́нный пра́здник",
+          "zh": "传统节日",
+          "audio_path": "audio/phrases/u09_ap_005.mp3",
           "source": "dialogue"
         },
         {
-          "id": "u09_p117",
-          "ru_stressed": "с пра́здником!",
-          "zh": "节日快乐！",
-          "audio_path": null,
-          "source": "exercise"
+          "id": "u09_ap_008",
+          "ru_stressed": "пра́здник Весны́",
+          "zh": "春节",
+          "audio_path": "audio/phrases/u09_ap_008.mp3",
+          "source": "dialogue"
+        },
+        {
+          "id": "u09_ap_029",
+          "ru_stressed": "Поздравля́ем тебя́ с пра́здником 8 ма́рта!",
+          "zh": "祝你三八节快乐！",
+          "audio_path": "audio/phrases/u09_ap_029.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -4263,15 +3612,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p118",
-          "ru_stressed": "наро́дные гуля́нья",
-          "zh": "民间游园联欢活动",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d1_02",
@@ -4297,10 +3638,10 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u09_p119",
-          "ru_stressed": "прохо́дят наро́дные гуля́нья",
-          "zh": "举行民间游园联欢活动",
-          "audio_path": null,
+          "id": "u09_ap_001",
+          "ru_stressed": "наро́дные гуля́нья",
+          "zh": "公众庆祝活动/群众游园会",
+          "audio_path": "audio/phrases/u09_ap_001.mp3",
           "source": "dialogue"
         }
       ],
@@ -4332,15 +3673,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p120",
-          "ru_stressed": "тради́ции и обы́чаи",
-          "zh": "传统与风俗",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d2_04",
@@ -4378,15 +3711,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p121",
-          "ru_stressed": "осо́бые тради́ции и обы́чаи",
-          "zh": "特别的传统和风俗",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d2_04",
@@ -4419,15 +3744,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p122",
-          "ru_stressed": "традицио́нный пра́здник",
-          "zh": "传统节日",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d1_z2",
@@ -4453,17 +3770,10 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u09_p123",
-          "ru_stressed": "пра́здничный стол",
-          "zh": "节日餐桌",
-          "audio_path": null,
-          "source": "text"
-        },
-        {
-          "id": "u09_p124",
-          "ru_stressed": "пра́здничное настрое́ние",
-          "zh": "节日心情/气氛",
-          "audio_path": null,
+          "id": "u09_ap_025",
+          "ru_stressed": "гото́вить пра́здничный стол",
+          "zh": "准备节日餐桌（宴席）",
+          "audio_path": "audio/phrases/u09_ap_025.mp3",
           "source": "text"
         }
       ],
@@ -4504,15 +3814,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p125",
-          "ru_stressed": "ло́дочные соревнова́ния",
-          "zh": "划船比赛（龙舟赛）",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d2_z3",
@@ -4548,15 +3850,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p126",
-          "ru_stressed": "поздравля́ть с пра́здником",
-          "zh": "祝贺节日快乐",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_05",
@@ -4601,15 +3895,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p127",
-          "ru_stressed": "разреши́те поздра́вить вас с пра́здником",
-          "zh": "请允许我祝贺您节日快乐",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_01",
@@ -4654,15 +3940,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p128",
-          "ru_stressed": "жела́ем сча́стья и ми́ра",
-          "zh": "祝愿幸福与和平",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_05",
@@ -4707,15 +3985,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p129",
-          "ru_stressed": "пожела́ть вам всего́ наилу́чшего",
-          "zh": "祝您一切顺利",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_01",
@@ -4753,15 +4023,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p130",
-          "ru_stressed": "спаси́бо за поздравле́ния",
-          "zh": "谢谢祝贺",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_01",
@@ -4790,15 +4052,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p131",
-          "ru_stressed": "с наилу́чшими пожела́ниями",
-          "zh": "致以最美好的祝愿",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_01",
@@ -4843,22 +4097,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p132",
-          "ru_stressed": "принима́ть госте́й",
-          "zh": "接待客人",
-          "audio_path": null,
-          "source": "exercise"
-        },
-        {
-          "id": "u09_p133",
-          "ru_stressed": "принима́ть пода́рок",
-          "zh": "接受礼物",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_05",
@@ -4894,15 +4133,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p134",
-          "ru_stressed": "прими́те наилу́чшие пожела́ния",
-          "zh": "请接受最美好的祝愿",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_04",
@@ -4926,15 +4157,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p135",
-          "ru_stressed": "у нас при́нято поздравля́ть",
-          "zh": "我们这儿习惯祝贺……",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_11",
@@ -4958,15 +4181,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p136",
-          "ru_stressed": "госуда́рственный пра́здник",
-          "zh": "国家法定节日",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_08",
@@ -4990,22 +4205,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p137",
-          "ru_stressed": "наро́дный пра́здник",
-          "zh": "民间节日",
-          "audio_path": null,
-          "source": "dialogue"
-        },
-        {
-          "id": "u09_p138",
-          "ru_stressed": "наро́дные гуля́нья",
-          "zh": "民间游园活动",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_d1_02",
@@ -5049,17 +4249,10 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u09_p139",
+          "id": "u09_ap_009",
           "ru_stressed": "семе́йный пра́здник",
           "zh": "家庭节日",
-          "audio_path": null,
-          "source": "dialogue"
-        },
-        {
-          "id": "u09_p140",
-          "ru_stressed": "в семе́йном кругу́",
-          "zh": "与家人团聚",
-          "audio_path": null,
+          "audio_path": "audio/phrases/u09_ap_009.mp3",
           "source": "dialogue"
         }
       ],
@@ -5095,15 +4288,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p141",
-          "ru_stressed": "профессиона́льный пра́здник",
-          "zh": "职业节日",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_08",
@@ -5132,15 +4317,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p142",
-          "ru_stressed": "спаси́бо за приглаше́ние",
-          "zh": "谢谢邀请",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_06",
@@ -5169,15 +4346,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p143",
-          "ru_stressed": "официа́льное обраще́ние",
-          "zh": "正式称呼",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_07",
@@ -5206,15 +4375,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p144",
-          "ru_stressed": "день оконча́ния войны́",
-          "zh": "战争结束日",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_03",
@@ -5245,10 +4406,10 @@
       },
       "phrases": [
         {
-          "id": "u09_p145",
+          "id": "u09_ap_034",
           "ru_stressed": "поздрави́тельная откры́тка",
           "zh": "贺卡",
-          "audio_path": null,
+          "audio_path": "audio/phrases/u09_ap_034.mp3",
           "source": "text"
         }
       ],
@@ -5275,15 +4436,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p146",
-          "ru_stressed": "Уважа́емая Мари́я Ива́новна!",
-          "zh": "尊敬的玛丽娅·伊万诺夫娜！",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_07",
@@ -5312,22 +4465,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p147",
-          "ru_stressed": "со́лнышко на не́бе",
-          "zh": "天上的太阳",
-          "audio_path": null,
-          "source": "text"
-        },
-        {
-          "id": "u09_p148",
-          "ru_stressed": "отогрева́ться на со́лнышке",
-          "zh": "晒着太阳暖和起来",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_03",
@@ -5382,15 +4520,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p149",
-          "ru_stressed": "восьмёрочка – счастли́вое число́",
-          "zh": "“8”是个幸福的数字",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_05",
@@ -5419,15 +4549,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p150",
-          "ru_stressed": "я́ркие тюльпа́ны и нарци́ссы",
-          "zh": "鲜艳的郁金香和水仙",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_07",
@@ -5465,15 +4587,7 @@
           "animacy": "animate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p151",
-          "ru_stressed": "заме́тила вну́чка",
-          "zh": "孙女说道",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_17",
@@ -5502,15 +4616,7 @@
           "animacy": "animate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p152",
-          "ru_stressed": "дороги́е внуча́та",
-          "zh": "亲爱的孙辈们",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_11",
@@ -5539,15 +4645,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p153",
-          "ru_stressed": "коро́бка с то́ртом",
-          "zh": "一盒蛋糕",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_t1_11",
@@ -5585,15 +4683,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p154",
-          "ru_stressed": "наслади́ться прекра́сным полнолу́нием",
-          "zh": "欣赏美好的满月",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_09",
@@ -5622,15 +4712,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p155",
-          "ru_stressed": "символизи́рует воссоедине́ние",
-          "zh": "象征着团圆",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_09",
@@ -5659,15 +4741,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p156",
-          "ru_stressed": "леге́нда о Чанъэ́",
-          "zh": "关于嫦娥的传说",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_10",
@@ -5696,15 +4770,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p157",
-          "ru_stressed": "в одино́честве",
-          "zh": "孤独地，独自一人",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_10",
@@ -5733,15 +4799,7 @@
           "animacy": "animate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p158",
-          "ru_stressed": "с ней вме́сте лишь за́йчик",
-          "zh": "只有一只小兔子陪着她",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_10",
@@ -5770,22 +4828,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p159",
-          "ru_stressed": "действи́тельное прича́стие",
-          "zh": "主动形动词",
-          "audio_path": null,
-          "source": "grammar"
-        },
-        {
-          "id": "u09_p160",
-          "ru_stressed": "прича́стный оборо́т",
-          "zh": "形动词短语",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_12",
@@ -5814,22 +4857,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p161",
-          "ru_stressed": "че́тверо су́ток",
-          "zh": "四昼夜",
-          "audio_path": null,
-          "source": "grammar"
-        },
-        {
-          "id": "u09_p162",
-          "ru_stressed": "в тече́ние двух су́ток",
-          "zh": "在两昼夜内",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_13",
@@ -5858,22 +4886,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p163",
-          "ru_stressed": "тро́е но́жниц",
-          "zh": "三把剪刀",
-          "audio_path": null,
-          "source": "grammar"
-        },
-        {
-          "id": "u09_p164",
-          "ru_stressed": "две шту́ки но́жниц",
-          "zh": "两把剪刀",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_13",
@@ -5902,15 +4915,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p165",
-          "ru_stressed": "по́льзоваться двумя́ очка́ми",
-          "zh": "使用两副眼镜",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_14",
@@ -5939,22 +4944,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u09_p166",
-          "ru_stressed": "две па́ры перча́ток",
-          "zh": "两副手套",
-          "audio_path": null,
-          "source": "grammar"
-        },
-        {
-          "id": "u09_p167",
-          "ru_stressed": "дво́е перча́ток",
-          "zh": "两副手套",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_14",
@@ -5978,29 +4968,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p168",
-          "ru_stressed": "дво́е мужчи́н",
-          "zh": "两个男人",
-          "audio_path": null,
-          "source": "grammar"
-        },
-        {
-          "id": "u09_p169",
-          "ru_stressed": "дво́е но́жниц",
-          "zh": "两把剪刀",
-          "audio_path": null,
-          "source": "grammar"
-        },
-        {
-          "id": "u09_p170",
-          "ru_stressed": "нас бы́ло дво́е",
-          "zh": "当时只有我们两个人",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_15",
@@ -6024,29 +4992,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p171",
-          "ru_stressed": "тро́е ма́льчиков",
-          "zh": "三个男孩",
-          "audio_path": null,
-          "source": "grammar"
-        },
-        {
-          "id": "u09_p172",
-          "ru_stressed": "тро́е дете́й",
-          "zh": "三个孩子",
-          "audio_path": null,
-          "source": "grammar"
-        },
-        {
-          "id": "u09_p173",
-          "ru_stressed": "тро́е люде́й",
-          "zh": "三个人",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_15",
@@ -6070,22 +5016,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p174",
-          "ru_stressed": "че́тверо дете́й",
-          "zh": "四个孩子",
-          "audio_path": null,
-          "source": "grammar"
-        },
-        {
-          "id": "u09_p175",
-          "ru_stressed": "че́тверо су́ток",
-          "zh": "四昼夜",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_13",
@@ -6118,22 +5049,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p176",
-          "ru_stressed": "пя́теро мужчи́н",
-          "zh": "五个男人",
-          "audio_path": null,
-          "source": "grammar"
-        },
-        {
-          "id": "u09_p177",
-          "ru_stressed": "пя́теро сане́й",
-          "zh": "五架雪橇",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_15",
@@ -6166,15 +5082,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p178",
-          "ru_stressed": "ше́стеро дете́й",
-          "zh": "六个孩子",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_15",
@@ -6207,22 +5115,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p179",
-          "ru_stressed": "се́меро рабо́чих",
-          "zh": "七个工人",
-          "audio_path": null,
-          "source": "grammar"
-        },
-        {
-          "id": "u09_p180",
-          "ru_stressed": "се́меро одного́ не ждут",
-          "zh": "七人不等一人（少数服从多数）",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_15",
@@ -6255,15 +5148,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p181",
-          "ru_stressed": "во́сьмеро ребя́т",
-          "zh": "八个小伙子/孩子",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_15",
@@ -6296,15 +5181,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p182",
-          "ru_stressed": "де́вятеро ученико́в",
-          "zh": "九名学生",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_15",
@@ -6337,15 +5214,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u09_p183",
-          "ru_stressed": "де́сятеро друзе́й",
-          "zh": "十个朋友",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u09_ex_15",

@@ -2,9 +2,1760 @@
   "unit_number": 7,
   "drills": [
     {
+      "id": "u07_pt_001",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 1（对话 · 课件第32页）",
+      "prompt_text": "你的俄语学得怎么样？",
+      "answer_ru_stressed": "Как тебе́ даётся твой ру́сский язы́к?",
+      "answer_zh": "你的俄语学得怎么样？",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u07_davatsya_verb"
+      ],
+      "audio_path": "audio/phrases/u07_ap_001.mp3"
+    },
+    {
+      "id": "u07_pt_002",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 2（对话 · 课件第32页）",
+      "prompt_text": "语法规则",
+      "answer_ru_stressed": "граммати́ческие пра́вила",
+      "answer_zh": "语法规则",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u07_grammaticheskii_adj"
+      ],
+      "audio_path": "audio/phrases/u07_ap_002.mp3"
+    },
+    {
+      "id": "u07_pt_003",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 3（对话 · 课件第32页）",
+      "prompt_text": "和母语者交流",
+      "answer_ru_stressed": "обща́ться с носи́телями языка́",
+      "answer_zh": "和母语者交流",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u07_nositel_noun"
+      ],
+      "audio_path": "audio/phrases/u07_ap_003.mp3"
+    },
+    {
+      "id": "u07_pt_004",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 4（对话 · 课件第32页）",
+      "prompt_text": "游学广告",
+      "answer_ru_stressed": "рекла́ма об образова́тельном ту́ре",
+      "answer_zh": "游学广告",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u07_reklama_noun"
+      ],
+      "audio_path": "audio/phrases/u07_ap_004.mp3"
+    },
+    {
+      "id": "u07_pt_005",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 5（对话 · 课件第32页）",
+      "prompt_text": "听纯正的俄语",
+      "answer_ru_stressed": "слу́шать чи́стую ру́сскую речь",
+      "answer_zh": "听纯正的俄语",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u07_ustnaya_rech_phrase"
+      ],
+      "audio_path": "audio/phrases/u07_ap_005.mp3"
+    },
+    {
+      "id": "u07_pt_006",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 6（对话 · 课件第32页）",
+      "prompt_text": "文化参观，文化考察",
+      "answer_ru_stressed": "культу́рная програ́мма",
+      "answer_zh": "文化参观，文化考察",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u07_zapomnit_verb"
+      ],
+      "audio_path": "audio/phrases/u07_ap_006.mp3"
+    },
+    {
+      "id": "u07_pt_007",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 7（对话 · 课件第32页）",
+      "prompt_text": "口语实践",
+      "answer_ru_stressed": "разгово́рная пра́ктика",
+      "answer_zh": "口语实践",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u07_razgovornyi_adj"
+      ],
+      "audio_path": "audio/phrases/u07_ap_007.mp3"
+    },
+    {
+      "id": "u07_pt_008",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 8（对话 · 课件第33页）",
+      "prompt_text": "参观名胜古迹",
+      "answer_ru_stressed": "посмотре́ть достопримеча́тельности",
+      "answer_zh": "参观名胜古迹",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u07_zapominat_verb"
+      ],
+      "audio_path": "audio/phrases/u07_ap_008.mp3"
+    },
+    {
+      "id": "u07_pt_009",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 9（对话 · 课件第33页）",
+      "prompt_text": "发音问题",
+      "answer_ru_stressed": "пробле́ма с произноше́нием",
+      "answer_zh": "发音问题",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u07_proiznoshenie_noun"
+      ],
+      "audio_path": "audio/phrases/u07_ap_009.mp3"
+    },
+    {
+      "id": "u07_pt_010",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 10（对话 · 课件第33页）",
+      "prompt_text": "你有什么收获吗？",
+      "answer_ru_stressed": "Чего́-нибу́дь успе́ла доби́ться?",
+      "answer_zh": "你有什么收获吗？",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u07_dobitsya_verb"
+      ],
+      "audio_path": "audio/phrases/u07_ap_010.mp3"
+    },
+    {
+      "id": "u07_pt_011",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 11（对话 · 课件第33页）",
+      "prompt_text": "运动动词",
+      "answer_ru_stressed": "глаго́лы движе́ния",
+      "answer_zh": "运动动词",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u07_glagol_noun"
+      ],
+      "audio_path": "audio/phrases/u07_ap_011.mp3"
+    },
+    {
+      "id": "u07_pt_012",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 12（对话 · 课件第33页）",
+      "prompt_text": "完成体与未完成体",
+      "answer_ru_stressed": "соверше́нный и несоверше́нный вид",
+      "answer_zh": "完成体与未完成体",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u07_sovershennyi_vid_phrase"
+      ],
+      "audio_path": "audio/phrases/u07_ap_012.mp3"
+    },
+    {
+      "id": "u07_pt_013",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 13（对话 · 课件第33页）",
+      "prompt_text": "得出简单的结论",
+      "answer_ru_stressed": "сде́лать просто́й вы́вод",
+      "answer_zh": "得出简单的结论",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u07_vyvod_noun"
+      ],
+      "audio_path": "audio/phrases/u07_ap_013.mp3"
+    },
+    {
+      "id": "u07_pt_014",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 14（对话 · 课件第33页）",
+      "prompt_text": "一年多",
+      "answer_ru_stressed": "год с ли́шним",
+      "answer_zh": "一年多",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u07_idti_v_nogu_so_vremenem_phrase"
+      ],
+      "audio_path": "audio/phrases/u07_ap_014.mp3"
+    },
+    {
+      "id": "u07_pt_015",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 15（课文 · 课件第77页）",
+      "prompt_text": "虽然....., 但是......; 然而",
+      "answer_ru_stressed": "тем не ме́нее",
+      "answer_zh": "虽然....., 但是......; 然而",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u07_tem_ne_menee_phrase"
+      ],
+      "audio_path": "audio/phrases/u07_ap_015.mp3"
+    },
+    {
+      "id": "u07_pt_016",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 16（课文 · 课件第77页）",
+      "prompt_text": "在各方面",
+      "answer_ru_stressed": "во всех смы́слах",
+      "answer_zh": "在各方面",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u07_smysl_noun"
+      ],
+      "audio_path": "audio/phrases/u07_ap_016.mp3"
+    },
+    {
+      "id": "u07_pt_017",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 17（课文 · 课件第77页）",
+      "prompt_text": "经济奇迹",
+      "answer_ru_stressed": "экономи́ческое чу́до",
+      "answer_zh": "经济奇迹",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u07_chudo_noun"
+      ],
+      "audio_path": "audio/phrases/u07_ap_017.mp3"
+    },
+    {
+      "id": "u07_pt_018",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 18（课文 · 课件第77页）",
+      "prompt_text": "飞速发展",
+      "answer_ru_stressed": "бу́рное разви́тие",
+      "answer_zh": "飞速发展",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u07_burnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u07_ap_018.mp3"
+    },
+    {
+      "id": "u07_pt_019",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 19（课文 · 课件第77页）",
+      "prompt_text": "震惊全世界",
+      "answer_ru_stressed": "удивля́ть весь мир",
+      "answer_zh": "震惊全世界",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u07_progress_noun"
+      ],
+      "audio_path": "audio/phrases/u07_ap_019.mp3"
+    },
+    {
+      "id": "u07_pt_020",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 20（课文 · 课件第77页）",
+      "prompt_text": "讲…语言",
+      "answer_ru_stressed": "говори́ть на како́м языке́",
+      "answer_zh": "讲…语言",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u07_obrazovatelnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u07_ap_020.mp3"
+    },
+    {
+      "id": "u07_pt_021",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 21（课文 · 课件第77页）",
+      "prompt_text": "甚至是",
+      "answer_ru_stressed": "а то и",
+      "answer_zh": "甚至是",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u07_tem_ne_menee_phrase"
+      ],
+      "audio_path": "audio/phrases/u07_ap_021.mp3"
+    },
+    {
+      "id": "u07_pt_022",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 22（课文 · 课件第77页）",
+      "prompt_text": "脑袋一团乱",
+      "answer_ru_stressed": "ка́ша в голове́",
+      "answer_zh": "脑袋一团乱",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u07_kasha_v_golove_phrase"
+      ],
+      "audio_path": "audio/phrases/u07_ap_022.mp3"
+    },
+    {
+      "id": "u07_pt_023",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 23（课文 · 课件第77页）",
+      "prompt_text": "一模一样",
+      "answer_ru_stressed": "оди́н в оди́н",
+      "answer_zh": "一模一样",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u07_odin_v_odin_phrase"
+      ],
+      "audio_path": "audio/phrases/u07_ap_023.mp3"
+    },
+    {
+      "id": "u07_pt_024",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 24（课文 · 课件第78页）",
+      "prompt_text": "这样一来，由此可见",
+      "answer_ru_stressed": "таки́м о́бразом",
+      "answer_zh": "这样一来，由此可见",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u07_prisoedinitsya_verb"
+      ],
+      "audio_path": "audio/phrases/u07_ap_024.mp3"
+    },
+    {
+      "id": "u07_pt_025",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 25（课文 · 课件第78页）",
+      "prompt_text": "能胜任......",
+      "answer_ru_stressed": "справля́ться-спра́виться с чем",
+      "answer_zh": "能胜任......",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u07_spravlyatsya_verb"
+      ],
+      "audio_path": "audio/phrases/u07_ap_025.mp3"
+    },
+    {
+      "id": "u07_pt_026",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 26（课文 · 课件第78页）",
+      "prompt_text": "背诵对话和诗歌",
+      "answer_ru_stressed": "учи́ть наизу́сть диало́ги и стихи́",
+      "answer_zh": "背诵对话和诗歌",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u07_naizust_adv"
+      ],
+      "audio_path": "audio/phrases/u07_ap_026.mp3"
+    },
+    {
+      "id": "u07_pt_027",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 27（课文 · 课件第78页）",
+      "prompt_text": "从零开始",
+      "answer_ru_stressed": "с нуля́",
+      "answer_zh": "从零开始",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u07_s_nulya_phrase"
+      ],
+      "audio_path": "audio/phrases/u07_ap_027.mp3"
+    },
+    {
+      "id": "u07_pt_028",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 28（课文 · 课件第78页）",
+      "prompt_text": "与时俱进",
+      "answer_ru_stressed": "идти́ в но́гу со вре́менем",
+      "answer_zh": "与时俱进",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u07_idti_v_nogu_so_vremenem_phrase"
+      ],
+      "audio_path": "audio/phrases/u07_ap_028.mp3"
+    },
+    {
+      "id": "u07_pt_029",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 29（课文 · 课件第78页）",
+      "prompt_text": "不落后......",
+      "answer_ru_stressed": "не отстава́ть от чего́",
+      "answer_zh": "不落后......",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u07_otstavat_verb"
+      ],
+      "audio_path": "audio/phrases/u07_ap_029.mp3"
+    },
+    {
+      "id": "u07_pt_030",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 30（课文 · 课件第78页）",
+      "prompt_text": "习惯......",
+      "answer_ru_stressed": "привы́кнуть к чему́",
+      "answer_zh": "习惯......",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u07_prisoedinyatsya_verb"
+      ],
+      "audio_path": "audio/phrases/u07_ap_030.mp3"
+    },
+    {
+      "id": "u07_pt_031",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 31（课文 · 课件第78页）",
+      "prompt_text": "纠正口音",
+      "answer_ru_stressed": "испра́вить акце́нт",
+      "answer_zh": "纠正口音",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u07_ispravit_verb"
+      ],
+      "audio_path": "audio/phrases/u07_ap_031.mp3"
+    },
+    {
+      "id": "u07_pt_032",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 32（课文 · 课件第78页）",
+      "prompt_text": "不放弃",
+      "answer_ru_stressed": "не сдава́ться",
+      "answer_zh": "不放弃",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u07_sdavatsya_verb"
+      ],
+      "audio_path": "audio/phrases/u07_ap_032.mp3"
+    },
+    {
+      "id": "u07_pt_033",
+      "unit": 7,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 33（课文 · 课件第78页）",
+      "prompt_text": "换句话说",
+      "answer_ru_stressed": "други́ми слова́ми",
+      "answer_zh": "换句话说",
+      "grammar_note": "出自第 7 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u07_shans_noun"
+      ],
+      "audio_path": "audio/phrases/u07_ap_033.mp3"
+    },
+    {
+      "id": "u07_sb_lex2_01",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 138,
+      "title": "语言表达搭配 Зада́ние 2.1",
+      "prompt_text": "Ната́ша неда́вно начала́ изуча́ть ___.",
+      "answer_ru_stressed": "Ната́ша неда́вно начала́ изуча́ть англи́йский язы́к.",
+      "answer_zh": "娜塔莎不久前开始学英语。",
+      "grammar_note": "изуча́ть 支配第四格：англи́йский язы́к（或 кита́йский язы́к）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex2_02",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 138,
+      "title": "语言表达搭配 Зада́ние 2.2",
+      "prompt_text": "Ири́на непло́хо говори́т ___.",
+      "answer_ru_stressed": "Ири́на непло́хо говори́т по-ру́сски.",
+      "answer_zh": "伊琳娜俄语说得不错。",
+      "grammar_note": "говори́ть + 副词 по-ру́сски（或 по-кита́йски）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex2_03",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 138,
+      "title": "语言表达搭配 Зада́ние 2.3",
+      "prompt_text": "Оле́г зна́ет ___.",
+      "answer_ru_stressed": "Оле́г зна́ет кита́йский язы́к.",
+      "answer_zh": "奥列格懂汉语。",
+      "grammar_note": "знать 支配第四格：кита́йский язы́к（或 англи́йский язы́к）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex2_04",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 138,
+      "title": "语言表达搭配 Зада́ние 2.4",
+      "prompt_text": "На уро́ках преподава́тель никогда́ не по́льзуется ___.",
+      "answer_ru_stressed": "На уро́ках преподава́тель никогда́ не по́льзуется родны́м языко́м.",
+      "answer_zh": "上课时老师从不使用母语。",
+      "grammar_note": "по́льзоваться 支配第五格：родны́м языко́м。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex2_05",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 138,
+      "title": "语言表达搭配 Зада́ние 2.5",
+      "prompt_text": "Э́та газе́та публику́ется ___.",
+      "answer_ru_stressed": "Э́та газе́та публику́ется на ру́сском языке́.",
+      "answer_zh": "这份报纸用俄语出版。",
+      "grammar_note": "публикова́ться на + 第六格：на ру́сском языке́（或 на англи́йском / родно́м языке́）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex2_06",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 138,
+      "title": "语言表达搭配 Зада́ние 2.6",
+      "prompt_text": "Конфере́нция молоды́х учёных проходи́ла ___.",
+      "answer_ru_stressed": "Конфере́нция молоды́х учёных проходи́ла на англи́йском языке́.",
+      "answer_zh": "青年学者会议是用英语举行的。",
+      "grammar_note": "проходи́ть на + 第六格：на англи́йском языке́（或 на ру́сском языке́）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex2_07",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 138,
+      "title": "语言表达搭配 Зада́ние 2.7",
+      "prompt_text": "На́до мно́го занима́ться ___, что́бы в соверше́нстве знать его́.",
+      "answer_ru_stressed": "На́до мно́го занима́ться иностра́нным языко́м, что́бы в соверше́нстве знать его́.",
+      "answer_zh": "必须花很多时间钻研外语，才能精通它。",
+      "grammar_note": "занима́ться 支配第五格：иностра́нным языко́м（或 ру́сским / кита́йским языко́м）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex2_08",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 138,
+      "title": "语言表达搭配 Зада́ние 2.8",
+      "prompt_text": "Преподава́тель на уро́ке говори́т то́лько ___.",
+      "answer_ru_stressed": "Преподава́тель на уро́ке говори́т то́лько по-ру́сски.",
+      "answer_zh": "老师在课上只说俄语。",
+      "grammar_note": "говори́ть + 副词 по-ру́сски（或 по-кита́йски）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex2_09",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 138,
+      "title": "语言表达搭配 Зада́ние 2.9",
+      "prompt_text": "Она́ мно́го чита́ет ___.",
+      "answer_ru_stressed": "Она́ мно́го чита́ет по-кита́йски.",
+      "answer_zh": "她读很多中文读物。",
+      "grammar_note": "чита́ть + по-кита́йски / на англи́йском языке́（均符合右栏选项）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex2_10",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 138,
+      "title": "语言表达搭配 Зада́ние 2.10",
+      "prompt_text": "Мы пи́шем друг дру́гу пи́сьма ___.",
+      "answer_ru_stressed": "Мы пи́шем друг дру́гу пи́сьма на родно́м языке́.",
+      "answer_zh": "我们用母语互相写信。",
+      "grammar_note": "писа́ть пи́сьма на + 第六格：на родно́м языке́（或 на ру́сском языке́）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex2_11",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 138,
+      "title": "语言表达搭配 Зада́ние 2.11",
+      "prompt_text": "Она́ преподаёт шко́льникам ___.",
+      "answer_ru_stressed": "Она́ преподаёт шко́льникам англи́йский язы́к.",
+      "answer_zh": "她教中学生英语。",
+      "grammar_note": "преподава́ть кому́（第三格）что（第四格）：англи́йский язы́к（或 кита́йский язы́к）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex11_01",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 144,
+      "title": "动词填空 Зада́ние 11.1",
+      "prompt_text": "Мне ___, что я вас где́-то уже́ ви́дел.",
+      "answer_ru_stressed": "Мне ка́жется, что я вас где́-то уже́ ви́дел.",
+      "answer_zh": "我觉得我好像在哪里见过您。",
+      "grammar_note": "现在时刻的主观感觉：мне ка́жется。",
+      "linked_word_ids": [
+        "u07_kazatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex11_02",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 144,
+      "title": "动词填空 Зада́ние 11.2",
+      "prompt_text": "Э́то, должно́ быть, дли́лось то́лько мгнове́ние, но мне ___, что о́чень до́лго.",
+      "answer_ru_stressed": "Э́то, должно́ быть, дли́лось то́лько мгнове́ние, но мне показа́лось, что о́чень до́лго.",
+      "answer_zh": "那大概只持续了一瞬间，但当时我觉得非常漫长。",
+      "grammar_note": "过去某一瞬间产生的感觉，用完成体 показа́лось。",
+      "linked_word_ids": [
+        "u07_pokazatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex11_03",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 144,
+      "title": "动词填空 Зада́ние 11.3",
+      "prompt_text": "Ма Линь, ___, из Пеки́на?",
+      "answer_ru_stressed": "Ма Линь, ока́зывается, из Пеки́на?",
+      "answer_zh": "原来马琳是北京人啊？",
+      "grammar_note": "句中前后逗号隔开，用插入语 ока́зывается（原来）。",
+      "linked_word_ids": [
+        "u07_okazyvatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex11_04",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 145,
+      "title": "动词填空 Зада́ние 11.4",
+      "prompt_text": "___, э́то случи́лось в конце́ а́вгуста.",
+      "answer_ru_stressed": "Ка́жется, э́то случи́лось в конце́ а́вгуста.",
+      "answer_zh": "好像这件事发生在八月底。",
+      "grammar_note": "句首作插入语表不确定的回忆，用 Ка́жется。",
+      "linked_word_ids": [
+        "u07_kazatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex11_05",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 145,
+      "title": "动词填空 Зада́ние 11.5",
+      "prompt_text": "Он как до́ктор мо́жет ___ бесси́льным пе́ред тако́й опа́сностью.",
+      "answer_ru_stressed": "Он как до́ктор мо́жет оказа́ться бесси́льным пе́ред тако́й опа́сностью.",
+      "answer_zh": "作为医生，面对这样的危险他可能也无能为力。",
+      "grammar_note": "мо́жет + 不定式 оказа́ться + 第五格（бесси́льным），表示“结果可能处于某种状态”。",
+      "linked_word_ids": [
+        "u07_okazatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex11_06",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 145,
+      "title": "动词填空 Зада́ние 11.6",
+      "prompt_text": "Пробле́ма ___ невероя́тно сло́жной, но в то же вре́мя и о́чень ва́жной.",
+      "answer_ru_stressed": "Пробле́ма оказа́лась невероя́тно сло́жной, но в то же вре́мя и о́чень ва́жной.",
+      "answer_zh": "这个问题结果证明极其复杂，但同时也非常重要。",
+      "grammar_note": "强调客观事实“结果证明”，用 оказа́лась（若表主观印象也可用 каза́лась）。",
+      "linked_word_ids": [
+        "u07_okazatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex11_07",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 145,
+      "title": "动词填空 Зада́ние 11.7",
+      "prompt_text": "На вид она́ ___ лет двадцати́ двух и́ли двадцати́ трёх.",
+      "answer_ru_stressed": "На вид она́ каза́лась лет двадцати́ двух и́ли двадцати́ трёх.",
+      "answer_zh": "从外表看，她显得像是二十二三岁。",
+      "grammar_note": "на вид（从外表看来）强调视觉印象，用 каза́лась（或现在时 ка́жется）。",
+      "linked_word_ids": [
+        "u07_kazatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex11_08",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 145,
+      "title": "动词填空 Зада́ние 11.8",
+      "prompt_text": "Мы реши́ли поддержа́ть его́, потому́ что он нам ___ че́стным челове́ком.",
+      "answer_ru_stressed": "Мы реши́ли поддержа́ть его́, потому́ что он нам показа́лся че́стным челове́ком.",
+      "answer_zh": "我们决定支持他，因为他给我们的印象是个诚实的人。",
+      "grammar_note": "он нам показа́лся кем（第五格 че́стным челове́ком），也可根据语境用 каза́лся / оказа́лся。",
+      "linked_word_ids": [
+        "u07_pokazatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex11_09",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 145,
+      "title": "动词填空 Зада́ние 11.9",
+      "prompt_text": "Мне ___, что весь зал смо́трит на меня́, поэ́тому я сиде́л кра́сный как рак.",
+      "answer_ru_stressed": "Мне показа́лось, что весь зал смо́трит на меня́, поэ́тому я сиде́л кра́сный как рак.",
+      "answer_zh": "我觉得好像全厅的人都在看着我，所以我坐着脸红得像只煮熟的虾。",
+      "grammar_note": "当时突发的错觉/感觉，用 показа́лось（或 каза́лось）。",
+      "linked_word_ids": [
+        "u07_pokazatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_lex11_10",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 145,
+      "title": "动词填空 Зада́ние 11.10",
+      "prompt_text": "Андре́ю ___, что тут он никогда́ не бу́дет чу́вствовать себя́ как до́ма.",
+      "answer_ru_stressed": "Андре́ю каза́лось, что тут он никогда́ не бу́дет чу́вствовать себя́ как до́ма.",
+      "answer_zh": "安德烈觉得自己在这里永远也不会有在家的感觉。",
+      "grammar_note": "持续的心境感受，用 каза́лось（或 ка́жется）。",
+      "linked_word_ids": [
+        "u07_kazatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr1_01",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 148,
+      "title": "命令式体填空 Зада́ние 1.1（писа́ть – написа́ть）",
+      "prompt_text": "Почему́ ты так ре́дко пи́шешь мне? ___, пожа́луйста, ча́ще. / Вы по́няли э́то предложе́ние? ___ его́ на доске́.",
+      "answer_ru_stressed": "Пиши́, пожа́луйста, ча́ще. Напиши́те его́ на доске́.",
+      "answer_zh": "请常给我写信。请把它写在黑板上。",
+      "grammar_note": "“ча́ще”表经常重复动作，用未完成体 пиши́；“写在黑板上”为具体一次性完成动作，用完成体 напиши́те。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr1_02",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 148,
+      "title": "命令式体填空 Зада́ние 1.2（запи́сывать – записа́ть）",
+      "prompt_text": "Регуля́рно ___ ле́кции, потому́ что уче́бника по э́тому предме́ту нет. / ___ мой телефо́н.",
+      "answer_ru_stressed": "Регуля́рно запи́сывайте ле́кции, потому́ что уче́бника по э́тому предме́ту нет. Запиши́(те) мой телефо́н.",
+      "answer_zh": "请定期记课堂笔记，因为这门课没有教材。记下我的电话号码。",
+      "grammar_note": "регуля́рно（经常）用未完成体 запи́сывайте；记下具体电话用完成体 запиши́(те)。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr1_03",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 149,
+      "title": "命令式体填空 Зада́ние 1.3（навеща́ть – навести́ть）",
+      "prompt_text": "___ больно́го не ре́же, чем два ра́за в неде́лю. / Е́сли у вас есть вре́мя, обяза́тельно ___ Ива́на Серге́евича, он сейча́с бо́лен.",
+      "answer_ru_stressed": "Навеща́йте больно́го не ре́же, чем два ра́за в неде́лю. Е́сли у вас есть вре́мя, обяза́тельно навести́те Ива́на Серге́евича, он сейча́с бо́лен.",
+      "answer_zh": "探望病人每周不要少于两次。如果你们有时间，一定要去探望伊万·谢尔盖耶维奇，他现在病了。",
+      "grammar_note": "не ре́же, чем два ра́за в неде́лю 表重复动作，用未完成体 навеща́йте；具体去探望一次用完成体 навести́те。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr1_04",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 149,
+      "title": "命令式体填空 Зада́ние 1.4（принима́ть – приня́ть）",
+      "prompt_text": "Е́сли вы почу́вствуете уста́лость, сра́зу же ___ тёплый душ. / Ежедне́вно ___ холо́дный душ, и вы бу́дете лу́чше себя́ чу́вствовать.",
+      "answer_ru_stressed": "Е́сли вы почу́вствуете уста́лость, сра́зу же прими́те тёплый душ. Ежедне́вно принима́йте холо́дный душ, и вы бу́дете лу́чше себя́ чу́вствовать.",
+      "answer_zh": "如果您感到疲惫，就马上洗个热水澡。每天洗冷水澡，您会感觉更精神。",
+      "grammar_note": "сра́зу же（一次性具体动作）用完成体 прими́те；ежедне́вно（每天重复）用未完成体 принима́йте。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr1_05",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 149,
+      "title": "命令式体填空 Зада́ние 1.5（звони́ть – позвони́ть）",
+      "prompt_text": "___ мне сего́дня ве́чером. / ___ нам поча́ще, не забыва́йте нас.",
+      "answer_ru_stressed": "Позвони́те мне сего́дня ве́чером. Звони́те нам поча́ще, не забыва́йте нас.",
+      "answer_zh": "今天晚上给我打个电话。请常给我们打电话，别忘了我们。",
+      "grammar_note": "сего́дня ве́чером 表具体一次，用完成体 позвони́(те)；поча́ще 表经常，用未完成体 звони́те。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr1_06",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 149,
+      "title": "命令式体填空 Зада́ние 1.6（начина́ть – нача́ть）",
+      "prompt_text": "___ с бо́лее лёгкого материа́ла и вообще́ всегда́ ___ с бо́лее лёгкого материа́ла.",
+      "answer_ru_stressed": "Начни́(те) с бо́лее лёгкого материа́ла и вообще́ всегда́ начина́й(те) с бо́лее лёгкого материа́ла.",
+      "answer_zh": "先从较容易的材料开始吧，而且通常总是要从较容易的材料开始。",
+      "grammar_note": "眼前这次开始用完成体 начни́(те)；всегда́（总是）用未完成体 начина́й(те)。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr2_01",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 149,
+      "title": "命令式体选择 Зада́ние 2.1（объясня́ть – объясни́ть）",
+      "prompt_text": "___ ему́, как прое́хать в центр го́рода. ___ подро́бнее, он пло́хо зна́ет го́род.",
+      "answer_ru_stressed": "Объясни́те ему́, как прое́хать в центр го́рода. Объясня́йте подро́бнее, он пло́хо зна́ет го́род.",
+      "answer_zh": "请给他讲讲怎么去市中心。请讲得详细些，他不太熟这座城市。",
+      "grammar_note": "具体做完某事用完成体 объясни́те；强调动作方式 подро́бнее（更详细地）用未完成体 объясня́йте。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr2_02",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 149,
+      "title": "命令式体选择 Зада́ние 2.2（чита́ть – прочита́ть）",
+      "prompt_text": "___ до́ма э́тот расска́з. ___ ме́дленнее, следи́те за произноше́нием.",
+      "answer_ru_stressed": "Прочита́йте до́ма э́тот расска́з. Чита́йте ме́дленнее, следи́те за произноше́нием.",
+      "answer_zh": "请在家读完这篇故事。请读慢一点，注意发音。",
+      "grammar_note": "具体读完故事用完成体 прочита́йте；强调方式 ме́дленнее（慢一点）用未完成体 чита́йте。",
+      "linked_word_ids": [
+        "u07_proiznoshenie_noun",
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr2_03",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 149,
+      "title": "命令式体选择 Зада́ние 2.3（открыва́ть – откры́ть）",
+      "prompt_text": "___ э́ту коро́бку. ___ её осторо́жнее, там стекло́.",
+      "answer_ru_stressed": "Откро́йте э́ту коро́бку. Открыва́йте её осторо́жнее, там стекло́.",
+      "answer_zh": "请打开这个盒子。打开时请小心些，里面有玻璃。",
+      "grammar_note": "要求打开盒子用完成体 откро́йте；强调动作方式 осторо́жнее 用未完成体 открыва́йте。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr2_04",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 149,
+      "title": "命令式体选择 Зада́ние 2.4（скла́дывать – сложи́ть）",
+      "prompt_text": "___ ве́щи в чемода́н. ___ все ве́щи как мо́жно аккура́тнее, потому́ что чемода́н о́чень ма́ленький.",
+      "answer_ru_stressed": "Сложи́те ве́щи в чемода́н. Скла́дывайте все ве́щи как мо́жно аккура́тнее, потому́ что чемода́н о́чень ма́ленький.",
+      "answer_zh": "把东西装进手提箱吧。装的时候尽量整齐些，因为箱子很小。",
+      "grammar_note": "装进箱子用完成体 сложи́те；强调方式 как мо́жно аккура́тнее 用未完成体 скла́дывайте。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr2_05",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 149,
+      "title": "命令式体选择 Зада́ние 2.5（проверя́ть – прове́рить）",
+      "prompt_text": "1) А тепе́рь посмотри́те на до́ску и ___, пра́вильно ли вы написа́ли упражне́ние. 2) Ка́тя, ___ свою́ рабо́ту бо́лее внима́тельно. 3) ___, пожа́луйста, по́чту ка́ждый день.",
+      "answer_ru_stressed": "1) А тепе́рь посмотри́те на до́ску и прове́рьте, пра́вильно ли вы написа́ли упражне́ние. 2) Ка́тя, проверя́й свою́ рабо́ту бо́лее внима́тельно. Ты де́лаешь оши́бки. 3) Проверя́йте, пожа́луйста, по́чту ка́ждый день. На днях пришлю́т письмо́ из МГУ.",
+      "answer_zh": "1）现在请看黑板并检查一下练习写得对不对。2）卡佳，检查作业要更仔细些，你老出错。3）请每天查收一下邮件，这几天莫大会寄信来。",
+      "grammar_note": "1) 具体一次检查用完成体 прове́рьте；2) 强调方式 бо́лее внима́тельно 用未完成体 проверя́й；3) ка́ждый день 表经常用未完成体 проверя́йте。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr3_01",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 149,
+      "title": "情景命令式 Зада́ние 3.1（открыва́ть – откры́ть）",
+      "prompt_text": "___, пожа́луйста, окно́. Хотя́ нет, подожди́ мину́точку, сейча́с я соберу́ бума́ги. Тепе́рь ___.",
+      "answer_ru_stressed": "Откро́й, пожа́луйста, окно́. Хотя́ нет, подожди́ мину́точку, сейча́с я соберу́ бума́ги. Тепе́рь открыва́й.",
+      "answer_zh": "请把窗户打开。哦不，等一分钟，我把纸收一下。现在开吧。",
+      "grammar_note": "初次请求具体开窗用完成体 Откро́й；消除阻碍后催促马上开始动作（Тепе́рь...）用未完成体 открыва́й。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr3_02",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 149,
+      "title": "情景命令式 Зада́ние 3.2（ста́вить – поста́вить）",
+      "prompt_text": "___ я́щик на стол. То́лько снача́ла сними́ ска́терть. Сняла́? Тепе́рь ___.",
+      "answer_ru_stressed": "Поста́вь я́щик на стол. То́лько снача́ла сними́ ска́терть. Сняла́? Тепе́рь ставь.",
+      "answer_zh": "把箱子放到桌子上。不过先把桌布揭下来。揭下来了吗？现在放吧。",
+      "grammar_note": "先提请求用完成体 Поста́вь；一切就绪后催促立即开始用未完成体 ставь。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr3_03",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 149,
+      "title": "情景命令式 Зада́ние 3.3（запи́сывать – записа́ть）",
+      "prompt_text": "___ но́мер её телефо́на. Сейча́с я его́ найду́. Вот он. ___.",
+      "answer_ru_stressed": "Запиши́ но́мер её телефо́на. Сейча́с я его́ найду́. Вот он. Запи́сывай.",
+      "answer_zh": "记一下她的电话号码。我这就找出来。在这儿呢，记吧。",
+      "grammar_note": "先请求用完成体 Запиши́；找到号码后让对方马上动手记用未完成体 Запи́сывай。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr3_04",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 149,
+      "title": "情景命令式 Зада́ние 3.4（чита́ть – прочита́ть）",
+      "prompt_text": "___ текст вслух. То́лько снача́ла запиши́те но́вые слова́. Записа́ли? Тепе́рь ___.",
+      "answer_ru_stressed": "Прочита́йте текст вслух. То́лько снача́ла запиши́те но́вые слова́. Записа́ли? Тепе́рь чита́йте.",
+      "answer_zh": "请朗读课文。不过先把生词记下来。记好了吗？现在开始读吧。",
+      "grammar_note": "先交代任务用完成体 Прочита́йте；准备好后催促开始朗读用未完成体 чита́йте。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr3_05",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 150,
+      "title": "情景命令式 Зада́ние 3.5（запира́ть – запере́ть）",
+      "prompt_text": "– ___, пожа́луйста, дверь. Ключ, ка́жется, у тебя́. – А ты прове́рил, о́кна везде́ закры́ты? – Да, закры́ты. ___.",
+      "answer_ru_stressed": "– Запри́, пожа́луйста, дверь. Ключ, ка́жется, у тебя́. – А ты прове́рил, о́кна везде́ закры́ты? – Да, закры́ты. Запира́й.",
+      "answer_zh": "——请把门锁上，钥匙好像在你那儿。——你检查过所有窗户都关好了吗？——嗯，关好了。锁吧。",
+      "grammar_note": "初次请求锁门用完成体 Запри́；确认后让对方立即动手锁用未完成体 Запира́й。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr3_06",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 150,
+      "title": "情景命令式 Зада́ние 3.6（снима́ть – снять）",
+      "prompt_text": "– ___, пожа́луйста, нас всех вме́сте. – Хорошо́. Дава́й телефо́н. – Пожа́луйста. ___.",
+      "answer_ru_stressed": "– Сними́, пожа́луйста, нас всех вме́сте. – Хорошо́. Дава́й телефо́н. – Пожа́луйста. Снима́й.",
+      "answer_zh": "——请给我们大家一起拍张照吧。——好的，把手机给我。——给你，拍吧。",
+      "grammar_note": "请求拍照用完成体 Сними́；递过手机后催促立即开拍用未完成体 Снима́й。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr4_01",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 150,
+      "title": "命令式体填空 Зада́ние 4.1",
+      "prompt_text": "___ мне, пожа́луйста, чи́стое полоте́нце. (дава́ть – дать)",
+      "answer_ru_stressed": "Да́йте мне, пожа́луйста, чи́стое полоте́нце.",
+      "answer_zh": "请给我一条干净毛巾。",
+      "grammar_note": "具体一次性请求，用完成体 Дай(те)。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr4_02",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 150,
+      "title": "命令式体填空 Зада́ние 4.2",
+      "prompt_text": "Мне о́чень ску́чно. ___ со мной. (сиде́ть – посиде́ть)",
+      "answer_ru_stressed": "Мне о́чень ску́чно. Посиди́ со мной.",
+      "answer_zh": "我好无聊，陪我坐一会儿吧。",
+      "grammar_note": "表示短暂伴随性动作（坐一会儿），用带前缀 по- 的完成体 Посиди́。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr4_03",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 150,
+      "title": "命令式体填空 Зада́ние 4.3",
+      "prompt_text": "___, опозда́ешь на рабо́ту. (встава́ть – встать)",
+      "answer_ru_stressed": "Встава́й, опозда́ешь на рабо́ту.",
+      "answer_zh": "快起来吧，上班要迟到了。",
+      "grammar_note": "催促立即开始起床（且带有焦急督促语气），用未完成体 Встава́й。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr4_04",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 150,
+      "title": "命令式体填空 Зада́ние 4.4",
+      "prompt_text": "___ на́шим друзья́м мой приве́т! (передава́ть – переда́ть)",
+      "answer_ru_stressed": "Переда́йте на́шим друзья́м мой приве́т!",
+      "answer_zh": "请代我向我们的朋友们问好！",
+      "grammar_note": "具体委托转达一次性问候，用完成体 Переда́й(те)。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr4_05",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 150,
+      "title": "命令式体填空 Зада́ние 4.5",
+      "prompt_text": "Вы гото́вы? ___! (отвеча́ть – отве́тить)",
+      "answer_ru_stressed": "Вы гото́вы? Отвеча́йте!",
+      "answer_zh": "准备好了吗？请开始回答！",
+      "grammar_note": "提问对方已做好准备，催促马上开始回答，用未完成体 Отвеча́йте。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr4_06",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 150,
+      "title": "命令式体填空 Зада́ние 4.6",
+      "prompt_text": "___ нам о свое́й пое́здке. (расска́зывать – рассказа́ть)",
+      "answer_ru_stressed": "Расскажи́те нам о свое́й пое́здке.",
+      "answer_zh": "请给我们讲讲您的旅行吧。",
+      "grammar_note": "请求讲述一次完整经历，用完成体 Расскажи́(те)（若在听众期待下催促“快讲吧”也可用 Расска́зывайте）。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr4_07",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 150,
+      "title": "命令式体填空 Зада́ние 4.7",
+      "prompt_text": "Уже́ по́здно, ___. (ложи́ться – лечь)",
+      "answer_ru_stressed": "Уже́ по́здно, ложи́сь.",
+      "answer_zh": "已经很晚了，快去睡吧。",
+      "grammar_note": "催促对方现在就去睡觉，用未完成体 ложи́сь（或 ложи́тесь）。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr4_08",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 150,
+      "title": "命令式体填空 Зада́ние 4.8",
+      "prompt_text": "Мне с тобо́й по пути́, ___ меня́. Я ско́ро освобожу́сь. (ждать – подожда́ть)",
+      "answer_ru_stressed": "Мне с тобо́й по пути́, подожди́ меня́. Я ско́ро освобожу́сь.",
+      "answer_zh": "我跟你顺路，等等我，我很快就好。",
+      "grammar_note": "表示短暂等候一阵，用完成体 подожди́。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr9_01",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 151,
+      "title": "否定命令式体填空 Зада́ние 9.1（теря́ть – потеря́ть）",
+      "prompt_text": "Никогда́ не ___ ве́ры в побе́ду! / Смотри́ не ___ кни́гу, она́ библиоте́чная.",
+      "answer_ru_stressed": "Никогда́ не теря́й ве́ры в побе́ду! Смотри́ не потеря́й кни́гу, она́ библиоте́чная.",
+      "answer_zh": "永远不要失去对胜利的信心！当心别把书弄丢了，那是图书馆的书。",
+      "grammar_note": "никогда́ 表一般性劝诫，用未完成体 теря́й；смотри́ 表眼下警告，用完成体 потеря́й。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr9_02",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 151,
+      "title": "否定命令式体填空 Зада́ние 9.2（опа́здывать – опозда́ть）",
+      "prompt_text": "Никогда́ не ___ на заня́тия! / До отхо́да по́езда оста́лось то́лько полчаса́, смотри́ не ___!",
+      "answer_ru_stressed": "Никогда́ не опа́здывай на заня́тия! До отхо́да по́езда оста́лось то́лько полчаса́, смотри́ не опозда́й!",
+      "answer_zh": "永远不要上课迟到！离火车发车只剩半小时了，留神别误车！",
+      "grammar_note": "一般性禁止用未完成体 опа́здывай；具体警告用完成体 опозда́й。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr9_03",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 151,
+      "title": "否定命令式体填空 Зада́ние 9.3（забыва́ть – забы́ть）",
+      "prompt_text": "Не ___ свои́ ве́щи в ваго́нах метро́! / Не ___ купи́ть бра́ту ку́ртку!",
+      "answer_ru_stressed": "Не забыва́й свои́ ве́щи в ваго́нах метро́! Не забу́дь купи́ть бра́ту ку́ртку!",
+      "answer_zh": "别把自己的东西落在地铁车厢里！别忘了给弟弟买夹克！",
+      "grammar_note": "一般性提醒（经常注意）用未完成体 забыва́й；具体一次性提醒买东西用完成体 забу́дь。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr9_04",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 151,
+      "title": "否定命令式体填空 Зада́ние 9.4（закрыва́ть – закры́ть）",
+      "prompt_text": "Не ___ о́кна, в ко́мнате о́чень жа́рко. / Не ___ случа́йно дверь на замо́к, а то у меня́ нет ключа́.",
+      "answer_ru_stressed": "Не закрыва́й о́кна, в ко́мнате о́чень жа́рко. Не закро́й случа́йно дверь на замо́к, а то у меня́ нет ключа́.",
+      "answer_zh": "别关窗户，屋里太热了。别不小心把门锁上了，不然我没钥匙。",
+      "grammar_note": "禁止关窗用未完成体 закрыва́й；случа́йно（无意、不小心）表警告失误，用完成体 закро́й。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr9_05",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 152,
+      "title": "否定命令式体填空 Зада́ние 9.5（буди́ть – разбуди́ть）",
+      "prompt_text": "Не ___ ребёнка, пусть ещё поспи́т. / Смотри́ не ___ ребёнка гро́мким разгово́ром.",
+      "answer_ru_stressed": "Не буди́ ребёнка, пусть ещё поспи́т. Смотри́ не разбуди́ ребёнка гро́мким разгово́ром.",
+      "answer_zh": "别叫醒孩子，让他再睡会儿。当心别大声说话把孩子吵醒了。",
+      "grammar_note": "禁止叫醒用未完成体 буди́；смотри́ 表警告无意吵醒，用完成体 разбуди́。",
+      "linked_word_ids": [
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr9_06",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 152,
+      "title": "否定命令式体填空 Зада́ние 9.6（отстава́ть – отста́ть）",
+      "prompt_text": "Учи́сь стара́тельно. Не ___ от това́рищей. / Серёжа, ты пе́рвый раз отправля́ешься с кла́ссом в похо́д. Смотри́ не ___ от това́рищей.",
+      "answer_ru_stressed": "Учи́сь стара́тельно. Не отстава́й от това́рищей. Серёжа, ты пе́рвый раз отправля́ешься с кла́ссом в похо́д. Смотри́ не отста́нь от това́рищей.",
+      "answer_zh": "努力学习，别落后于同学们。谢廖沙，你第一次跟班里去远足，当心别掉队。",
+      "grammar_note": "劝勉不要落后用未完成体 отстава́й；смотри́ 警告掉队用完成体 отста́нь。",
+      "linked_word_ids": [
+        "u07_otstavat_verb",
+        "u07_otstat_verb",
+        "u07_povelitelnoe_naklonenie_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr13_01",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 154,
+      "title": "что / что́бы 填空 Зада́ние 13.1",
+      "prompt_text": "Она́ почу́вствовала, ___ о́чень уста́ла и не мо́жет продолжа́ть рабо́ту.",
+      "answer_ru_stressed": "Она́ почу́вствовала, что о́чень уста́ла и не мо́жет продолжа́ть рабо́ту.",
+      "answer_zh": "她感到自己非常疲惫，无法继续工作了。",
+      "grammar_note": "почу́вствовала 表感觉感受，只能用 что。",
+      "linked_word_ids": [
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr13_02",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 154,
+      "title": "что / что́бы 填空 Зада́ние 13.2",
+      "prompt_text": "В письме́ он написа́л, ___ оте́ц присла́л ему́ де́ньги.",
+      "answer_ru_stressed": "В письме́ он написа́л, что оте́ц присла́л ему́ де́ньги.",
+      "answer_zh": "他在信中写到爸爸给他寄了钱（若表“让爸爸寄钱”则用 что́бы）。",
+      "grammar_note": "本题 что（陈述父亲已寄钱）和 что́бы（请求父亲寄钱）均可，注意体义差别！",
+      "linked_word_ids": [
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr13_03",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 154,
+      "title": "что / что́бы 填空 Зада́ние 13.3",
+      "prompt_text": "Я ду́маю, ___ вы меня́ пра́вильно по́няли.",
+      "answer_ru_stressed": "Я ду́маю, что вы меня́ пра́вильно по́няли.",
+      "answer_zh": "我想您正确理解了我的意思。",
+      "grammar_note": "ду́маю 表思维判断，只能用 что。",
+      "linked_word_ids": [
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr13_04",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 154,
+      "title": "что / что́бы 填空 Зада́ние 13.4",
+      "prompt_text": "Учи́тель сказа́л, ___ ученики́ писа́ли чи́сто и аккура́тно.",
+      "answer_ru_stressed": "Учи́тель сказа́л, что́бы ученики́ писа́ли чи́сто и аккура́тно.",
+      "answer_zh": "老师嘱咐学生们要写得整洁工整（若仅陈述“过去写得很工整”则用 что）。",
+      "grammar_note": "本题 что́бы（提出要求）与 что（陈述过去事实）均可，语义不同。",
+      "linked_word_ids": [
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr13_05",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 154,
+      "title": "что / что́бы 填空 Зада́ние 13.5",
+      "prompt_text": "Из его́ слов я по́нял, ___ он ещё не зна́ет э́той кни́ги.",
+      "answer_ru_stressed": "Из его́ слов я по́нял, что он ещё не зна́ет э́той кни́ги.",
+      "answer_zh": "从他的话中我明白了他还不知道这本书。",
+      "grammar_note": "по́нял 表理解事实，且从句为现在时 зна́ет，只能用 что。",
+      "linked_word_ids": [
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr13_06",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 154,
+      "title": "что / что́бы 填空 Зада́ние 13.6",
+      "prompt_text": "Мне нра́вится, ___ он всегда́ выполня́ет свои́ обеща́ния.",
+      "answer_ru_stressed": "Мне нра́вится, что он всегда́ выполня́ет свои́ обеща́ния.",
+      "answer_zh": "我喜欢他总是信守诺言。",
+      "grammar_note": "主句表评价/喜爱事实，从句用现在时 выполня́ет，只能用 что。",
+      "linked_word_ids": [
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr14_01",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 154,
+      "title": "что / что́бы 扩写 Зада́ние 14.1",
+      "prompt_text": "用带 что 和 что́бы 的说明从句扩写：Нам сказа́ли, что ___. / Нам сказа́ли, что́бы ___.",
+      "answer_ru_stressed": "Нам сказа́ли, что за́втра бу́дет экза́мен. Нам сказа́ли, что́бы мы хорошо́ подгото́вились к экза́мену.",
+      "answer_zh": "有人告诉我们明天要考试。有人叮嘱我们要好好准备考试。",
+      "grammar_note": "что 后接客观时间事实；что́бы 后接过去时动词表要求（подгото́вились）。",
+      "linked_word_ids": [
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr14_02",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 154,
+      "title": "что / что́бы 扩写 Зада́ние 14.2",
+      "prompt_text": "用带 что 和 что́бы 的说明从句扩写：Скажи́те Са́ше, что ___. / Скажи́те Са́ше, что́бы ___.",
+      "answer_ru_stressed": "Скажи́те Са́ше, что ле́кция начнётся в де́сять часо́в. Скажи́те Са́ше, что́бы он не опозда́л на ле́кцию.",
+      "answer_zh": "请告诉萨沙讲座十点开始。请转告萨沙让他别迟到。",
+      "grammar_note": "что 转告消息；что́бы 转达嘱咐。",
+      "linked_word_ids": [
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr14_03",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 154,
+      "title": "что / что́бы 扩写 Зада́ние 14.3",
+      "prompt_text": "用带 что 和 что́бы 的说明从句扩写：Мне переда́ли, что ___. / Мне переда́ли, что́бы ___.",
+      "answer_ru_stressed": "Мне переда́ли, что вы уже́ верну́лись. Мне переда́ли, что́бы я зашёл в декана́т.",
+      "answer_zh": "有人转告我说您已经回来了。有人转告我让我去一趟系办公室。",
+      "grammar_note": "переда́ть + что（消息）vs переда́ть + что́бы（要求）。",
+      "linked_word_ids": [
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr14_04",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 154,
+      "title": "что / что́бы 扩写 Зада́ние 14.4",
+      "prompt_text": "用带 что 和 что́бы 的说明从句扩写：Ей сообщи́ли, что ___. / Ей сообщи́ли, что́бы ___.",
+      "answer_ru_stressed": "Ей сообщи́ли, что собра́ние перенесли́ на пя́тницу. Ей сообщи́ли, что́бы она́ обяза́тельно пришла́ на собра́ние.",
+      "answer_zh": "有人通知她会议改期到星期五了。有人通知她一定要来参加会议。",
+      "grammar_note": "сообщи́ть + что（通知事实）vs сообщи́ть + что́бы（通知要求）。",
+      "linked_word_ids": [
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr14_05",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 154,
+      "title": "что / что́бы 扩写 Зада́ние 14.5",
+      "prompt_text": "用带 что 和 что́бы 的说明从句扩写：Им напо́мнили, что ___. / Им напо́мнили, что́бы ___.",
+      "answer_ru_stressed": "Им напо́мнили, что за́втра контро́льная рабо́та. Им напо́мнили, что́бы они́ принесли́ словари́.",
+      "answer_zh": "提醒过他们明天有测验。提醒过他们要带词典。",
+      "grammar_note": "напо́мнить + что（事实）vs напо́мнить + что́бы（要求带好）。",
+      "linked_word_ids": [
+        "u07_napomnit_verb",
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr14_06",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 154,
+      "title": "что / что́бы 扩写 Зада́ние 14.6",
+      "prompt_text": "用带 что 和 что́бы 的说明从句扩写：Его́ предупреди́ли, что ___. / Его́ предупреди́ли, что́бы ___.",
+      "answer_ru_stressed": "Его́ предупреди́ли, что по́езд отправля́ется че́рез де́сять мину́т. Его́ предупреди́ли, что́бы он не опозда́л на по́езд.",
+      "answer_zh": "提前通知过他火车十分钟后发车。警告过他别误了火车。",
+      "grammar_note": "предупреди́ть + что（预先告知情况）vs предупреди́ть + что́бы（提醒避免出错）。",
+      "linked_word_ids": [
+        "u07_predupredit_verb",
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr16_01",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 155,
+      "title": "语篇填空 Зада́ние 16（что / что́бы）",
+      "prompt_text": "在空白处填入连接词 что 或 что́бы：По́сле у́жина Ни́на позвони́ла мне и напо́мнила, (1) ___ у нас на за́втра биле́ты в консервато́рию. Я предупреди́л её, (2) ___ не смогу́ пойти́ на конце́рт, и попроси́л, (3) ___ она́ продала́ биле́т. Я ей объясни́л, (4) ___ мне на́до встре́тить на вокза́ле мать. Я попроси́л Ни́ну, (5) ___ она́ сказа́ла об э́том ребя́там. Она́ пообеща́ла мне, (6) ___ вы́полнит мою́ про́сьбу.",
+      "answer_ru_stressed": "По́сле у́жина Ни́на позвони́ла мне и напо́мнила, что у нас на за́втра биле́ты в консервато́рию. Я предупреди́л её, что не смогу́ пойти́ на конце́рт, и попроси́л, что́бы она́ продала́ биле́т. Я ей объясни́л, что мне на́до встре́тить на вокза́ле мать. Я попроси́л Ни́ну, что́бы она́ сказа́ла об э́том ребя́там. Она́ пообеща́ла мне, что вы́полнит мою́ про́сьбу.",
+      "answer_zh": "晚饭后妮娜给我打电话，提醒我明天我们有音乐学院的门票。我提前告诉她我去不了音乐会了，并请她把票卖掉。我向她解释说我得去火车站接妈妈。我请妮娜把这事告诉大家，她答应我会按我的请求去办。",
+      "grammar_note": "① напо́мнила, что（提醒事实）；② предупреди́л, что（提前告知情况）；③ попроси́л, что́бы（请求别人做某事）；④ объясни́л, что（解释原因）；⑤ попроси́л, что́бы（请求别人转告）；⑥ пообеща́ла, что（承诺将做某事，接将来时）。",
+      "linked_word_ids": [
+        "u07_napomnit_verb",
+        "u07_predupredit_verb",
+        "u07_poobeshchat_verb",
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr18_01",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 155,
+      "title": "что / что́бы 填空 Зада́ние 18.1",
+      "prompt_text": "Ну́жно, ___ докла́д был гото́в к пя́тнице.",
+      "answer_ru_stressed": "Ну́жно, что́бы докла́д был гото́в к пя́тнице.",
+      "answer_zh": "报告必须在星期五前准备好。",
+      "grammar_note": "ну́жно 属于表示“应该/必须”的谓语副词，后接 что́бы。",
+      "linked_word_ids": [
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr18_02",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 155,
+      "title": "что / что́бы 填空 Зада́ние 18.2",
+      "prompt_text": "Ви́дно, ___ все э́то по́няли.",
+      "answer_ru_stressed": "Ви́дно, что все э́то по́няли.",
+      "answer_zh": "看得出来，大家都明白了这一点。",
+      "grammar_note": "ви́дно 属于表示评价/判断的谓语副词，后接 что。",
+      "linked_word_ids": [
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr18_03",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 155,
+      "title": "что / что́бы 填空 Зада́ние 18.3",
+      "prompt_text": "Необходи́мо, ___ врач прие́хал сейча́с же.",
+      "answer_ru_stressed": "Необходи́мо, что́бы врач прие́хал сейча́с же.",
+      "answer_zh": "必须让医生马上过来。",
+      "grammar_note": "необходи́мо 表“必须/必要”，后接 что́бы。",
+      "linked_word_ids": [
+        "u07_neobkhodimo_adv",
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr18_04",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 155,
+      "title": "что / что́бы 填空 Зада́ние 18.4",
+      "prompt_text": "Жела́тельно, ___ все студе́нты хорошо́ вы́учили э́ти стихи́.",
+      "answer_ru_stressed": "Жела́тельно, что́бы все студе́нты хорошо́ вы́учили э́ти стихи́.",
+      "answer_zh": "希望所有学生都能把这些诗背熟。",
+      "grammar_note": "жела́тельно 表“希望/最好”，后接 что́бы。",
+      "linked_word_ids": [
+        "u07_zhelatelno_adv",
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr18_05",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 155,
+      "title": "что / что́бы 填空 Зада́ние 18.5",
+      "prompt_text": "Очеви́дно, ___ ты не вы́полнил зада́ния.",
+      "answer_ru_stressed": "Очеви́дно, что ты не вы́полнил зада́ния.",
+      "answer_zh": "很明显，你没有完成作业。",
+      "grammar_note": "очеви́дно 表“显而易见”，后接 что。",
+      "linked_word_ids": [
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr18_06",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 155,
+      "title": "что / что́бы 填空 Зада́ние 18.6",
+      "prompt_text": "Ему́ ста́ло я́сно, ___ он до́лжен иска́ть друго́е реше́ние э́того вопро́са.",
+      "answer_ru_stressed": "Ему́ ста́ло я́сно, что он до́лжен иска́ть друго́е реше́ние э́того вопро́са.",
+      "answer_zh": "他明白过来，自己必须寻找解决这个问题的另一种办法。",
+      "grammar_note": "я́сно 表“清楚明白”，后接 что。",
+      "linked_word_ids": [
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr19_01",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 156,
+      "title": "短尾形容词 + что 续句 Зада́ние 19.1",
+      "prompt_text": "续完复合句：По-ви́димому, вы не о́чень дово́льны, что ___.",
+      "answer_ru_stressed": "По-ви́димому, вы не о́чень дово́льны, что так получи́лось.",
+      "answer_zh": "看来您对事情变成这样不太满意。",
+      "grammar_note": "短尾形容词 дово́лен 后接带 что 的说明从句。",
+      "linked_word_ids": [
+        "u07_dovolnyi_adj",
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr19_02",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 156,
+      "title": "短尾形容词 + что 续句 Зада́ние 19.2",
+      "prompt_text": "续完复合句：Я абсолю́тно уве́рен, что ___.",
+      "answer_ru_stressed": "Я абсолю́тно уве́рен, что всё нала́дится.",
+      "answer_zh": "我绝对相信一切都会好起来的。",
+      "grammar_note": "短尾形容词 уве́рен 后接 что。",
+      "linked_word_ids": [
+        "u07_uverennyi_adj",
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr19_03",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 156,
+      "title": "短尾形容词 + что 续句 Зада́ние 19.3",
+      "prompt_text": "续完复合句：Ты согла́сен, что ___.",
+      "answer_ru_stressed": "Ты согла́сен, что э́тот план са́мый уда́чный?",
+      "answer_zh": "你同意这个计划是最妥当的吗？",
+      "grammar_note": "短尾形容词 согла́сен 后接 что。",
+      "linked_word_ids": [
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr19_04",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 156,
+      "title": "短尾形容词 + что 续句 Зада́ние 19.4",
+      "prompt_text": "续完复合句：Прости́те, э́то я винова́т, что ___.",
+      "answer_ru_stressed": "Прости́те, э́то я винова́т, что опозда́л на встре́чу.",
+      "answer_zh": "对不起，见面迟到是我的错。",
+      "grammar_note": "短尾形容词 винова́т 后接 что。",
+      "linked_word_ids": [
+        "u07_vinovatyi_adj",
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr19_05",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 156,
+      "title": "短尾形容词 + что 续句 Зада́ние 19.5",
+      "prompt_text": "续完复合句：Они́ бу́дут ра́ды, что ___.",
+      "answer_ru_stressed": "Они́ бу́дут ра́ды, что мы прие́хали во́время.",
+      "answer_zh": "他们会很高兴我们准时到了。",
+      "grammar_note": "短尾形容词 рад/ра́ды 后接 что。",
+      "linked_word_ids": [
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u07_sb_gr19_06",
+      "unit": 7,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 156,
+      "title": "短尾形容词 + что 续句 Зада́ние 19.6",
+      "prompt_text": "续完复合句：Все бы́ли сча́стливы, что ___.",
+      "answer_ru_stressed": "Все бы́ли сча́стливы, что конце́рт прошёл с больши́м успе́хом.",
+      "answer_zh": "大家都很高兴音乐会取得了巨大成功。",
+      "grammar_note": "短尾形容词 сча́стлив/сча́стливы 后接 что。",
+      "linked_word_ids": [
+        "u07_pridatochnoe_izyasnitelnoe_phrase"
+      ],
+      "audio_path": null
+    },
+    {
       "id": "u07_dd_yazyk_verbs",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 139,
       "title": "Обрати́те внима́ние!：动词与 язы́к 的格搭配",
@@ -20,7 +1771,7 @@
     {
       "id": "u07_dd_s_v_time",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 139,
       "title": "Обрати́те внима́ние!：с + 第二格 vs в + 第六格",
@@ -34,7 +1785,7 @@
     {
       "id": "u07_dd_idiom_01",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 143,
       "title": "词组精讲：тем не ме́нее（Зада́ние 8.1）",
@@ -50,7 +1801,7 @@
     {
       "id": "u07_dd_idiom_02",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 143,
       "title": "词组精讲：ка́ша в голове́（Зада́ние 8.2）",
@@ -70,7 +1821,7 @@
     {
       "id": "u07_dd_idiom_03",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 143,
       "title": "词组精讲：оди́н в оди́н（Зада́ние 8.3）",
@@ -88,7 +1839,7 @@
     {
       "id": "u07_dd_idiom_04",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 143,
       "title": "词组精讲：и́зо дня в день（Зада́ние 8.4）",
@@ -106,7 +1857,7 @@
     {
       "id": "u07_dd_idiom_05",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 143,
       "title": "词组精讲：идти́ в но́гу со вре́менем（Зада́ние 8.5）",
@@ -125,7 +1876,7 @@
     {
       "id": "u07_dd_idiom_06",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 143,
       "title": "词组精讲：кому́ (не) по си́лам（Зада́ние 8.6）",
@@ -142,7 +1893,7 @@
     {
       "id": "u07_dd_otstavat_01",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 143,
       "title": "多义词精讲：отстава́ть（学习落后）例句 1",
@@ -158,7 +1909,7 @@
     {
       "id": "u07_dd_otstavat_02",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 143,
       "title": "多义词精讲：отстава́ть（落后于人）例句 2",
@@ -174,7 +1925,7 @@
     {
       "id": "u07_dd_otstavat_03",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 143,
       "title": "多义词精讲：отстава́ть（发展差距）例句 3",
@@ -190,7 +1941,7 @@
     {
       "id": "u07_dd_otstavat_04",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 143,
       "title": "多义词精讲：отстава́ть（钟表走慢）例句 4",
@@ -206,7 +1957,7 @@
     {
       "id": "u07_dd_otstavat_05",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 143,
       "title": "多义词精讲：отста́ть（不落后于某人）例句 5",
@@ -222,7 +1973,7 @@
     {
       "id": "u07_dd_otstavat_06",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 143,
       "title": "多义词精讲：отста́ть（不再纠缠/打扰）例句 6",
@@ -238,7 +1989,7 @@
     {
       "id": "u07_dd_otstavat_07",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 143,
       "title": "多义词精讲：отста́ть（落伍）例句 7",
@@ -254,7 +2005,7 @@
     {
       "id": "u07_dd_otstavat_08",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 143,
       "title": "多义词精讲：отстава́ть（发育迟缓）例句 8",
@@ -270,7 +2021,7 @@
     {
       "id": "u07_dd_kazatsya_00",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 144,
       "title": "词义精讲：каза́ться – показа́ться 核心义项与搭配",
@@ -287,7 +2038,7 @@
     {
       "id": "u07_dd_kazatsya_s1_01",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 144,
       "title": "каза́ться 义项 1（显得……）：例句 1",
@@ -303,7 +2054,7 @@
     {
       "id": "u07_dd_kazatsya_s1_02",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 144,
       "title": "каза́ться 义项 1（显得……）：例句 2",
@@ -319,7 +2070,7 @@
     {
       "id": "u07_dd_kazatsya_s1_03",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 144,
       "title": "показа́ться 义项 1（显得……）：例句 3",
@@ -335,7 +2086,7 @@
     {
       "id": "u07_dd_kazatsya_s2_01",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 144,
       "title": "каза́ться 义项 2（无人称“觉得”）：例句 1",
@@ -351,7 +2102,7 @@
     {
       "id": "u07_dd_kazatsya_s2_02",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 144,
       "title": "показа́ться 义项 2（无人称“觉得”）：例句 2",
@@ -367,7 +2118,7 @@
     {
       "id": "u07_dd_kazatsya_s3_01",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 144,
       "title": "каза́ться 义项 3（插入语“似乎”）：例句 1",
@@ -383,7 +2134,7 @@
     {
       "id": "u07_dd_kazatsya_s3_02",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 144,
       "title": "каза́ться 义项 3（插入语“好像”）：例句 2",
@@ -399,7 +2150,7 @@
     {
       "id": "u07_dd_okazyvatsya_00",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 144,
       "title": "词义精讲：ока́зываться – оказа́ться 核心义项与搭配",
@@ -416,7 +2167,7 @@
     {
       "id": "u07_dd_okazyvatsya_s1_01",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 144,
       "title": "оказа́ться 义项 1（原来是……）：例句 1",
@@ -432,7 +2183,7 @@
     {
       "id": "u07_dd_okazyvatsya_s1_02",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 144,
       "title": "оказа́ться 义项 1（原来是……）：例句 2",
@@ -448,7 +2199,7 @@
     {
       "id": "u07_dd_okazyvatsya_s2_01",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 144,
       "title": "оказа́ться 义项 2（结果/原来）：例句 1",
@@ -464,7 +2215,7 @@
     {
       "id": "u07_dd_okazyvatsya_s2_02",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 144,
       "title": "ока́зываться 义项 2（插入语“原来”）：例句 2",
@@ -480,7 +2231,7 @@
     {
       "id": "u07_dd_okazyvatsya_s3_01",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 144,
       "title": "оказа́ться 义项 3（发现有/没有）：例句 1",
@@ -496,7 +2247,7 @@
     {
       "id": "u07_dd_okazyvatsya_s3_02",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 144,
       "title": "оказа́ться 义项 3（发现没有）：例句 2",
@@ -512,7 +2263,7 @@
     {
       "id": "u07_dd_okazyvatsya_s4_01",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 144,
       "title": "оказа́ться 义项 4（意外来到某处）：例句 1",
@@ -528,7 +2279,7 @@
     {
       "id": "u07_dd_okazyvatsya_s4_02",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 144,
       "title": "оказа́ться 义项 4（处于……境地）：例句 2",
@@ -545,7 +2296,7 @@
     {
       "id": "u07_dd_gr_imp_aff",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 148,
       "title": "语法精讲：肯定命令式中动词体的用法",
@@ -563,7 +2314,7 @@
     {
       "id": "u07_dd_gr_imp_neg",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 148,
       "title": "语法精讲：否定命令式中动词体的用法",
@@ -579,7 +2330,7 @@
     {
       "id": "u07_dd_gr5_01",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 150,
       "title": "命令式体对比 Зада́ние 5.1（откры́ть / не открыва́ть）",
@@ -595,7 +2346,7 @@
     {
       "id": "u07_dd_gr5_02",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 150,
       "title": "命令式体对比 Зада́ние 5.2（взять / не бери́）",
@@ -611,7 +2362,7 @@
     {
       "id": "u07_dd_gr5_03",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 150,
       "title": "命令式体对比 Зада́ние 5.3（купи́ть / не покупа́й）",
@@ -627,7 +2378,7 @@
     {
       "id": "u07_dd_gr5_04",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 150,
       "title": "命令式体对比 Зада́ние 5.4（заказа́ть / не зака́зывай）",
@@ -643,7 +2394,7 @@
     {
       "id": "u07_dd_gr5_05",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 150,
       "title": "命令式体对比 Зада́ние 5.5（перейти́ / не переходи́）",
@@ -659,7 +2410,7 @@
     {
       "id": "u07_dd_gr5_06",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 150,
       "title": "命令式体对比 Зада́ние 5.6（написа́ть / не пиши́те）",
@@ -675,7 +2426,7 @@
     {
       "id": "u07_dd_gr8_01",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 151,
       "title": "否定命令式体辨析 Зада́ние 8.1（не буди́те / не разбуди́те）",
@@ -691,7 +2442,7 @@
     {
       "id": "u07_dd_gr8_02",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 151,
       "title": "否定命令式体辨析 Зада́ние 8.2（не забыва́й / не забу́дь）",
@@ -707,7 +2458,7 @@
     {
       "id": "u07_dd_gr8_03",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 151,
       "title": "否定命令式体辨析 Зада́ние 8.3（не роня́й / не урони́）",
@@ -723,7 +2474,7 @@
     {
       "id": "u07_dd_gr8_04",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 151,
       "title": "否定命令式体辨析 Зада́ние 8.4（не па́дай / не упади́）",
@@ -739,7 +2490,7 @@
     {
       "id": "u07_dd_gr8_05",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 151,
       "title": "否定命令式体辨析 Зада́ние 8.5（не боле́йте / не заболе́йте）",
@@ -755,7 +2506,7 @@
     {
       "id": "u07_dd_gr8_06",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 151,
       "title": "否定命令式体辨析 Зада́ние 8.6（не пей / не вы́пей）",
@@ -771,7 +2522,7 @@
     {
       "id": "u07_dd_gr_chto_chtoby",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 153,
       "title": "语法精讲：说明从句（2）中 что 与 что́бы 的选用规律",
@@ -793,7 +2544,7 @@
     {
       "id": "u07_dd_gr12_01",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 154,
       "title": "что 与 что́бы 对比 Зада́ние 12.1",
@@ -809,7 +2560,7 @@
     {
       "id": "u07_dd_gr12_02",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 154,
       "title": "что 与 что́бы 对比 Зада́ние 12.2",
@@ -825,7 +2576,7 @@
     {
       "id": "u07_dd_gr12_03",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 154,
       "title": "что 与 что́бы 对比 Зада́ние 12.3",
@@ -842,7 +2593,7 @@
     {
       "id": "u07_dd_gr12_04",
       "unit": 7,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 154,
       "title": "что 与 что́бы 对比 Зада́ние 12.4",
@@ -853,160 +2604,6 @@
       "linked_word_ids": [
         "u07_pridatochnoe_izyasnitelnoe_phrase"
       ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex2_01",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 138,
-      "title": "语言表达搭配 Зада́ние 2.1",
-      "prompt_text": "Ната́ша неда́вно начала́ изуча́ть ___.",
-      "answer_ru_stressed": "Ната́ша неда́вно начала́ изуча́ть англи́йский язы́к.",
-      "answer_zh": "娜塔莎不久前开始学英语。",
-      "grammar_note": "изуча́ть 支配第四格：англи́йский язы́к（或 кита́йский язы́к）。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex2_02",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 138,
-      "title": "语言表达搭配 Зада́ние 2.2",
-      "prompt_text": "Ири́на непло́хо говори́т ___.",
-      "answer_ru_stressed": "Ири́на непло́хо говори́т по-ру́сски.",
-      "answer_zh": "伊琳娜俄语说得不错。",
-      "grammar_note": "говори́ть + 副词 по-ру́сски（或 по-кита́йски）。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex2_03",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 138,
-      "title": "语言表达搭配 Зада́ние 2.3",
-      "prompt_text": "Оле́г зна́ет ___.",
-      "answer_ru_stressed": "Оле́г зна́ет кита́йский язы́к.",
-      "answer_zh": "奥列格懂汉语。",
-      "grammar_note": "знать 支配第四格：кита́йский язы́к（或 англи́йский язы́к）。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex2_04",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 138,
-      "title": "语言表达搭配 Зада́ние 2.4",
-      "prompt_text": "На уро́ках преподава́тель никогда́ не по́льзуется ___.",
-      "answer_ru_stressed": "На уро́ках преподава́тель никогда́ не по́льзуется родны́м языко́м.",
-      "answer_zh": "上课时老师从不使用母语。",
-      "grammar_note": "по́льзоваться 支配第五格：родны́м языко́м。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex2_05",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 138,
-      "title": "语言表达搭配 Зада́ние 2.5",
-      "prompt_text": "Э́та газе́та публику́ется ___.",
-      "answer_ru_stressed": "Э́та газе́та публику́ется на ру́сском языке́.",
-      "answer_zh": "这份报纸用俄语出版。",
-      "grammar_note": "публикова́ться на + 第六格：на ру́сском языке́（或 на англи́йском / родно́м языке́）。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex2_06",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 138,
-      "title": "语言表达搭配 Зада́ние 2.6",
-      "prompt_text": "Конфере́нция молоды́х учёных проходи́ла ___.",
-      "answer_ru_stressed": "Конфере́нция молоды́х учёных проходи́ла на англи́йском языке́.",
-      "answer_zh": "青年学者会议是用英语举行的。",
-      "grammar_note": "проходи́ть на + 第六格：на англи́йском языке́（或 на ру́сском языке́）。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex2_07",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 138,
-      "title": "语言表达搭配 Зада́ние 2.7",
-      "prompt_text": "На́до мно́го занима́ться ___, что́бы в соверше́нстве знать его́.",
-      "answer_ru_stressed": "На́до мно́го занима́ться иностра́нным языко́м, что́бы в соверше́нстве знать его́.",
-      "answer_zh": "必须花很多时间钻研外语，才能精通它。",
-      "grammar_note": "занима́ться 支配第五格：иностра́нным языко́м（或 ру́сским / кита́йским языко́м）。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex2_08",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 138,
-      "title": "语言表达搭配 Зада́ние 2.8",
-      "prompt_text": "Преподава́тель на уро́ке говори́т то́лько ___.",
-      "answer_ru_stressed": "Преподава́тель на уро́ке говори́т то́лько по-ру́сски.",
-      "answer_zh": "老师在课上只说俄语。",
-      "grammar_note": "говори́ть + 副词 по-ру́сски（或 по-кита́йски）。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex2_09",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 138,
-      "title": "语言表达搭配 Зада́ние 2.9",
-      "prompt_text": "Она́ мно́го чита́ет ___.",
-      "answer_ru_stressed": "Она́ мно́го чита́ет по-кита́йски.",
-      "answer_zh": "她读很多中文读物。",
-      "grammar_note": "чита́ть + по-кита́йски / на англи́йском языке́（均符合右栏选项）。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex2_10",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 138,
-      "title": "语言表达搭配 Зада́ние 2.10",
-      "prompt_text": "Мы пи́шем друг дру́гу пи́сьма ___.",
-      "answer_ru_stressed": "Мы пи́шем друг дру́гу пи́сьма на родно́м языке́.",
-      "answer_zh": "我们用母语互相写信。",
-      "grammar_note": "писа́ть пи́сьма на + 第六格：на родно́м языке́（或 на ру́сском языке́）。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex2_11",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 138,
-      "title": "语言表达搭配 Зада́ние 2.11",
-      "prompt_text": "Она́ преподаёт шко́льникам ___.",
-      "answer_ru_stressed": "Она́ преподаёт шко́льникам англи́йский язы́к.",
-      "answer_zh": "她教中学生英语。",
-      "grammar_note": "преподава́ть кому́（第三格）что（第四格）：англи́йский язы́к（或 кита́йский язы́к）。",
-      "linked_word_ids": [],
       "audio_path": null
     },
     {
@@ -1091,567 +2688,6 @@
       "answer_zh": "她年轻时曾有一副好嗓子，但病后就再也不能唱歌了。",
       "grammar_note": "说话时该状态已不复存在，故用 В ю́ности。",
       "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex11_01",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 144,
-      "title": "动词填空 Зада́ние 11.1",
-      "prompt_text": "Мне ___, что я вас где́-то уже́ ви́дел.",
-      "answer_ru_stressed": "Мне ка́жется, что я вас где́-то уже́ ви́дел.",
-      "answer_zh": "我觉得我好像在哪里见过您。",
-      "grammar_note": "现在时刻的主观感觉：мне ка́жется。",
-      "linked_word_ids": [
-        "u07_kazatsya_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex11_02",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 144,
-      "title": "动词填空 Зада́ние 11.2",
-      "prompt_text": "Э́то, должно́ быть, дли́лось то́лько мгнове́ние, но мне ___, что о́чень до́лго.",
-      "answer_ru_stressed": "Э́то, должно́ быть, дли́лось то́лько мгнове́ние, но мне показа́лось, что о́чень до́лго.",
-      "answer_zh": "那大概只持续了一瞬间，但当时我觉得非常漫长。",
-      "grammar_note": "过去某一瞬间产生的感觉，用完成体 показа́лось。",
-      "linked_word_ids": [
-        "u07_pokazatsya_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex11_03",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 144,
-      "title": "动词填空 Зада́ние 11.3",
-      "prompt_text": "Ма Линь, ___, из Пеки́на?",
-      "answer_ru_stressed": "Ма Линь, ока́зывается, из Пеки́на?",
-      "answer_zh": "原来马琳是北京人啊？",
-      "grammar_note": "句中前后逗号隔开，用插入语 ока́зывается（原来）。",
-      "linked_word_ids": [
-        "u07_okazyvatsya_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex11_04",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 145,
-      "title": "动词填空 Зада́ние 11.4",
-      "prompt_text": "___, э́то случи́лось в конце́ а́вгуста.",
-      "answer_ru_stressed": "Ка́жется, э́то случи́лось в конце́ а́вгуста.",
-      "answer_zh": "好像这件事发生在八月底。",
-      "grammar_note": "句首作插入语表不确定的回忆，用 Ка́жется。",
-      "linked_word_ids": [
-        "u07_kazatsya_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex11_05",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 145,
-      "title": "动词填空 Зада́ние 11.5",
-      "prompt_text": "Он как до́ктор мо́жет ___ бесси́льным пе́ред тако́й опа́сностью.",
-      "answer_ru_stressed": "Он как до́ктор мо́жет оказа́ться бесси́льным пе́ред тако́й опа́сностью.",
-      "answer_zh": "作为医生，面对这样的危险他可能也无能为力。",
-      "grammar_note": "мо́жет + 不定式 оказа́ться + 第五格（бесси́льным），表示“结果可能处于某种状态”。",
-      "linked_word_ids": [
-        "u07_okazatsya_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex11_06",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 145,
-      "title": "动词填空 Зада́ние 11.6",
-      "prompt_text": "Пробле́ма ___ невероя́тно сло́жной, но в то же вре́мя и о́чень ва́жной.",
-      "answer_ru_stressed": "Пробле́ма оказа́лась невероя́тно сло́жной, но в то же вре́мя и о́чень ва́жной.",
-      "answer_zh": "这个问题结果证明极其复杂，但同时也非常重要。",
-      "grammar_note": "强调客观事实“结果证明”，用 оказа́лась（若表主观印象也可用 каза́лась）。",
-      "linked_word_ids": [
-        "u07_okazatsya_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex11_07",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 145,
-      "title": "动词填空 Зада́ние 11.7",
-      "prompt_text": "На вид она́ ___ лет двадцати́ двух и́ли двадцати́ трёх.",
-      "answer_ru_stressed": "На вид она́ каза́лась лет двадцати́ двух и́ли двадцати́ трёх.",
-      "answer_zh": "从外表看，她显得像是二十二三岁。",
-      "grammar_note": "на вид（从外表看来）强调视觉印象，用 каза́лась（或现在时 ка́жется）。",
-      "linked_word_ids": [
-        "u07_kazatsya_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex11_08",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 145,
-      "title": "动词填空 Зада́ние 11.8",
-      "prompt_text": "Мы реши́ли поддержа́ть его́, потому́ что он нам ___ че́стным челове́ком.",
-      "answer_ru_stressed": "Мы реши́ли поддержа́ть его́, потому́ что он нам показа́лся че́стным челове́ком.",
-      "answer_zh": "我们决定支持他，因为他给我们的印象是个诚实的人。",
-      "grammar_note": "он нам показа́лся кем（第五格 че́стным челове́ком），也可根据语境用 каза́лся / оказа́лся。",
-      "linked_word_ids": [
-        "u07_pokazatsya_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex11_09",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 145,
-      "title": "动词填空 Зада́ние 11.9",
-      "prompt_text": "Мне ___, что весь зал смо́трит на меня́, поэ́тому я сиде́л кра́сный как рак.",
-      "answer_ru_stressed": "Мне показа́лось, что весь зал смо́трит на меня́, поэ́тому я сиде́л кра́сный как рак.",
-      "answer_zh": "我觉得好像全厅的人都在看着我，所以我坐着脸红得像只煮熟的虾。",
-      "grammar_note": "当时突发的错觉/感觉，用 показа́лось（或 каза́лось）。",
-      "linked_word_ids": [
-        "u07_pokazatsya_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_lex11_10",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 145,
-      "title": "动词填空 Зада́ние 11.10",
-      "prompt_text": "Андре́ю ___, что тут он никогда́ не бу́дет чу́вствовать себя́ как до́ма.",
-      "answer_ru_stressed": "Андре́ю каза́лось, что тут он никогда́ не бу́дет чу́вствовать себя́ как до́ма.",
-      "answer_zh": "安德烈觉得自己在这里永远也不会有在家的感觉。",
-      "grammar_note": "持续的心境感受，用 каза́лось（或 ка́жется）。",
-      "linked_word_ids": [
-        "u07_kazatsya_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr1_01",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 148,
-      "title": "命令式体填空 Зада́ние 1.1（писа́ть – написа́ть）",
-      "prompt_text": "Почему́ ты так ре́дко пи́шешь мне? ___, пожа́луйста, ча́ще. / Вы по́няли э́то предложе́ние? ___ его́ на доске́.",
-      "answer_ru_stressed": "Пиши́, пожа́луйста, ча́ще. Напиши́те его́ на доске́.",
-      "answer_zh": "请常给我写信。请把它写在黑板上。",
-      "grammar_note": "“ча́ще”表经常重复动作，用未完成体 пиши́；“写在黑板上”为具体一次性完成动作，用完成体 напиши́те。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr1_02",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 148,
-      "title": "命令式体填空 Зада́ние 1.2（запи́сывать – записа́ть）",
-      "prompt_text": "Регуля́рно ___ ле́кции, потому́ что уче́бника по э́тому предме́ту нет. / ___ мой телефо́н.",
-      "answer_ru_stressed": "Регуля́рно запи́сывайте ле́кции, потому́ что уче́бника по э́тому предме́ту нет. Запиши́(те) мой телефо́н.",
-      "answer_zh": "请定期记课堂笔记，因为这门课没有教材。记下我的电话号码。",
-      "grammar_note": "регуля́рно（经常）用未完成体 запи́сывайте；记下具体电话用完成体 запиши́(те)。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr1_03",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 149,
-      "title": "命令式体填空 Зада́ние 1.3（навеща́ть – навести́ть）",
-      "prompt_text": "___ больно́го не ре́же, чем два ра́за в неде́лю. / Е́сли у вас есть вре́мя, обяза́тельно ___ Ива́на Серге́евича, он сейча́с бо́лен.",
-      "answer_ru_stressed": "Навеща́йте больно́го не ре́же, чем два ра́за в неде́лю. Е́сли у вас есть вре́мя, обяза́тельно навести́те Ива́на Серге́евича, он сейча́с бо́лен.",
-      "answer_zh": "探望病人每周不要少于两次。如果你们有时间，一定要去探望伊万·谢尔盖耶维奇，他现在病了。",
-      "grammar_note": "не ре́же, чем два ра́за в неде́лю 表重复动作，用未完成体 навеща́йте；具体去探望一次用完成体 навести́те。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr1_04",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 149,
-      "title": "命令式体填空 Зада́ние 1.4（принима́ть – приня́ть）",
-      "prompt_text": "Е́сли вы почу́вствуете уста́лость, сра́зу же ___ тёплый душ. / Ежедне́вно ___ холо́дный душ, и вы бу́дете лу́чше себя́ чу́вствовать.",
-      "answer_ru_stressed": "Е́сли вы почу́вствуете уста́лость, сра́зу же прими́те тёплый душ. Ежедне́вно принима́йте холо́дный душ, и вы бу́дете лу́чше себя́ чу́вствовать.",
-      "answer_zh": "如果您感到疲惫，就马上洗个热水澡。每天洗冷水澡，您会感觉更精神。",
-      "grammar_note": "сра́зу же（一次性具体动作）用完成体 прими́те；ежедне́вно（每天重复）用未完成体 принима́йте。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr1_05",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 149,
-      "title": "命令式体填空 Зада́ние 1.5（звони́ть – позвони́ть）",
-      "prompt_text": "___ мне сего́дня ве́чером. / ___ нам поча́ще, не забыва́йте нас.",
-      "answer_ru_stressed": "Позвони́те мне сего́дня ве́чером. Звони́те нам поча́ще, не забыва́йте нас.",
-      "answer_zh": "今天晚上给我打个电话。请常给我们打电话，别忘了我们。",
-      "grammar_note": "сего́дня ве́чером 表具体一次，用完成体 позвони́(те)；поча́ще 表经常，用未完成体 звони́те。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr1_06",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 149,
-      "title": "命令式体填空 Зада́ние 1.6（начина́ть – нача́ть）",
-      "prompt_text": "___ с бо́лее лёгкого материа́ла и вообще́ всегда́ ___ с бо́лее лёгкого материа́ла.",
-      "answer_ru_stressed": "Начни́(те) с бо́лее лёгкого материа́ла и вообще́ всегда́ начина́й(те) с бо́лее лёгкого материа́ла.",
-      "answer_zh": "先从较容易的材料开始吧，而且通常总是要从较容易的材料开始。",
-      "grammar_note": "眼前这次开始用完成体 начни́(те)；всегда́（总是）用未完成体 начина́й(те)。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr2_01",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 149,
-      "title": "命令式体选择 Зада́ние 2.1（объясня́ть – объясни́ть）",
-      "prompt_text": "___ ему́, как прое́хать в центр го́рода. ___ подро́бнее, он пло́хо зна́ет го́род.",
-      "answer_ru_stressed": "Объясни́те ему́, как прое́хать в центр го́рода. Объясня́йте подро́бнее, он пло́хо зна́ет го́род.",
-      "answer_zh": "请给他讲讲怎么去市中心。请讲得详细些，他不太熟这座城市。",
-      "grammar_note": "具体做完某事用完成体 объясни́те；强调动作方式 подро́бнее（更详细地）用未完成体 объясня́йте。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr2_02",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 149,
-      "title": "命令式体选择 Зада́ние 2.2（чита́ть – прочита́ть）",
-      "prompt_text": "___ до́ма э́тот расска́з. ___ ме́дленнее, следи́те за произноше́нием.",
-      "answer_ru_stressed": "Прочита́йте до́ма э́тот расска́з. Чита́йте ме́дленнее, следи́те за произноше́нием.",
-      "answer_zh": "请在家读完这篇故事。请读慢一点，注意发音。",
-      "grammar_note": "具体读完故事用完成体 прочита́йте；强调方式 ме́дленнее（慢一点）用未完成体 чита́йте。",
-      "linked_word_ids": [
-        "u07_proiznoshenie_noun",
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr2_03",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 149,
-      "title": "命令式体选择 Зада́ние 2.3（открыва́ть – откры́ть）",
-      "prompt_text": "___ э́ту коро́бку. ___ её осторо́жнее, там стекло́.",
-      "answer_ru_stressed": "Откро́йте э́ту коро́бку. Открыва́йте её осторо́жнее, там стекло́.",
-      "answer_zh": "请打开这个盒子。打开时请小心些，里面有玻璃。",
-      "grammar_note": "要求打开盒子用完成体 откро́йте；强调动作方式 осторо́жнее 用未完成体 открыва́йте。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr2_04",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 149,
-      "title": "命令式体选择 Зада́ние 2.4（скла́дывать – сложи́ть）",
-      "prompt_text": "___ ве́щи в чемода́н. ___ все ве́щи как мо́жно аккура́тнее, потому́ что чемода́н о́чень ма́ленький.",
-      "answer_ru_stressed": "Сложи́те ве́щи в чемода́н. Скла́дывайте все ве́щи как мо́жно аккура́тнее, потому́ что чемода́н о́чень ма́ленький.",
-      "answer_zh": "把东西装进手提箱吧。装的时候尽量整齐些，因为箱子很小。",
-      "grammar_note": "装进箱子用完成体 сложи́те；强调方式 как мо́жно аккура́тнее 用未完成体 скла́дывайте。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr2_05",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 149,
-      "title": "命令式体选择 Зада́ние 2.5（проверя́ть – прове́рить）",
-      "prompt_text": "1) А тепе́рь посмотри́те на до́ску и ___, пра́вильно ли вы написа́ли упражне́ние. 2) Ка́тя, ___ свою́ рабо́ту бо́лее внима́тельно. 3) ___, пожа́луйста, по́чту ка́ждый день.",
-      "answer_ru_stressed": "1) А тепе́рь посмотри́те на до́ску и прове́рьте, пра́вильно ли вы написа́ли упражне́ние. 2) Ка́тя, проверя́й свою́ рабо́ту бо́лее внима́тельно. Ты де́лаешь оши́бки. 3) Проверя́йте, пожа́луйста, по́чту ка́ждый день. На днях пришлю́т письмо́ из МГУ.",
-      "answer_zh": "1）现在请看黑板并检查一下练习写得对不对。2）卡佳，检查作业要更仔细些，你老出错。3）请每天查收一下邮件，这几天莫大会寄信来。",
-      "grammar_note": "1) 具体一次检查用完成体 прове́рьте；2) 强调方式 бо́лее внима́тельно 用未完成体 проверя́й；3) ка́ждый день 表经常用未完成体 проверя́йте。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr3_01",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 149,
-      "title": "情景命令式 Зада́ние 3.1（открыва́ть – откры́ть）",
-      "prompt_text": "___, пожа́луйста, окно́. Хотя́ нет, подожди́ мину́точку, сейча́с я соберу́ бума́ги. Тепе́рь ___.",
-      "answer_ru_stressed": "Откро́й, пожа́луйста, окно́. Хотя́ нет, подожди́ мину́точку, сейча́с я соберу́ бума́ги. Тепе́рь открыва́й.",
-      "answer_zh": "请把窗户打开。哦不，等一分钟，我把纸收一下。现在开吧。",
-      "grammar_note": "初次请求具体开窗用完成体 Откро́й；消除阻碍后催促马上开始动作（Тепе́рь...）用未完成体 открыва́й。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr3_02",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 149,
-      "title": "情景命令式 Зада́ние 3.2（ста́вить – поста́вить）",
-      "prompt_text": "___ я́щик на стол. То́лько снача́ла сними́ ска́терть. Сняла́? Тепе́рь ___.",
-      "answer_ru_stressed": "Поста́вь я́щик на стол. То́лько снача́ла сними́ ска́терть. Сняла́? Тепе́рь ставь.",
-      "answer_zh": "把箱子放到桌子上。不过先把桌布揭下来。揭下来了吗？现在放吧。",
-      "grammar_note": "先提请求用完成体 Поста́вь；一切就绪后催促立即开始用未完成体 ставь。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr3_03",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 149,
-      "title": "情景命令式 Зада́ние 3.3（запи́сывать – записа́ть）",
-      "prompt_text": "___ но́мер её телефо́на. Сейча́с я его́ найду́. Вот он. ___.",
-      "answer_ru_stressed": "Запиши́ но́мер её телефо́на. Сейча́с я его́ найду́. Вот он. Запи́сывай.",
-      "answer_zh": "记一下她的电话号码。我这就找出来。在这儿呢，记吧。",
-      "grammar_note": "先请求用完成体 Запиши́；找到号码后让对方马上动手记用未完成体 Запи́сывай。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr3_04",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 149,
-      "title": "情景命令式 Зада́ние 3.4（чита́ть – прочита́ть）",
-      "prompt_text": "___ текст вслух. То́лько снача́ла запиши́те но́вые слова́. Записа́ли? Тепе́рь ___.",
-      "answer_ru_stressed": "Прочита́йте текст вслух. То́лько снача́ла запиши́те но́вые слова́. Записа́ли? Тепе́рь чита́йте.",
-      "answer_zh": "请朗读课文。不过先把生词记下来。记好了吗？现在开始读吧。",
-      "grammar_note": "先交代任务用完成体 Прочита́йте；准备好后催促开始朗读用未完成体 чита́йте。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr3_05",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 150,
-      "title": "情景命令式 Зада́ние 3.5（запира́ть – запере́ть）",
-      "prompt_text": "– ___, пожа́луйста, дверь. Ключ, ка́жется, у тебя́. – А ты прове́рил, о́кна везде́ закры́ты? – Да, закры́ты. ___.",
-      "answer_ru_stressed": "– Запри́, пожа́луйста, дверь. Ключ, ка́жется, у тебя́. – А ты прове́рил, о́кна везде́ закры́ты? – Да, закры́ты. Запира́й.",
-      "answer_zh": "——请把门锁上，钥匙好像在你那儿。——你检查过所有窗户都关好了吗？——嗯，关好了。锁吧。",
-      "grammar_note": "初次请求锁门用完成体 Запри́；确认后让对方立即动手锁用未完成体 Запира́й。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr3_06",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 150,
-      "title": "情景命令式 Зада́ние 3.6（снима́ть – снять）",
-      "prompt_text": "– ___, пожа́луйста, нас всех вме́сте. – Хорошо́. Дава́й телефо́н. – Пожа́луйста. ___.",
-      "answer_ru_stressed": "– Сними́, пожа́луйста, нас всех вме́сте. – Хорошо́. Дава́й телефо́н. – Пожа́луйста. Снима́й.",
-      "answer_zh": "——请给我们大家一起拍张照吧。——好的，把手机给我。——给你，拍吧。",
-      "grammar_note": "请求拍照用完成体 Сними́；递过手机后催促立即开拍用未完成体 Снима́й。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr4_01",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 150,
-      "title": "命令式体填空 Зада́ние 4.1",
-      "prompt_text": "___ мне, пожа́луйста, чи́стое полоте́нце. (дава́ть – дать)",
-      "answer_ru_stressed": "Да́йте мне, пожа́луйста, чи́стое полоте́нце.",
-      "answer_zh": "请给我一条干净毛巾。",
-      "grammar_note": "具体一次性请求，用完成体 Дай(те)。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr4_02",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 150,
-      "title": "命令式体填空 Зада́ние 4.2",
-      "prompt_text": "Мне о́чень ску́чно. ___ со мной. (сиде́ть – посиде́ть)",
-      "answer_ru_stressed": "Мне о́чень ску́чно. Посиди́ со мной.",
-      "answer_zh": "我好无聊，陪我坐一会儿吧。",
-      "grammar_note": "表示短暂伴随性动作（坐一会儿），用带前缀 по- 的完成体 Посиди́。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr4_03",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 150,
-      "title": "命令式体填空 Зада́ние 4.3",
-      "prompt_text": "___, опозда́ешь на рабо́ту. (встава́ть – встать)",
-      "answer_ru_stressed": "Встава́й, опозда́ешь на рабо́ту.",
-      "answer_zh": "快起来吧，上班要迟到了。",
-      "grammar_note": "催促立即开始起床（且带有焦急督促语气），用未完成体 Встава́й。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr4_04",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 150,
-      "title": "命令式体填空 Зада́ние 4.4",
-      "prompt_text": "___ на́шим друзья́м мой приве́т! (передава́ть – переда́ть)",
-      "answer_ru_stressed": "Переда́йте на́шим друзья́м мой приве́т!",
-      "answer_zh": "请代我向我们的朋友们问好！",
-      "grammar_note": "具体委托转达一次性问候，用完成体 Переда́й(те)。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr4_05",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 150,
-      "title": "命令式体填空 Зада́ние 4.5",
-      "prompt_text": "Вы гото́вы? ___! (отвеча́ть – отве́тить)",
-      "answer_ru_stressed": "Вы гото́вы? Отвеча́йте!",
-      "answer_zh": "准备好了吗？请开始回答！",
-      "grammar_note": "提问对方已做好准备，催促马上开始回答，用未完成体 Отвеча́йте。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr4_06",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 150,
-      "title": "命令式体填空 Зада́ние 4.6",
-      "prompt_text": "___ нам о свое́й пое́здке. (расска́зывать – рассказа́ть)",
-      "answer_ru_stressed": "Расскажи́те нам о свое́й пое́здке.",
-      "answer_zh": "请给我们讲讲您的旅行吧。",
-      "grammar_note": "请求讲述一次完整经历，用完成体 Расскажи́(те)（若在听众期待下催促“快讲吧”也可用 Расска́зывайте）。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr4_07",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 150,
-      "title": "命令式体填空 Зада́ние 4.7",
-      "prompt_text": "Уже́ по́здно, ___. (ложи́ться – лечь)",
-      "answer_ru_stressed": "Уже́ по́здно, ложи́сь.",
-      "answer_zh": "已经很晚了，快去睡吧。",
-      "grammar_note": "催促对方现在就去睡觉，用未完成体 ложи́сь（或 ложи́тесь）。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr4_08",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 150,
-      "title": "命令式体填空 Зада́ние 4.8",
-      "prompt_text": "Мне с тобо́й по пути́, ___ меня́. Я ско́ро освобожу́сь. (ждать – подожда́ть)",
-      "answer_ru_stressed": "Мне с тобо́й по пути́, подожди́ меня́. Я ско́ро освобожу́сь.",
-      "answer_zh": "我跟你顺路，等等我，我很快就好。",
-      "grammar_note": "表示短暂等候一阵，用完成体 подожди́。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
       "audio_path": null
     },
     {
@@ -1847,104 +2883,6 @@
       "audio_path": null
     },
     {
-      "id": "u07_sb_gr9_01",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 151,
-      "title": "否定命令式体填空 Зада́ние 9.1（теря́ть – потеря́ть）",
-      "prompt_text": "Никогда́ не ___ ве́ры в побе́ду! / Смотри́ не ___ кни́гу, она́ библиоте́чная.",
-      "answer_ru_stressed": "Никогда́ не теря́й ве́ры в побе́ду! Смотри́ не потеря́й кни́гу, она́ библиоте́чная.",
-      "answer_zh": "永远不要失去对胜利的信心！当心别把书弄丢了，那是图书馆的书。",
-      "grammar_note": "никогда́ 表一般性劝诫，用未完成体 теря́й；смотри́ 表眼下警告，用完成体 потеря́й。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr9_02",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 151,
-      "title": "否定命令式体填空 Зада́ние 9.2（опа́здывать – опозда́ть）",
-      "prompt_text": "Никогда́ не ___ на заня́тия! / До отхо́да по́езда оста́лось то́лько полчаса́, смотри́ не ___!",
-      "answer_ru_stressed": "Никогда́ не опа́здывай на заня́тия! До отхо́да по́езда оста́лось то́лько полчаса́, смотри́ не опозда́й!",
-      "answer_zh": "永远不要上课迟到！离火车发车只剩半小时了，留神别误车！",
-      "grammar_note": "一般性禁止用未完成体 опа́здывай；具体警告用完成体 опозда́й。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr9_03",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 151,
-      "title": "否定命令式体填空 Зада́ние 9.3（забыва́ть – забы́ть）",
-      "prompt_text": "Не ___ свои́ ве́щи в ваго́нах метро́! / Не ___ купи́ть бра́ту ку́ртку!",
-      "answer_ru_stressed": "Не забыва́й свои́ ве́щи в ваго́нах метро́! Не забу́дь купи́ть бра́ту ку́ртку!",
-      "answer_zh": "别把自己的东西落在地铁车厢里！别忘了给弟弟买夹克！",
-      "grammar_note": "一般性提醒（经常注意）用未完成体 забыва́й；具体一次性提醒买东西用完成体 забу́дь。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr9_04",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 151,
-      "title": "否定命令式体填空 Зада́ние 9.4（закрыва́ть – закры́ть）",
-      "prompt_text": "Не ___ о́кна, в ко́мнате о́чень жа́рко. / Не ___ случа́йно дверь на замо́к, а то у меня́ нет ключа́.",
-      "answer_ru_stressed": "Не закрыва́й о́кна, в ко́мнате о́чень жа́рко. Не закро́й случа́йно дверь на замо́к, а то у меня́ нет ключа́.",
-      "answer_zh": "别关窗户，屋里太热了。别不小心把门锁上了，不然我没钥匙。",
-      "grammar_note": "禁止关窗用未完成体 закрыва́й；случа́йно（无意、不小心）表警告失误，用完成体 закро́й。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr9_05",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 152,
-      "title": "否定命令式体填空 Зада́ние 9.5（буди́ть – разбуди́ть）",
-      "prompt_text": "Не ___ ребёнка, пусть ещё поспи́т. / Смотри́ не ___ ребёнка гро́мким разгово́ром.",
-      "answer_ru_stressed": "Не буди́ ребёнка, пусть ещё поспи́т. Смотри́ не разбуди́ ребёнка гро́мким разгово́ром.",
-      "answer_zh": "别叫醒孩子，让他再睡会儿。当心别大声说话把孩子吵醒了。",
-      "grammar_note": "禁止叫醒用未完成体 буди́；смотри́ 表警告无意吵醒，用完成体 разбуди́。",
-      "linked_word_ids": [
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr9_06",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 152,
-      "title": "否定命令式体填空 Зада́ние 9.6（отстава́ть – отста́ть）",
-      "prompt_text": "Учи́сь стара́тельно. Не ___ от това́рищей. / Серёжа, ты пе́рвый раз отправля́ешься с кла́ссом в похо́д. Смотри́ не ___ от това́рищей.",
-      "answer_ru_stressed": "Учи́сь стара́тельно. Не отстава́й от това́рищей. Серёжа, ты пе́рвый раз отправля́ешься с кла́ссом в похо́д. Смотри́ не отста́нь от това́рищей.",
-      "answer_zh": "努力学习，别落后于同学们。谢廖沙，你第一次跟班里去远足，当心别掉队。",
-      "grammar_note": "劝勉不要落后用未完成体 отстава́й；смотри́ 警告掉队用完成体 отста́нь。",
-      "linked_word_ids": [
-        "u07_otstavat_verb",
-        "u07_otstat_verb",
-        "u07_povelitelnoe_naklonenie_phrase"
-      ],
-      "audio_path": null
-    },
-    {
       "id": "u07_sb_gr11_01",
       "unit": 7,
       "drill_type": "sentence_builder",
@@ -2021,200 +2959,6 @@
       "grammar_note": "不定式 зайти́ 改写为带 что 的将来时从句 что зайдёт。",
       "linked_word_ids": [
         "u07_obeshchat_verb",
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr13_01",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 154,
-      "title": "что / что́бы 填空 Зада́ние 13.1",
-      "prompt_text": "Она́ почу́вствовала, ___ о́чень уста́ла и не мо́жет продолжа́ть рабо́ту.",
-      "answer_ru_stressed": "Она́ почу́вствовала, что о́чень уста́ла и не мо́жет продолжа́ть рабо́ту.",
-      "answer_zh": "她感到自己非常疲惫，无法继续工作了。",
-      "grammar_note": "почу́вствовала 表感觉感受，只能用 что。",
-      "linked_word_ids": [
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr13_02",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 154,
-      "title": "что / что́бы 填空 Зада́ние 13.2",
-      "prompt_text": "В письме́ он написа́л, ___ оте́ц присла́л ему́ де́ньги.",
-      "answer_ru_stressed": "В письме́ он написа́л, что оте́ц присла́л ему́ де́ньги.",
-      "answer_zh": "他在信中写到爸爸给他寄了钱（若表“让爸爸寄钱”则用 что́бы）。",
-      "grammar_note": "本题 что（陈述父亲已寄钱）和 что́бы（请求父亲寄钱）均可，注意体义差别！",
-      "linked_word_ids": [
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr13_03",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 154,
-      "title": "что / что́бы 填空 Зада́ние 13.3",
-      "prompt_text": "Я ду́маю, ___ вы меня́ пра́вильно по́няли.",
-      "answer_ru_stressed": "Я ду́маю, что вы меня́ пра́вильно по́няли.",
-      "answer_zh": "我想您正确理解了我的意思。",
-      "grammar_note": "ду́маю 表思维判断，只能用 что。",
-      "linked_word_ids": [
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr13_04",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 154,
-      "title": "что / что́бы 填空 Зада́ние 13.4",
-      "prompt_text": "Учи́тель сказа́л, ___ ученики́ писа́ли чи́сто и аккура́тно.",
-      "answer_ru_stressed": "Учи́тель сказа́л, что́бы ученики́ писа́ли чи́сто и аккура́тно.",
-      "answer_zh": "老师嘱咐学生们要写得整洁工整（若仅陈述“过去写得很工整”则用 что）。",
-      "grammar_note": "本题 что́бы（提出要求）与 что（陈述过去事实）均可，语义不同。",
-      "linked_word_ids": [
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr13_05",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 154,
-      "title": "что / что́бы 填空 Зада́ние 13.5",
-      "prompt_text": "Из его́ слов я по́нял, ___ он ещё не зна́ет э́той кни́ги.",
-      "answer_ru_stressed": "Из его́ слов я по́нял, что он ещё не зна́ет э́той кни́ги.",
-      "answer_zh": "从他的话中我明白了他还不知道这本书。",
-      "grammar_note": "по́нял 表理解事实，且从句为现在时 зна́ет，只能用 что。",
-      "linked_word_ids": [
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr13_06",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 154,
-      "title": "что / что́бы 填空 Зада́ние 13.6",
-      "prompt_text": "Мне нра́вится, ___ он всегда́ выполня́ет свои́ обеща́ния.",
-      "answer_ru_stressed": "Мне нра́вится, что он всегда́ выполня́ет свои́ обеща́ния.",
-      "answer_zh": "我喜欢他总是信守诺言。",
-      "grammar_note": "主句表评价/喜爱事实，从句用现在时 выполня́ет，只能用 что。",
-      "linked_word_ids": [
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr14_01",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 154,
-      "title": "что / что́бы 扩写 Зада́ние 14.1",
-      "prompt_text": "用带 что 和 что́бы 的说明从句扩写：Нам сказа́ли, что ___. / Нам сказа́ли, что́бы ___.",
-      "answer_ru_stressed": "Нам сказа́ли, что за́втра бу́дет экза́мен. Нам сказа́ли, что́бы мы хорошо́ подгото́вились к экза́мену.",
-      "answer_zh": "有人告诉我们明天要考试。有人叮嘱我们要好好准备考试。",
-      "grammar_note": "что 后接客观时间事实；что́бы 后接过去时动词表要求（подгото́вились）。",
-      "linked_word_ids": [
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr14_02",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 154,
-      "title": "что / что́бы 扩写 Зада́ние 14.2",
-      "prompt_text": "用带 что 和 что́бы 的说明从句扩写：Скажи́те Са́ше, что ___. / Скажи́те Са́ше, что́бы ___.",
-      "answer_ru_stressed": "Скажи́те Са́ше, что ле́кция начнётся в де́сять часо́в. Скажи́те Са́ше, что́бы он не опозда́л на ле́кцию.",
-      "answer_zh": "请告诉萨沙讲座十点开始。请转告萨沙让他别迟到。",
-      "grammar_note": "что 转告消息；что́бы 转达嘱咐。",
-      "linked_word_ids": [
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr14_03",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 154,
-      "title": "что / что́бы 扩写 Зада́ние 14.3",
-      "prompt_text": "用带 что 和 что́бы 的说明从句扩写：Мне переда́ли, что ___. / Мне переда́ли, что́бы ___.",
-      "answer_ru_stressed": "Мне переда́ли, что вы уже́ верну́лись. Мне переда́ли, что́бы я зашёл в декана́т.",
-      "answer_zh": "有人转告我说您已经回来了。有人转告我让我去一趟系办公室。",
-      "grammar_note": "переда́ть + что（消息）vs переда́ть + что́бы（要求）。",
-      "linked_word_ids": [
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr14_04",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 154,
-      "title": "что / что́бы 扩写 Зада́ние 14.4",
-      "prompt_text": "用带 что 和 что́бы 的说明从句扩写：Ей сообщи́ли, что ___. / Ей сообщи́ли, что́бы ___.",
-      "answer_ru_stressed": "Ей сообщи́ли, что собра́ние перенесли́ на пя́тницу. Ей сообщи́ли, что́бы она́ обяза́тельно пришла́ на собра́ние.",
-      "answer_zh": "有人通知她会议改期到星期五了。有人通知她一定要来参加会议。",
-      "grammar_note": "сообщи́ть + что（通知事实）vs сообщи́ть + что́бы（通知要求）。",
-      "linked_word_ids": [
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr14_05",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 154,
-      "title": "что / что́бы 扩写 Зада́ние 14.5",
-      "prompt_text": "用带 что 和 что́бы 的说明从句扩写：Им напо́мнили, что ___. / Им напо́мнили, что́бы ___.",
-      "answer_ru_stressed": "Им напо́мнили, что за́втра контро́льная рабо́та. Им напо́мнили, что́бы они́ принесли́ словари́.",
-      "answer_zh": "提醒过他们明天有测验。提醒过他们要带词典。",
-      "grammar_note": "напо́мнить + что（事实）vs напо́мнить + что́бы（要求带好）。",
-      "linked_word_ids": [
-        "u07_napomnit_verb",
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u07_sb_gr14_06",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 154,
-      "title": "что / что́бы 扩写 Зада́ние 14.6",
-      "prompt_text": "用带 что 和 что́бы 的说明从句扩写：Его́ предупреди́ли, что ___. / Его́ предупреди́ли, что́бы ___.",
-      "answer_ru_stressed": "Его́ предупреди́ли, что по́езд отправля́ется че́рез де́сять мину́т. Его́ предупреди́ли, что́бы он не опозда́л на по́езд.",
-      "answer_zh": "提前通知过他火车十分钟后发车。警告过他别误了火车。",
-      "grammar_note": "предупреди́ть + что（预先告知情况）vs предупреди́ть + что́бы（提醒避免出错）。",
-      "linked_word_ids": [
-        "u07_predupredit_verb",
         "u07_pridatochnoe_izyasnitelnoe_phrase"
       ],
       "audio_path": null
@@ -2320,25 +3064,6 @@
       "audio_path": null
     },
     {
-      "id": "u07_sb_gr16_01",
-      "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 155,
-      "title": "语篇填空 Зада́ние 16（что / что́бы）",
-      "prompt_text": "在空白处填入连接词 что 或 что́бы：По́сле у́жина Ни́на позвони́ла мне и напо́мнила, (1) ___ у нас на за́втра биле́ты в консервато́рию. Я предупреди́л её, (2) ___ не смогу́ пойти́ на конце́рт, и попроси́л, (3) ___ она́ продала́ биле́т. Я ей объясни́л, (4) ___ мне на́до встре́тить на вокза́ле мать. Я попроси́л Ни́ну, (5) ___ она́ сказа́ла об э́том ребя́там. Она́ пообеща́ла мне, (6) ___ вы́полнит мою́ про́сьбу.",
-      "answer_ru_stressed": "По́сле у́жина Ни́на позвони́ла мне и напо́мнила, что у нас на за́втра биле́ты в консервато́рию. Я предупреди́л её, что не смогу́ пойти́ на конце́рт, и попроси́л, что́бы она́ продала́ биле́т. Я ей объясни́л, что мне на́до встре́тить на вокза́ле мать. Я попроси́л Ни́ну, что́бы она́ сказа́ла об э́том ребя́там. Она́ пообеща́ла мне, что вы́полнит мою́ про́сьбу.",
-      "answer_zh": "晚饭后妮娜给我打电话，提醒我明天我们有音乐学院的门票。我提前告诉她我去不了音乐会了，并请她把票卖掉。我向她解释说我得去火车站接妈妈。我请妮娜把这事告诉大家，她答应我会按我的请求去办。",
-      "grammar_note": "① напо́мнила, что（提醒事实）；② предупреди́л, что（提前告知情况）；③ попроси́л, что́бы（请求别人做某事）；④ объясни́л, что（解释原因）；⑤ попроси́л, что́бы（请求别人转告）；⑥ пообеща́ла, что（承诺将做某事，接将来时）。",
-      "linked_word_ids": [
-        "u07_napomnit_verb",
-        "u07_predupredit_verb",
-        "u07_poobeshchat_verb",
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
-    },
-    {
       "id": "u07_sb_gr17_01",
       "unit": 7,
       "drill_type": "sentence_builder",
@@ -2435,201 +3160,284 @@
       "audio_path": null
     },
     {
-      "id": "u07_sb_gr18_01",
+      "id": "u07_sb_txt_01",
       "unit": 7,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 155,
-      "title": "что / что́бы 填空 Зада́ние 18.1",
-      "prompt_text": "Ну́жно, ___ докла́д был гото́в к пя́тнице.",
-      "answer_ru_stressed": "Ну́жно, что́бы докла́д был гото́в к пя́тнице.",
-      "answer_zh": "报告必须在星期五前准备好。",
-      "grammar_note": "ну́жно 属于表示“应该/必须”的谓语副词，后接 что́бы。",
-      "linked_word_ids": [
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 140,
+      "title": "正文连词成句 1（主课文）",
+      "prompt_text": "А, мочь, итальянский, и́ли, французский, ведь, они, звучать, так, романтично.",
+      "answer_ru_stressed": "А мо́жет, италья́нский и́ли францу́зский, ведь они́ звуча́т так романти́чно!",
+      "answer_zh": "又或者意大利语或法语，因为它们听起来是那样富有浪漫色彩！",
+      "grammar_note": "出自第 7 课主课文正文 · 重点考点：动词命令式体的用法与说明从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_06.mp3"
     },
     {
-      "id": "u07_sb_gr18_02",
+      "id": "u07_sb_txt_02",
       "unit": 7,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 155,
-      "title": "что / что́бы 填空 Зада́ние 18.2",
-      "prompt_text": "Ви́дно, ___ все э́то по́няли.",
-      "answer_ru_stressed": "Ви́дно, что все э́то по́няли.",
-      "answer_zh": "看得出来，大家都明白了这一点。",
-      "grammar_note": "ви́дно 属于表示评价/判断的谓语副词，后接 что。",
-      "linked_word_ids": [
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 141,
+      "title": "正文连词成句 2（主课文）",
+      "prompt_text": "Кро́ме, тот, метод, помочь, вам, с, фонетика, и, исправить, акцент.",
+      "answer_ru_stressed": "Кро́ме того́, ме́тод помо́жет вам с фоне́тикой и испра́вит акце́нт.",
+      "answer_zh": "此外，这种方法还有助于你的语音并纠正口音。",
+      "grammar_note": "出自第 7 课主课文正文 · 重点考点：动词命令式体的用法与说明从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_17.mp3"
     },
     {
-      "id": "u07_sb_gr18_03",
+      "id": "u07_sb_txt_03",
       "unit": 7,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 155,
-      "title": "что / что́бы 填空 Зада́ние 18.3",
-      "prompt_text": "Необходи́мо, ___ врач прие́хал сейча́с же.",
-      "answer_ru_stressed": "Необходи́мо, что́бы врач прие́хал сейча́с же.",
-      "answer_zh": "必须让医生马上过来。",
-      "grammar_note": "необходи́мо 表“必须/必要”，后接 что́бы。",
-      "linked_word_ids": [
-        "u07_neobkhodimo_adv",
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 141,
+      "title": "正文连词成句 3（主课文）",
+      "prompt_text": "оказаться, каждый, язык, э́то, уникальный, и, увлекательный, мир.",
+      "answer_ru_stressed": "Оказа́лось, ка́ждый язы́к – э́то уника́льный и увлека́тельный мир.",
+      "answer_zh": "事实证明，每门语言都是一个独特而迷人的世界。",
+      "grammar_note": "出自第 7 课主课文正文 · 重点考点：动词命令式体的用法与说明从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_18.mp3"
     },
     {
-      "id": "u07_sb_gr18_04",
+      "id": "u07_sb_txt_04",
       "unit": 7,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 155,
-      "title": "что / что́бы 填空 Зада́ние 18.4",
-      "prompt_text": "Жела́тельно, ___ все студе́нты хорошо́ вы́учили э́ти стихи́.",
-      "answer_ru_stressed": "Жела́тельно, что́бы все студе́нты хорошо́ вы́учили э́ти стихи́.",
-      "answer_zh": "希望所有学生都能把这些诗背熟。",
-      "grammar_note": "жела́тельно 表“希望/最好”，后接 что́бы。",
-      "linked_word_ids": [
-        "u07_zhelatelno_adv",
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 140,
+      "title": "正文连词成句 4（主课文）",
+      "prompt_text": "И́ли, испанский.",
+      "answer_ru_stressed": "И́ли испа́нский. Всё-та́ки на нём говори́т бо́лее полумиллиа́рда челове́к.",
+      "answer_zh": "或者西班牙语。毕竟说西班牙语的人超过五亿。",
+      "grammar_note": "出自第 7 课主课文正文 · 重点考点：动词命令式体的用法与说明从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_05.mp3"
     },
     {
-      "id": "u07_sb_gr18_05",
+      "id": "u07_sb_txt_05",
       "unit": 7,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 155,
-      "title": "что / что́бы 填空 Зада́ние 18.5",
-      "prompt_text": "Очеви́дно, ___ ты не вы́полнил зада́ния.",
-      "answer_ru_stressed": "Очеви́дно, что ты не вы́полнил зада́ния.",
-      "answer_zh": "很明显，你没有完成作业。",
-      "grammar_note": "очеви́дно 表“显而易见”，后接 что。",
-      "linked_word_ids": [
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 140,
+      "title": "正文连词成句 5（主课文）",
+      "prompt_text": "Да, язык, бывать, разный, и, в, каждый, из, них, свой, логика.",
+      "answer_ru_stressed": "Да, языки́ быва́ют ра́зные, и в ка́ждом из них своя́ ло́гика.",
+      "answer_zh": "是的，语言各不相同，每种语言都有自己的逻辑。",
+      "grammar_note": "出自第 7 课主课文正文 · 重点考点：动词命令式体的用法与说明从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_09.mp3"
     },
     {
-      "id": "u07_sb_gr18_06",
+      "id": "u07_sb_txt_06",
       "unit": 7,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 155,
-      "title": "что / что́бы 填空 Зада́ние 18.6",
-      "prompt_text": "Ему́ ста́ло я́сно, ___ он до́лжен иска́ть друго́е реше́ние э́того вопро́са.",
-      "answer_ru_stressed": "Ему́ ста́ло я́сно, что он до́лжен иска́ть друго́е реше́ние э́того вопро́са.",
-      "answer_zh": "他明白过来，自己必须寻找解决这个问题的另一种办法。",
-      "grammar_note": "я́сно 表“清楚明白”，后接 что。",
-      "linked_word_ids": [
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 140,
+      "title": "正文连词成句 6（主课文）",
+      "prompt_text": "освоить, его, мо́жно, ведь, с, этим, язык, ежегодно, справляться, миллион, человек.",
+      "answer_ru_stressed": "Осво́ить его́ мо́жно, ведь с э́тим языко́м ежего́дно справля́ются миллио́ны люде́й.",
+      "answer_zh": "掌握它是完全可能的，因为每年都有数百万人学好这门语言。",
+      "grammar_note": "出自第 7 课主课文正文 · 重点考点：动词命令式体的用法与说明从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_12.mp3"
     },
     {
-      "id": "u07_sb_gr19_01",
+      "id": "u07_sb_txt_07",
       "unit": 7,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 156,
-      "title": "短尾形容词 + что 续句 Зада́ние 19.1",
-      "prompt_text": "续完复合句：По-ви́димому, вы не о́чень дово́льны, что ___.",
-      "answer_ru_stressed": "По-ви́димому, вы не о́чень дово́льны, что так получи́лось.",
-      "answer_zh": "看来您对事情变成这样不太满意。",
-      "grammar_note": "短尾形容词 дово́лен 后接带 что 的说明从句。",
-      "linked_word_ids": [
-        "u07_dovolnyi_adj",
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 141,
+      "title": "正文连词成句 7（主课文）",
+      "prompt_text": "Как, и, любой, живой, организм, язык, меняться, и́зо, день, в, день.",
+      "answer_ru_stressed": "Как и любо́й живо́й органи́зм, язы́к меня́ется и́зо дня в день.",
+      "answer_zh": "像任何有生命的有机体一样，语言日新月异地变化着。",
+      "grammar_note": "出自第 7 课主课文正文 · 重点考点：动词命令式体的用法与说明从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_15.mp3"
     },
     {
-      "id": "u07_sb_gr19_02",
+      "id": "u07_sb_txt_08",
       "unit": 7,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 156,
-      "title": "短尾形容词 + что 续句 Зада́ние 19.2",
-      "prompt_text": "续完复合句：Я абсолю́тно уве́рен, что ___.",
-      "answer_ru_stressed": "Я абсолю́тно уве́рен, что всё нала́дится.",
-      "answer_zh": "我绝对相信一切都会好起来的。",
-      "grammar_note": "短尾形容词 уве́рен 后接 что。",
-      "linked_word_ids": [
-        "u07_uverennyi_adj",
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 141,
+      "title": "正文连词成句 8（主课文）",
+      "prompt_text": "параллельный, увлечение, искусство, кухня, и́ли, история, страна, показать, вам, характер, язык.",
+      "answer_ru_stressed": "Паралле́льное увлече́ние иску́сством, ку́хней и́ли исто́рией страны́ пока́жет вам хара́ктер языка́.",
+      "answer_zh": "同时对一个国家的艺术、饮食或历史产生兴趣，会向你展现这门语言的性格。",
+      "grammar_note": "出自第 7 课主课文正文 · 重点考点：动词命令式体的用法与说明从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_19.mp3"
     },
     {
-      "id": "u07_sb_gr19_03",
+      "id": "u07_rz_01",
       "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 156,
-      "title": "短尾形容词 + что 续句 Зада́ние 19.3",
-      "prompt_text": "续完复合句：Ты согла́сен, что ___.",
-      "answer_ru_stressed": "Ты согла́сен, что э́тот план са́мый уда́чный?",
-      "answer_zh": "你同意这个计划是最妥当的吗？",
-      "grammar_note": "短尾形容词 согла́сен 后接 что。",
-      "linked_word_ids": [
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 141,
+      "title": "课文俄译汉 1（主课文高频考点句）",
+      "prompt_text": "Тако́й ме́тод помо́жет вам привы́кнуть к мело́дике языка́, пасси́вно вы́учить ряд слов и выраже́ний из живо́й ре́чи носи́телей.",
+      "answer_ru_stressed": "Тако́й ме́тод помо́жет вам привы́кнуть к мело́дике языка́, пасси́вно вы́учить ряд слов и выраже́ний из живо́й ре́чи носи́телей.",
+      "answer_zh": "这种方法能帮助你习惯语言的旋律感，被动地学会一系列来自母语者鲜活口语的词汇和表达。",
+      "grammar_note": "第 7 课主课文重点句 · 关注：动词命令式体的用法与说明从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_16.mp3"
     },
     {
-      "id": "u07_sb_gr19_04",
+      "id": "u07_rz_02",
       "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 156,
-      "title": "短尾形容词 + что 续句 Зада́ние 19.4",
-      "prompt_text": "续完复合句：Прости́те, э́то я винова́т, что ___.",
-      "answer_ru_stressed": "Прости́те, э́то я винова́т, что опозда́л на встре́чу.",
-      "answer_zh": "对不起，见面迟到是我的错。",
-      "grammar_note": "短尾形容词 винова́т 后接 что。",
-      "linked_word_ids": [
-        "u07_vinovatyi_adj",
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 141,
+      "title": "课文俄译汉 2（主课文高频考点句）",
+      "prompt_text": "Са́мое гла́вное – не сдава́ться. Ка́ждый мо́жет стать полигло́том, и всем э́то по си́лам. По́мните: терпе́ние и труд всё перетру́т!",
+      "answer_ru_stressed": "Са́мое гла́вное – не сдава́ться. Ка́ждый мо́жет стать полигло́том, и всем э́то по си́лам. По́мните: терпе́ние и труд всё перетру́т!",
+      "answer_zh": "最重要的是不要放弃。每个人都可以成为通晓多国语言的人，这在所有人能力范围之内。记住：只要功夫深，铁杵磨成针！",
+      "grammar_note": "第 7 课主课文重点句 · 关注：动词命令式体的用法与说明从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_21.mp3"
     },
     {
-      "id": "u07_sb_gr19_05",
+      "id": "u07_rz_03",
       "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 156,
-      "title": "短尾形容词 + что 续句 Зада́ние 19.5",
-      "prompt_text": "续完复合句：Они́ бу́дут ра́ды, что ___.",
-      "answer_ru_stressed": "Они́ бу́дут ра́ды, что мы прие́хали во́время.",
-      "answer_zh": "他们会很高兴我们准时到了。",
-      "grammar_note": "短尾形容词 рад/ра́ды 后接 что。",
-      "linked_word_ids": [
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 140,
+      "title": "课文俄译汉 3（主课文高频考点句）",
+      "prompt_text": "Тем не ме́нее, в ми́ре есть и мно́го други́х интере́сных языко́в. Гора́здо лу́чше, когда́ лю́ди мо́гут изуча́ть ра́зные иностра́нные языки́.",
+      "answer_ru_stressed": "Тем не ме́нее, в ми́ре есть и мно́го други́х интере́сных языко́в. Гора́здо лу́чше, когда́ лю́ди мо́гут изуча́ть ра́зные иностра́нные языки́.",
+      "answer_zh": "尽管如此，世界上还有许多其他有趣的语言。如果人们能够学习不同的外语，那就更好了。",
+      "grammar_note": "第 7 课主课文重点句 · 关注：动词命令式体的用法与说明从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_03.mp3"
     },
     {
-      "id": "u07_sb_gr19_06",
+      "id": "u07_rz_04",
       "unit": 7,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 156,
-      "title": "短尾形容词 + что 续句 Зада́ние 19.6",
-      "prompt_text": "续完复合句：Все бы́ли сча́стливы, что ___.",
-      "answer_ru_stressed": "Все бы́ли сча́стливы, что конце́рт прошёл с больши́м успе́хом.",
-      "answer_zh": "大家都很高兴音乐会取得了巨大成功。",
-      "grammar_note": "短尾形容词 сча́стлив/сча́стливы 后接 что。",
-      "linked_word_ids": [
-        "u07_pridatochnoe_izyasnitelnoe_phrase"
-      ],
-      "audio_path": null
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 141,
+      "title": "课文俄译汉 4（主课文高频考点句）",
+      "prompt_text": "Та́кже рекоменду́ется учи́ть наизу́сть диало́ги и стихи́, они́ помо́гут нам запо́мнить уже́ гото́вые фра́зы, а не стро́ить их пото́м с нуля́.",
+      "answer_ru_stressed": "Та́кже рекоменду́ется учи́ть наизу́сть диало́ги и стихи́, они́ помо́гут нам запо́мнить уже́ гото́вые фра́зы, а не стро́ить их пото́м с нуля́.",
+      "answer_zh": "同样建议背诵对话和诗歌，它们能帮我们记住现成的短语，而不必之后从零开始生造。",
+      "grammar_note": "第 7 课主课文重点句 · 关注：动词命令式体的用法与说明从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_14.mp3"
+    },
+    {
+      "id": "u07_rz_05",
+      "unit": 7,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 140,
+      "title": "课文俄译汉 5（主课文高频考点句）",
+      "prompt_text": "Как мо́жно учи́ть францу́зский и англи́йский одновре́менно? А вдруг возни́кнет пу́таница, ка́ша в голове́, тогда́ и пе́рвый язы́к забу́дется!",
+      "answer_ru_stressed": "Как мо́жно учи́ть францу́зский и англи́йский одновре́менно? А вдруг возни́кнет пу́таница, ка́ша в голове́, тогда́ и пе́рвый язы́к забу́дется!",
+      "answer_zh": "怎么可能同时学法语和英语呢？万一产生混乱、脑子里乱成一锅粥，到头来连第一门语言也会忘掉！",
+      "grammar_note": "第 7 课主课文重点句 · 关注：动词命令式体的用法与说明从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_08.mp3"
+    },
+    {
+      "id": "u07_rz_06",
+      "unit": 7,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 140,
+      "title": "课文俄译汉 6（主课文高频考点句）",
+      "prompt_text": "Не́которые изуча́ют англи́йский язы́к, так как э́то междунаро́дный язы́к комме́рции, путеше́ствий, медици́ны, совреме́нных техноло́гий и нау́ки.",
+      "answer_ru_stressed": "Не́которые изуча́ют англи́йский язы́к, так как э́то междунаро́дный язы́к комме́рции, путеше́ствий, медици́ны, совреме́нных техноло́гий и нау́ки.",
+      "answer_zh": "有些人学习英语，因为它是商业、旅行、医学、现代科技与科学的国际语言。",
+      "grammar_note": "第 7 课主课文重点句 · 关注：动词命令式体的用法与说明从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_02.mp3"
+    },
+    {
+      "id": "u07_rz_07",
+      "unit": 7,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 141,
+      "title": "课文俄译汉 7（主课文高频考点句）",
+      "prompt_text": "В изуче́нии любо́го языка́, а уже́ тем бо́лее не́скольких сра́зу, гла́вное – терпе́ние. На́до поня́ть, что э́то проце́сс дли́тельный и нелёгкий.",
+      "answer_ru_stressed": "В изуче́нии любо́го языка́, а уже́ тем бо́лее не́скольких сра́зу, гла́вное – терпе́ние. На́до поня́ть, что э́то проце́сс дли́тельный и нелёгкий.",
+      "answer_zh": "在学习任何语言、尤其是同时学几门语言时，最重要的是耐心。必须明白这是一个漫长且不容易的过程。",
+      "grammar_note": "第 7 课主课文重点句 · 关注：动词命令式体的用法与说明从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_20.mp3"
+    },
+    {
+      "id": "u07_rz_08",
+      "unit": 7,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 140,
+      "title": "课文俄译汉 8（主课文高频考点句）",
+      "prompt_text": "Осво́ить его́ мо́жно, ведь с э́тим языко́м ежего́дно справля́ются миллио́ны люде́й.",
+      "answer_ru_stressed": "Осво́ить его́ мо́жно, ведь с э́тим языко́м ежего́дно справля́ются миллио́ны люде́й.",
+      "answer_zh": "掌握它是完全可能的，因为每年都有数百万人学好这门语言。",
+      "grammar_note": "第 7 课主课文重点句 · 关注：动词命令式体的用法与说明从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_12.mp3"
+    },
+    {
+      "id": "u07_rz_09",
+      "unit": 7,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 140,
+      "title": "课文俄译汉 9（主课文高频考点句）",
+      "prompt_text": "А мо́жет, италья́нский и́ли францу́зский, ведь они́ звуча́т так романти́чно!",
+      "answer_ru_stressed": "А мо́жет, италья́нский и́ли францу́зский, ведь они́ звуча́т так романти́чно!",
+      "answer_zh": "又或者意大利语或法语，因为它们听起来是那样富有浪漫色彩！",
+      "grammar_note": "第 7 课主课文重点句 · 关注：动词命令式体的用法与说明从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_06.mp3"
+    },
+    {
+      "id": "u07_rz_10",
+      "unit": 7,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 140,
+      "title": "课文俄译汉 10（主课文高频考点句）",
+      "prompt_text": "И́ли испа́нский. Всё-та́ки на нём говори́т бо́лее полумиллиа́рда челове́к.",
+      "answer_ru_stressed": "И́ли испа́нский. Всё-та́ки на нём говори́т бо́лее полумиллиа́рда челове́к.",
+      "answer_zh": "或者西班牙语。毕竟说西班牙语的人超过五亿。",
+      "grammar_note": "第 7 课主课文重点句 · 关注：动词命令式体的用法与说明从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_05.mp3"
+    },
+    {
+      "id": "u07_rz_11",
+      "unit": 7,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 140,
+      "title": "课文俄译汉 11（主课文高频考点句）",
+      "prompt_text": "Языка́ми ну́жно занима́ться ежедне́вно. Ну́жно ка́ждый день повторя́ть пра́вила и учи́ть слова́, смотре́ть что́-то на изуча́емом языке́ и́ли слу́шать на нём пе́сни, чита́ть.",
+      "answer_ru_stressed": "Языка́ми ну́жно занима́ться ежедне́вно. Ну́жно ка́ждый день повторя́ть пра́вила и учи́ть слова́, смотре́ть что́-то на изуча́емом языке́ и́ли слу́шать на нём пе́сни, чита́ть.",
+      "answer_zh": "语言必须每天学习。要每天复习规则和背单词，用所学语言看点东西，或者听歌、阅读。",
+      "grammar_note": "第 7 课主课文重点句 · 关注：动词命令式体的用法与说明从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_13.mp3"
+    },
+    {
+      "id": "u07_rz_12",
+      "unit": 7,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 141,
+      "title": "课文俄译汉 12（主课文高频考点句）",
+      "prompt_text": "Кро́ме того́, ме́тод помо́жет вам с фоне́тикой и испра́вит акце́нт.",
+      "answer_ru_stressed": "Кро́ме того́, ме́тод помо́жет вам с фоне́тикой и испра́вит акце́нт.",
+      "answer_zh": "此外，这种方法还有助于你的语音并纠正口音。",
+      "grammar_note": "第 7 课主课文重点句 · 关注：动词命令式体的用法与说明从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u07_t1_17.mp3"
     },
     {
       "id": "u07_tr_lex_01",

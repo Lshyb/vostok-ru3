@@ -6,6 +6,7 @@ import com.vostok.ru3.core.audio.lessonAudioUri
 import com.vostok.ru3.core.quiz.Category
 import com.vostok.ru3.core.quiz.QuizEngine
 import com.vostok.ru3.core.questions
+import com.vostok.ru3.ui.ExamDrillType
 import com.vostok.ru3.ui.GrammarCategory
 import java.io.File
 import kotlin.random.Random
@@ -93,9 +94,21 @@ class VocabularyReaderTest {
                 assertTrue(unitWords.isNotEmpty())
             }
             assertEquals(24, reader.grammarGuides(null).size)
-            assertEquals(1363, reader.examDrills(null).size)
-            assertTrue(allUnits.flatMap { reader.unit(it.number) }.any { it.relations.isNotEmpty() })
-            for (drill in reader.examDrills(null)) {
+            val allDrills = reader.examDrills(null)
+            assertEquals(2076, allDrills.size)
+            val drillsByUnitAndType = allDrills.groupBy { it.unit to it.drillType }
+            for (u in 1..12) {
+                for (type in ExamDrillType.entries) {
+                    assertTrue(
+                        "Unit $u missing ${type.dbValue}",
+                        drillsByUnitAndType[u to type.dbValue].orEmpty().isNotEmpty()
+                    )
+                }
+            }
+            val loadedUnitsWords = allUnits.flatMap { reader.unit(it.number) }
+            assertEquals(433, loadedUnitsWords.sumOf { it.phrases.size })
+            assertTrue(loadedUnitsWords.any { it.relations.isNotEmpty() })
+            for (drill in allDrills) {
                 drill.audioPath?.let { assertNotNull(drill.id, lessonAudioUri(it)) }
             }
             val words = reader.unit(1)

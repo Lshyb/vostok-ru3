@@ -39,7 +39,7 @@
       "properties": {
         "id": {
           "type": "string",
-          "pattern": "^u[0-9]{2}_(dd|sb|tr)_[a-z0-9_]+$"
+          "pattern": "^u[0-9]{2}_(pt|fb|dd|sm|sb|rz|tr)_[a-z0-9_]+$"
         },
         "unit": {
           "type": "integer",
@@ -48,11 +48,11 @@
         },
         "drill_type": {
           "type": "string",
-          "enum": ["word_deep_dive", "sentence_builder", "zh_to_ru"]
+          "enum": ["phrase_translation", "fill_blank", "sentence_making", "sentence_builder", "ru_to_zh", "zh_to_ru"]
         },
         "section": {
           "type": "string",
-          "enum": ["lexics", "grammar"]
+          "enum": ["lexics", "grammar", "text"]
         },
         "page_num": {
           "type": ["integer", "null"],

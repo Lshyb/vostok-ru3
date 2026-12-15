@@ -40,6 +40,9 @@ def audio_jobs(lessons, drill_batches=None):
                 jobs[units.audio_path(kind, item)] = (tts_text(raw_text), voice)
     for batch in drill_batches or []:
         for drill in batch["drills"]:
+            explicit = drill.get("audio_path")
+            if explicit and explicit.startswith(("audio/phrases/", "audio/examples/")):
+                continue
             jobs[drills_mod.drill_audio_path(drill)] = (
                 tts_text(drill["answer_ru_stressed"]),
                 voices["word_voice"],

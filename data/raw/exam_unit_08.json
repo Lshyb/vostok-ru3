@@ -2,9 +2,761 @@
   "unit_number": 8,
   "drills": [
     {
+      "id": "u08_pt_001",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 1（对话 · 课件第38页）",
+      "prompt_text": "无聊乏味的连续剧",
+      "answer_ru_stressed": "бана́льные сериа́лы",
+      "answer_zh": "无聊乏味的连续剧",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u08_serial_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_001.mp3"
+    },
+    {
+      "id": "u08_pt_002",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 2（对话 · 课件第38页）",
+      "prompt_text": "经典作品影视化",
+      "answer_ru_stressed": "экраниза́ция класси́ческого произведе́ния",
+      "answer_zh": "经典作品影视化",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u08_ekranizatsiya_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_002.mp3"
+    },
+    {
+      "id": "u08_pt_003",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 3（对话 · 课件第38页）",
+      "prompt_text": "依靠……生活/生存",
+      "answer_ru_stressed": "жить за счёт (чего́)",
+      "answer_zh": "依靠……生活/生存",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u08_za_schyot_phrase"
+      ],
+      "audio_path": "audio/phrases/u08_ap_003.mp3"
+    },
+    {
+      "id": "u08_pt_004",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 4（对话 · 课件第38页）",
+      "prompt_text": "科普和国情杂志",
+      "answer_ru_stressed": "нау́чно-популя́рный и странове́дческий журна́л",
+      "answer_zh": "科普和国情杂志",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u08_stranovedcheskii_adj"
+      ],
+      "audio_path": "audio/phrases/u08_ap_004.mp3"
+    },
+    {
+      "id": "u08_pt_005",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 5（对话 · 课件第38页）",
+      "prompt_text": "对历史事件有独特见解的文章",
+      "answer_ru_stressed": "статьи́ с оригина́льным взгля́дом на истори́ческие собы́тия",
+      "answer_zh": "对历史事件有独特见解的文章",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u08_statya_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_005.mp3"
+    },
+    {
+      "id": "u08_pt_006",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 6（对话 · 课件第38页）",
+      "prompt_text": "电子版杂志",
+      "answer_ru_stressed": "электро́нной ве́рсии журна́ла",
+      "answer_zh": "电子版杂志",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u08_versiya_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_006.mp3"
+    },
+    {
+      "id": "u08_pt_007",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 7（对话 · 课件第38页）",
+      "prompt_text": "将应用下载到手机上",
+      "answer_ru_stressed": "скача́ть на моби́льник приложе́ние",
+      "answer_zh": "将应用下载到手机上",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u08_skachat_verb"
+      ],
+      "audio_path": "audio/phrases/u08_ap_007.mp3"
+    },
+    {
+      "id": "u08_pt_008",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 8（对话 · 课件第38页）",
+      "prompt_text": "根据自己的喜好定制主页",
+      "answer_ru_stressed": "составля́ть гла́вную страни́цу по свои́м предпочте́ниям",
+      "answer_zh": "根据自己的喜好定制主页",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u08_stranitsa_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_008.mp3"
+    },
+    {
+      "id": "u08_pt_009",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 9（对话 · 课件第38页）",
+      "prompt_text": "在任何时间和地点",
+      "answer_ru_stressed": "в любо́е вре́мя и в любо́м ме́сте",
+      "answer_zh": "在任何时间和地点",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u08_v_obshchikh_chertakh_phrase"
+      ],
+      "audio_path": "audio/phrases/u08_ap_009.mp3"
+    },
+    {
+      "id": "u08_pt_010",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 10（课文 · 课件第75页）",
+      "prompt_text": "总体来说",
+      "answer_ru_stressed": "в о́бщих черта́х",
+      "answer_zh": "总体来说",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_v_obshchikh_chertakh_phrase"
+      ],
+      "audio_path": "audio/phrases/u08_ap_010.mp3"
+    },
+    {
+      "id": "u08_pt_011",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 11（课文 · 课件第75页）",
+      "prompt_text": "印刷品，出版物",
+      "answer_ru_stressed": "печа́тная проду́кция",
+      "answer_zh": "印刷品，出版物",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_produktsiya_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_011.mp3"
+    },
+    {
+      "id": "u08_pt_012",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 12（课文 · 课件第75页）",
+      "prompt_text": "广义（宽泛）的概念",
+      "answer_ru_stressed": "обши́рное поня́тие",
+      "answer_zh": "广义（宽泛）的概念",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_obshirnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u08_ap_012.mp3"
+    },
+    {
+      "id": "u08_pt_013",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 13（课文 · 课件第75页）",
+      "prompt_text": "传播媒体",
+      "answer_ru_stressed": "сре́дства коммуника́ции",
+      "answer_zh": "传播媒体",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_sredstvo_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_013.mp3"
+    },
+    {
+      "id": "u08_pt_014",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 14（课文 · 课件第75页）",
+      "prompt_text": "信息传播方式",
+      "answer_ru_stressed": "спо́собы переда́чи информа́ции",
+      "answer_zh": "信息传播方式",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_sposob_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_014.mp3"
+    },
+    {
+      "id": "u08_pt_015",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 15（课文 · 课件第75页）",
+      "prompt_text": "信息来源",
+      "answer_ru_stressed": "исто́чник информа́ции",
+      "answer_zh": "信息来源",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_istochnik_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_015.mp3"
+    },
+    {
+      "id": "u08_pt_016",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 16（课文 · 课件第75页）",
+      "prompt_text": "订报纸",
+      "answer_ru_stressed": "выпи́сывать газе́ту",
+      "answer_zh": "订报纸",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_vypisyvat_verb"
+      ],
+      "audio_path": "audio/phrases/u08_ap_016.mp3"
+    },
+    {
+      "id": "u08_pt_017",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 17（课文 · 课件第75页）",
+      "prompt_text": "承担娱乐功能",
+      "answer_ru_stressed": "выполня́ть развлека́тельную фу́нкцию",
+      "answer_zh": "承担娱乐功能",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_vypolnyat_verb"
+      ],
+      "audio_path": "audio/phrases/u08_ap_017.mp3"
+    },
+    {
+      "id": "u08_pt_018",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 18（课文 · 课件第75页）",
+      "prompt_text": "认知功能",
+      "answer_ru_stressed": "познава́тельная фу́нкция",
+      "answer_zh": "认知功能",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_funktsiya_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_018.mp3"
+    },
+    {
+      "id": "u08_pt_019",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 19（课文 · 课件第75页）",
+      "prompt_text": "分发广告传单",
+      "answer_ru_stressed": "раздава́ть рекла́мные листо́вки",
+      "answer_zh": "分发广告传单",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_razdavat_verb"
+      ],
+      "audio_path": "audio/phrases/u08_ap_019.mp3"
+    },
+    {
+      "id": "u08_pt_020",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 20（课文 · 课件第76页）",
+      "prompt_text": "获得报酬",
+      "answer_ru_stressed": "получи́ть зарпла́ту",
+      "answer_zh": "获得报酬",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_zarplata_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_020.mp3"
+    },
+    {
+      "id": "u08_pt_021",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 21（课文 · 课件第76页）",
+      "prompt_text": "高速互联网",
+      "answer_ru_stressed": "высокоскоростно́й интерне́т",
+      "answer_zh": "高速互联网",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_internet_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_021.mp3"
+    },
+    {
+      "id": "u08_pt_022",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 22（课文 · 课件第76页）",
+      "prompt_text": "使（某人）感兴趣的信息",
+      "answer_ru_stressed": "интересу́ющая кого́ информа́ция",
+      "answer_zh": "使（某人）感兴趣的信息",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_media_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_022.mp3"
+    },
+    {
+      "id": "u08_pt_023",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 23（课文 · 课件第76页）",
+      "prompt_text": "观点",
+      "answer_ru_stressed": "то́чка зре́ния",
+      "answer_zh": "观点",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_tochka_zreniya_phrase"
+      ],
+      "audio_path": "audio/phrases/u08_ap_023.mp3"
+    },
+    {
+      "id": "u08_pt_024",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 24（课文 · 课件第76页）",
+      "prompt_text": "准备功课；备课",
+      "answer_ru_stressed": "подгото́вка к уро́кам",
+      "answer_zh": "准备功课；备课",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_podgotovka_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_024.mp3"
+    },
+    {
+      "id": "u08_pt_025",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 25（课文 · 课件第76页）",
+      "prompt_text": "进入（接入）互联网",
+      "answer_ru_stressed": "до́ступ к интерне́ту",
+      "answer_zh": "进入（接入）互联网",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_dostup_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_025.mp3"
+    },
+    {
+      "id": "u08_pt_026",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 26（课文 · 课件第76页）",
+      "prompt_text": "自主选择",
+      "answer_ru_stressed": "сде́лать самостоя́тельный вы́бор",
+      "answer_zh": "自主选择",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_banalnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u08_ap_026.mp3"
+    },
+    {
+      "id": "u08_pt_027",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 27（课文 · 课件第76页）",
+      "prompt_text": "睡前",
+      "answer_ru_stressed": "пе́ред сном",
+      "answer_zh": "睡前",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_son_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_027.mp3"
+    },
+    {
+      "id": "u08_pt_028",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 28（课文 · 课件第76页）",
+      "prompt_text": "做自己的主人",
+      "answer_ru_stressed": "сама́ себе́ хозя́йка",
+      "answer_zh": "做自己的主人",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_klassicheskii_adj"
+      ],
+      "audio_path": "audio/phrases/u08_ap_028.mp3"
+    },
+    {
+      "id": "u08_pt_029",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 29（课文 · 课件第77页）",
+      "prompt_text": "全球互联网，万维网",
+      "answer_ru_stressed": "всеми́рная паути́на",
+      "answer_zh": "全球互联网，万维网",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_pautina_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_029.mp3"
+    },
+    {
+      "id": "u08_pt_030",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 30（课文 · 课件第77页）",
+      "prompt_text": "占据大量的时间",
+      "answer_ru_stressed": "забира́ть ма́ссу вре́мени",
+      "answer_zh": "占据大量的时间",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_proizvedenie_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_030.mp3"
+    },
+    {
+      "id": "u08_pt_031",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 31（课文 · 课件第77页）",
+      "prompt_text": "（在哪方面）花费大量时间",
+      "answer_ru_stressed": "тра́тить у́йму вре́мени на что",
+      "answer_zh": "（在哪方面）花费大量时间",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_tratit_verb"
+      ],
+      "audio_path": "audio/phrases/u08_ap_031.mp3"
+    },
+    {
+      "id": "u08_pt_032",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 32（课文 · 课件第77页）",
+      "prompt_text": "因此，由此可见",
+      "answer_ru_stressed": "таки́м о́бразом",
+      "answer_zh": "因此，由此可见",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_nadoest_verb"
+      ],
+      "audio_path": "audio/phrases/u08_ap_032.mp3"
+    },
+    {
+      "id": "u08_pt_033",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 33（课文 · 课件第77页）",
+      "prompt_text": "扮演着非常重要的角色",
+      "answer_ru_stressed": "игра́ть о́чень ва́жную роль",
+      "answer_zh": "扮演着非常重要的角色",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_nadoedat_verb"
+      ],
+      "audio_path": "audio/phrases/u08_ap_033.mp3"
+    },
+    {
+      "id": "u08_pt_034",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 34（课文 · 课件第77页）",
+      "prompt_text": "日常生活",
+      "answer_ru_stressed": "повседне́вная жи́знь",
+      "answer_zh": "日常生活",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_beskonechnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u08_ap_034.mp3"
+    },
+    {
+      "id": "u08_pt_035",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 35（课文 · 课件第77页）",
+      "prompt_text": "对……产生影响",
+      "answer_ru_stressed": "ока́зывать влия́ние на что",
+      "answer_zh": "对……产生影响",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_vliyanie_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_035.mp3"
+    },
+    {
+      "id": "u08_pt_036",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 36（课文 · 课件第77页）",
+      "prompt_text": "改变自己对……的看法（观点）",
+      "answer_ru_stressed": "измени́ть свои́ взгля́ды на что",
+      "answer_zh": "改变自己对……的看法（观点）",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_izmenit_verb"
+      ],
+      "audio_path": "audio/phrases/u08_ap_036.mp3"
+    },
+    {
+      "id": "u08_pt_037",
+      "unit": 8,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 37（课文 · 课件第77页）",
+      "prompt_text": "对……一无所知",
+      "answer_ru_stressed": "остава́ться в по́лном неве́дении о чём",
+      "answer_zh": "对……一无所知",
+      "grammar_note": "出自第 8 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u08_nevedenie_noun"
+      ],
+      "audio_path": "audio/phrases/u08_ap_037.mp3"
+    },
+    {
+      "id": "u08_dd_gr_nelzya_01",
+      "unit": 8,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 176,
+      "title": "谓语副词 нельзя́ 体对比 8.1（выходи́ть – вы́йти）",
+      "prompt_text": "Зада́ние 8.1：请填入 выходи́ть 或 вы́йти 并说明原因：\n1) В таку́ю холо́дную пого́ду нельзя́ _____ на у́лицу, мо́жно простуди́ться.\n2) Из до́ма нельзя́ _____, дверь не открыва́ется.",
+      "answer_ru_stressed": "1) В таку́ю холо́дную пого́ду нельзя́ выходи́ть на у́лицу, мо́жно простуди́ться. 2) Из до́ма нельзя́ вы́йти, дверь не открыва́ется.",
+      "answer_zh": "1）这么冷的天气不应该出门，会着凉的。2）出不了门了，门打不开。",
+      "grammar_note": "① нельзя́ + 未完成体 выходи́ть 表示“不应该、不准”（= не на́до, не сле́дует）；② нельзя́ + 完成体 вы́йти 表示“不可能”（= невозмо́жно），因客观条件“门打不开”导致无法出门。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u08_dd_gr_nelzya_02",
+      "unit": 8,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 176,
+      "title": "谓语副词 нельзя́ 体对比 8.2（говори́ть – сказа́ть）",
+      "prompt_text": "Зада́ние 8.2：请填入 говори́ть 或 сказа́ть 并说明原因：\n1) В ко́мнате нельзя́ _____ гро́мко, за стено́й спит ребёнок.\n2) Когда́ он вернётся, то́чно _____ нельзя́.",
+      "answer_ru_stressed": "1) В ко́мнате нельзя́ говори́ть гро́мко, за стено́й спит ребёнок. 2) Когда́ он вернётся, то́чно сказа́ть нельзя́.",
+      "answer_zh": "1）房间里不能大声说话，墙那边孩子在睡觉。2）他什么时候回来，没法确切地说出来。",
+      "grammar_note": "① нельзя́ говори́ть（不应该大声说话，禁止/劝阻）；② нельзя́ сказа́ть（无法确定地说出，表示不可能）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u08_dd_gr_nelzya_03",
+      "unit": 8,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 176,
+      "title": "谓语副词 нельзя́ 体对比 8.3（оце́нивать – оцени́ть）",
+      "prompt_text": "Зада́ние 8.3：请填入 оце́нивать 或 оцени́ть 并说明原因：\n1) Нельзя́ безоши́бочно _____ возмо́жности челове́ка по́сле пе́рвой с ним встре́чи.\n2) Нельзя́ _____ челове́ка по его́ слова́м, сле́дует прове́рить его́ в де́ле.",
+      "answer_ru_stressed": "1) Нельзя́ безоши́бочно оцени́ть возмо́жности челове́ка по́сле пе́рвой с ним встре́чи. 2) Нельзя́ оце́нивать челове́ка по его́ слова́м, сле́дует прове́рить его́ в де́ле.",
+      "answer_zh": "1）仅凭第一次见面不可能毫无差错地评估一个人的能力。2）不能凭一个人的言语来评判他，应当在实践中检验他。",
+      "grammar_note": "① 第1句强调初次见面“无法做到”准确评估（невозмо́жно -> 完成体 оцени́ть）；② 第2句表示原则上“不应该”以言取人（не сле́дует -> 未完成体 оце́нивать）。",
+      "linked_word_ids": [
+        "u08_vozmozhnost_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u08_dd_gr_nelzya_04",
+      "unit": 8,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 176,
+      "title": "谓语副词 нельзя́ 体对比 8.4（е́хать – прое́хать）",
+      "prompt_text": "Зада́ние 8.4：请填入 е́хать 或 прое́хать 并说明原因：\n1) Нельзя́ _____ по э́той доро́ге, она́ размы́та дождём.\n2) Нельзя́ _____ на кра́сный свет, лу́чше подожда́ть зелёного.",
+      "answer_ru_stressed": "1) Нельзя́ прое́хать по э́той доро́ге, она́ размы́та дождём. 2) Нельзя́ е́хать на кра́сный свет, лу́чше подожда́ть зелёного.",
+      "answer_zh": "1）这条路没法通行了，路被雨水冲毁了。2）红灯时不能行驶，最好等绿灯。",
+      "grammar_note": "① 路被冲毁导致“无法通过”（невозмо́жно -> 完成体 прое́хать）；② 红灯禁止通行“不准开”（не сле́дует -> 未完成体 е́хать）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u08_dd_gr_nelzya_05",
+      "unit": 8,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 176,
+      "title": "谓语副词 нельзя́ 体对比 8.5（обижа́ть – оби́деть）",
+      "prompt_text": "Зада́ние 8.5：请填入 обижа́ть 或 оби́деть 并说明原因：\n1) Нельзя́ его́ _____, он слу́шает то́лько себя́ и на мне́ние други́х люде́й не обраща́ет внима́ния.\n2) Челове́ка без причи́ны _____ нельзя́.",
+      "answer_ru_stressed": "1) Нельзя́ его́ оби́деть, он слу́шает то́лько себя́ и на мне́ние други́х люде́й не обраща́ет внима́ния. 2) Челове́ка без причи́ны обижа́ть нельзя́.",
+      "answer_zh": "1）他根本不会往心里去（伤害不到他），他只听自己的，不在乎别人的意见。2）不能无缘无故伤害人。",
+      "grammar_note": "① 第1句意为“不可能刺伤/冒犯到他”，因他只顾自己（невозмо́жно -> 完成体 оби́деть）；② 第2句为道德规范“不应该伤害人”（не сле́дует -> 未完成体 обижа́ть）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u08_sb_gr15_01",
+      "unit": 8,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 179,
+      "title": "形容词短尾否定应答 15.1（те́сный）",
+      "prompt_text": "Зада́ние 15.1：– Ты берёшь э́ти ту́фли? (те́сный) – Нет, _____.",
+      "answer_ru_stressed": "Нет, они́ мне тесны́.",
+      "answer_zh": "不，这双鞋我穿着太紧了。",
+      "grammar_note": "ту́фли 为复数，用复数短尾 тесны́ + 第三格 мне。",
+      "linked_word_ids": [
+        "u08_tesnyi_adj"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u08_sb_gr15_02",
+      "unit": 8,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 179,
+      "title": "形容词短尾否定应答 15.2（у́зкий）",
+      "prompt_text": "Зада́ние 15.2：– Э́та ю́бка тебе́ как раз? (у́зкий) – Нет, _____.",
+      "answer_ru_stressed": "Нет, она́ мне узка́.",
+      "answer_zh": "不，这条裙子我穿着太窄了。",
+      "grammar_note": "ю́бка 为阴性，用阴性短尾 узка́ + 第三格 мне。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u08_sb_gr15_03",
+      "unit": 8,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 180,
+      "title": "形容词短尾否定应答 15.3（коро́ткий）",
+      "prompt_text": "Зада́ние 15.3：– Ты не хо́чешь купи́ть э́ту блу́зку? (коро́ткий) – Нет, _____.",
+      "answer_ru_stressed": "Нет, она́ мне коротка́.",
+      "answer_zh": "不，这件女衬衫对我来说太短了。",
+      "grammar_note": "блу́зка 为阴性，用阴性短尾 коротка́ + 第三格 мне。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u08_sb_gr15_04",
+      "unit": 8,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 180,
+      "title": "形容词短尾否定应答 15.4（дли́нный）",
+      "prompt_text": "Зада́ние 15.4：– Э́то пла́тье тебе́ о́чень идёт, бери́. (дли́нный) – Нет, _____.",
+      "answer_ru_stressed": "Нет, оно́ мне длинно́.",
+      "answer_zh": "不，这件连衣裙对我来说太长了。",
+      "grammar_note": "пла́тье 为中性，用中性短尾 длинно́ + 第三格 мне。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u08_sb_gr15_05",
+      "unit": 8,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 180,
+      "title": "形容词短尾否定应答 15.5（ма́ленький）",
+      "prompt_text": "Зада́ние 15.5：– Бери́ э́тот костю́м, он, по-мо́ему, тебе́ подхо́дит. (ма́ленький) – Нет, _____.",
+      "answer_ru_stressed": "Нет, он мне мал.",
+      "answer_zh": "不，这套西装对我来说太小了。",
+      "grammar_note": "костю́м 为阳性，ма́ленький 短尾用 мал + 第三格 мне。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u08_sb_gr15_06",
+      "unit": 8,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 180,
+      "title": "形容词短尾否定应答 15.6（широ́кий）",
+      "prompt_text": "Зада́ние 15.6：– Э́тот фасо́н сейча́с в мо́де, сове́тую тебе́ купи́ть э́то пальто́. (широ́кий) – Нет, _____.",
+      "answer_ru_stressed": "Нет, оно́ мне широко́.",
+      "answer_zh": "不，这件大衣对我来说太肥大了。",
+      "grammar_note": "пальто́ 为中性不变名词，用中性短尾 широко́ + 第三格 мне。",
+      "linked_word_ids": [
+        "u08_fason_noun"
+      ],
+      "audio_path": null
+    },
+    {
       "id": "u08_dd_izdat_opublikovat_00",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 161,
       "title": "近义动词辨析：изда́ть 与 опубликова́ть",
@@ -23,7 +775,7 @@
     {
       "id": "u08_dd_vypisyvat_s1_01",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 167,
       "title": "多义词精讲：выпи́сывать – вы́писать（义项1：摘录，摘抄）例句 1",
@@ -40,7 +792,7 @@
     {
       "id": "u08_dd_vypisyvat_s1_02",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 167,
       "title": "多义词精讲：выпи́сывать – вы́писать（义项1：摘录，摘抄）例句 2",
@@ -57,7 +809,7 @@
     {
       "id": "u08_dd_vypisyvat_s2_01",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 167,
       "title": "多义词精讲：выпи́сывать – вы́писать（义项2：开具）例句 1",
@@ -74,7 +826,7 @@
     {
       "id": "u08_dd_vypisyvat_s2_02",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 167,
       "title": "多义词精讲：выпи́сывать – вы́писать（义项2：开具）例句 2",
@@ -91,7 +843,7 @@
     {
       "id": "u08_dd_vypisyvat_s3_01",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 167,
       "title": "多义词精讲：выпи́сывать – вы́писать（义项3：订阅，订购）例句 1",
@@ -108,7 +860,7 @@
     {
       "id": "u08_dd_vypisyvat_s3_02",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 167,
       "title": "多义词精讲：выпи́сывать – вы́писать（义项3：订阅，订购）例句 2",
@@ -125,7 +877,7 @@
     {
       "id": "u08_dd_vypisyvat_s4_01",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 167,
       "title": "多义词精讲：выпи́сывать – вы́писать（义项4：注销，除名；使出院）例句 1",
@@ -142,7 +894,7 @@
     {
       "id": "u08_dd_vypisyvat_s4_02",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 167,
       "title": "多义词精讲：выпи́сывать – вы́писать（义项4：使出院；注销）例句 2",
@@ -159,7 +911,7 @@
     {
       "id": "u08_dd_soedinyat_s1_01",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 167,
       "title": "多义词精讲：соединя́ть – соедини́ть（义项1：连接，结合）例句 1",
@@ -176,7 +928,7 @@
     {
       "id": "u08_dd_soedinyat_s1_02",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 167,
       "title": "多义词精讲：соединя́ть – соедини́ть（义项1：连接，结合）例句 2",
@@ -193,7 +945,7 @@
     {
       "id": "u08_dd_soedinyat_s2_01",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 167,
       "title": "多义词精讲：соединя́ть – соедини́ть（义项2：沟通，联络）例句 1",
@@ -210,7 +962,7 @@
     {
       "id": "u08_dd_soedinyat_s2_02",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 167,
       "title": "多义词精讲：соединя́ть – соедини́ть（义项2：沟通，连通）例句 2",
@@ -227,7 +979,7 @@
     {
       "id": "u08_dd_soedinyat_s3_01",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 167,
       "title": "多义词精讲：соединя́ть – соедини́ть（义项3：集结，集聚）例句 1",
@@ -244,7 +996,7 @@
     {
       "id": "u08_dd_soedinyat_s3_02",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 167,
       "title": "多义词精讲：соединя́ть – соедини́ть（义项3：集聚，聚集）例句 2",
@@ -259,81 +1011,9 @@
       "audio_path": null
     },
     {
-      "id": "u08_dd_gr_nelzya_01",
-      "unit": 8,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 176,
-      "title": "谓语副词 нельзя́ 体对比 8.1（выходи́ть – вы́йти）",
-      "prompt_text": "Зада́ние 8.1：请填入 выходи́ть 或 вы́йти 并说明原因：\n1) В таку́ю холо́дную пого́ду нельзя́ _____ на у́лицу, мо́жно простуди́ться.\n2) Из до́ма нельзя́ _____, дверь не открыва́ется.",
-      "answer_ru_stressed": "1) В таку́ю холо́дную пого́ду нельзя́ выходи́ть на у́лицу, мо́жно простуди́ться. 2) Из до́ма нельзя́ вы́йти, дверь не открыва́ется.",
-      "answer_zh": "1）这么冷的天气不应该出门，会着凉的。2）出不了门了，门打不开。",
-      "grammar_note": "① нельзя́ + 未完成体 выходи́ть 表示“不应该、不准”（= не на́до, не сле́дует）；② нельзя́ + 完成体 вы́йти 表示“不可能”（= невозмо́жно），因客观条件“门打不开”导致无法出门。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u08_dd_gr_nelzya_02",
-      "unit": 8,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 176,
-      "title": "谓语副词 нельзя́ 体对比 8.2（говори́ть – сказа́ть）",
-      "prompt_text": "Зада́ние 8.2：请填入 говори́ть 或 сказа́ть 并说明原因：\n1) В ко́мнате нельзя́ _____ гро́мко, за стено́й спит ребёнок.\n2) Когда́ он вернётся, то́чно _____ нельзя́.",
-      "answer_ru_stressed": "1) В ко́мнате нельзя́ говори́ть гро́мко, за стено́й спит ребёнок. 2) Когда́ он вернётся, то́чно сказа́ть нельзя́.",
-      "answer_zh": "1）房间里不能大声说话，墙那边孩子在睡觉。2）他什么时候回来，没法确切地说出来。",
-      "grammar_note": "① нельзя́ говори́ть（不应该大声说话，禁止/劝阻）；② нельзя́ сказа́ть（无法确定地说出，表示不可能）。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u08_dd_gr_nelzya_03",
-      "unit": 8,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 176,
-      "title": "谓语副词 нельзя́ 体对比 8.3（оце́нивать – оцени́ть）",
-      "prompt_text": "Зада́ние 8.3：请填入 оце́нивать 或 оцени́ть 并说明原因：\n1) Нельзя́ безоши́бочно _____ возмо́жности челове́ка по́сле пе́рвой с ним встре́чи.\n2) Нельзя́ _____ челове́ка по его́ слова́м, сле́дует прове́рить его́ в де́ле.",
-      "answer_ru_stressed": "1) Нельзя́ безоши́бочно оцени́ть возмо́жности челове́ка по́сле пе́рвой с ним встре́чи. 2) Нельзя́ оце́нивать челове́ка по его́ слова́м, сле́дует прове́рить его́ в де́ле.",
-      "answer_zh": "1）仅凭第一次见面不可能毫无差错地评估一个人的能力。2）不能凭一个人的言语来评判他，应当在实践中检验他。",
-      "grammar_note": "① 第1句强调初次见面“无法做到”准确评估（невозмо́жно -> 完成体 оцени́ть）；② 第2句表示原则上“不应该”以言取人（не сле́дует -> 未完成体 оце́нивать）。",
-      "linked_word_ids": [
-        "u08_vozmozhnost_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u08_dd_gr_nelzya_04",
-      "unit": 8,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 176,
-      "title": "谓语副词 нельзя́ 体对比 8.4（е́хать – прое́хать）",
-      "prompt_text": "Зада́ние 8.4：请填入 е́хать 或 прое́хать 并说明原因：\n1) Нельзя́ _____ по э́той доро́ге, она́ размы́та дождём.\n2) Нельзя́ _____ на кра́сный свет, лу́чше подожда́ть зелёного.",
-      "answer_ru_stressed": "1) Нельзя́ прое́хать по э́той доро́ге, она́ размы́та дождём. 2) Нельзя́ е́хать на кра́сный свет, лу́чше подожда́ть зелёного.",
-      "answer_zh": "1）这条路没法通行了，路被雨水冲毁了。2）红灯时不能行驶，最好等绿灯。",
-      "grammar_note": "① 路被冲毁导致“无法通过”（невозмо́жно -> 完成体 прое́хать）；② 红灯禁止通行“不准开”（не сле́дует -> 未完成体 е́хать）。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u08_dd_gr_nelzya_05",
-      "unit": 8,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 176,
-      "title": "谓语副词 нельзя́ 体对比 8.5（обижа́ть – оби́деть）",
-      "prompt_text": "Зада́ние 8.5：请填入 обижа́ть 或 оби́деть 并说明原因：\n1) Нельзя́ его́ _____, он слу́шает то́лько себя́ и на мне́ние други́х люде́й не обраща́ет внима́ния.\n2) Челове́ка без причи́ны _____ нельзя́.",
-      "answer_ru_stressed": "1) Нельзя́ его́ оби́деть, он слу́шает то́лько себя́ и на мне́ние други́х люде́й не обраща́ет внима́ния. 2) Челове́ка без причи́ны обижа́ть нельзя́.",
-      "answer_zh": "1）他根本不会往心里去（伤害不到他），他只听自己的，不在乎别人的意见。2）不能无缘无故伤害人。",
-      "grammar_note": "① 第1句意为“不可能刺伤/冒犯到他”，因他只顾自己（невозмо́жно -> 完成体 оби́деть）；② 第2句为道德规范“不应该伤害人”（не сле́дует -> 未完成体 обижа́ть）。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
       "id": "u08_dd_gr_short_gov_01",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 179,
       "title": "形容词短尾支配关系 14.1（бли́зок и до́рог кому́）",
@@ -347,7 +1027,7 @@
     {
       "id": "u08_dd_gr_short_gov_02",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 179,
       "title": "形容词短尾支配关系 14.2（бога́т чем）",
@@ -361,7 +1041,7 @@
     {
       "id": "u08_dd_gr_short_gov_03",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 179,
       "title": "形容词短尾支配关系 14.3（вели́к кому́）",
@@ -375,7 +1055,7 @@
     {
       "id": "u08_dd_gr_short_gov_04",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 179,
       "title": "形容词短尾支配关系 14.4（дово́лен кем-чем）",
@@ -389,7 +1069,7 @@
     {
       "id": "u08_dd_gr_short_gov_05",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 179,
       "title": "形容词短尾支配关系 14.5（рад кому́-чему́）",
@@ -403,7 +1083,7 @@
     {
       "id": "u08_dd_gr_short_gov_06",
       "unit": 8,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 179,
       "title": "形容词短尾支配关系 14.6（знако́м с кем-чем）",
@@ -809,94 +1489,6 @@
       "audio_path": null
     },
     {
-      "id": "u08_sb_gr15_01",
-      "unit": 8,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 179,
-      "title": "形容词短尾否定应答 15.1（те́сный）",
-      "prompt_text": "Зада́ние 15.1：– Ты берёшь э́ти ту́фли? (те́сный) – Нет, _____.",
-      "answer_ru_stressed": "Нет, они́ мне тесны́.",
-      "answer_zh": "不，这双鞋我穿着太紧了。",
-      "grammar_note": "ту́фли 为复数，用复数短尾 тесны́ + 第三格 мне。",
-      "linked_word_ids": [
-        "u08_tesnyi_adj"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u08_sb_gr15_02",
-      "unit": 8,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 179,
-      "title": "形容词短尾否定应答 15.2（у́зкий）",
-      "prompt_text": "Зада́ние 15.2：– Э́та ю́бка тебе́ как раз? (у́зкий) – Нет, _____.",
-      "answer_ru_stressed": "Нет, она́ мне узка́.",
-      "answer_zh": "不，这条裙子我穿着太窄了。",
-      "grammar_note": "ю́бка 为阴性，用阴性短尾 узка́ + 第三格 мне。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u08_sb_gr15_03",
-      "unit": 8,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 180,
-      "title": "形容词短尾否定应答 15.3（коро́ткий）",
-      "prompt_text": "Зада́ние 15.3：– Ты не хо́чешь купи́ть э́ту блу́зку? (коро́ткий) – Нет, _____.",
-      "answer_ru_stressed": "Нет, она́ мне коротка́.",
-      "answer_zh": "不，这件女衬衫对我来说太短了。",
-      "grammar_note": "блу́зка 为阴性，用阴性短尾 коротка́ + 第三格 мне。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u08_sb_gr15_04",
-      "unit": 8,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 180,
-      "title": "形容词短尾否定应答 15.4（дли́нный）",
-      "prompt_text": "Зада́ние 15.4：– Э́то пла́тье тебе́ о́чень идёт, бери́. (дли́нный) – Нет, _____.",
-      "answer_ru_stressed": "Нет, оно́ мне длинно́.",
-      "answer_zh": "不，这件连衣裙对我来说太长了。",
-      "grammar_note": "пла́тье 为中性，用中性短尾 длинно́ + 第三格 мне。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u08_sb_gr15_05",
-      "unit": 8,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 180,
-      "title": "形容词短尾否定应答 15.5（ма́ленький）",
-      "prompt_text": "Зада́ние 15.5：– Бери́ э́тот костю́м, он, по-мо́ему, тебе́ подхо́дит. (ма́ленький) – Нет, _____.",
-      "answer_ru_stressed": "Нет, он мне мал.",
-      "answer_zh": "不，这套西装对我来说太小了。",
-      "grammar_note": "костю́м 为阳性，ма́ленький 短尾用 мал + 第三格 мне。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u08_sb_gr15_06",
-      "unit": 8,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 180,
-      "title": "形容词短尾否定应答 15.6（широ́кий）",
-      "prompt_text": "Зада́ние 15.6：– Э́тот фасо́н сейча́с в мо́де, сове́тую тебе́ купи́ть э́то пальто́. (широ́кий) – Нет, _____.",
-      "answer_ru_stressed": "Нет, оно́ мне широко́.",
-      "answer_zh": "不，这件大衣对我来说太肥大了。",
-      "grammar_note": "пальто́ 为中性不变名词，用中性短尾 широко́ + 第三格 мне。",
-      "linked_word_ids": [
-        "u08_fason_noun"
-      ],
-      "audio_path": null
-    },
-    {
       "id": "u08_sb_lex02_01",
       "unit": 8,
       "drill_type": "sentence_builder",
@@ -994,6 +1586,286 @@
         "u08_izdavat_verb"
       ],
       "audio_path": null
+    },
+    {
+      "id": "u08_sb_txt_01",
+      "unit": 8,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 164,
+      "title": "正文连词成句 1（主课文）",
+      "prompt_text": "сми, в, мой, жизнь, сначала, выполнять, развлекательный, функция, потом, познавательный.",
+      "answer_ru_stressed": "СМИ в мое́й жи́зни снача́ла выполня́ли развлека́тельную фу́нкцию, пото́м познава́тельную.",
+      "answer_zh": "大众传媒在我的生活中起初发挥着娱乐功能，后来发挥着认知功能。",
+      "grammar_note": "出自第 8 课主课文正文 · 重点考点：动词不定式体的用法与形容词短尾接格。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_08.mp3"
+    },
+    {
+      "id": "u08_sb_txt_02",
+      "unit": 8,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 164,
+      "title": "正文连词成句 2（主课文）",
+      "prompt_text": "они, часто, мочь, заставить, человек, изменить, свой, взгляд, на, разный, вещь.",
+      "answer_ru_stressed": "Они́ ча́сто мо́гут заста́вить люде́й измени́ть свои́ взгля́ды на ра́зные ве́щи.",
+      "answer_zh": "它们常常能促使人们改变对各种事物的看法。",
+      "grammar_note": "出自第 8 课主课文正文 · 重点考点：动词不定式体的用法与形容词短尾接格。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_18.mp3"
+    },
+    {
+      "id": "u08_sb_txt_03",
+      "unit": 8,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 164,
+      "title": "正文连词成句 3（主课文）",
+      "prompt_text": "Без, сми, человек, быть, оставаться, в, полный, неведение, о, событие, в, мир.",
+      "answer_ru_stressed": "Без СМИ челове́к бу́дет остава́ться в по́лном неве́дении о собы́тиях в ми́ре.",
+      "answer_zh": "没有大众传媒，人对世界上发生的事件将会一无所知。",
+      "grammar_note": "出自第 8 课主课文正文 · 重点考点：动词不定式体的用法与形容词短尾接格。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_19.mp3"
+    },
+    {
+      "id": "u08_sb_txt_04",
+      "unit": 8,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 163,
+      "title": "正文连词成句 4（主课文）",
+      "prompt_text": "источник, информация, мочь, быть, газета, и, журнал, радиопередача, телепередача, фильм, и, др.",
+      "answer_ru_stressed": "Исто́чником информа́ции мо́гут быть газе́ты и журна́лы, радиопереда́чи, телепереда́чи, фи́льмы и др.",
+      "answer_zh": "信息的来源可以是报纸和杂志、广播节目、电视节目、电影等等。",
+      "grammar_note": "出自第 8 课主课文正文 · 重点考点：动词不定式体的用法与形容词短尾接格。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_05.mp3"
+    },
+    {
+      "id": "u08_sb_txt_05",
+      "unit": 8,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 164,
+      "title": "正文连词成句 5（主课文）",
+      "prompt_text": "В, мой, жизнь, ещё, появиться, высокоскоростной, интернет, он, соединять, компьютер, по, весь, мир.",
+      "answer_ru_stressed": "В мое́й жи́зни ещё появи́лся высокоскоростно́й интерне́т, он соединя́ет компью́теры по всему́ ми́ру.",
+      "answer_zh": "我的生活中还出现了高速互联网，它把全世界的电脑连接在一起。",
+      "grammar_note": "出自第 8 课主课文正文 · 重点考点：动词不定式体的用法与形容词短尾接格。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_11.mp3"
+    },
+    {
+      "id": "u08_sb_txt_06",
+      "unit": 8,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 164,
+      "title": "正文连词成句 6（主课文）",
+      "prompt_text": "подготовка, к, урок, стать, быстрее, чем, раньше.",
+      "answer_ru_stressed": "Подгото́вка к уро́кам ста́ла быстре́е, чем ра́ньше.",
+      "answer_zh": "备课和准备功课比以前更快了。",
+      "grammar_note": "出自第 8 课主课文正文 · 重点考点：动词不定式体的用法与形容词短尾接格。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_13.mp3"
+    },
+    {
+      "id": "u08_sb_txt_07",
+      "unit": 8,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 163,
+      "title": "正文连词成句 7（主课文）",
+      "prompt_text": "дедушка, себе, выписывать, газета, вечерний, Москва, а, папа, с, мама, подписываться, на, день.",
+      "answer_ru_stressed": "Де́душка себе́ выпи́сывал газе́ту «Вече́рняя Москва́», а па́па с ма́мой подпи́сывались на «7 дней».",
+      "answer_zh": "爷爷自己订阅《莫斯科晚报》，爸爸和妈妈则订阅了《七天》杂志。",
+      "grammar_note": "出自第 8 课主课文正文 · 重点考点：动词不定式体的用法与形容词短尾接格。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_07.mp3"
+    },
+    {
+      "id": "u08_sb_txt_08",
+      "unit": 8,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 164,
+      "title": "正文连词成句 8（主课文）",
+      "prompt_text": "По, телевизор, всё, показывать, по, программа, а, на, кровать, с, ноутбук, я, сам, себе, хозяйка.",
+      "answer_ru_stressed": "По телеви́зору всё пока́зывают по програ́мме, а на крова́ти с но́утбуком я сама́ себе́ хозя́йка.",
+      "answer_zh": "电视上的一切都按节目表播放，而抱着笔记本电脑躺在床上，我自己就是主人。",
+      "grammar_note": "出自第 8 课主课文正文 · 重点考点：动词不定式体的用法与形容词短尾接格。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_15.mp3"
+    },
+    {
+      "id": "u08_rz_01",
+      "unit": 8,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 163,
+      "title": "课文俄译汉 1（主课文高频考点句）",
+      "prompt_text": "В не́которых статья́х на э́ту те́му я нашла́ заме́ну сло́ва «ме́диа» аббревиату́рой СМИ, и всё сра́зу ста́ло я́сно.",
+      "answer_ru_stressed": "В не́которых статья́х на э́ту те́му я нашла́ заме́ну сло́ва «ме́диа» аббревиату́рой СМИ, и всё сра́зу ста́ло я́сно.",
+      "answer_zh": "在关于这个主题的一些文章中，我看到用缩写词 СМИ（大众传媒）来代替“медиа”一词，一下子就全明白了。",
+      "grammar_note": "第 8 课主课文重点句 · 关注：动词不定式体的用法与形容词短尾接格，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_03.mp3"
+    },
+    {
+      "id": "u08_rz_02",
+      "unit": 8,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 164,
+      "title": "课文俄译汉 2（主课文高频考点句）",
+      "prompt_text": "Так что тепе́рь сме́ло мо́жно счита́ть, что я была́ уча́стником всего́ э́того сло́жного проце́сса разви́тия ме́диа.",
+      "answer_ru_stressed": "Так что тепе́рь сме́ло мо́жно счита́ть, что я была́ уча́стником всего́ э́того сло́жного проце́сса разви́тия ме́диа.",
+      "answer_zh": "因此现在完全可以认为，我也曾是整个复杂的媒体发展进程的参与者。",
+      "grammar_note": "第 8 课主课文重点句 · 关注：动词不定式体的用法与形容词短尾接格，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_10.mp3"
+    },
+    {
+      "id": "u08_rz_03",
+      "unit": 8,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 164,
+      "title": "课文俄译汉 3（主课文高频考点句）",
+      "prompt_text": "Они́ ока́зывают влия́ние на то, как лю́ди одева́ются, едя́т, обща́ются, и на мно́гие други́е сфе́ры на́шей жи́зни.",
+      "answer_ru_stressed": "Они́ ока́зывают влия́ние на то, как лю́ди одева́ются, едя́т, обща́ются, и на мно́гие други́е сфе́ры на́шей жи́зни.",
+      "answer_zh": "它们对人们的穿衣、饮食、交际以及我们生活的许多其他领域都产生着影响。",
+      "grammar_note": "第 8 课主课文重点句 · 关注：动词不定式体的用法与形容词短尾接格，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_17.mp3"
+    },
+    {
+      "id": "u08_rz_04",
+      "unit": 8,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 163,
+      "title": "课文俄译汉 4（主课文高频考点句）",
+      "prompt_text": "Что́бы поня́ть, каку́ю роль ме́диа игра́ет в мое́й жи́зни, я реши́ла узна́ть, что же тако́е э́то са́мое «ме́диа»?",
+      "answer_ru_stressed": "Что́бы поня́ть, каку́ю роль ме́диа игра́ет в мое́й жи́зни, я реши́ла узна́ть, что же тако́е э́то са́мое «ме́диа»?",
+      "answer_zh": "为了弄明白媒体在我的生活中扮演什么角色，我决定去了解一下这个“媒体”到底是什么。",
+      "grammar_note": "第 8 课主课文重点句 · 关注：动词不定式体的用法与形容词短尾接格，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_01.mp3"
+    },
+    {
+      "id": "u08_rz_05",
+      "unit": 8,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 164,
+      "title": "课文俄译汉 5（主课文高频考点句）",
+      "prompt_text": "А вот в про́шлом году́ я раздава́ла рекла́мные листо́вки и получи́ла за э́ту рабо́ту настоя́щую зарпла́ту.",
+      "answer_ru_stressed": "А вот в про́шлом году́ я раздава́ла рекла́мные листо́вки и получи́ла за э́ту рабо́ту настоя́щую зарпла́ту.",
+      "answer_zh": "而去年我还发过广告宣传单，并因这份工作领到了真正的工资。",
+      "grammar_note": "第 8 课主课文重点句 · 关注：动词不定式体的用法与形容词短尾接格，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_09.mp3"
+    },
+    {
+      "id": "u08_rz_06",
+      "unit": 8,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 163,
+      "title": "课文俄译汉 6（主课文高频考点句）",
+      "prompt_text": "В о́бщих черта́х я понима́ла, что э́то и ра́дио, и телеви́дение, и интерне́т, и да́же кака́я-то печа́тная проду́кция (газе́ты, журна́лы).",
+      "answer_ru_stressed": "В о́бщих черта́х я понима́ла, что э́то и ра́дио, и телеви́дение, и интерне́т, и да́же кака́я-то печа́тная проду́кция (газе́ты, журна́лы).",
+      "answer_zh": "大体上我明白，这既包括广播、电视、互联网，甚至还包括一些印刷出版物（报纸、杂志）。",
+      "grammar_note": "第 8 课主课文重点句 · 关注：动词不定式体的用法与形容词短尾接格，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_02.mp3"
+    },
+    {
+      "id": "u08_rz_07",
+      "unit": 8,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 164,
+      "title": "课文俄译汉 7（主课文高频考点句）",
+      "prompt_text": "В мое́й жи́зни ещё появи́лся высокоскоростно́й интерне́т, он соединя́ет компью́теры по всему́ ми́ру.",
+      "answer_ru_stressed": "В мое́й жи́зни ещё появи́лся высокоскоростно́й интерне́т, он соединя́ет компью́теры по всему́ ми́ру.",
+      "answer_zh": "我的生活中还出现了高速互联网，它把全世界的电脑连接在一起。",
+      "grammar_note": "第 8 课主课文重点句 · 关注：动词不定式体的用法与形容词短尾接格，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_11.mp3"
+    },
+    {
+      "id": "u08_rz_08",
+      "unit": 8,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 163,
+      "title": "课文俄译汉 8（主课文高频考点句）",
+      "prompt_text": "Исто́чником информа́ции мо́гут быть газе́ты и журна́лы, радиопереда́чи, телепереда́чи, фи́льмы и др.",
+      "answer_ru_stressed": "Исто́чником информа́ции мо́гут быть газе́ты и журна́лы, радиопереда́чи, телепереда́чи, фи́льмы и др.",
+      "answer_zh": "信息的来源可以是报纸和杂志、广播节目、电视节目、电影等等。",
+      "grammar_note": "第 8 课主课文重点句 · 关注：动词不定式体的用法与形容词短尾接格，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_05.mp3"
+    },
+    {
+      "id": "u08_rz_09",
+      "unit": 8,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 163,
+      "title": "课文俄译汉 9（主课文高频考点句）",
+      "prompt_text": "Де́душка себе́ выпи́сывал газе́ту «Вече́рняя Москва́», а па́па с ма́мой подпи́сывались на «7 дней».",
+      "answer_ru_stressed": "Де́душка себе́ выпи́сывал газе́ту «Вече́рняя Москва́», а па́па с ма́мой подпи́сывались на «7 дней».",
+      "answer_zh": "爷爷自己订阅《莫斯科晚报》，爸爸和妈妈则订阅了《七天》杂志。",
+      "grammar_note": "第 8 课主课文重点句 · 关注：动词不定式体的用法与形容词短尾接格，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_07.mp3"
+    },
+    {
+      "id": "u08_rz_10",
+      "unit": 8,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 164,
+      "title": "课文俄译汉 10（主课文高频考点句）",
+      "prompt_text": "По телеви́зору всё пока́зывают по програ́мме, а на крова́ти с но́утбуком я сама́ себе́ хозя́йка.",
+      "answer_ru_stressed": "По телеви́зору всё пока́зывают по програ́мме, а на крова́ти с но́утбуком я сама́ себе́ хозя́йка.",
+      "answer_zh": "电视上的一切都按节目表播放，而抱着笔记本电脑躺在床上，我自己就是主人。",
+      "grammar_note": "第 8 课主课文重点句 · 关注：动词不定式体的用法与形容词短尾接格，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_15.mp3"
+    },
+    {
+      "id": "u08_rz_11",
+      "unit": 8,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 164,
+      "title": "课文俄译汉 11（主课文高频考点句）",
+      "prompt_text": "До́ступ к интерне́ту позволя́ет мне сде́лать самостоя́тельный вы́бор, наприме́р, каку́ю му́зыку слу́шать и́ли како́е кино́ посмотре́ть пе́ред сном.",
+      "answer_ru_stressed": "До́ступ к интерне́ту позволя́ет мне сде́лать самостоя́тельный вы́бор, наприме́р, каку́ю му́зыку слу́шать и́ли како́е кино́ посмотре́ть пе́ред сном.",
+      "answer_zh": "接入互联网使我能够独立做出选择，比如睡前听什么音乐或看什么电影。",
+      "grammar_note": "第 8 课主课文重点句 · 关注：动词不定式体的用法与形容词短尾接格，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_14.mp3"
+    },
+    {
+      "id": "u08_rz_12",
+      "unit": 8,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 164,
+      "title": "课文俄译汉 12（主课文高频考点句）",
+      "prompt_text": "СМИ в мое́й жи́зни снача́ла выполня́ли развлека́тельную фу́нкцию, пото́м познава́тельную.",
+      "answer_ru_stressed": "СМИ в мое́й жи́зни снача́ла выполня́ли развлека́тельную фу́нкцию, пото́м познава́тельную.",
+      "answer_zh": "大众传媒在我的生活中起初发挥着娱乐功能，后来发挥着认知功能。",
+      "grammar_note": "第 8 课主课文重点句 · 关注：动词不定式体的用法与形容词短尾接格，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u08_t1_08.mp3"
     },
     {
       "id": "u08_tr_lex_01",

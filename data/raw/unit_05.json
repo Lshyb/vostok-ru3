@@ -43,18 +43,18 @@
       },
       "phrases": [
         {
-          "id": "u05_p001",
-          "ru_stressed": "люби́ть кла́ссику",
-          "zh": "喜欢经典著作",
-          "audio_path": null,
+          "id": "u05_ap_002",
+          "ru_stressed": "дома́шняя библиоте́ка",
+          "zh": "家庭图书馆",
+          "audio_path": "audio/phrases/u05_ap_002.mp3",
           "source": "dialogue"
         },
         {
-          "id": "u05_p002",
-          "ru_stressed": "ру́сская кла́ссика",
-          "zh": "俄国古典文学",
-          "audio_path": null,
-          "source": "wordlist"
+          "id": "u05_ap_006",
+          "ru_stressed": "кла́ссика",
+          "zh": "经典（名著）",
+          "audio_path": "audio/phrases/u05_ap_006.mp3",
+          "source": "dialogue"
         }
       ],
       "examples": [
@@ -103,17 +103,10 @@
       },
       "phrases": [
         {
-          "id": "u05_p003",
-          "ru_stressed": "перечи́тывать по-но́вому",
-          "zh": "带着新体会重读",
-          "audio_path": null,
-          "source": "dialogue"
-        },
-        {
-          "id": "u05_p004",
-          "ru_stressed": "перечи́тывать кни́ги",
-          "zh": "重读书籍",
-          "audio_path": null,
+          "id": "u05_ap_003",
+          "ru_stressed": "ре́дкие кни́ги",
+          "zh": "珍稀书籍",
+          "audio_path": "audio/phrases/u05_ap_003.mp3",
           "source": "dialogue"
         }
       ],
@@ -154,11 +147,11 @@
       },
       "phrases": [
         {
-          "id": "u05_p005",
-          "ru_stressed": "перечита́ть рома́н",
-          "zh": "重读长篇小说",
-          "audio_path": null,
-          "source": "wordlist"
+          "id": "u05_ap_004",
+          "ru_stressed": "Вообще́-то",
+          "zh": "一般说来",
+          "audio_path": "audio/phrases/u05_ap_004.mp3",
+          "source": "dialogue"
         }
       ],
       "examples": [
@@ -184,15 +177,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p006",
-          "ru_stressed": "приблизи́тельно три ты́сячи",
-          "zh": "大约三千",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d1_02",
@@ -216,15 +201,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p007",
-          "ru_stressed": "Есте́ственно!",
-          "zh": "当然！自然！",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d2_07",
@@ -262,10 +239,10 @@
       },
       "phrases": [
         {
-          "id": "u05_p008",
-          "ru_stressed": "про́сто заму́чилась",
-          "zh": "简直累坏了",
-          "audio_path": null,
+          "id": "u05_ap_008",
+          "ru_stressed": "де́тские расска́зы",
+          "zh": "儿童故事",
+          "audio_path": "audio/phrases/u05_ap_008.mp3",
           "source": "dialogue"
         }
       ],
@@ -300,11 +277,11 @@
       },
       "phrases": [
         {
-          "id": "u05_p009",
-          "ru_stressed": "заму́чиваться на рабо́те",
-          "zh": "工作得疲惫不堪",
-          "audio_path": null,
-          "source": "wordlist"
+          "id": "u05_ap_009",
+          "ru_stressed": "Кни́ги живу́т, когда́ их чита́ют.",
+          "zh": "书籍因阅读而生。",
+          "audio_path": "audio/phrases/u05_ap_009.mp3",
+          "source": "dialogue"
         }
       ],
       "examples": [
@@ -337,10 +314,10 @@
       },
       "phrases": [
         {
-          "id": "u05_p010",
-          "ru_stressed": "по́сле регистра́ции",
-          "zh": "登记之后",
-          "audio_path": null,
+          "id": "u05_ap_010",
+          "ru_stressed": "бо́льше всего́",
+          "zh": "最……",
+          "audio_path": "audio/phrases/u05_ap_010.mp3",
           "source": "dialogue"
         }
       ],
@@ -369,17 +346,17 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u05_p011",
-          "ru_stressed": "чита́тельский биле́т с фотогра́фией",
-          "zh": "带照片的借书证",
-          "audio_path": null,
+          "id": "u05_ap_011",
+          "ru_stressed": "Там чего́ то́лько нет!",
+          "zh": "那里无奇不有！",
+          "audio_path": "audio/phrases/u05_ap_011.mp3",
           "source": "dialogue"
         },
         {
-          "id": "u05_p012",
-          "ru_stressed": "получи́ть чита́тельский биле́т",
-          "zh": "领取借书证",
-          "audio_path": null,
+          "id": "u05_ap_013",
+          "ru_stressed": "чита́тельский биле́т",
+          "zh": "借阅证",
+          "audio_path": "audio/phrases/u05_ap_013.mp3",
           "source": "dialogue"
         }
       ],
@@ -420,17 +397,10 @@
       },
       "phrases": [
         {
-          "id": "u05_p013",
-          "ru_stressed": "выдава́ть беспла́тно",
-          "zh": "免费发放",
-          "audio_path": null,
-          "source": "dialogue"
-        },
-        {
-          "id": "u05_p014",
-          "ru_stressed": "выдава́ть кни́ги на ме́сяц",
-          "zh": "借书期限为一个月",
-          "audio_path": null,
+          "id": "u05_ap_017",
+          "ru_stressed": "Как удо́бно!",
+          "zh": "真方便！",
+          "audio_path": "audio/phrases/u05_ap_017.mp3",
           "source": "dialogue"
         }
       ],
@@ -480,11 +450,11 @@
       },
       "phrases": [
         {
-          "id": "u05_p015",
-          "ru_stressed": "вы́дать чита́тельский биле́т",
-          "zh": "发给借书证",
-          "audio_path": null,
-          "source": "wordlist"
+          "id": "u05_ap_023",
+          "ru_stressed": "акти́вно обсужда́ть о чём",
+          "zh": "热烈/积极讨论",
+          "audio_path": "audio/phrases/u05_ap_023.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -510,15 +480,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p016",
-          "ru_stressed": "выдаю́т беспла́тно",
-          "zh": "免费发放",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d2_04",
@@ -556,17 +518,10 @@
       },
       "phrases": [
         {
-          "id": "u05_p017",
-          "ru_stressed": "предъяви́ть па́спорт с ви́зой",
-          "zh": "出示带签证的护照",
-          "audio_path": null,
-          "source": "dialogue"
-        },
-        {
-          "id": "u05_p018",
-          "ru_stressed": "предъяви́ть докуме́нты",
+          "id": "u05_ap_014",
+          "ru_stressed": "предъяви́ть докуме́нт",
           "zh": "出示证件",
-          "audio_path": null,
+          "audio_path": "audio/phrases/u05_ap_014.mp3",
           "source": "dialogue"
         }
       ],
@@ -607,11 +562,11 @@
       },
       "phrases": [
         {
-          "id": "u05_p019",
-          "ru_stressed": "предъявля́ть высо́кие тре́бования",
-          "zh": "提出高要求",
-          "audio_path": null,
-          "source": "wordlist"
+          "id": "u05_ap_025",
+          "ru_stressed": "культу́рный челове́к",
+          "zh": "有涵养的人",
+          "audio_path": "audio/phrases/u05_ap_025.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -644,11 +599,11 @@
       },
       "phrases": [
         {
-          "id": "u05_p020",
-          "ru_stressed": "па́спорт с ви́зой",
-          "zh": "带签证的护照",
-          "audio_path": null,
-          "source": "dialogue"
+          "id": "u05_ap_031",
+          "ru_stressed": "с ра́ннего де́тства",
+          "zh": "自幼年起",
+          "audio_path": "audio/phrases/u05_ap_031.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -676,10 +631,10 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u05_p021",
+          "id": "u05_ap_015",
           "ru_stressed": "запи́сываться удалённо",
-          "zh": "远程办理登记",
-          "audio_path": null,
+          "zh": "远程注册",
+          "audio_path": "audio/phrases/u05_ap_015.mp3",
           "source": "dialogue"
         }
       ],
@@ -713,10 +668,10 @@
       },
       "phrases": [
         {
-          "id": "u05_p022",
-          "ru_stressed": "ко́пии необходи́мых докуме́нтов",
-          "zh": "所需证件的复印件",
-          "audio_path": null,
+          "id": "u05_ap_016",
+          "ru_stressed": "ко́пия докуме́нта",
+          "zh": "证件复印件",
+          "audio_path": "audio/phrases/u05_ap_016.mp3",
           "source": "dialogue"
         }
       ],
@@ -745,11 +700,11 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u05_p023",
-          "ru_stressed": "необходи́мые докуме́нты",
-          "zh": "必需的文件",
-          "audio_path": null,
-          "source": "dialogue"
+          "id": "u05_ap_034",
+          "ru_stressed": "не́чего де́лать",
+          "zh": "无事可做",
+          "audio_path": "audio/phrases/u05_ap_034.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -775,22 +730,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p024",
-          "ru_stressed": "записа́ться онла́йн",
-          "zh": "在线登记",
-          "audio_path": null,
-          "source": "dialogue"
-        },
-        {
-          "id": "u05_p025",
-          "ru_stressed": "чита́ть кни́ги онла́йн",
-          "zh": "在线读书",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d2_06",
@@ -826,15 +766,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p026",
-          "ru_stressed": "уточни́ть ну́жные кни́ги",
-          "zh": "核实所需的书籍",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d2_06",
@@ -870,15 +802,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p027",
-          "ru_stressed": "уточня́ть дета́ли",
-          "zh": "核实细节",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d2_06",
@@ -907,15 +831,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p028",
-          "ru_stressed": "Центра́льная систе́ма катало́гов",
-          "zh": "中心目录系统",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d2_07",
@@ -946,17 +862,10 @@
       },
       "phrases": [
         {
-          "id": "u05_p029",
-          "ru_stressed": "Еди́ный электро́нный катало́г",
-          "zh": "统一电子目录",
-          "audio_path": null,
-          "source": "dialogue"
-        },
-        {
-          "id": "u05_p030",
-          "ru_stressed": "ка́рточный катало́г",
-          "zh": "卡片目录",
-          "audio_path": null,
+          "id": "u05_ap_019",
+          "ru_stressed": "электро́нный катало́г",
+          "zh": "电子目录",
+          "audio_path": "audio/phrases/u05_ap_019.mp3",
           "source": "dialogue"
         }
       ],
@@ -983,15 +892,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p031",
-          "ru_stressed": "ка́рточные катало́ги",
-          "zh": "卡片目录",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d2_07",
@@ -1015,15 +916,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p032",
-          "ru_stressed": "специализи́рованные фо́нды",
-          "zh": "专门馆藏",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d2_07",
@@ -1052,15 +945,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p033",
-          "ru_stressed": "библиоте́чный фонд",
-          "zh": "图书馆馆藏",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d2_07",
@@ -1084,15 +969,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p034",
-          "ru_stressed": "Еди́ный электро́нный катало́г",
-          "zh": "统一电子目录",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d2_07",
@@ -1116,15 +993,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p035",
-          "ru_stressed": "виртуа́льная спра́вочная слу́жба",
-          "zh": "虚拟咨询服务",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d2_07",
@@ -1153,15 +1022,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p036",
-          "ru_stressed": "спра́вочная слу́жба",
-          "zh": "咨询服务",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d2_07",
@@ -1187,10 +1048,10 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u05_p037",
+          "id": "u05_ap_020",
           "ru_stressed": "виртуа́льная спра́вочная слу́жба",
           "zh": "虚拟咨询服务",
-          "audio_path": null,
+          "audio_path": "audio/phrases/u05_ap_020.mp3",
           "source": "dialogue"
         }
       ],
@@ -1224,18 +1085,11 @@
       },
       "phrases": [
         {
-          "id": "u05_p038",
-          "ru_stressed": "на како́й срок",
-          "zh": "期限多长",
-          "audio_path": null,
+          "id": "u05_ap_021",
+          "ru_stressed": "На како́й срок выдаю́т кни́ги?",
+          "zh": "书籍能外借多长时间？",
+          "audio_path": "audio/phrases/u05_ap_021.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u05_p039",
-          "ru_stressed": "за э́тот срок",
-          "zh": "在这个期限内",
-          "audio_path": null,
-          "source": "exercise"
         }
       ],
       "examples": [
@@ -1275,10 +1129,10 @@
       },
       "phrases": [
         {
-          "id": "u05_p040",
+          "id": "u05_ap_022",
           "ru_stressed": "продли́ть ещё на ме́сяц",
           "zh": "再续借一个月",
-          "audio_path": null,
+          "audio_path": "audio/phrases/u05_ap_022.mp3",
           "source": "dialogue"
         }
       ],
@@ -1317,15 +1171,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p041",
-          "ru_stressed": "продлева́ть срок",
-          "zh": "延长期限",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d2_08",
@@ -1349,15 +1195,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p042",
-          "ru_stressed": "диссертацио́нная рабо́та",
-          "zh": "学位论文",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d2_01",
@@ -1386,15 +1224,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p043",
-          "ru_stressed": "писа́ть рефера́т",
-          "zh": "写专题报告",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d2_01",
@@ -1423,15 +1253,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p044",
-          "ru_stressed": "нау́чный отчёт",
-          "zh": "科研报告",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d2_01",
@@ -1460,15 +1282,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p045",
-          "ru_stressed": "гото́вить презента́цию",
-          "zh": "准备演示文稿",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d2_01",
@@ -1492,15 +1306,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p046",
-          "ru_stressed": "записа́ться дистанцио́нно",
-          "zh": "远程登记",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d2_05",
@@ -1536,15 +1342,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p047",
-          "ru_stressed": "горди́ться библиоте́кой",
-          "zh": "为图书馆感到自豪",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d1_01",
@@ -1570,10 +1368,10 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u05_p048",
-          "ru_stressed": "мно́го худо́жественной литерату́ры",
-          "zh": "很多文学作品",
-          "audio_path": null,
+          "id": "u05_ap_005",
+          "ru_stressed": "худо́жественная литерату́ра",
+          "zh": "文艺\\文学作品",
+          "audio_path": "audio/phrases/u05_ap_005.mp3",
           "source": "dialogue"
         }
       ],
@@ -1614,15 +1412,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p049",
-          "ru_stressed": "уче́бники и спра́вочники",
-          "zh": "教材和参考书",
-          "audio_path": null,
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d1_04",
@@ -1648,11 +1438,11 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u05_p050",
-          "ru_stressed": "Э́то само́ собо́й разуме́ется.",
-          "zh": "这是不言而喻的。",
-          "audio_path": null,
-          "source": "wordlist"
+          "id": "u05_ap_018",
+          "ru_stressed": "Разуме́ется!",
+          "zh": "当然！",
+          "audio_path": "audio/phrases/u05_ap_018.mp3",
+          "source": "dialogue"
         }
       ],
       "examples": [
@@ -1680,10 +1470,10 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u05_p051",
-          "ru_stressed": "материа́лы для курсово́й рабо́ты",
-          "zh": "学年论文资料",
-          "audio_path": null,
+          "id": "u05_ap_001",
+          "ru_stressed": "курсова́я рабо́та",
+          "zh": "课程论文",
+          "audio_path": "audio/phrases/u05_ap_001.mp3",
           "source": "dialogue"
         }
       ],
@@ -1710,22 +1500,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p052",
-          "ru_stressed": "электро́нная библиоте́ка",
-          "zh": "电子图书馆",
-          "audio_path": null,
-          "source": "exercise"
-        },
-        {
-          "id": "u05_p053",
-          "ru_stressed": "электро́нные ресу́рсы",
-          "zh": "电子资源",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_d2_07",
@@ -1770,15 +1545,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p054",
-          "ru_stressed": "скача́ть програ́ммы для чте́ния",
-          "zh": "下载阅读软件",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_ex_09",
@@ -1807,15 +1574,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p055",
-          "ru_stressed": "ресу́рсы в свобо́дном до́ступе",
-          "zh": "开放获取的资源",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_ex_09",
@@ -1851,15 +1610,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p056",
-          "ru_stressed": "присла́ть ты́сячу о́ткликов",
-          "zh": "寄来上千条反馈",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_01",
@@ -1895,15 +1646,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p057",
-          "ru_stressed": "присыла́ть пи́сьма в реда́кцию",
-          "zh": "给编辑部寄信",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_01",
@@ -1934,10 +1677,10 @@
       },
       "phrases": [
         {
-          "id": "u05_p058",
-          "ru_stressed": "о́тклик на статью́",
-          "zh": "对文章的反响/评论",
-          "audio_path": null,
+          "id": "u05_ap_029",
+          "ru_stressed": "о́тклик на что",
+          "zh": "对......的评论",
+          "audio_path": "audio/phrases/u05_ap_029.mp3",
           "source": "text"
         }
       ],
@@ -1971,10 +1714,10 @@
       },
       "phrases": [
         {
-          "id": "u05_p059",
+          "id": "u05_ap_030",
           "ru_stressed": "отры́вки из пи́сем",
-          "zh": "来信摘录",
-          "audio_path": null,
+          "zh": "信件片段/部分信件内容",
+          "audio_path": "audio/phrases/u05_ap_030.mp3",
           "source": "text"
         }
       ],
@@ -2006,15 +1749,7 @@
           "animacy": "animate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p060",
-          "ru_stressed": "стать био́логом",
-          "zh": "成为生物学家",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_02",
@@ -2050,15 +1785,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p061",
-          "ru_stressed": "зачита́ть кни́гу до дыр",
-          "zh": "把书翻烂读破",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_02",
@@ -2094,15 +1821,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p062",
-          "ru_stressed": "зачи́тывать при́говор",
-          "zh": "宣读判决",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_02",
@@ -2131,15 +1850,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p063",
-          "ru_stressed": "зачита́ть до дыр",
-          "zh": "读得破烂不堪",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_02",
@@ -2163,15 +1874,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p064",
-          "ru_stressed": "кана́дский писа́тель",
-          "zh": "加拿大作家",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_02",
@@ -2195,15 +1898,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p065",
-          "ru_stressed": "отцо́вские кни́ги",
-          "zh": "父亲的书",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_03",
@@ -2229,10 +1924,10 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u05_p066",
-          "ru_stressed": "глу́бже интересова́ться",
-          "zh": "更深入地感兴趣",
-          "audio_path": null,
+          "id": "u05_ap_024",
+          "ru_stressed": "глубоко́ интересова́ться чем",
+          "zh": "对…深深着迷",
+          "audio_path": "audio/phrases/u05_ap_024.mp3",
           "source": "text"
         }
       ],
@@ -2264,15 +1959,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p067",
-          "ru_stressed": "в э́том во́зрасте",
-          "zh": "在这个年龄",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_03",
@@ -2308,15 +1995,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p068",
-          "ru_stressed": "вы́растить культу́рного челове́ка",
-          "zh": "培养出有文化修养的人",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_03",
@@ -2352,15 +2031,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p069",
-          "ru_stressed": "выра́щивать дете́й",
-          "zh": "抚养孩子成长",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_03",
@@ -2386,11 +2057,11 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u05_p070",
-          "ru_stressed": "по-настоя́щему культу́рный челове́к",
-          "zh": "真正有修养的人",
-          "audio_path": null,
-          "source": "text"
+          "id": "u05_ap_007",
+          "ru_stressed": "кни́ги по специа́льности",
+          "zh": "专业书籍",
+          "audio_path": "audio/phrases/u05_ap_007.mp3",
+          "source": "dialogue"
         }
       ],
       "examples": [
@@ -2421,15 +2092,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p071",
-          "ru_stressed": "о́трасли нау́ки",
-          "zh": "科学领域",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_04",
@@ -2458,15 +2121,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p072",
-          "ru_stressed": "с по́мощью библиоте́ки",
-          "zh": "借助图书馆",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_04",
@@ -2490,15 +2145,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p073",
-          "ru_stressed": "откры́то и досту́пно де́тям",
-          "zh": "对孩子们敞开且通俗易懂",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_04",
@@ -2522,15 +2169,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p074",
-          "ru_stressed": "проходи́ть ми́мо шка́фа",
-          "zh": "从书柜旁经过",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_05",
@@ -2559,15 +2198,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p075",
-          "ru_stressed": "про́сто из любопы́тства",
-          "zh": "纯粹出于好奇",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_05",
@@ -2602,10 +2233,10 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u05_p076",
-          "ru_stressed": "самостоя́тельно начнёт чита́ть",
-          "zh": "自己主动开始读",
-          "audio_path": null,
+          "id": "u05_ap_026",
+          "ru_stressed": "самостоя́тельно чита́ть",
+          "zh": "自主阅读",
+          "audio_path": "audio/phrases/u05_ap_026.mp3",
           "source": "text"
         }
       ],
@@ -2637,15 +2268,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p077",
-          "ru_stressed": "акти́вное внима́ние",
-          "zh": "积极的注意力",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_05",
@@ -2674,15 +2297,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p078",
-          "ru_stressed": "усво́ить информа́цию",
-          "zh": "吸收信息",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_05",
@@ -2718,15 +2333,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p079",
-          "ru_stressed": "усво́ить информа́цию максима́льно по́лно",
-          "zh": "最大限度地全面吸收信息",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_05",
@@ -2762,15 +2369,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p080",
-          "ru_stressed": "усва́ивать но́вый материа́л",
-          "zh": "消化吸收新知识",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_05",
@@ -2794,15 +2393,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p081",
-          "ru_stressed": "максима́льно по́лно",
-          "zh": "最大限度地全面",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_05",
@@ -2843,22 +2434,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p082",
-          "ru_stressed": "спосо́бствовать образова́нию дете́й",
-          "zh": "促进孩子们的教育",
-          "audio_path": null,
-          "source": "text"
-        },
-        {
-          "id": "u05_p083",
-          "ru_stressed": "спосо́бствовать ро́сту расте́ний",
-          "zh": "促进植物生长",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_06",
@@ -2903,15 +2479,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p084",
-          "ru_stressed": "поспосо́бствовать успе́ху",
-          "zh": "促成成功",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_06",
@@ -2940,15 +2508,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p085",
-          "ru_stressed": "спосо́бствовать образова́нию",
-          "zh": "促进教育",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_06",
@@ -2984,15 +2544,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p086",
-          "ru_stressed": "попада́ться на глаза́",
-          "zh": "映入眼帘，出现在眼前",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_07",
@@ -3030,11 +2582,11 @@
       },
       "phrases": [
         {
-          "id": "u05_p087",
-          "ru_stressed": "попа́сться в руки́",
-          "zh": "落到手里",
-          "audio_path": null,
-          "source": "wordlist"
+          "id": "u05_ap_033",
+          "ru_stressed": "попа́сться на глаза́",
+          "zh": "（偶然）出现在眼前",
+          "audio_path": "audio/phrases/u05_ap_033.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -3060,15 +2612,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p088",
-          "ru_stressed": "включённый телеви́зор",
-          "zh": "开着的电视",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_07",
@@ -3092,15 +2636,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p089",
-          "ru_stressed": "вскры́тая коро́бка",
-          "zh": "打开的盒子",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_07",
@@ -3129,15 +2665,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p090",
-          "ru_stressed": "коро́бка с пластили́ном",
-          "zh": "一盒橡皮泥",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_07",
@@ -3166,15 +2694,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p091",
-          "ru_stressed": "заинтересова́ло назва́ние",
-          "zh": "标题引起了兴趣",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_07",
@@ -3205,10 +2725,10 @@
       },
       "phrases": [
         {
-          "id": "u05_p092",
+          "id": "u05_ap_027",
           "ru_stressed": "краси́вая обло́жка",
-          "zh": "漂亮的封面",
-          "audio_path": null,
+          "zh": "漂亮的封页",
+          "audio_path": "audio/phrases/u05_ap_027.mp3",
           "source": "text"
         }
       ],
@@ -3240,15 +2760,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p093",
-          "ru_stressed": "альбо́м с ви́дами ста́рой Москвы́",
-          "zh": "老莫斯科风光照画册",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_08",
@@ -3277,15 +2789,7 @@
           "animacy": "animate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p094",
-          "ru_stressed": "кни́га про насеко́мых",
-          "zh": "关于昆虫的书",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_08",
@@ -3321,15 +2825,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p095",
-          "ru_stressed": "полиста́ть ба́сни Крыло́ва",
-          "zh": "翻一翻克雷洛夫寓言",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_08",
@@ -3360,10 +2856,10 @@
       },
       "phrases": [
         {
-          "id": "u05_p096",
+          "id": "u05_ap_028",
           "ru_stressed": "ба́сни Крыло́ва",
           "zh": "克雷洛夫寓言",
-          "audio_path": null,
+          "audio_path": "audio/phrases/u05_ap_028.mp3",
           "source": "text"
         }
       ],
@@ -3402,15 +2898,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p097",
-          "ru_stressed": "обнару́жить оши́бку",
-          "zh": "发现错误",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_08",
@@ -3446,15 +2934,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p098",
-          "ru_stressed": "обнару́живать интере́с",
-          "zh": "流露出兴趣",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_08",
@@ -3483,15 +2963,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p099",
-          "ru_stressed": "писа́ть в реда́кцию",
-          "zh": "给编辑部写信",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_10",
@@ -3515,15 +2987,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p100",
-          "ru_stressed": "все согла́сны",
-          "zh": "大家都同意",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_10",
@@ -3559,15 +3023,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p101",
-          "ru_stressed": "составля́ть ли́чную библиоте́ку",
-          "zh": "组建个人藏书",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_10",
@@ -3612,15 +3068,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p102",
-          "ru_stressed": "соста́вить предложе́ние",
-          "zh": "造句",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_10",
@@ -3644,15 +3092,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p103",
-          "ru_stressed": "ли́чная библиоте́ка",
-          "zh": "个人藏书",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_10",
@@ -3693,22 +3133,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p104",
-          "ru_stressed": "сле́дует составля́ть",
-          "zh": "应当组建",
-          "audio_path": null,
-          "source": "text"
-        },
-        {
-          "id": "u05_p105",
-          "ru_stressed": "сле́довать за приме́ром",
-          "zh": "效仿榜样",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_10",
@@ -3737,22 +3162,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p106",
-          "ru_stressed": "по потре́бностям",
-          "zh": "根据需要",
-          "audio_path": null,
-          "source": "text"
-        },
-        {
-          "id": "u05_p107",
-          "ru_stressed": "расти́ть потре́бности",
-          "zh": "培养需求",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_10",
@@ -3788,15 +3198,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p108",
-          "ru_stressed": "расти́ть потре́бности",
-          "zh": "培养需求",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_10",
@@ -3832,22 +3234,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p109",
-          "ru_stressed": "развива́ть воображе́ние",
-          "zh": "培养想象力",
-          "audio_path": null,
-          "source": "exercise"
-        },
-        {
-          "id": "u05_p110",
-          "ru_stressed": "развива́ть мышле́ние",
-          "zh": "发展思维",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_10",
@@ -3892,15 +3279,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p111",
-          "ru_stressed": "разви́ть привы́чку",
-          "zh": "养成习惯",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_10",
@@ -3929,15 +3308,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p112",
-          "ru_stressed": "понима́ть му́зыку и жи́вопись",
-          "zh": "理解音乐和绘画",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_10",
@@ -3961,15 +3332,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p113",
-          "ru_stressed": "жела́тельно начина́ть с де́тства",
-          "zh": "最好从童年开始",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_10",
@@ -3998,15 +3361,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p114",
-          "ru_stressed": "в э́том отноше́нии",
-          "zh": "在这方面",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_10",
@@ -4041,10 +3396,17 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u05_p115",
-          "ru_stressed": "в э́том отноше́нии подава́ть приме́р",
-          "zh": "在这方面树立榜样",
-          "audio_path": null,
+          "id": "u05_ap_012",
+          "ru_stressed": "записа́ться в Ле́нинку",
+          "zh": "在列宁图书馆注册",
+          "audio_path": "audio/phrases/u05_ap_012.mp3",
+          "source": "dialogue"
+        },
+        {
+          "id": "u05_ap_035",
+          "ru_stressed": "в э́том отноше́нии",
+          "zh": "在这方面",
+          "audio_path": "audio/phrases/u05_ap_035.mp3",
           "source": "text"
         }
       ],
@@ -4078,18 +3440,11 @@
       },
       "phrases": [
         {
-          "id": "u05_p116",
-          "ru_stressed": "подава́ть приме́р де́тям",
-          "zh": "给孩子树立榜样",
-          "audio_path": null,
+          "id": "u05_ap_036",
+          "ru_stressed": "подава́ть кому́ приме́р",
+          "zh": "给......树立榜样",
+          "audio_path": "audio/phrases/u05_ap_036.mp3",
           "source": "text"
-        },
-        {
-          "id": "u05_p117",
-          "ru_stressed": "привести́ приме́р",
-          "zh": "举例子",
-          "audio_path": null,
-          "source": "exercise"
         }
       ],
       "examples": [
@@ -4117,10 +3472,10 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u05_p118",
-          "ru_stressed": "роди́тели в пе́рвую о́чередь",
-          "zh": "父母首先",
-          "audio_path": null,
+          "id": "u05_ap_037",
+          "ru_stressed": "в пе́рвую о́чередь",
+          "zh": "首先",
+          "audio_path": "audio/phrases/u05_ap_037.mp3",
           "source": "text"
         }
       ],
@@ -4161,10 +3516,10 @@
       },
       "phrases": [
         {
-          "id": "u05_p119",
-          "ru_stressed": "раскры́ть малышу́ глаза́ на мир",
-          "zh": "为孩子打开认识世界之眼",
-          "audio_path": null,
+          "id": "u05_ap_039",
+          "ru_stressed": "раскры́ть малышу́ глаза́",
+          "zh": "打开孩子们的眼界",
+          "audio_path": "audio/phrases/u05_ap_039.mp3",
           "source": "text"
         }
       ],
@@ -4203,15 +3558,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p120",
-          "ru_stressed": "раскрыва́ть кни́гу",
-          "zh": "翻开书",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_10",
@@ -4240,15 +3587,7 @@
           "animacy": "animate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p121",
-          "ru_stressed": "раскры́ть малышу́ глаза́",
-          "zh": "为小家伙开阔眼界",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_10",
@@ -4274,10 +3613,10 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u05_p122",
+          "id": "u05_ap_038",
           "ru_stressed": "увлека́тельный мир литерату́ры",
-          "zh": "迷人的文学世界",
-          "audio_path": null,
+          "zh": "引人入胜的文学世界",
+          "audio_path": "audio/phrases/u05_ap_038.mp3",
           "source": "text"
         }
       ],
@@ -4309,22 +3648,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p123",
-          "ru_stressed": "поле́зная привы́чка",
-          "zh": "有益的习惯",
-          "audio_path": null,
-          "source": "wordlist"
-        },
-        {
-          "id": "u05_p124",
-          "ru_stressed": "привы́чка чте́ния",
-          "zh": "阅读习惯",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_10",
@@ -4360,15 +3684,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p125",
-          "ru_stressed": "Чте́ние спасёт мир!",
-          "zh": "阅读将拯救世界！",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_01",
@@ -4404,15 +3720,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p126",
-          "ru_stressed": "спаса́ть положе́ние",
-          "zh": "挽救局势",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_01",
@@ -4463,15 +3771,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p127",
-          "ru_stressed": "приводи́ть дете́й к ба́бушке",
-          "zh": "带孩子去奶奶家",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_ex_02",
@@ -4517,22 +3817,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p128",
-          "ru_stressed": "привести́ к ва́жному откры́тию",
-          "zh": "促成重要发现",
-          "audio_path": null,
-          "source": "exercise"
-        },
-        {
-          "id": "u05_p129",
-          "ru_stressed": "привести́ цита́ту",
-          "zh": "引用名言",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_ex_02",
@@ -4568,15 +3853,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p130",
-          "ru_stressed": "подава́ть приме́р де́тям",
-          "zh": "给孩子们树立榜样",
-          "audio_path": null,
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_10",
@@ -4612,15 +3889,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p131",
-          "ru_stressed": "пода́ть заявле́ние",
-          "zh": "递交申请",
-          "audio_path": null,
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_10",
@@ -4646,10 +3915,10 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u05_p132",
-          "ru_stressed": "зачита́ть кни́гу до дыр",
-          "zh": "把书翻烂读破",
-          "audio_path": null,
+          "id": "u05_ap_032",
+          "ru_stressed": "зачита́ть до ды́р",
+          "zh": "把书读破",
+          "audio_path": "audio/phrases/u05_ap_032.mp3",
           "source": "text"
         }
       ],
@@ -4688,15 +3957,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p133",
-          "ru_stressed": "зачита́ться интере́сной кни́гой",
-          "zh": "读一本有趣的书入了迷",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_t1_02",
@@ -4725,15 +3986,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p134",
-          "ru_stressed": "расширя́ть кругозо́р",
-          "zh": "开阔眼界",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_ex_04",
@@ -4762,15 +4015,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p135",
-          "ru_stressed": "бога́тое воображе́ние",
-          "zh": "丰富的想象力",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_ex_04",
@@ -4799,15 +4044,7 @@
           "animacy": "inanimate"
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p136",
-          "ru_stressed": "развива́ет мышле́ние",
-          "zh": "发展思维",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_ex_04",
@@ -4831,15 +4068,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p137",
-          "ru_stressed": "увели́чивать слова́рный запа́с",
-          "zh": "扩大词汇量",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_ex_04",
@@ -4863,15 +4092,7 @@
       "audio_path": null,
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u05_p138",
-          "ru_stressed": "почу́вствовать душе́вный подъём",
-          "zh": "感到精神振奋",
-          "audio_path": null,
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_ex_05",
@@ -4907,15 +4128,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p139",
-          "ru_stressed": "Анто́н заболе́л",
-          "zh": "安东病了",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_ex_07",
@@ -4951,15 +4164,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p140",
-          "ru_stressed": "маха́ть руко́й",
-          "zh": "挥手",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_ex_06",
@@ -4995,15 +4200,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p141",
-          "ru_stressed": "махну́ть руко́й и уйти́",
-          "zh": "挥挥手离开",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_ex_06",
@@ -5039,15 +4236,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p142",
-          "ru_stressed": "кива́ть голово́й",
-          "zh": "不停点头",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_ex_06",
@@ -5083,15 +4272,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p143",
-          "ru_stressed": "кивну́ть в знак согла́сия",
-          "zh": "点头表示同意",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_ex_06",
@@ -5127,15 +4308,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p144",
-          "ru_stressed": "стуча́ть в дверь",
-          "zh": "敲门",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_ex_06",
@@ -5171,15 +4344,7 @@
           ]
         }
       },
-      "phrases": [
-        {
-          "id": "u05_p145",
-          "ru_stressed": "сту́кнуть по столу́",
-          "zh": "敲一下桌子",
-          "audio_path": null,
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u05_ex_06",

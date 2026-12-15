@@ -306,7 +306,7 @@ fun WordDetailBottomSheet(
 
             if (word.phrases.isNotEmpty()) {
                 EditorialSectionHeader(
-                    title = "课本短语搭配",
+                    title = "积极词汇短语",
                     trailing = "${word.phrases.size} 条"
                 )
                 Column {

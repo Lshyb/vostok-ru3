@@ -2,26 +2,729 @@
   "unit_number": 12,
   "drills": [
     {
-      "id": "u12_dd_igrat_snimatsya_00",
+      "id": "u12_pt_001",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "phrase_translation",
       "section": "lexics",
-      "page_num": 255,
-      "title": "近义动词辨析：игра́ть 与 снима́ться（总览）",
-      "prompt_text": "Зада́ние 2（Обрати́те внима́ние!）：请区分动词 игра́ть 与 снима́ться 的用法和搭配。",
-      "answer_ru_stressed": "Игра́ть роль; игра́ть хорошо́, отли́чно, замеча́тельно, пло́хо, сла́бо; игра́ть раз в год, ча́сто, ре́дко. Снима́ться в ро́ли; снима́ться ча́сто, ре́дко, всё вре́мя, иногда́.",
-      "answer_zh": "在表示“参演电影”时二者可互换，但接格不同：игра́ть роль（第四格），снима́ться в ро́ли（第六格）。表示表演水平（хорошо́, отли́чно 等）只能用 игра́ть；表示参演频率时 снима́ться 常与 ча́сто, ре́дко, всё вре́мя, иногда́ 连用。",
-      "grammar_note": "① 接格差异：игра́ть кого́-что（如 игра́ть роль, игра́ть хоро́шего челове́ка）vs снима́ться в чём（如 снима́ться в фи́льме, снима́ться в ро́ли положи́тельного геро́я）。② 修饰表演优劣（отли́чно, пло́хо, сла́бо）只用 игра́ть。",
+      "page_num": null,
+      "title": "积极短语翻译 1（对话 · 课件第33页）",
+      "prompt_text": "俄罗斯电影节",
+      "answer_ru_stressed": "Фестива́ль росси́йского кино́",
+      "answer_zh": "俄罗斯电影节",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
       "linked_word_ids": [
-        "u12_igrat_verb",
+        "u12_tseremoniya_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_001.mp3"
+    },
+    {
+      "id": "u12_pt_002",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 2（对话 · 课件第33页）",
+      "prompt_text": "开幕式",
+      "answer_ru_stressed": "церемо́ния откры́тия",
+      "answer_zh": "开幕式",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u12_tseremoniya_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_002.mp3"
+    },
+    {
+      "id": "u12_pt_003",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 3（对话 · 课件第33页）",
+      "prompt_text": "市政府领导参加",
+      "answer_ru_stressed": "с уча́стием руководи́телей мэ́рии",
+      "answer_zh": "市政府领导参加",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u12_uchastie_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_003.mp3"
+    },
+    {
+      "id": "u12_pt_004",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 4（对话 · 课件第33页）",
+      "prompt_text": "中俄文化年",
+      "answer_ru_stressed": "Го́ды культу́ры Росси́и и Кита́я",
+      "answer_zh": "中俄文化年",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u12_otkrytie_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_004.mp3"
+    },
+    {
+      "id": "u12_pt_005",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 5（对话 · 课件第33页）",
+      "prompt_text": "北京国际电影节",
+      "answer_ru_stressed": "Пеки́нский междунаро́дный кинофестива́ль",
+      "answer_zh": "北京国际电影节",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u12_meriya_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_005.mp3"
+    },
+    {
+      "id": "u12_pt_006",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 6（对话 · 课件第33页）",
+      "prompt_text": "故事片",
+      "answer_ru_stressed": "худо́жественная ле́нта",
+      "answer_zh": "故事片",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u12_provedenie_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_006.mp3"
+    },
+    {
+      "id": "u12_pt_007",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 7（对话 · 课件第33页）",
+      "prompt_text": "笑个不停",
+      "answer_ru_stressed": "хохота́ть без конца́",
+      "answer_zh": "笑个不停",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u12_hohotat_verb"
+      ],
+      "audio_path": "audio/phrases/u12_ap_007.mp3"
+    },
+    {
+      "id": "u12_pt_008",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 8（对话 · 课件第33页）",
+      "prompt_text": "引起观众的兴趣",
+      "answer_ru_stressed": "вызыва́ть интере́с у зри́телей",
+      "answer_zh": "引起观众的兴趣",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u12_zritel_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_008.mp3"
+    },
+    {
+      "id": "u12_pt_009",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 9（对话 · 课件第33页）",
+      "prompt_text": "遇上/碰上见面会",
+      "answer_ru_stressed": "попа́сть на встре́чу",
+      "answer_zh": "遇上/碰上见面会",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u12_na_protyazhenii_phrase"
+      ],
+      "audio_path": "audio/phrases/u12_ap_009.mp3"
+    },
+    {
+      "id": "u12_pt_010",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 10（对话 · 课件第33页）",
+      "prompt_text": "俄罗斯使馆代表",
+      "answer_ru_stressed": "представи́тели Посо́льства РФ",
+      "answer_zh": "俄罗斯使馆代表",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u12_predstavitel_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_010.mp3"
+    },
+    {
+      "id": "u12_pt_011",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 11（对话 · 课件第34页）",
+      "prompt_text": "俄罗斯文化中心",
+      "answer_ru_stressed": "Росси́йский культу́рный це́нтр",
+      "answer_zh": "俄罗斯文化中心",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u12_kinematograf_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_011.mp3"
+    },
+    {
+      "id": "u12_pt_012",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 12（对话 · 课件第34页）",
+      "prompt_text": "二战胜利纪念日",
+      "answer_ru_stressed": "годовщи́на побе́ды во Второ́й мирово́й войне́",
+      "answer_zh": "二战胜利纪念日",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u12_godovshchina_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_012.mp3"
+    },
+    {
+      "id": "u12_pt_013",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 13（对话 · 课件第34页）",
+      "prompt_text": "卫国战争胜利纪念日",
+      "answer_ru_stressed": "юбиле́й побе́ды в Вели́кой Оте́чественной войне́",
+      "answer_zh": "卫国战争胜利纪念日",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u12_yubilei_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_013.mp3"
+    },
+    {
+      "id": "u12_pt_014",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 14（对话 · 课件第34页）",
+      "prompt_text": "取得巨大成功",
+      "answer_ru_stressed": "по́льзоваться больши́м успе́хом",
+      "answer_zh": "取得巨大成功",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u12_ogon_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_014.mp3"
+    },
+    {
+      "id": "u12_pt_015",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 15（对话 · 课件第34页）",
+      "prompt_text": "新年节目海报",
+      "answer_ru_stressed": "афи́ша на Но́вый год",
+      "answer_zh": "新年节目海报",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u12_afisha_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_015.mp3"
+    },
+    {
+      "id": "u12_pt_016",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 16（对话 · 课件第34页）",
+      "prompt_text": "新年演出票",
+      "answer_ru_stressed": "биле́ты на нового́дние представле́ния",
+      "answer_zh": "新年演出票",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u12_na_protyazhenii_phrase"
+      ],
+      "audio_path": "audio/phrases/u12_ap_016.mp3"
+    },
+    {
+      "id": "u12_pt_017",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 17（对话 · 课件第34页）",
+      "prompt_text": "尽量靠近舞台",
+      "answer_ru_stressed": "как мо́жно бли́же к сце́не",
+      "answer_zh": "尽量靠近舞台",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u12_stsena_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_017.mp3"
+    },
+    {
+      "id": "u12_pt_018",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 18（对话 · 课件第34页）",
+      "prompt_text": "现场乐队伴奏的演出",
+      "answer_ru_stressed": "выступле́ние под живо́й орке́стр",
+      "answer_zh": "现场乐队伴奏的演出",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u12_vystuplenie_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_018.mp3"
+    },
+    {
+      "id": "u12_pt_019",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 19（对话 · 课件第34页）",
+      "prompt_text": "电子票",
+      "answer_ru_stressed": "электро́нные биле́ты",
+      "answer_zh": "电子票",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u12_lyod_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_019.mp3"
+    },
+    {
+      "id": "u12_pt_020",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 20（对话 · 课件第34页）",
+      "prompt_text": "广受欢迎",
+      "answer_ru_stressed": "по́льзоваться большо́й популя́рностью",
+      "answer_zh": "广受欢迎",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u12_populyarnost_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_020.mp3"
+    },
+    {
+      "id": "u12_pt_021",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 21（课文 · 课件第76页）",
+      "prompt_text": "属于艺术体裁",
+      "answer_ru_stressed": "относи́ться к жа́нру иску́сству",
+      "answer_zh": "属于艺术体裁",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_zhanr_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_021.mp3"
+    },
+    {
+      "id": "u12_pt_022",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 22（课文 · 课件第76页）",
+      "prompt_text": "热爱两种艺术类型",
+      "answer_ru_stressed": "обожа́ть о́ба ви́да иску́сства",
+      "answer_zh": "热爱两种艺术类型",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_obozhat_verb"
+      ],
+      "audio_path": "audio/phrases/u12_ap_022.mp3"
+    },
+    {
+      "id": "u12_pt_023",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 23（课文 · 课件第76页）",
+      "prompt_text": "深入问题",
+      "answer_ru_stressed": "углуби́ться в вопро́с",
+      "answer_zh": "深入问题",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_uglubitsya_verb"
+      ],
+      "audio_path": "audio/phrases/u12_ap_023.mp3"
+    },
+    {
+      "id": "u12_pt_024",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 24（课文 · 课件第76页）",
+      "prompt_text": "戏剧和电影的区别是什么？",
+      "answer_ru_stressed": "Чем отлича́ется теа́тр от кино́?",
+      "answer_zh": "戏剧和电影的区别是什么？",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_otlichatsya_verb"
+      ],
+      "audio_path": "audio/phrases/u12_ap_024.mp3"
+    },
+    {
+      "id": "u12_pt_025",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 25（课文 · 课件第76页）",
+      "prompt_text": "不让位于/不逊色于……",
+      "answer_ru_stressed": "не уступа́ть свои́ пози́ции кому́-чему́",
+      "answer_zh": "不让位于/不逊色于……",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_ustupat_verb"
+      ],
+      "audio_path": "audio/phrases/u12_ap_025.mp3"
+    },
+    {
+      "id": "u12_pt_026",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 26（课文 · 课件第76页）",
+      "prompt_text": "观看演员的表演",
+      "answer_ru_stressed": "наблюда́ть за игро́й актёров",
+      "answer_zh": "观看演员的表演",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_aktyor_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_026.mp3"
+    },
+    {
+      "id": "u12_pt_027",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 27（课文 · 课件第76页）",
+      "prompt_text": "感受到/体验到强烈的情感",
+      "answer_ru_stressed": "испыта́ть си́льные чу́вства",
+      "answer_zh": "感受到/体验到强烈的情感",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_ispytat_verb"
+      ],
+      "audio_path": "audio/phrases/u12_ap_027.mp3"
+    },
+    {
+      "id": "u12_pt_028",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 28（课文 · 课件第76页）",
+      "prompt_text": "接收天线",
+      "answer_ru_stressed": "приёмная анте́нна",
+      "answer_zh": "接收天线",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_antenna_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_028.mp3"
+    },
+    {
+      "id": "u12_pt_029",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 29（课文 · 课件第76页）",
+      "prompt_text": "擦拭眼泪",
+      "answer_ru_stressed": "утира́ть слёзы",
+      "answer_zh": "擦拭眼泪",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_utirat_verb"
+      ],
+      "audio_path": "audio/phrases/u12_ap_029.mp3"
+    },
+    {
+      "id": "u12_pt_030",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 30（课文 · 课件第77页）",
+      "prompt_text": "每个人都能找到符合自己品味的东西。",
+      "answer_ru_stressed": "Ка́ждый найдёт себе́ что́-то по вку́су.",
+      "answer_zh": "每个人都能找到符合自己品味的东西。",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_sebya_pron"
+      ],
+      "audio_path": "audio/phrases/u12_ap_030.mp3"
+    },
+    {
+      "id": "u12_pt_031",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 31（课文 · 课件第77页）",
+      "prompt_text": "戏剧演出/上演戏剧",
+      "answer_ru_stressed": "театра́льная постано́вка",
+      "answer_zh": "戏剧演出/上演戏剧",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_postanovka_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_031.mp3"
+    },
+    {
+      "id": "u12_pt_032",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 32（课文 · 课件第77页）",
+      "prompt_text": "激发出全新的感觉",
+      "answer_ru_stressed": "вызыва́ть абсолю́тно но́вые ощуще́ния",
+      "answer_zh": "激发出全新的感觉",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_absolyutno_adv"
+      ],
+      "audio_path": "audio/phrases/u12_ap_032.mp3"
+    },
+    {
+      "id": "u12_pt_033",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 33（课文 · 课件第77页）",
+      "prompt_text": "挑选盛装的心情",
+      "answer_ru_stressed": "настро́й от подбо́ра наря́дного пла́тья",
+      "answer_zh": "挑选盛装的心情",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_nastroi_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_033.mp3"
+    },
+    {
+      "id": "u12_pt_034",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 34（课文 · 课件第77页）",
+      "prompt_text": "即便如此; 然而",
+      "answer_ru_stressed": "тем не ме́нее",
+      "answer_zh": "即便如此; 然而",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_drakon_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_034.mp3"
+    },
+    {
+      "id": "u12_pt_035",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 35（课文 · 课件第77页）",
+      "prompt_text": "脱去外衣",
+      "answer_ru_stressed": "снима́ть ве́рхнюю оде́жду",
+      "answer_zh": "脱去外衣",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
         "u12_snimatsya_verb"
       ],
-      "audio_path": null
+      "audio_path": "audio/phrases/u12_ap_035.mp3"
+    },
+    {
+      "id": "u12_pt_036",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 36（课文 · 课件第77页）",
+      "prompt_text": "在这方面/在这点上",
+      "answer_ru_stressed": "в э́том отноше́нии",
+      "answer_zh": "在这方面/在这点上",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_v_polnoi_mere_phrase"
+      ],
+      "audio_path": "audio/phrases/u12_ap_036.mp3"
+    },
+    {
+      "id": "u12_pt_037",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 37（课文 · 课件第77页）",
+      "prompt_text": "历史全景",
+      "answer_ru_stressed": "истори́ческие панора́мы",
+      "answer_zh": "历史全景",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_panorama_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_037.mp3"
+    },
+    {
+      "id": "u12_pt_038",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 38（课文 · 课件第78页）",
+      "prompt_text": "幻想的情节",
+      "answer_ru_stressed": "фантасти́ческие сюже́ты",
+      "answer_zh": "幻想的情节",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_syuzhet_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_038.mp3"
+    },
+    {
+      "id": "u12_pt_039",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 39（课文 · 课件第78页）",
+      "prompt_text": "电影得分/电影胜出",
+      "answer_ru_stressed": "балл в по́льзу кино́",
+      "answer_zh": "电影得分/电影胜出",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_ball_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_039.mp3"
+    },
+    {
+      "id": "u12_pt_040",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 40（课文 · 课件第78页）",
+      "prompt_text": "电脑技术",
+      "answer_ru_stressed": "компью́терная те́хника",
+      "answer_zh": "电脑技术",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_snyatsya_verb"
+      ],
+      "audio_path": "audio/phrases/u12_ap_040.mp3"
+    },
+    {
+      "id": "u12_pt_041",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 41（课文 · 课件第78页）",
+      "prompt_text": "大规模的战役",
+      "answer_ru_stressed": "масшта́бные би́твы",
+      "answer_zh": "大规模的战役",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_bitva_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_041.mp3"
+    },
+    {
+      "id": "u12_pt_042",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 42（课文 · 课件第78页）",
+      "prompt_text": "具有/拥有大量的技术手段",
+      "answer_ru_stressed": "облада́ть больши́м набо́ром техни́ческих сре́дств",
+      "answer_zh": "具有/拥有大量的技术手段",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_obladat_verb"
+      ],
+      "audio_path": "audio/phrases/u12_ap_042.mp3"
+    },
+    {
+      "id": "u12_pt_043",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 43（课文 · 课件第78页）",
+      "prompt_text": "最大程度上/完全",
+      "answer_ru_stressed": "в по́лной ме́ре",
+      "answer_zh": "最大程度上/完全",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_v_polnoi_mere_phrase"
+      ],
+      "audio_path": "audio/phrases/u12_ap_043.mp3"
+    },
+    {
+      "id": "u12_pt_044",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 44（课文 · 课件第78页）",
+      "prompt_text": "取决于心情",
+      "answer_ru_stressed": "зави́сеть от настрое́ния",
+      "answer_zh": "取决于心情",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_kinokomediya_noun"
+      ],
+      "audio_path": "audio/phrases/u12_ap_044.mp3"
+    },
+    {
+      "id": "u12_pt_045",
+      "unit": 12,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 45（课文 · 课件第78页）",
+      "prompt_text": "满足精神需要/需求",
+      "answer_ru_stressed": "удовлетворя́ть духо́вные потре́бности",
+      "answer_zh": "满足精神需要/需求",
+      "grammar_note": "出自第 12 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u12_udovletvoryat_verb"
+      ],
+      "audio_path": "audio/phrases/u12_ap_045.mp3"
     },
     {
       "id": "u12_dd_igrat_snimatsya_01",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 255,
       "title": "近义动词填空：игра́ть / снима́ться（1）",
@@ -39,7 +742,7 @@
     {
       "id": "u12_dd_igrat_snimatsya_02",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 255,
       "title": "近义动词填空：игра́ть / снима́ться（2）",
@@ -56,7 +759,7 @@
     {
       "id": "u12_dd_igrat_snimatsya_03",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 255,
       "title": "近义动词填空：игра́ть / снима́ться（3）",
@@ -73,7 +776,7 @@
     {
       "id": "u12_dd_igrat_snimatsya_04",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 255,
       "title": "近义动词填空：игра́ть / снима́ться（4）",
@@ -91,7 +794,7 @@
     {
       "id": "u12_dd_igrat_snimatsya_05",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 255,
       "title": "近义动词填空：игра́ть / снима́ться（5）",
@@ -108,7 +811,7 @@
     {
       "id": "u12_dd_igrat_snimatsya_06",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "fill_blank",
       "section": "lexics",
       "page_num": 255,
       "title": "近义动词填空：игра́ть / снима́ться（6）",
@@ -123,9 +826,331 @@
       "audio_path": null
     },
     {
+      "id": "u12_dd_gr_sebya_01",
+      "unit": 12,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 266,
+      "title": "反身代词 себя́ 变格填空 1.1",
+      "prompt_text": "Грамма́тика Зада́ние 1 (1)：– Куда́ ты идёшь? – К ______ в общежи́тие.",
+      "answer_ru_stressed": "– Куда́ ты идёшь? – К себе́ в общежи́тие.",
+      "answer_zh": "——你去哪儿？——回我自己宿舍。",
+      "grammar_note": "前置词 к 支配第三格，себя́ 的第三格形式为 себе́（重音在尾音节）。",
+      "linked_word_ids": [
+        "u12_sebya_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u12_dd_gr_sebya_02",
+      "unit": 12,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 266,
+      "title": "反身代词 себя́ 变格填空 1.2",
+      "prompt_text": "Грамма́тика Зада́ние 1 (2)：– Ты зна́ешь, Бори́с вчера́ у́тром верну́лся к ______ в дере́вню? – Да. Он рассказа́л мно́го интере́сного и о ______, и о своём заво́де.",
+      "answer_ru_stressed": "– Ты зна́ешь, Бори́с вчера́ у́тром верну́лся к себе́ в дере́вню? – Да. Он рассказа́л мно́го интере́сного и о себе́, и о своём заво́де.",
+      "answer_zh": "——你知道吗，鲍里斯昨天早上回自己村里去了？——知道。他讲了很多关于他自己和他的工厂的趣事。",
+      "grammar_note": "к + 第三格（к себе́）；о + 第六格（о себе́）。себя́ 的第三、六格同形，均为 себе́。",
+      "linked_word_ids": [
+        "u12_sebya_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u12_dd_gr_sebya_03",
+      "unit": 12,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 266,
+      "title": "反身代词 себя́ 变格填空 1.3",
+      "prompt_text": "Грамма́тика Зада́ние 1 (3)：– Как вы провели́ воскресе́нье? – Весь день шёл дождь. Я сиде́ла у ______ до́ма и никуда́ не выходи́ла.",
+      "answer_ru_stressed": "– Как вы провели́ воскресе́нье? – Весь день шёл дождь. Я сиде́ла у себя́ до́ма и никуда́ не выходи́ла.",
+      "answer_zh": "——你们星期天怎么过的？——下了一整天雨。我待在自己家里哪儿也没去。",
+      "grammar_note": "у + 第二格，себя́ 的第二格为 себя́。у себя́ до́ма 表示“在自己家里”。",
+      "linked_word_ids": [
+        "u12_sebya_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u12_dd_gr_sebya_04",
+      "unit": 12,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 267,
+      "title": "反身代词 себя́ 变格填空 1.4",
+      "prompt_text": "Грамма́тика Зада́ние 1 (4)：Он всё смо́жет купи́ть на ме́сте, ему́ ничего́ не на́до брать с ______.",
+      "answer_ru_stressed": "Он всё смо́жет купи́ть на ме́сте, ему́ ничего́ не на́до брать с собо́й.",
+      "answer_zh": "他到当地什么都能买到，什么也不用随身带。",
+      "grammar_note": "с + 第五格（伴随），себя́ 的第五格为 собо́й（或 собо́ю）。брать с собо́й“随身携带”。",
+      "linked_word_ids": [
+        "u12_sebya_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u12_dd_gr_sebya_05",
+      "unit": 12,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 267,
+      "title": "反身代词 себя́ 变格填空 1.5",
+      "prompt_text": "Грамма́тика Зада́ние 1 (5)：Он снял с ______ пальто́ и аккура́тно пове́сил его́ в шкаф.",
+      "answer_ru_stressed": "Он снял с себя́ пальто́ и аккура́тно пове́сил его́ в шкаф.",
+      "answer_zh": "他从自己身上脱下大衣，整齐地挂进衣柜里。",
+      "grammar_note": "с（从……上）+ 第二格，себя́ 的第二格为 себя́。снять с себя́ пальто́“脱下大衣”。",
+      "linked_word_ids": [
+        "u12_sebya_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u12_dd_gr_sebya_06",
+      "unit": 12,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 267,
+      "title": "反身代词 себя́ 变格填空 1.6",
+      "prompt_text": "Грамма́тика Зада́ние 1 (6)：Е́сли ты не возража́ешь, я хочу́ оста́вить ______ на па́мять оди́н экземпля́р твое́й кни́ги.",
+      "answer_ru_stressed": "Е́сли ты не возража́ешь, я хочу́ оста́вить себе́ на па́мять оди́н экземпля́р твое́й кни́ги.",
+      "answer_zh": "如果你不介意，我想把你的书留一本给自己作纪念。",
+      "grammar_note": "оста́вить кому́（给自己留下一份），支配第三格 себе́。",
+      "linked_word_ids": [
+        "u12_sebya_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u12_dd_gr_sam_samyi_01",
+      "unit": 12,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 267,
+      "title": "限定代词 сам / са́мый 辨析与重音 4.1",
+      "prompt_text": "Грамма́тика Зада́ние 4 (1)：Пе́ред ______ отъе́здом он заходи́л ко мне.",
+      "answer_ru_stressed": "Пе́ред са́мым отъе́здом он заходи́л ко мне.",
+      "answer_zh": "就在临出发前，他顺便来看过我。",
+      "grammar_note": "与表示时间的名词 отъе́зд 连用表时间极限（“临……前夕”），用 са́мый；пе́ред + 阳性第五格 → са́мым（重音在词干 са́-）。",
+      "linked_word_ids": [
+        "u12_samyi_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u12_dd_gr_sam_samyi_02",
+      "unit": 12,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 267,
+      "title": "限定代词 сам / са́мый 辨析与重音 4.2",
+      "prompt_text": "Грамма́тика Зада́ние 4 (2)：В про́шлом году́ с э́тим ______ студе́нтом я был на пра́ктике.",
+      "answer_ru_stressed": "В про́шлом году́ с э́тим са́мым студе́нтом я был на пра́ктике.",
+      "answer_zh": "去年我就是和这个大学生一起去实习的。",
+      "grammar_note": "与指示代词 э́тот 连用表“正是这个……”，用 са́мый；с + 阳性第五格 → са́мым。",
+      "linked_word_ids": [
+        "u12_samyi_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u12_dd_gr_sam_samyi_03",
+      "unit": 12,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 267,
+      "title": "限定代词 сам / са́мый 辨析与重音 4.3",
+      "prompt_text": "Грамма́тика Зада́ние 4 (3)：Де́вушке ______ хоте́лось подня́ться на э́ту го́ру.",
+      "answer_ru_stressed": "Де́вушке само́й хоте́лось подня́ться на э́ту го́ру.",
+      "answer_zh": "姑娘自己也想登上这座山。",
+      "grammar_note": "强调人物本身“她自己想……”，用 сам；与阴性第三格 де́вушке 一致 → само́й（注意重音在词尾 -о́й）。",
+      "linked_word_ids": [
+        "u12_sam_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u12_dd_gr_sam_samyi_04",
+      "unit": 12,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 267,
+      "title": "限定代词 сам / са́мый 辨析与重音 4.4",
+      "prompt_text": "Грамма́тика Зада́ние 4 (4)：Маши́на останови́лась у ______ моста́.",
+      "answer_ru_stressed": "Маши́на останови́лась у са́мого моста́.",
+      "answer_zh": "汽车停在了紧靠桥边的地方。",
+      "grammar_note": "与地点名词 мост 连用表地点极限（“紧邻、就在……旁”），用 са́мый；у + 阳性第二格 → са́мого。",
+      "linked_word_ids": [
+        "u12_samyi_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u12_dd_gr_sam_samyi_05",
+      "unit": 12,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 267,
+      "title": "限定代词 сам / са́мый 辨析与重音 4.5",
+      "prompt_text": "Грамма́тика Зада́ние 4 (5)：Я говори́л э́то то́лько ему́ ______.",
+      "answer_ru_stressed": "Я говори́л э́то то́лько ему́ самому́.",
+      "answer_zh": "我只对他本人说过这件事。",
+      "grammar_note": "修饰人称代词 ему́ 表“他本人”，用 сам；阳性第三格 → самому́（重音在词尾 -у́）。",
+      "linked_word_ids": [
+        "u12_sam_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u12_dd_gr_sam_samyi_06",
+      "unit": 12,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 267,
+      "title": "限定代词 сам / са́мый 辨析与重音 4.6",
+      "prompt_text": "Грамма́тика Зада́ние 4 (6)：Он получи́л разреше́ние от ______ дире́ктора.",
+      "answer_ru_stressed": "Он получи́л разреше́ние от самого́ дире́ктора.",
+      "answer_zh": "他获得了校长/厂长本人的批准。",
+      "grammar_note": "说明动物名词 дире́ктор 表“……本人”，用 сам；от + 阳性第二格 → самого́（重音在词尾 -о́）。",
+      "linked_word_ids": [
+        "u12_sam_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u12_dd_gr_sam_samyi_07",
+      "unit": 12,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 267,
+      "title": "限定代词 сам / са́мый 辨析与重音 4.7",
+      "prompt_text": "Грамма́тика Зада́ние 4 (7)：Мы пойдём обра́тно по той же ______ доро́ге.",
+      "answer_ru_stressed": "Мы пойдём обра́тно по той же са́мой доро́ге.",
+      "answer_zh": "我们将沿着同一条路往回走。",
+      "grammar_note": "与 тот же 连用表“同一条、正是那条”，用 са́мый；по + 阴性第三格 → са́мой（重音在 са́-）。",
+      "linked_word_ids": [
+        "u12_samyi_pron"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u12_dd_gr_sam_samyi_08",
+      "unit": 12,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 267,
+      "title": "限定代词 сам / са́мый 辨析与重音 4.8",
+      "prompt_text": "Грамма́тика Зада́ние 4 (8)：Побе́да ______ не придёт. За неё на́до боро́ться.",
+      "answer_ru_stressed": "Побе́да сама́ не придёт. За неё на́до боро́ться.",
+      "answer_zh": "胜利不会自己到来，必须为之奋斗。",
+      "grammar_note": "现代俄语中 сам 也可用于非动物名词，表“自动、自己本身”；побе́да 为阴性第一格 → сама́。",
+      "linked_word_ids": [
+        "u12_sam_pron",
+        "u12_pobeda_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u12_dd_gr_numerals_01",
+      "unit": 12,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 271,
+      "title": "大数与名词搭配填空 13.1（ты́сяча）",
+      "prompt_text": "Грамма́тика Зада́ние 13 (1)：В э́той библиоте́ке храни́тся свы́ше 200 тыс. ______ (кни́га).",
+      "answer_ru_stressed": "В э́той библиоте́ке храни́тся свы́ше двухсо́т ты́сяч книг.",
+      "answer_zh": "这家图书馆藏书超过20万册。",
+      "grammar_note": "ты́сяча, миллио́н 等大数名词后，所修饰的名词永远用复数第二格（книг），不因前面数词的变格而改变。",
+      "linked_word_ids": [
+        "u12_tysyacha_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u12_dd_gr_numerals_02",
+      "unit": 12,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 271,
+      "title": "大数与名词搭配填空 13.2（ты́сяча）",
+      "prompt_text": "Грамма́тика Зада́ние 13 (2)：В Кита́е ка́ждый день в сре́днем увели́чивается бо́лее 10 тыс. ______ (предприя́тие).",
+      "answer_ru_stressed": "В Кита́е ка́ждый день в сре́днем увели́чивается бо́лее десяти́ ты́сяч предприя́тий.",
+      "answer_zh": "中国平均每天新增1万多家企业。",
+      "grammar_note": "бо́лее + 第二格（десяти́ ты́сяч），名词 предприя́тие 用复数第二格 предприя́тий。",
+      "linked_word_ids": [
+        "u12_tysyacha_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u12_dd_gr_numerals_03",
+      "unit": 12,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 271,
+      "title": "大数与名词搭配填空 13.3（триллио́н）",
+      "prompt_text": "Грамма́тика Зада́ние 13 (3)：О́бщий объём ВВП превы́сил 100 трлн ______ (юа́нь).",
+      "answer_ru_stressed": "О́бщий объём ВВП превы́сил сто триллио́нов юа́ней.",
+      "answer_zh": "国内生产总值超过了100万亿元。",
+      "grammar_note": "100 支配 миллио́н/триллио́н 复数第二格（триллио́нов），计量单位 юа́нь 用复数第二格 юа́ней。",
+      "linked_word_ids": [
+        "u12_trillion_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u12_dd_gr_numerals_04",
+      "unit": 12,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 271,
+      "title": "大数与名词搭配填空 13.4（小数 миллио́на）",
+      "prompt_text": "Грамма́тика Зада́ние 13 (4)：Увеличе́ние за́нятого населе́ния в города́х и посёлках соста́вило 13,52 млн ______ (челове́к).",
+      "answer_ru_stressed": "Увеличе́ние за́нятого населе́ния в города́х и посёлках соста́вило трина́дцать це́лых пятьдеся́т две со́тых миллио́на челове́к.",
+      "answer_zh": "城镇就业人员增加了1352万人。",
+      "grammar_note": "带小数的 миллио́н 读作 миллио́на（单数第二格），后面的名词 челове́к 用复数第二格（челове́к 为特殊复数二格同主格形式）。",
+      "linked_word_ids": [
+        "u12_million_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u12_dd_gr_numerals_05",
+      "unit": 12,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 271,
+      "title": "大数与名词搭配填空 13.5（миллио́н）",
+      "prompt_text": "Грамма́тика Зада́ние 13 (5)：Объём произво́дства зерна́ соста́вил 665 млн ______ (то́нна).",
+      "answer_ru_stressed": "Объём произво́дства зерна́ соста́вил шестьсо́т шестьдеся́т пять миллио́нов тонн.",
+      "answer_zh": "粮食总产量达到6.65亿吨。",
+      "grammar_note": "665 末位是 5，故 миллио́н 用复数第二格 миллио́нов，名词 то́нна 用复数第二格 тонн。",
+      "linked_word_ids": [
+        "u12_million_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u12_dd_igrat_snimatsya_00",
+      "unit": 12,
+      "drill_type": "sentence_making",
+      "section": "lexics",
+      "page_num": 255,
+      "title": "近义动词辨析：игра́ть 与 снима́ться（总览）",
+      "prompt_text": "Зада́ние 2（Обрати́те внима́ние!）：请区分动词 игра́ть 与 снима́ться 的用法和搭配。",
+      "answer_ru_stressed": "Игра́ть роль; игра́ть хорошо́, отли́чно, замеча́тельно, пло́хо, сла́бо; игра́ть раз в год, ча́сто, ре́дко. Снима́ться в ро́ли; снима́ться ча́сто, ре́дко, всё вре́мя, иногда́.",
+      "answer_zh": "在表示“参演电影”时二者可互换，但接格不同：игра́ть роль（第四格），снима́ться в ро́ли（第六格）。表示表演水平（хорошо́, отли́чно 等）只能用 игра́ть；表示参演频率时 снима́ться 常与 ча́сто, ре́дко, всё вре́мя, иногда́ 连用。",
+      "grammar_note": "① 接格差异：игра́ть кого́-что（如 игра́ть роль, игра́ть хоро́шего челове́ка）vs снима́ться в чём（如 снима́ться в фи́льме, снима́ться в ро́ли положи́тельного геро́я）。② 修饰表演优劣（отли́чно, пло́хо, сла́бо）只用 игра́ть。",
+      "linked_word_ids": [
+        "u12_igrat_verb",
+        "u12_snimatsya_verb"
+      ],
+      "audio_path": null
+    },
+    {
       "id": "u12_dd_sovetovat_predlagat_00",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 256,
       "title": "近义动词辨析：сове́товать 与 предлага́ть（总览）",
@@ -142,7 +1167,7 @@
     {
       "id": "u12_dd_sovetovat_predlagat_01",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 256,
       "title": "动词语义辨析：сове́товать / предлага́ть（1）",
@@ -159,7 +1184,7 @@
     {
       "id": "u12_dd_sovetovat_predlagat_02",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 256,
       "title": "动词语义辨析：сове́товать / предлага́ть（2）",
@@ -175,7 +1200,7 @@
     {
       "id": "u12_dd_sovetovat_predlagat_03",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 256,
       "title": "动词语义辨析：сове́товать / предлага́ть（3）",
@@ -191,7 +1216,7 @@
     {
       "id": "u12_dd_sovetovat_predlagat_04",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 256,
       "title": "动词语义辨析：сове́товать / предлага́ть（4）",
@@ -207,7 +1232,7 @@
     {
       "id": "u12_dd_sovetovat_predlagat_05",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 256,
       "title": "动词语义辨析：сове́товать / предлага́ть（5）",
@@ -223,7 +1248,7 @@
     {
       "id": "u12_dd_sovetovat_predlagat_06",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 256,
       "title": "动词语义辨析：сове́товать / предлага́ть（6）",
@@ -239,7 +1264,7 @@
     {
       "id": "u12_dd_nablyudat_s1_01",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 261,
       "title": "多义词精讲：наблюда́ть（义项1：仔细观看，注视）例句 1",
@@ -255,7 +1280,7 @@
     {
       "id": "u12_dd_nablyudat_s1_02",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 261,
       "title": "多义词精讲：наблюда́ть（义项1：仔细观看，注视）例句 2",
@@ -271,7 +1296,7 @@
     {
       "id": "u12_dd_nablyudat_s2_01",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 261,
       "title": "多义词精讲：наблюда́ть（义项2：观察，研究）例句 1",
@@ -287,7 +1312,7 @@
     {
       "id": "u12_dd_nablyudat_s2_02",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 261,
       "title": "多义词精讲：наблюда́ть（义项2：观察，研究）例句 2",
@@ -303,7 +1328,7 @@
     {
       "id": "u12_dd_nablyudat_s3_01",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 261,
       "title": "多义词精讲：наблюда́ть（义项3：监视，照料）例句 1",
@@ -319,7 +1344,7 @@
     {
       "id": "u12_dd_nablyudat_s3_02",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 261,
       "title": "多义词精讲：наблюда́ть（义项3：监视，照料）例句 2",
@@ -335,7 +1360,7 @@
     {
       "id": "u12_dd_nastraivat_s1_01",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 261,
       "title": "多义词精讲：настра́ивать – настро́ить（义项1：调谐，对波）例句 1",
@@ -354,7 +1379,7 @@
     {
       "id": "u12_dd_nastraivat_s1_02",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 261,
       "title": "多义词精讲：настра́ивать – настро́ить（义项1：调谐，调试）例句 2",
@@ -371,7 +1396,7 @@
     {
       "id": "u12_dd_nastraivat_s2_01",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 261,
       "title": "多义词精讲：настра́ивать – настро́ить（义项2：使产生兴致/愿望）例句 1",
@@ -389,7 +1414,7 @@
     {
       "id": "u12_dd_nastraivat_s2_02",
       "unit": 12,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 261,
       "title": "多义词精讲：настра́ивать – настро́ить（义项2：使产生兴致/愿望）例句 2",
@@ -400,311 +1425,6 @@
       "linked_word_ids": [
         "u12_nastraivat_verb",
         "u12_nastroit_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u12_dd_gr_sebya_01",
-      "unit": 12,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 266,
-      "title": "反身代词 себя́ 变格填空 1.1",
-      "prompt_text": "Грамма́тика Зада́ние 1 (1)：– Куда́ ты идёшь? – К ______ в общежи́тие.",
-      "answer_ru_stressed": "– Куда́ ты идёшь? – К себе́ в общежи́тие.",
-      "answer_zh": "——你去哪儿？——回我自己宿舍。",
-      "grammar_note": "前置词 к 支配第三格，себя́ 的第三格形式为 себе́（重音在尾音节）。",
-      "linked_word_ids": [
-        "u12_sebya_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u12_dd_gr_sebya_02",
-      "unit": 12,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 266,
-      "title": "反身代词 себя́ 变格填空 1.2",
-      "prompt_text": "Грамма́тика Зада́ние 1 (2)：– Ты зна́ешь, Бори́с вчера́ у́тром верну́лся к ______ в дере́вню? – Да. Он рассказа́л мно́го интере́сного и о ______, и о своём заво́де.",
-      "answer_ru_stressed": "– Ты зна́ешь, Бори́с вчера́ у́тром верну́лся к себе́ в дере́вню? – Да. Он рассказа́л мно́го интере́сного и о себе́, и о своём заво́де.",
-      "answer_zh": "——你知道吗，鲍里斯昨天早上回自己村里去了？——知道。他讲了很多关于他自己和他的工厂的趣事。",
-      "grammar_note": "к + 第三格（к себе́）；о + 第六格（о себе́）。себя́ 的第三、六格同形，均为 себе́。",
-      "linked_word_ids": [
-        "u12_sebya_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u12_dd_gr_sebya_03",
-      "unit": 12,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 266,
-      "title": "反身代词 себя́ 变格填空 1.3",
-      "prompt_text": "Грамма́тика Зада́ние 1 (3)：– Как вы провели́ воскресе́нье? – Весь день шёл дождь. Я сиде́ла у ______ до́ма и никуда́ не выходи́ла.",
-      "answer_ru_stressed": "– Как вы провели́ воскресе́нье? – Весь день шёл дождь. Я сиде́ла у себя́ до́ма и никуда́ не выходи́ла.",
-      "answer_zh": "——你们星期天怎么过的？——下了一整天雨。我待在自己家里哪儿也没去。",
-      "grammar_note": "у + 第二格，себя́ 的第二格为 себя́。у себя́ до́ма 表示“在自己家里”。",
-      "linked_word_ids": [
-        "u12_sebya_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u12_dd_gr_sebya_04",
-      "unit": 12,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 267,
-      "title": "反身代词 себя́ 变格填空 1.4",
-      "prompt_text": "Грамма́тика Зада́ние 1 (4)：Он всё смо́жет купи́ть на ме́сте, ему́ ничего́ не на́до брать с ______.",
-      "answer_ru_stressed": "Он всё смо́жет купи́ть на ме́сте, ему́ ничего́ не на́до брать с собо́й.",
-      "answer_zh": "他到当地什么都能买到，什么也不用随身带。",
-      "grammar_note": "с + 第五格（伴随），себя́ 的第五格为 собо́й（或 собо́ю）。брать с собо́й“随身携带”。",
-      "linked_word_ids": [
-        "u12_sebya_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u12_dd_gr_sebya_05",
-      "unit": 12,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 267,
-      "title": "反身代词 себя́ 变格填空 1.5",
-      "prompt_text": "Грамма́тика Зада́ние 1 (5)：Он снял с ______ пальто́ и аккура́тно пове́сил его́ в шкаф.",
-      "answer_ru_stressed": "Он снял с себя́ пальто́ и аккура́тно пове́сил его́ в шкаф.",
-      "answer_zh": "他从自己身上脱下大衣，整齐地挂进衣柜里。",
-      "grammar_note": "с（从……上）+ 第二格，себя́ 的第二格为 себя́。снять с себя́ пальто́“脱下大衣”。",
-      "linked_word_ids": [
-        "u12_sebya_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u12_dd_gr_sebya_06",
-      "unit": 12,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 267,
-      "title": "反身代词 себя́ 变格填空 1.6",
-      "prompt_text": "Грамма́тика Зада́ние 1 (6)：Е́сли ты не возража́ешь, я хочу́ оста́вить ______ на па́мять оди́н экземпля́р твое́й кни́ги.",
-      "answer_ru_stressed": "Е́сли ты не возража́ешь, я хочу́ оста́вить себе́ на па́мять оди́н экземпля́р твое́й кни́ги.",
-      "answer_zh": "如果你不介意，我想把你的书留一本给自己作纪念。",
-      "grammar_note": "оста́вить кому́（给自己留下一份），支配第三格 себе́。",
-      "linked_word_ids": [
-        "u12_sebya_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u12_dd_gr_sam_samyi_01",
-      "unit": 12,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 267,
-      "title": "限定代词 сам / са́мый 辨析与重音 4.1",
-      "prompt_text": "Грамма́тика Зада́ние 4 (1)：Пе́ред ______ отъе́здом он заходи́л ко мне.",
-      "answer_ru_stressed": "Пе́ред са́мым отъе́здом он заходи́л ко мне.",
-      "answer_zh": "就在临出发前，他顺便来看过我。",
-      "grammar_note": "与表示时间的名词 отъе́зд 连用表时间极限（“临……前夕”），用 са́мый；пе́ред + 阳性第五格 → са́мым（重音在词干 са́-）。",
-      "linked_word_ids": [
-        "u12_samyi_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u12_dd_gr_sam_samyi_02",
-      "unit": 12,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 267,
-      "title": "限定代词 сам / са́мый 辨析与重音 4.2",
-      "prompt_text": "Грамма́тика Зада́ние 4 (2)：В про́шлом году́ с э́тим ______ студе́нтом я был на пра́ктике.",
-      "answer_ru_stressed": "В про́шлом году́ с э́тим са́мым студе́нтом я был на пра́ктике.",
-      "answer_zh": "去年我就是和这个大学生一起去实习的。",
-      "grammar_note": "与指示代词 э́тот 连用表“正是这个……”，用 са́мый；с + 阳性第五格 → са́мым。",
-      "linked_word_ids": [
-        "u12_samyi_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u12_dd_gr_sam_samyi_03",
-      "unit": 12,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 267,
-      "title": "限定代词 сам / са́мый 辨析与重音 4.3",
-      "prompt_text": "Грамма́тика Зада́ние 4 (3)：Де́вушке ______ хоте́лось подня́ться на э́ту го́ру.",
-      "answer_ru_stressed": "Де́вушке само́й хоте́лось подня́ться на э́ту го́ру.",
-      "answer_zh": "姑娘自己也想登上这座山。",
-      "grammar_note": "强调人物本身“她自己想……”，用 сам；与阴性第三格 де́вушке 一致 → само́й（注意重音在词尾 -о́й）。",
-      "linked_word_ids": [
-        "u12_sam_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u12_dd_gr_sam_samyi_04",
-      "unit": 12,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 267,
-      "title": "限定代词 сам / са́мый 辨析与重音 4.4",
-      "prompt_text": "Грамма́тика Зада́ние 4 (4)：Маши́на останови́лась у ______ моста́.",
-      "answer_ru_stressed": "Маши́на останови́лась у са́мого моста́.",
-      "answer_zh": "汽车停在了紧靠桥边的地方。",
-      "grammar_note": "与地点名词 мост 连用表地点极限（“紧邻、就在……旁”），用 са́мый；у + 阳性第二格 → са́мого。",
-      "linked_word_ids": [
-        "u12_samyi_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u12_dd_gr_sam_samyi_05",
-      "unit": 12,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 267,
-      "title": "限定代词 сам / са́мый 辨析与重音 4.5",
-      "prompt_text": "Грамма́тика Зада́ние 4 (5)：Я говори́л э́то то́лько ему́ ______.",
-      "answer_ru_stressed": "Я говори́л э́то то́лько ему́ самому́.",
-      "answer_zh": "我只对他本人说过这件事。",
-      "grammar_note": "修饰人称代词 ему́ 表“他本人”，用 сам；阳性第三格 → самому́（重音在词尾 -у́）。",
-      "linked_word_ids": [
-        "u12_sam_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u12_dd_gr_sam_samyi_06",
-      "unit": 12,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 267,
-      "title": "限定代词 сам / са́мый 辨析与重音 4.6",
-      "prompt_text": "Грамма́тика Зада́ние 4 (6)：Он получи́л разреше́ние от ______ дире́ктора.",
-      "answer_ru_stressed": "Он получи́л разреше́ние от самого́ дире́ктора.",
-      "answer_zh": "他获得了校长/厂长本人的批准。",
-      "grammar_note": "说明动物名词 дире́ктор 表“……本人”，用 сам；от + 阳性第二格 → самого́（重音在词尾 -о́）。",
-      "linked_word_ids": [
-        "u12_sam_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u12_dd_gr_sam_samyi_07",
-      "unit": 12,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 267,
-      "title": "限定代词 сам / са́мый 辨析与重音 4.7",
-      "prompt_text": "Грамма́тика Зада́ние 4 (7)：Мы пойдём обра́тно по той же ______ доро́ге.",
-      "answer_ru_stressed": "Мы пойдём обра́тно по той же са́мой доро́ге.",
-      "answer_zh": "我们将沿着同一条路往回走。",
-      "grammar_note": "与 тот же 连用表“同一条、正是那条”，用 са́мый；по + 阴性第三格 → са́мой（重音在 са́-）。",
-      "linked_word_ids": [
-        "u12_samyi_pron"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u12_dd_gr_sam_samyi_08",
-      "unit": 12,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 267,
-      "title": "限定代词 сам / са́мый 辨析与重音 4.8",
-      "prompt_text": "Грамма́тика Зада́ние 4 (8)：Побе́да ______ не придёт. За неё на́до боро́ться.",
-      "answer_ru_stressed": "Побе́да сама́ не придёт. За неё на́до боро́ться.",
-      "answer_zh": "胜利不会自己到来，必须为之奋斗。",
-      "grammar_note": "现代俄语中 сам 也可用于非动物名词，表“自动、自己本身”；побе́да 为阴性第一格 → сама́。",
-      "linked_word_ids": [
-        "u12_sam_pron",
-        "u12_pobeda_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u12_dd_gr_numerals_01",
-      "unit": 12,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 271,
-      "title": "大数与名词搭配填空 13.1（ты́сяча）",
-      "prompt_text": "Грамма́тика Зада́ние 13 (1)：В э́той библиоте́ке храни́тся свы́ше 200 тыс. ______ (кни́га).",
-      "answer_ru_stressed": "В э́той библиоте́ке храни́тся свы́ше двухсо́т ты́сяч книг.",
-      "answer_zh": "这家图书馆藏书超过20万册。",
-      "grammar_note": "ты́сяча, миллио́н 等大数名词后，所修饰的名词永远用复数第二格（книг），不因前面数词的变格而改变。",
-      "linked_word_ids": [
-        "u12_tysyacha_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u12_dd_gr_numerals_02",
-      "unit": 12,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 271,
-      "title": "大数与名词搭配填空 13.2（ты́сяча）",
-      "prompt_text": "Грамма́тика Зада́ние 13 (2)：В Кита́е ка́ждый день в сре́днем увели́чивается бо́лее 10 тыс. ______ (предприя́тие).",
-      "answer_ru_stressed": "В Кита́е ка́ждый день в сре́днем увели́чивается бо́лее десяти́ ты́сяч предприя́тий.",
-      "answer_zh": "中国平均每天新增1万多家企业。",
-      "grammar_note": "бо́лее + 第二格（десяти́ ты́сяч），名词 предприя́тие 用复数第二格 предприя́тий。",
-      "linked_word_ids": [
-        "u12_tysyacha_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u12_dd_gr_numerals_03",
-      "unit": 12,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 271,
-      "title": "大数与名词搭配填空 13.3（триллио́н）",
-      "prompt_text": "Грамма́тика Зада́ние 13 (3)：О́бщий объём ВВП превы́сил 100 трлн ______ (юа́нь).",
-      "answer_ru_stressed": "О́бщий объём ВВП превы́сил сто триллио́нов юа́ней.",
-      "answer_zh": "国内生产总值超过了100万亿元。",
-      "grammar_note": "100 支配 миллио́н/триллио́н 复数第二格（триллио́нов），计量单位 юа́нь 用复数第二格 юа́ней。",
-      "linked_word_ids": [
-        "u12_trillion_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u12_dd_gr_numerals_04",
-      "unit": 12,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 271,
-      "title": "大数与名词搭配填空 13.4（小数 миллио́на）",
-      "prompt_text": "Грамма́тика Зада́ние 13 (4)：Увеличе́ние за́нятого населе́ния в города́х и посёлках соста́вило 13,52 млн ______ (челове́к).",
-      "answer_ru_stressed": "Увеличе́ние за́нятого населе́ния в города́х и посёлках соста́вило трина́дцать це́лых пятьдеся́т две со́тых миллио́на челове́к.",
-      "answer_zh": "城镇就业人员增加了1352万人。",
-      "grammar_note": "带小数的 миллио́н 读作 миллио́на（单数第二格），后面的名词 челове́к 用复数第二格（челове́к 为特殊复数二格同主格形式）。",
-      "linked_word_ids": [
-        "u12_million_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u12_dd_gr_numerals_05",
-      "unit": 12,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 271,
-      "title": "大数与名词搭配填空 13.5（миллио́н）",
-      "prompt_text": "Грамма́тика Зада́ние 13 (5)：Объём произво́дства зерна́ соста́вил 665 млн ______ (то́нна).",
-      "answer_ru_stressed": "Объём произво́дства зерна́ соста́вил шестьсо́т шестьдеся́т пять миллио́нов тонн.",
-      "answer_zh": "粮食总产量达到6.65亿吨。",
-      "grammar_note": "665 末位是 5，故 миллио́н 用复数第二格 миллио́нов，名词 то́нна 用复数第二格 тонн。",
-      "linked_word_ids": [
-        "u12_million_noun"
       ],
       "audio_path": null
     },
@@ -1319,6 +2039,286 @@
         "u12_chei_pron"
       ],
       "audio_path": null
+    },
+    {
+      "id": "u12_sb_txt_01",
+      "unit": 12,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 257,
+      "title": "正文连词成句 1（主课文）",
+      "prompt_text": "И, при, этом, каждый, театральный, постановка, являться, уникальный, и, неповторимый.",
+      "answer_ru_stressed": "И при э́том ка́ждая театра́льная постано́вка явля́ется уника́льной и неповтори́мой.",
+      "answer_zh": "而且每一场戏剧演出都是独一无二、不可复制的。",
+      "grammar_note": "出自第 12 课主课文正文 · 重点考点：反身代词 себя́、限定代词 сам 与 чей/что 定语从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_11.mp3"
+    },
+    {
+      "id": "u12_sb_txt_02",
+      "unit": 12,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 257,
+      "title": "正文连词成句 2（主课文）",
+      "prompt_text": "И, сам, процесс, сбор, формировать, ценностный, отношение, к, посещение, культурный, заведение.",
+      "answer_ru_stressed": "И сам проце́сс сбо́ров формиру́ет це́нностное отноше́ние к посеще́нию культу́рного заведе́ния.",
+      "answer_zh": "准备出门的过程本身也培养了人们对光临文化场所的珍视态度。",
+      "grammar_note": "出自第 12 课主课文正文 · 重点考点：反身代词 себя́、限定代词 сам 与 чей/что 定语从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_16.mp3"
+    },
+    {
+      "id": "u12_sb_txt_03",
+      "unit": 12,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 258,
+      "title": "正文连词成句 3（主课文）",
+      "prompt_text": "недаром, говорить, что, театр, начинаться, с, вешалка, а, кинотеатр.",
+      "answer_ru_stressed": "Неда́ром говоря́т, что теа́тр начина́ется с ве́шалки, а кинотеа́тр... с попко́рна.",
+      "answer_zh": "难怪人们说，剧院从衣帽间开始，而电影院……从爆米花开始。",
+      "grammar_note": "出自第 12 课主课文正文 · 重点考点：反身代词 себя́、限定代词 сам 与 чей/что 定语从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_25.mp3"
+    },
+    {
+      "id": "u12_sb_txt_04",
+      "unit": 12,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 258,
+      "title": "正文连词成句 4（主课文）",
+      "prompt_text": "современный, кино, впечатлять, огромный, количество, спецэффект, сделать, с, помощь, компьютерный, техника.",
+      "answer_ru_stressed": "Совреме́нное кино́ впечатля́ет огро́мным коли́чеством спецэффе́ктов, сде́ланных с по́мощью компью́терной те́хники.",
+      "answer_zh": "现代电影凭借电脑技术制作的大量特效令人震撼。",
+      "grammar_note": "出自第 12 课主课文正文 · 重点考点：反身代词 себя́、限定代词 сам 与 чей/что 定语从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_28.mp3"
+    },
+    {
+      "id": "u12_sb_txt_05",
+      "unit": 12,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 257,
+      "title": "正文连词成句 5（主课文）",
+      "prompt_text": "И, э́то, вызывать, абсолютно, новый, ощущение, от, спектакль.",
+      "answer_ru_stressed": "И э́то вызыва́ет абсолю́тно но́вые ощуще́ния от спекта́кля.",
+      "answer_zh": "这会给人带来对整场戏全新的感受。",
+      "grammar_note": "出自第 12 课主课文正文 · 重点考点：反身代词 себя́、限定代词 сам 与 чей/что 定语从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_13.mp3"
+    },
+    {
+      "id": "u12_sb_txt_06",
+      "unit": 12,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 257,
+      "title": "正文连词成句 6（主课文）",
+      "prompt_text": "настрой, от, подбор, нарядный, платье, и, ожидание, интересный, представление, всегда, украсить, вечер.",
+      "answer_ru_stressed": "Настро́й от подбо́ра наря́дного пла́тья и ожида́ния интере́сного представле́ния всегда́ укра́сят ве́чер.",
+      "answer_zh": "挑选盛装礼服的心境以及对精彩演出的期待，总会让这个夜晚增色不少。",
+      "grammar_note": "出自第 12 课主课文正文 · 重点考点：反身代词 себя́、限定代词 сам 与 чей/что 定语从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_15.mp3"
+    },
+    {
+      "id": "u12_sb_txt_07",
+      "unit": 12,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 257,
+      "title": "正文连词成句 7（主课文）",
+      "prompt_text": "И, сам, собой, требоваться, при, вход, отправляться, в, гардероб, и, снимать, верхний, одежда.",
+      "answer_ru_stressed": "И, само́ собо́й, тре́буется при вхо́де отправля́ться в гардеро́б и снима́ть ве́рхнюю оде́жду.",
+      "answer_zh": "而且理所当然，进门时必须去衣帽间脱掉外衣。",
+      "grammar_note": "出自第 12 课主课文正文 · 重点考点：反身代词 себя́、限定代词 сам 与 чей/что 定语从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_20.mp3"
+    },
+    {
+      "id": "u12_sb_txt_08",
+      "unit": 12,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 257,
+      "title": "正文连词成句 8（主课文）",
+      "prompt_text": "И, вместе, с, тем, э́то, абсолютно, разный, линия, который, где-то, расходиться, а, где-то, пересекаться.",
+      "answer_ru_stressed": "И вме́сте с тем э́то абсолю́тно ра́зные ли́нии, кото́рые где́-то расхо́дятся, а где́-то пересека́ются.",
+      "answer_zh": "与此同时，它们又是完全不同的脉络，时而分道扬镳，时而彼此交汇。",
+      "grammar_note": "出自第 12 课主课文正文 · 重点考点：反身代词 себя́、限定代词 сам 与 чей/что 定语从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_02.mp3"
+    },
+    {
+      "id": "u12_rz_01",
+      "unit": 12,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 258,
+      "title": "课文俄译汉 1（主课文高频考点句）",
+      "prompt_text": "В кино́ вы споко́йно мо́жете прийти́ в потрёпанной ку́ртке, в ста́рой футбо́лке, купи́в по доро́ге попко́рн и ко́ка-ко́лу.",
+      "answer_ru_stressed": "В кино́ вы споко́йно мо́жете прийти́ в потрёпанной ку́ртке, в ста́рой футбо́лке, купи́в по доро́ге попко́рн и ко́ка-ко́лу.",
+      "answer_zh": "去电影院时，您可以坦然穿着破旧夹克、旧T恤，顺路买上爆米花和可口可乐。",
+      "grammar_note": "第 12 课主课文重点句 · 关注：反身代词 себя́、限定代词 сам 与 чей/что 定语从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_22.mp3"
+    },
+    {
+      "id": "u12_rz_02",
+      "unit": 12,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 257,
+      "title": "课文俄译汉 2（主课文高频考点句）",
+      "prompt_text": "В теа́тре все эмо́ции геро́ев на сце́не передаю́тся в зал, и зри́тели, как приёмная анте́нна, настра́иваются на э́ту волну́.",
+      "answer_ru_stressed": "В теа́тре все эмо́ции геро́ев на сце́не передаю́тся в зал, и зри́тели, как приёмная анте́нна, настра́иваются на э́ту волну́.",
+      "answer_zh": "在剧院里，舞台上主人公的一切情感都会传递到观众席，观众就像接收天线一样调谐到这一波段上。",
+      "grammar_note": "第 12 课主课文重点句 · 关注：反身代词 себя́、限定代词 сам 与 чей/что 定语从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_07.mp3"
+    },
+    {
+      "id": "u12_rz_03",
+      "unit": 12,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 258,
+      "title": "课文俄译汉 3（主课文高频考点句）",
+      "prompt_text": "Совреме́нное кино́ впечатля́ет огро́мным коли́чеством спецэффе́ктов, сде́ланных с по́мощью компью́терной те́хники.",
+      "answer_ru_stressed": "Совреме́нное кино́ впечатля́ет огро́мным коли́чеством спецэффе́ктов, сде́ланных с по́мощью компью́терной те́хники.",
+      "answer_zh": "现代电影凭借电脑技术制作的大量特效令人震撼。",
+      "grammar_note": "第 12 课主课文重点句 · 关注：反身代词 себя́、限定代词 сам 与 чей/что 定语从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_28.mp3"
+    },
+    {
+      "id": "u12_rz_04",
+      "unit": 12,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 257,
+      "title": "课文俄译汉 4（主课文高频考点句）",
+      "prompt_text": "Когда́ ты сиди́шь в театра́льном за́ле и наблюда́ешь за игро́й актёров, ты ви́дишь ка́ждое движе́ние, слы́шишь ка́ждый шо́рох на сце́не.",
+      "answer_ru_stressed": "Когда́ ты сиди́шь в театра́льном за́ле и наблюда́ешь за игро́й актёров, ты ви́дишь ка́ждое движе́ние, слы́шишь ка́ждый шо́рох на сце́не.",
+      "answer_zh": "当你坐在剧场大厅里观看演员表演时，你能看到每一个动作，听到舞台上的每一丝沙沙声。",
+      "grammar_note": "第 12 课主课文重点句 · 关注：反身代词 себя́、限定代词 сам 与 чей/что 定语从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_05.mp3"
+    },
+    {
+      "id": "u12_rz_05",
+      "unit": 12,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 257,
+      "title": "课文俄译汉 5（主课文高频考点句）",
+      "prompt_text": "Настро́й от подбо́ра наря́дного пла́тья и ожида́ния интере́сного представле́ния всегда́ укра́сят ве́чер.",
+      "answer_ru_stressed": "Настро́й от подбо́ра наря́дного пла́тья и ожида́ния интере́сного представле́ния всегда́ укра́сят ве́чер.",
+      "answer_zh": "挑选盛装礼服的心境以及对精彩演出的期待，总会让这个夜晚增色不少。",
+      "grammar_note": "第 12 课主课文重点句 · 关注：反身代词 себя́、限定代词 сам 与 чей/что 定语从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_15.mp3"
+    },
+    {
+      "id": "u12_rz_06",
+      "unit": 12,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 257,
+      "title": "课文俄译汉 6（主课文高频考点句）",
+      "prompt_text": "И вме́сте с тем э́то абсолю́тно ра́зные ли́нии, кото́рые где́-то расхо́дятся, а где́-то пересека́ются.",
+      "answer_ru_stressed": "И вме́сте с тем э́то абсолю́тно ра́зные ли́нии, кото́рые где́-то расхо́дятся, а где́-то пересека́ются.",
+      "answer_zh": "与此同时，它们又是完全不同的脉络，时而分道扬镳，时而彼此交汇。",
+      "grammar_note": "第 12 课主课文重点句 · 关注：反身代词 себя́、限定代词 сам 与 чей/что 定语从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_02.mp3"
+    },
+    {
+      "id": "u12_rz_07",
+      "unit": 12,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 257,
+      "title": "课文俄译汉 7（主课文高频考点句）",
+      "prompt_text": "Где смеётся оди́н, там смеётся весь зал, где есть гру́стный моме́нт, там весь зал утира́ет слёзы.",
+      "answer_ru_stressed": "Где смеётся оди́н, там смеётся весь зал, где есть гру́стный моме́нт, там весь зал утира́ет слёзы.",
+      "answer_zh": "一人笑，全场笑；遇到悲伤的时刻，全场都在擦眼泪。",
+      "grammar_note": "第 12 课主课文重点句 · 关注：反身代词 себя́、限定代词 сам 与 чей/что 定语从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_08.mp3"
+    },
+    {
+      "id": "u12_rz_08",
+      "unit": 12,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 258,
+      "title": "课文俄译汉 8（主课文高频考点句）",
+      "prompt_text": "Для постано́вки таки́х сцен сле́дует облада́ть больши́м набо́ром техни́ческих средств, кото́рых не име́ют театра́льные постано́вщики и режиссёры.",
+      "answer_ru_stressed": "Для постано́вки таки́х сцен сле́дует облада́ть больши́м набо́ром техни́ческих средств, кото́рых не име́ют театра́льные постано́вщики и режиссёры.",
+      "answer_zh": "要拍摄这样的场面，必须具备大量技术手段，而剧场总导演和导演们并不具备这些条件。",
+      "grammar_note": "第 12 课主课文重点句 · 关注：反身代词 себя́、限定代词 сам 与 чей/что 定语从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_30.mp3"
+    },
+    {
+      "id": "u12_rz_09",
+      "unit": 12,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 257,
+      "title": "课文俄译汉 9（主课文高频考点句）",
+      "prompt_text": "И сам проце́сс сбо́ров формиру́ет це́нностное отноше́ние к посеще́нию культу́рного заведе́ния.",
+      "answer_ru_stressed": "И сам проце́сс сбо́ров формиру́ет це́нностное отноше́ние к посеще́нию культу́рного заведе́ния.",
+      "answer_zh": "准备出门的过程本身也培养了人们对光临文化场所的珍视态度。",
+      "grammar_note": "第 12 课主课文重点句 · 关注：反身代词 себя́、限定代词 сам 与 чей/что 定语从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_16.mp3"
+    },
+    {
+      "id": "u12_rz_10",
+      "unit": 12,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 257,
+      "title": "课文俄译汉 10（主课文高频考点句）",
+      "prompt_text": "И, само́ собо́й, тре́буется при вхо́де отправля́ться в гардеро́б и снима́ть ве́рхнюю оде́жду.",
+      "answer_ru_stressed": "И, само́ собо́й, тре́буется при вхо́де отправля́ться в гардеро́б и снима́ть ве́рхнюю оде́жду.",
+      "answer_zh": "而且理所当然，进门时必须去衣帽间脱掉外衣。",
+      "grammar_note": "第 12 课主课文重点句 · 关注：反身代词 себя́、限定代词 сам 与 чей/что 定语从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_20.mp3"
+    },
+    {
+      "id": "u12_rz_11",
+      "unit": 12,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 257,
+      "title": "课文俄译汉 11（主课文高频考点句）",
+      "prompt_text": "Каза́лось бы, и теа́тр, и кино́ отно́сятся к одному́ и тому́ же жа́нру – иску́сству.",
+      "answer_ru_stressed": "Каза́лось бы, и теа́тр, и кино́ отно́сятся к одному́ и тому́ же жа́нру – иску́сству.",
+      "answer_zh": "表面看来，戏剧和电影都属于同一种门类——艺术。",
+      "grammar_note": "第 12 课主课文重点句 · 关注：反身代词 себя́、限定代词 сам 与 чей/что 定语从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_01.mp3"
+    },
+    {
+      "id": "u12_rz_12",
+      "unit": 12,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 257,
+      "title": "课文俄译汉 12（主课文高频考点句）",
+      "prompt_text": "И при э́том ка́ждая театра́льная постано́вка явля́ется уника́льной и неповтори́мой.",
+      "answer_ru_stressed": "И при э́том ка́ждая театра́льная постано́вка явля́ется уника́льной и неповтори́мой.",
+      "answer_zh": "而且每一场戏剧演出都是独一无二、不可复制的。",
+      "grammar_note": "第 12 课主课文重点句 · 关注：反身代词 себя́、限定代词 сам 与 чей/что 定语从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u12_t1_11.mp3"
     },
     {
       "id": "u12_tr_lex_01",

@@ -2,9 +2,901 @@
   "unit_number": 10,
   "drills": [
     {
+      "id": "u10_pt_001",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 1（对话 · 课件第33页）",
+      "prompt_text": "俄餐",
+      "answer_ru_stressed": "ру́сская ку́хня",
+      "answer_zh": "俄餐",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_kukhnya_noun"
+      ],
+      "audio_path": "audio/phrases/u10_ap_001.mp3"
+    },
+    {
+      "id": "u10_pt_002",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 2（对话 · 课件第33页）",
+      "prompt_text": "选择丰富",
+      "answer_ru_stressed": "большо́й вы́бор",
+      "answer_zh": "选择丰富",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_menyu_noun"
+      ],
+      "audio_path": "audio/phrases/u10_ap_002.mp3"
+    },
+    {
+      "id": "u10_pt_003",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 3（对话 · 课件第33页）",
+      "prompt_text": "尽量少盐",
+      "answer_ru_stressed": "ми́нимум со́ли",
+      "answer_zh": "尽量少盐",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_minimum_noun"
+      ],
+      "audio_path": "audio/phrases/u10_ap_003.mp3"
+    },
+    {
+      "id": "u10_pt_004",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 4（对话 · 课件第33页）",
+      "prompt_text": "橙汁",
+      "answer_ru_stressed": "апельси́новый со́к",
+      "answer_zh": "橙汁",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_apelsinovy_adj"
+      ],
+      "audio_path": "audio/phrases/u10_ap_004.mp3"
+    },
+    {
+      "id": "u10_pt_005",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 5（对话 · 课件第33页）",
+      "prompt_text": "我开车。",
+      "answer_ru_stressed": "Я за рулём.",
+      "answer_zh": "我开车。",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_za_rulem_phrase"
+      ],
+      "audio_path": "audio/phrases/u10_ap_005.mp3"
+    },
+    {
+      "id": "u10_pt_006",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 6（对话 · 课件第33页）",
+      "prompt_text": "订单已接受。",
+      "answer_ru_stressed": "Зака́з при́нят.",
+      "answer_zh": "订单已接受。",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_zakaz_noun"
+      ],
+      "audio_path": "audio/phrases/u10_ap_006.mp3"
+    },
+    {
+      "id": "u10_pt_007",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 7（对话 · 课件第33页）",
+      "prompt_text": "招牌菜",
+      "answer_ru_stressed": "фи́рменное блю́до/фи́рменный реце́пт",
+      "answer_zh": "招牌菜",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_firmennyi_adj"
+      ],
+      "audio_path": "audio/phrases/u10_ap_007.mp3"
+    },
+    {
+      "id": "u10_pt_008",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 8（对话 · 课件第33页）",
+      "prompt_text": "热菜",
+      "answer_ru_stressed": "горя́чее блю́до",
+      "answer_zh": "热菜",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_blyudo_noun"
+      ],
+      "audio_path": "audio/phrases/u10_ap_008.mp3"
+    },
+    {
+      "id": "u10_pt_009",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 9（对话 · 课件第33页）",
+      "prompt_text": "尽量少吃甜食",
+      "answer_ru_stressed": "потребля́ть сла́дкого всё ме́ньше и ме́ньше",
+      "answer_zh": "尽量少吃甜食",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_potreblyat_verb"
+      ],
+      "audio_path": "audio/phrases/u10_ap_009.mp3"
+    },
+    {
+      "id": "u10_pt_010",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 10（对话 · 课件第33页）",
+      "prompt_text": "一天三次",
+      "answer_ru_stressed": "три ра́за в день",
+      "answer_zh": "一天三次",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_stolichnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u10_ap_010.mp3"
+    },
+    {
+      "id": "u10_pt_011",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 11（对话 · 课件第34页）",
+      "prompt_text": "给身体提供蛋白质",
+      "answer_ru_stressed": "обеспе́чивать органи́зм белка́ми",
+      "answer_zh": "给身体提供蛋白质",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_obespechivat_verb"
+      ],
+      "audio_path": "audio/phrases/u10_ap_011.mp3"
+    },
+    {
+      "id": "u10_pt_012",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 12（对话 · 课件第34页）",
+      "prompt_text": "给某人带来愉悦感",
+      "answer_ru_stressed": "дать кому́ чу́вство удово́льствия",
+      "answer_zh": "给某人带来愉悦感",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_solyanka_noun"
+      ],
+      "audio_path": "audio/phrases/u10_ap_012.mp3"
+    },
+    {
+      "id": "u10_pt_013",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 13（对话 · 课件第34页）",
+      "prompt_text": "不要晚于下午6点吃晚饭。",
+      "answer_ru_stressed": "У́жинайте не по́зже 6 ве́чера.",
+      "answer_zh": "不要晚于下午6点吃晚饭。",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_gribnoi_adj"
+      ],
+      "audio_path": "audio/phrases/u10_ap_013.mp3"
+    },
+    {
+      "id": "u10_pt_014",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 14（对话 · 课件第34页）",
+      "prompt_text": "酷爱甜食",
+      "answer_ru_stressed": "обожа́ть сла́дкое",
+      "answer_zh": "酷爱甜食",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_obozhat_verb"
+      ],
+      "audio_path": "audio/phrases/u10_ap_014.mp3"
+    },
+    {
+      "id": "u10_pt_015",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 15（对话 · 课件第34页）",
+      "prompt_text": "无法拒绝……",
+      "answer_ru_stressed": "не мочь отказа́ться от кого́-чего́",
+      "answer_zh": "无法拒绝……",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_otkazatsya_verb"
+      ],
+      "audio_path": "audio/phrases/u10_ap_015.mp3"
+    },
+    {
+      "id": "u10_pt_016",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 16（对话 · 课件第34页）",
+      "prompt_text": "坏习惯",
+      "answer_ru_stressed": "вре́дная привы́чка",
+      "answer_zh": "坏习惯",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_privychka_noun"
+      ],
+      "audio_path": "audio/phrases/u10_ap_016.mp3"
+    },
+    {
+      "id": "u10_pt_017",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 17（对话 · 课件第34页）",
+      "prompt_text": "高质量的早餐意味着精力充沛。",
+      "answer_ru_stressed": "Ка́чественный за́втрак означа́ет бо́дрость.",
+      "answer_zh": "高质量的早餐意味着精力充沛。",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_kachestvennyi_adj"
+      ],
+      "audio_path": "audio/phrases/u10_ap_017.mp3"
+    },
+    {
+      "id": "u10_pt_018",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 18（对话 · 课件第34页）",
+      "prompt_text": "上午",
+      "answer_ru_stressed": "в пе́рвой полови́не дня",
+      "answer_zh": "上午",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_ukha_noun"
+      ],
+      "audio_path": "audio/phrases/u10_ap_018.mp3"
+    },
+    {
+      "id": "u10_pt_019",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 19（对话 · 课件第34页）",
+      "prompt_text": "海洋、河流和湖泊的鱼类 会提供优质蛋白质。",
+      "answer_ru_stressed": "Мо́ре, ре́ки и озёра даю́т ка́чественный бело́к.",
+      "answer_zh": "海洋、河流和湖泊的鱼类 会提供优质蛋白质。",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_belok_noun"
+      ],
+      "audio_path": "audio/phrases/u10_ap_019.mp3"
+    },
+    {
+      "id": "u10_pt_020",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 20（对话 · 课件第34页）",
+      "prompt_text": "至少一周两次",
+      "answer_ru_stressed": "ми́нимум два ра́за в неде́лю",
+      "answer_zh": "至少一周两次",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u10_minimum_noun"
+      ],
+      "audio_path": "audio/phrases/u10_ap_020.mp3"
+    },
+    {
+      "id": "u10_pt_021",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 21（课文 · 课件第53页）",
+      "prompt_text": "首先",
+      "answer_ru_stressed": "в пе́рвую о́чередь",
+      "answer_zh": "首先",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u10_kotleta_noun"
+      ],
+      "audio_path": "audio/phrases/u10_ap_021.mp3"
+    },
+    {
+      "id": "u10_pt_022",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 22（课文 · 课件第53页）",
+      "prompt_text": "以自己独特的风味吸引……",
+      "answer_ru_stressed": "привлека́ть (кого́) свои́м необыча́йным колори́том",
+      "answer_zh": "以自己独特的风味吸引……",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u10_kolorit_noun"
+      ],
+      "audio_path": "audio/phrases/u10_ap_022.mp3"
+    },
+    {
+      "id": "u10_pt_023",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 23（课文 · 课件第53页）",
+      "prompt_text": "遗憾的是，很遗憾",
+      "answer_ru_stressed": "к сожале́нию",
+      "answer_zh": "遗憾的是，很遗憾",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u10_golubtsy_noun"
+      ],
+      "audio_path": "audio/phrases/u10_ap_023.mp3"
+    },
+    {
+      "id": "u10_pt_024",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 24（课文 · 课件第53页）",
+      "prompt_text": "至多; 在最好的情况下",
+      "answer_ru_stressed": "в лу́чшем слу́чае",
+      "answer_zh": "至多; 在最好的情况下",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u10_shashlyk_noun"
+      ],
+      "audio_path": "audio/phrases/u10_ap_024.mp3"
+    },
+    {
+      "id": "u10_pt_025",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 25（课文 · 课件第53页）",
+      "prompt_text": "自己验证一下",
+      "answer_ru_stressed": "прове́рьте са́ми",
+      "answer_zh": "自己验证一下",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u10_osetrina_noun"
+      ],
+      "audio_path": "audio/phrases/u10_ap_025.mp3"
+    },
+    {
+      "id": "u10_pt_026",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 26（课文 · 课件第53页）",
+      "prompt_text": "占据特别/特殊的地位",
+      "answer_ru_stressed": "занима́ть осо́бое ме́сто",
+      "answer_zh": "占据特别/特殊的地位",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u10_podozhdat_verb"
+      ],
+      "audio_path": "audio/phrases/u10_ap_026.mp3"
+    },
+    {
+      "id": "u10_pt_027",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 27（课文 · 课件第53页）",
+      "prompt_text": "最好的下酒菜",
+      "answer_ru_stressed": "лу́чшие заку́ски к во́дке",
+      "answer_zh": "最好的下酒菜",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u10_zakuska_noun"
+      ],
+      "audio_path": "audio/phrases/u10_ap_027.mp3"
+    },
+    {
+      "id": "u10_pt_028",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 28（课文 · 课件第53页）",
+      "prompt_text": "果冻",
+      "answer_ru_stressed": "фрукто́вое желе́",
+      "answer_zh": "果冻",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u10_zhele_noun"
+      ],
+      "audio_path": "audio/phrases/u10_ap_028.mp3"
+    },
+    {
+      "id": "u10_pt_029",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 29（课文 · 课件第53页）",
+      "prompt_text": "引起谁的讨厌/吃惊",
+      "answer_ru_stressed": "вызыва́ть (у кого́) отвраще́ние/удивле́ние",
+      "answer_zh": "引起谁的讨厌/吃惊",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u10_vyzyvat_verb"
+      ],
+      "audio_path": "audio/phrases/u10_ap_029.mp3"
+    },
+    {
+      "id": "u10_pt_030",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 30（课文 · 课件第53页）",
+      "prompt_text": "反应（评价）不一",
+      "answer_ru_stressed": "отзыва́ться неоднозна́чно",
+      "answer_zh": "反应（评价）不一",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u10_otzyvatsya_verb"
+      ],
+      "audio_path": "audio/phrases/u10_ap_030.mp3"
+    },
+    {
+      "id": "u10_pt_031",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 31（课文 · 课件第54页）",
+      "prompt_text": "很难入口",
+      "answer_ru_stressed": "тру́дно взять (что) в рот",
+      "answer_zh": "很难入口",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u10_desert_noun"
+      ],
+      "audio_path": "audio/phrases/u10_ap_031.mp3"
+    },
+    {
+      "id": "u10_pt_032",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 32（课文 · 课件第54页）",
+      "prompt_text": "感到恐怖; 觉得非常可怕",
+      "answer_ru_stressed": "приходи́ть в у́жас",
+      "answer_zh": "感到恐怖; 觉得非常可怕",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u10_gruzinskii_adj"
+      ],
+      "audio_path": "audio/phrases/u10_ap_032.mp3"
+    },
+    {
+      "id": "u10_pt_033",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 33（课文 · 课件第54页）",
+      "prompt_text": "名片",
+      "answer_ru_stressed": "визи́тная ка́рточка",
+      "answer_zh": "名片",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u10_vizitnaya_kartochka_phrase"
+      ],
+      "audio_path": "audio/phrases/u10_ap_033.mp3"
+    },
+    {
+      "id": "u10_pt_034",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 34（课文 · 课件第54页）",
+      "prompt_text": "对……带有偏见/成见",
+      "answer_ru_stressed": "относи́ться (к кому́-чему́) с предубежде́нием",
+      "answer_zh": "对……带有偏见/成见",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u10_predubezhdenie_noun"
+      ],
+      "audio_path": "audio/phrases/u10_ap_034.mp3"
+    },
+    {
+      "id": "u10_pt_035",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 35（课文 · 课件第54页）",
+      "prompt_text": "近年来，最近几年",
+      "answer_ru_stressed": "в после́дние го́ды",
+      "answer_zh": "近年来，最近几年",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u10_sladkii_adj"
+      ],
+      "audio_path": "audio/phrases/u10_ap_035.mp3"
+    },
+    {
+      "id": "u10_pt_036",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 36（课文 · 课件第54页）",
+      "prompt_text": "适应/习惯辛辣的菜肴",
+      "answer_ru_stressed": "привыка́ть к о́стрым блю́дам",
+      "answer_zh": "适应/习惯辛辣的菜肴",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u10_ostryi_adj"
+      ],
+      "audio_path": "audio/phrases/u10_ap_036.mp3"
+    },
+    {
+      "id": "u10_pt_037",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 37（课文 · 课件第54页）",
+      "prompt_text": "以本民族的菜肴为荣/骄傲",
+      "answer_ru_stressed": "горди́ться свое́й национа́льной ку́хней",
+      "answer_zh": "以本民族的菜肴为荣/骄傲",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u10_gorditsya_verb"
+      ],
+      "audio_path": "audio/phrases/u10_ap_037.mp3"
+    },
+    {
+      "id": "u10_pt_038",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 38（课文 · 课件第54页）",
+      "prompt_text": "烹饪/烹调习惯",
+      "answer_ru_stressed": "кулина́рные привы́чки",
+      "answer_zh": "烹饪/烹调习惯",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u10_kulinarnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u10_ap_038.mp3"
+    },
+    {
+      "id": "u10_pt_039",
+      "unit": 10,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 39（课文 · 课件第54页）",
+      "prompt_text": "通过书本或听说来了解……",
+      "answer_ru_stressed": "узна́ть (что) по кни́гам и́ли понаслы́шке",
+      "answer_zh": "通过书本或听说来了解……",
+      "grammar_note": "出自第 10 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u10_ponaslyshke_adv"
+      ],
+      "audio_path": "audio/phrases/u10_ap_039.mp3"
+    },
+    {
+      "id": "u10_dd_gr05_01",
+      "unit": 10,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 223,
+      "title": "形动词综合填空 5.1（изуча́ть -> изуча́емая）",
+      "prompt_text": "Зада́ние 5.1：Э́та пробле́ма, _____ (изуча́ть) учёными, о́чень важна́.",
+      "answer_ru_stressed": "Э́та пробле́ма, изуча́емая учёными, о́чень важна́.",
+      "answer_zh": "学者们正在研究的这个问题非常重要。",
+      "grammar_note": "пробле́ма 是行为承受者（被学者研究），用现在时被动形动词阴性第一格 изуча́емая，与 учёными（第五格表行为主体）搭配。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u10_dd_gr05_02",
+      "unit": 10,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 223,
+      "title": "形动词综合填空 5.2（производи́ть -> производи́мых）",
+      "prompt_text": "Зада́ние 5.2：Вчера́ профе́ссор рассказа́л аспира́нтам об о́пытах, _____ (производи́ть) в настоя́щее вре́мя в его́ лаборато́рии.",
+      "answer_ru_stressed": "Вчера́ профе́ссор рассказа́л аспира́нтам об о́пытах, производи́мых в настоя́щее вре́мя в его́ лаборато́рии.",
+      "answer_zh": "昨天教授向研究生们介绍了目前正在他实验室里进行的实验。",
+      "grammar_note": "об о́пытах（复数第六格）+ в настоя́щее вре́мя（现在时）-> 现在时被动形动词复数第六格 производи́мых。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u10_dd_gr05_03",
+      "unit": 10,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 223,
+      "title": "形动词综合填空 5.3（пригото́вить -> пригото́вленный）",
+      "prompt_text": "Зада́ние 5.3：Обе́д, _____ (пригото́вить) до́ма, всегда́ быва́ет вкусне́е.",
+      "answer_ru_stressed": "Обе́д, пригото́вленный до́ма, всегда́ быва́ет вкусне́е.",
+      "answer_zh": "在家里做的午饭总是更好吃。",
+      "grammar_note": "пригото́вить 为完成体及物动词，обе́д 为阳性第一格，故用过去时被动形动词 пригото́вленный（注意 в-вл 音变）。",
+      "linked_word_ids": [
+        "u10_prigotovit_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u10_dd_gr05_04",
+      "unit": 10,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 223,
+      "title": "形动词综合填空 5.4（посвяти́ть -> посвящённых）",
+      "prompt_text": "Зада́ние 5.4：У э́того худо́жника есть не́сколько интере́сных рабо́т, _____ (посвяти́ть) истори́ческим собы́тиям про́шлого го́да.",
+      "answer_ru_stressed": "У э́того худо́жника есть не́сколько интере́сных рабо́т, посвящённых истори́ческим собы́тиям про́шлого го́да.",
+      "answer_zh": "这位画家有几幅献给去年历史事件的有趣作品。",
+      "grammar_note": "рабо́т（复数第二格）-> 过去时被动形动词复数第二格 посвящённых（т-щ 音变，接第三格 собы́тиям）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u10_dd_gr05_05",
+      "unit": 10,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 223,
+      "title": "形动词综合填空 5.5（поднима́ться -> поднима́вшихся）",
+      "prompt_text": "Зада́ние 5.5：Послы́шались голоса́ де́вушек, _____ (поднима́ться) по ле́стнице.",
+      "answer_ru_stressed": "Послы́шались голоса́ де́вушек, поднима́вшихся по ле́стнице.",
+      "answer_zh": "传来了正沿着楼梯往上走的姑娘们的说话声。",
+      "grammar_note": "поднима́ться 是带 -ся 的不及物动词，只能构成主动形动词；主句动词 послы́шались 为过去时，故用过去时主动形动词复数第二格 поднима́вшихся（与 де́вушек 一致）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u10_dd_gr05_06",
+      "unit": 10,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 223,
+      "title": "形动词综合填空 5.6（написа́ть / занима́ться）",
+      "prompt_text": "Зада́ние 5.6：Э́то пе́рвый де́тский рома́н, _____ (написа́ть) совме́стно двумя́ москвича́ми и людьми́, _____ (занима́ться) му́зыкой профессиона́льно.",
+      "answer_ru_stressed": "Э́то пе́рвый де́тский рома́н, напи́санный совме́стно двумя́ москвича́ми и людьми́, занима́ющимися му́зыкой профессиона́льно.",
+      "answer_zh": "这是第一部由两位莫斯科人和专业从事音乐的人士共同创作的儿童小说。",
+      "grammar_note": "① рома́н -> 过去时被动形动词 напи́санный（第一格）；② людьми́（复数第五格）-> занима́ться 不及物，用现在时主动形动词复数第五格 занима́ющимися（注意 -ся 不变）。",
+      "linked_word_ids": [
+        "u10_napisat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u10_dd_gr06_01",
+      "unit": 10,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 224,
+      "title": "主动与被动形动词辨析 6.1（принима́ть）",
+      "prompt_text": "Зада́ние 6.1（填入принима́ть的主动或被动形动词）：\n1) Лека́рство, _____ пацие́нтом, помога́ет ему́.\n2) Пацие́нт, _____ э́то лека́рство, ско́ро почу́вствует себя́ лу́чше.",
+      "answer_ru_stressed": "1) Лека́рство, принима́емое пацие́нтом, помога́ет ему́. 2) Пацие́нт, принима́ющий э́то лека́рство, ско́ро почу́вствует себя́ лу́чше.",
+      "answer_zh": "1）病人正在服用的药正在对他起作用。2）服用这种药的病人很快会感觉好一些。",
+      "grammar_note": "① лека́рство 为受事者（被服用）+ 第五格 пацие́нтом -> 被动形动词 принима́емое（中性）；② пацие́нт 为施事者（服药）-> 主动形动词 принима́ющий（阳性）。",
+      "linked_word_ids": [
+        "u10_prinyat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u10_dd_gr06_02",
+      "unit": 10,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 224,
+      "title": "主动与被动形动词辨析 6.2（созда́ть）",
+      "prompt_text": "Зада́ние 6.2（填入созда́ть的主动或被动形动词）：\n1) Инжене́ры, _____ э́тот прое́кт, рабо́тают в на́шем институ́те.\n2) Я ви́дел прое́кт, _____ э́тими инжене́рами.",
+      "answer_ru_stressed": "1) Инжене́ры, созда́вшие э́тот прое́кт, рабо́тают в на́шем институ́те. 2) Я ви́дел прое́кт, со́зданный э́тими инжене́рами.",
+      "answer_zh": "1）设计出这个项目的工程师们在我们研究所工作。2）我见过由这些工程师设计的项目。",
+      "grammar_note": "① инжене́ры 为施事者 -> 过去时主动形动词 созда́вшие；② прое́кт 为受事者（第四格非动物）-> 过去时被动形动词 со́зданный。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u10_dd_gr06_03",
+      "unit": 10,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 224,
+      "title": "主动与被动形动词辨析 6.3（получи́ть）",
+      "prompt_text": "Зада́ние 6.3（填入получи́ть的主动或被动形动词）：\n1) В письме́, _____ из до́ма, бы́ло мно́го новосте́й.\n2) Она́ встре́тила Мари́ю, _____ вчера́ письмо́ из до́ма.",
+      "answer_ru_stressed": "1) В письме́, полу́ченном из до́ма, бы́ло мно́го новосте́й. 2) Она́ встре́тила Мари́ю, получи́вшую вчера́ письмо́ из до́ма.",
+      "answer_zh": "1）在从家里寄来的信中有许多消息。2）她遇到了昨天收到家信的玛丽亚。",
+      "grammar_note": "① в письме́（中性第六格）-> 被动形动词 полу́ченном；② Мари́ю（阴性第四格施事者）-> 主动形动词 получи́вшую。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u10_dd_gr06_04",
+      "unit": 10,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 224,
+      "title": "主动与被动形动词辨析 6.4（перевести́）",
+      "prompt_text": "Зада́ние 6.4（填入перевести́的主动或被动形动词）：\n1) Я чита́л его́ стихи́, _____ на ру́сский язы́к.\n2) Я зна́ю поэ́та, _____ э́ти стихи́.",
+      "answer_ru_stressed": "1) Я чита́л его́ стихи́, переведённые на ру́сский язы́к. 2) Я зна́ю поэ́та, переве́дшего э́ти стихи́.",
+      "answer_zh": "1）我读过他被翻译成俄语的诗。2）我认识翻译了这些诗的诗人。",
+      "grammar_note": "① стихи́（复数第四格非动物）-> 过去时被动形动词 переведённые；② поэ́та（阳性动物第四格施事者）-> 过去时主动形动词 переве́дшего。",
+      "linked_word_ids": [
+        "u10_perevesti_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u10_dd_gr06_05",
+      "unit": 10,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 224,
+      "title": "主动与被动形动词辨析 6.5（купи́ть）",
+      "prompt_text": "Зада́ние 6.5（填入купи́ть的主动或被动形动词）：\n1) Они́ показа́ли мне ме́бель, _____ неда́вно.\n2) Я был у сосе́дей, _____ но́вую ме́бель.",
+      "answer_ru_stressed": "1) Они́ показа́ли мне ме́бель, ку́пленную неда́вно. 2) Я был у сосе́дей, купи́вших но́вую ме́бель.",
+      "answer_zh": "1）他们给我看了不久前买的家具。2）我去过刚买了新家具的邻居家。",
+      "grammar_note": "① ме́бель（阴性第四格受事者）-> 被动形动词 ку́пленную（п-пл 音变）；② у сосе́дей（复数第二格施事者）-> 主动形动词 купи́вших。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u10_dd_gr06_06",
+      "unit": 10,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 224,
+      "title": "主动与被动形动词辨析 6.6（забы́ть）",
+      "prompt_text": "Зада́ние 6.6（填入забы́ть的主动或被动形动词）：\n1) На столе́ лежа́л слова́рь, _____ студе́нтом.\n2) Студе́нт, _____ слова́рь, верну́лся в аудито́рию.",
+      "answer_ru_stressed": "1) На столе́ лежа́л слова́рь, забы́тый студе́нтом. 2) Студе́нт, забы́вший слова́рь, верну́лся в аудито́рию.",
+      "answer_zh": "1）桌子上放着被学生落下的词典。2）忘了拿词典的学生回到了教室。",
+      "grammar_note": "① слова́рь（阳性受事者）-> 被动形动词 забы́тый；② студе́нт（阳性施事者）-> 主动形动词 забы́вший。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u10_dd_gr13_01",
+      "unit": 10,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 226,
+      "title": "被动形动词全尾与短尾填空 13.1（основа́ть）",
+      "prompt_text": "Зада́ние 13.1（填入 основа́ть 的全尾或短尾被动形动词）：\n1) Зи́на поступи́ла в университе́т, _____ М.В. Ломоно́совым.\n2) Моско́вский университе́т _____ М.В. Ломоно́совым.",
+      "answer_ru_stressed": "1) Зи́на поступи́ла в университе́т, осно́ванный М.В. Ломоно́совым. 2) Моско́вский университе́т осно́ван М.В. Ломоно́совым.",
+      "answer_zh": "1）济娜考入了由米·瓦·罗蒙诺索夫创办的大学。2）莫斯科大学是由米·瓦·罗蒙诺索夫创办的。",
+      "grammar_note": "① 在句中作定语（修饰 университе́т，第四格）用全尾 осно́ванный；② 在句中作谓语（陈述主语状态/来源）用短尾 осно́ван。",
+      "linked_word_ids": [
+        "u10_osnovat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u10_dd_gr13_02",
+      "unit": 10,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 226,
+      "title": "被动形动词全尾与短尾填空 13.2（приня́ть）",
+      "prompt_text": "Зада́ние 13.2（填入 приня́ть 的全尾或短尾被动形动词）：\n1) Ре́ктор бесе́довал со студе́нтами, _____ в Литерату́рный институ́т.\n2) Э́ти студе́нты _____ в Литерату́рный институ́т.",
+      "answer_ru_stressed": "1) Ре́ктор бесе́довал со студе́нтами, при́нятыми в Литерату́рный институ́т. 2) Э́ти студе́нты при́няты в Литерату́рный институ́т.",
+      "answer_zh": "1）校长与被文学院录取的大学生们交谈。2）这些学生已被文学院录取。",
+      "grammar_note": "① 作定语与 со студе́нтами（复数第五格）一致 -> 全尾 при́нятыми；② 作谓语 -> 复数短尾 при́няты。",
+      "linked_word_ids": [
+        "u10_prinyat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u10_dd_gr13_03",
+      "unit": 10,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 226,
+      "title": "被动形动词全尾与短尾填空 13.3（перевести́）",
+      "prompt_text": "Зада́ние 13.3（填入 перевести́ 的全尾或短尾被动形动词）：\n1) Мы чита́ли его́ стихи́, _____ на ру́сский язы́к.\n2) Его́ стихи́ _____ на ру́сский язы́к.",
+      "answer_ru_stressed": "1) Мы чита́ли его́ стихи́, переведённые на ру́сский язы́к. 2) Его́ стихи́ переведены́ на ру́сский язы́к.",
+      "answer_zh": "1）我们读过他被译成俄语的诗。2）他的诗已译成俄语。",
+      "grammar_note": "① 作定语修饰 стихи́ -> 全尾 переведённые；② 作谓语 -> 短尾复数 переведены́（ё 变 е，重音在词尾）。",
+      "linked_word_ids": [
+        "u10_perevesti_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u10_dd_gr13_04",
+      "unit": 10,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 227,
+      "title": "被动形动词全尾与短尾填空 13.4（нача́ть）",
+      "prompt_text": "Зада́ние 13.4（填入 нача́ть 的全尾或短尾被动形动词）：\n1) Учёные продолжа́ют рабо́ту, _____ в про́шлом году́.\n2) Э́та рабо́та _____ в про́шлом году́.",
+      "answer_ru_stressed": "1) Учёные продолжа́ют рабо́ту, на́чатую в про́шлом году́. 2) Э́та рабо́та была́ начата́ в про́шлом году́.",
+      "answer_zh": "1）科学家们继续着去年开始的工作。2）这项工作是去年开始的。",
+      "grammar_note": "① 作定语修饰 рабо́ту（阴性第四格）-> 全尾 на́чатую；② 作谓语配合 в про́шлом году́ 用过去时系词 была́ + 阴性短尾 начата́（重音在词尾）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u10_dd_gr13_05",
+      "unit": 10,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 227,
+      "title": "被动形动词全尾与短尾填空 13.5（созда́ть）",
+      "prompt_text": "Зада́ние 13.5（填入 созда́ть 的全尾或短尾被动形动词）：\n1) Я ви́дел па́мятник, _____ изве́стным ску́льптором.\n2) Па́мятник А.С. Пу́шкину в це́нтре Москвы́ _____ ску́льптором А.М. Опеку́шиным.",
+      "answer_ru_stressed": "1) Я ви́дел па́мятник, со́зданный изве́стным ску́льптором. 2) Па́мятник А.С. Пу́шкину в це́нтре Москвы́ со́здан ску́льптором А.М. Опеку́шиным.",
+      "answer_zh": "1）我见过那位著名雕塑家创作的纪念碑。2）莫斯科市中心的亚·谢·普希金纪念碑由雕塑家阿·米·奥佩库申创作。",
+      "grammar_note": "① 作定语 -> 全尾 со́зданный；② 作谓语 -> 阳性短尾 со́здан（或 был со́здан）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u10_dd_gr13_06",
+      "unit": 10,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 227,
+      "title": "被动形动词全尾与短尾填空 13.6（написа́ть）",
+      "prompt_text": "Зада́ние 13.6（填入 написа́ть 的全尾或短尾被动形动词）：\n1) Пе́сни, _____ Талько́вым, помога́ли лю́дям в тру́дных ситуа́циях.\n2) Э́ти пе́сни _____ неда́вно.",
+      "answer_ru_stressed": "1) Пе́сни, напи́санные Талько́вым, помога́ли лю́дям в тру́дных ситуа́циях. 2) Э́ти пе́сни напи́саны неда́вно.",
+      "answer_zh": "1）塔利科夫创作的歌曲曾在困境中帮助过人们。2）这些歌曲是不久前写成的。",
+      "grammar_note": "① 作定语修饰 пе́сни -> 全尾 напи́санные；② 作谓语 -> 复数短尾 напи́саны（或 бы́ли напи́саны）。",
+      "linked_word_ids": [
+        "u10_napisat_verb"
+      ],
+      "audio_path": null
+    },
+    {
       "id": "u10_dd_razdelit_00",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 210,
       "title": "单词精讲：разделя́ть – раздели́ть 三大核心义项与搭配总览",
@@ -22,7 +914,7 @@
     {
       "id": "u10_dd_razdelit_s1_01",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 210,
       "title": "单词精讲：разделя́ть – раздели́ть（义项1：划分/分配）例句 1",
@@ -39,7 +931,7 @@
     {
       "id": "u10_dd_razdelit_s1_02",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 210,
       "title": "单词精讲：разделя́ть – раздели́ть（义项1：划分/分配）例句 2",
@@ -55,7 +947,7 @@
     {
       "id": "u10_dd_razdelit_s1_03",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 210,
       "title": "单词精讲：разделя́ть – раздели́ть（义项1：划分/分配）例句 3",
@@ -71,7 +963,7 @@
     {
       "id": "u10_dd_razdelit_s2_01",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 210,
       "title": "单词精讲：разделя́ть – раздели́ть（义项2：分享/分担）例句 1",
@@ -87,7 +979,7 @@
     {
       "id": "u10_dd_razdelit_s2_02",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 210,
       "title": "单词精讲：разделя́ть – раздели́ть（义项2：分享/分担）例句 2",
@@ -103,7 +995,7 @@
     {
       "id": "u10_dd_razdelit_s3_01",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 210,
       "title": "单词精讲：разделя́ть – раздели́ть（义项3：同意/赞同）例句 1",
@@ -119,7 +1011,7 @@
     {
       "id": "u10_dd_razdelit_s3_02",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 210,
       "title": "单词精讲：разделя́ть – раздели́ть（义项3：同意/赞同）例句 2",
@@ -135,7 +1027,7 @@
     {
       "id": "u10_dd_obespechit_00",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 210,
       "title": "单词精讲：обеспе́чивать – обеспе́чить 两大核心义项与搭配总览",
@@ -152,7 +1044,7 @@
     {
       "id": "u10_dd_obespechit_s1_01",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 210,
       "title": "单词精讲：обеспе́чивать – обеспе́чить（义项1：保障/充分供给）例句 1",
@@ -168,7 +1060,7 @@
     {
       "id": "u10_dd_obespechit_s1_02",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 210,
       "title": "单词精讲：обеспе́чивать – обеспе́чить（义项1：保障/充分供给）例句 2",
@@ -184,7 +1076,7 @@
     {
       "id": "u10_dd_obespechit_s2_01",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 210,
       "title": "单词精讲：обеспе́чивать – обеспе́чить（义项2：保障实现）例句 1",
@@ -200,7 +1092,7 @@
     {
       "id": "u10_dd_obespechit_s2_02",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 210,
       "title": "单词精讲：обеспе́чивать – обеспе́чить（义项2：保障实现）例句 2",
@@ -216,7 +1108,7 @@
     {
       "id": "u10_dd_obespechit_s2_03",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 210,
       "title": "单词精讲：обеспе́чивать – обеспе́чить（义项2：保障实现）例句 3",
@@ -232,7 +1124,7 @@
     {
       "id": "u10_dd_gov_01",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 215,
       "title": "动词支配精讲 9.1：привлека́ть кого́ чем",
@@ -250,7 +1142,7 @@
     {
       "id": "u10_dd_gov_02",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 215,
       "title": "动词支配精讲 9.2：называ́ть кого́-что кем-чем",
@@ -268,7 +1160,7 @@
     {
       "id": "u10_dd_gov_03",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 215,
       "title": "动词支配精讲 9.3：вызыва́ть у кого́ что",
@@ -287,7 +1179,7 @@
     {
       "id": "u10_dd_gov_04",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 215,
       "title": "动词支配精讲 9.4：удивля́ть кого́ чем",
@@ -304,7 +1196,7 @@
     {
       "id": "u10_dd_gov_05",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 215,
       "title": "动词支配精讲 9.5：относи́ться к кому́-чему́",
@@ -323,7 +1215,7 @@
     {
       "id": "u10_dd_gov_06",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 215,
       "title": "动词支配精讲 9.6：горди́ться чем",
@@ -343,7 +1235,7 @@
     {
       "id": "u10_dd_gr01_01",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 222,
       "title": "现在时被动形动词构成 1.1（第一变位法 -ем-）",
@@ -359,7 +1251,7 @@
     {
       "id": "u10_dd_gr01_02",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 222,
       "title": "现在时被动形动词构成 1.2（带 -ва- 后缀动词）",
@@ -373,7 +1265,7 @@
     {
       "id": "u10_dd_gr01_03",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 222,
       "title": "现在时被动形动词构成 1.3（第二变位法 -им-）",
@@ -389,7 +1281,7 @@
     {
       "id": "u10_dd_gr03_01",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 223,
       "title": "过去时被动形动词构成 3.1（后缀 -нн-）",
@@ -406,7 +1298,7 @@
     {
       "id": "u10_dd_gr03_02",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 223,
       "title": "过去时被动形动词构成 3.2（后缀 -енн- / -ённ-）",
@@ -420,7 +1312,7 @@
     {
       "id": "u10_dd_gr03_03",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 223,
       "title": "过去时被动形动词构成 3.3（后缀 -т-）",
@@ -435,185 +1327,9 @@
       "audio_path": null
     },
     {
-      "id": "u10_dd_gr05_01",
-      "unit": 10,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 223,
-      "title": "形动词综合填空 5.1（изуча́ть -> изуча́емая）",
-      "prompt_text": "Зада́ние 5.1：Э́та пробле́ма, _____ (изуча́ть) учёными, о́чень важна́.",
-      "answer_ru_stressed": "Э́та пробле́ма, изуча́емая учёными, о́чень важна́.",
-      "answer_zh": "学者们正在研究的这个问题非常重要。",
-      "grammar_note": "пробле́ма 是行为承受者（被学者研究），用现在时被动形动词阴性第一格 изуча́емая，与 учёными（第五格表行为主体）搭配。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u10_dd_gr05_02",
-      "unit": 10,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 223,
-      "title": "形动词综合填空 5.2（производи́ть -> производи́мых）",
-      "prompt_text": "Зада́ние 5.2：Вчера́ профе́ссор рассказа́л аспира́нтам об о́пытах, _____ (производи́ть) в настоя́щее вре́мя в его́ лаборато́рии.",
-      "answer_ru_stressed": "Вчера́ профе́ссор рассказа́л аспира́нтам об о́пытах, производи́мых в настоя́щее вре́мя в его́ лаборато́рии.",
-      "answer_zh": "昨天教授向研究生们介绍了目前正在他实验室里进行的实验。",
-      "grammar_note": "об о́пытах（复数第六格）+ в настоя́щее вре́мя（现在时）-> 现在时被动形动词复数第六格 производи́мых。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u10_dd_gr05_03",
-      "unit": 10,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 223,
-      "title": "形动词综合填空 5.3（пригото́вить -> пригото́вленный）",
-      "prompt_text": "Зада́ние 5.3：Обе́д, _____ (пригото́вить) до́ма, всегда́ быва́ет вкусне́е.",
-      "answer_ru_stressed": "Обе́д, пригото́вленный до́ма, всегда́ быва́ет вкусне́е.",
-      "answer_zh": "在家里做的午饭总是更好吃。",
-      "grammar_note": "пригото́вить 为完成体及物动词，обе́д 为阳性第一格，故用过去时被动形动词 пригото́вленный（注意 в-вл 音变）。",
-      "linked_word_ids": [
-        "u10_prigotovit_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u10_dd_gr05_04",
-      "unit": 10,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 223,
-      "title": "形动词综合填空 5.4（посвяти́ть -> посвящённых）",
-      "prompt_text": "Зада́ние 5.4：У э́того худо́жника есть не́сколько интере́сных рабо́т, _____ (посвяти́ть) истори́ческим собы́тиям про́шлого го́да.",
-      "answer_ru_stressed": "У э́того худо́жника есть не́сколько интере́сных рабо́т, посвящённых истори́ческим собы́тиям про́шлого го́да.",
-      "answer_zh": "这位画家有几幅献给去年历史事件的有趣作品。",
-      "grammar_note": "рабо́т（复数第二格）-> 过去时被动形动词复数第二格 посвящённых（т-щ 音变，接第三格 собы́тиям）。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u10_dd_gr05_05",
-      "unit": 10,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 223,
-      "title": "形动词综合填空 5.5（поднима́ться -> поднима́вшихся）",
-      "prompt_text": "Зада́ние 5.5：Послы́шались голоса́ де́вушек, _____ (поднима́ться) по ле́стнице.",
-      "answer_ru_stressed": "Послы́шались голоса́ де́вушек, поднима́вшихся по ле́стнице.",
-      "answer_zh": "传来了正沿着楼梯往上走的姑娘们的说话声。",
-      "grammar_note": "поднима́ться 是带 -ся 的不及物动词，只能构成主动形动词；主句动词 послы́шались 为过去时，故用过去时主动形动词复数第二格 поднима́вшихся（与 де́вушек 一致）。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u10_dd_gr05_06",
-      "unit": 10,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 223,
-      "title": "形动词综合填空 5.6（написа́ть / занима́ться）",
-      "prompt_text": "Зада́ние 5.6：Э́то пе́рвый де́тский рома́н, _____ (написа́ть) совме́стно двумя́ москвича́ми и людьми́, _____ (занима́ться) му́зыкой профессиона́льно.",
-      "answer_ru_stressed": "Э́то пе́рвый де́тский рома́н, напи́санный совме́стно двумя́ москвича́ми и людьми́, занима́ющимися му́зыкой профессиона́льно.",
-      "answer_zh": "这是第一部由两位莫斯科人和专业从事音乐的人士共同创作的儿童小说。",
-      "grammar_note": "① рома́н -> 过去时被动形动词 напи́санный（第一格）；② людьми́（复数第五格）-> занима́ться 不及物，用现在时主动形动词复数第五格 занима́ющимися（注意 -ся 不变）。",
-      "linked_word_ids": [
-        "u10_napisat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u10_dd_gr06_01",
-      "unit": 10,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 224,
-      "title": "主动与被动形动词辨析 6.1（принима́ть）",
-      "prompt_text": "Зада́ние 6.1（填入принима́ть的主动或被动形动词）：\n1) Лека́рство, _____ пацие́нтом, помога́ет ему́.\n2) Пацие́нт, _____ э́то лека́рство, ско́ро почу́вствует себя́ лу́чше.",
-      "answer_ru_stressed": "1) Лека́рство, принима́емое пацие́нтом, помога́ет ему́. 2) Пацие́нт, принима́ющий э́то лека́рство, ско́ро почу́вствует себя́ лу́чше.",
-      "answer_zh": "1）病人正在服用的药正在对他起作用。2）服用这种药的病人很快会感觉好一些。",
-      "grammar_note": "① лека́рство 为受事者（被服用）+ 第五格 пацие́нтом -> 被动形动词 принима́емое（中性）；② пацие́нт 为施事者（服药）-> 主动形动词 принима́ющий（阳性）。",
-      "linked_word_ids": [
-        "u10_prinyat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u10_dd_gr06_02",
-      "unit": 10,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 224,
-      "title": "主动与被动形动词辨析 6.2（созда́ть）",
-      "prompt_text": "Зада́ние 6.2（填入созда́ть的主动或被动形动词）：\n1) Инжене́ры, _____ э́тот прое́кт, рабо́тают в на́шем институ́те.\n2) Я ви́дел прое́кт, _____ э́тими инжене́рами.",
-      "answer_ru_stressed": "1) Инжене́ры, созда́вшие э́тот прое́кт, рабо́тают в на́шем институ́те. 2) Я ви́дел прое́кт, со́зданный э́тими инжене́рами.",
-      "answer_zh": "1）设计出这个项目的工程师们在我们研究所工作。2）我见过由这些工程师设计的项目。",
-      "grammar_note": "① инжене́ры 为施事者 -> 过去时主动形动词 созда́вшие；② прое́кт 为受事者（第四格非动物）-> 过去时被动形动词 со́зданный。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u10_dd_gr06_03",
-      "unit": 10,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 224,
-      "title": "主动与被动形动词辨析 6.3（получи́ть）",
-      "prompt_text": "Зада́ние 6.3（填入получи́ть的主动或被动形动词）：\n1) В письме́, _____ из до́ма, бы́ло мно́го новосте́й.\n2) Она́ встре́тила Мари́ю, _____ вчера́ письмо́ из до́ма.",
-      "answer_ru_stressed": "1) В письме́, полу́ченном из до́ма, бы́ло мно́го новосте́й. 2) Она́ встре́тила Мари́ю, получи́вшую вчера́ письмо́ из до́ма.",
-      "answer_zh": "1）在从家里寄来的信中有许多消息。2）她遇到了昨天收到家信的玛丽亚。",
-      "grammar_note": "① в письме́（中性第六格）-> 被动形动词 полу́ченном；② Мари́ю（阴性第四格施事者）-> 主动形动词 получи́вшую。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u10_dd_gr06_04",
-      "unit": 10,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 224,
-      "title": "主动与被动形动词辨析 6.4（перевести́）",
-      "prompt_text": "Зада́ние 6.4（填入перевести́的主动或被动形动词）：\n1) Я чита́л его́ стихи́, _____ на ру́сский язы́к.\n2) Я зна́ю поэ́та, _____ э́ти стихи́.",
-      "answer_ru_stressed": "1) Я чита́л его́ стихи́, переведённые на ру́сский язы́к. 2) Я зна́ю поэ́та, переве́дшего э́ти стихи́.",
-      "answer_zh": "1）我读过他被翻译成俄语的诗。2）我认识翻译了这些诗的诗人。",
-      "grammar_note": "① стихи́（复数第四格非动物）-> 过去时被动形动词 переведённые；② поэ́та（阳性动物第四格施事者）-> 过去时主动形动词 переве́дшего。",
-      "linked_word_ids": [
-        "u10_perevesti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u10_dd_gr06_05",
-      "unit": 10,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 224,
-      "title": "主动与被动形动词辨析 6.5（купи́ть）",
-      "prompt_text": "Зада́ние 6.5（填入купи́ть的主动或被动形动词）：\n1) Они́ показа́ли мне ме́бель, _____ неда́вно.\n2) Я был у сосе́дей, _____ но́вую ме́бель.",
-      "answer_ru_stressed": "1) Они́ показа́ли мне ме́бель, ку́пленную неда́вно. 2) Я был у сосе́дей, купи́вших но́вую ме́бель.",
-      "answer_zh": "1）他们给我看了不久前买的家具。2）我去过刚买了新家具的邻居家。",
-      "grammar_note": "① ме́бель（阴性第四格受事者）-> 被动形动词 ку́пленную（п-пл 音变）；② у сосе́дей（复数第二格施事者）-> 主动形动词 купи́вших。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u10_dd_gr06_06",
-      "unit": 10,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 224,
-      "title": "主动与被动形动词辨析 6.6（забы́ть）",
-      "prompt_text": "Зада́ние 6.6（填入забы́ть的主动或被动形动词）：\n1) На столе́ лежа́л слова́рь, _____ студе́нтом.\n2) Студе́нт, _____ слова́рь, верну́лся в аудито́рию.",
-      "answer_ru_stressed": "1) На столе́ лежа́л слова́рь, забы́тый студе́нтом. 2) Студе́нт, забы́вший слова́рь, верну́лся в аудито́рию.",
-      "answer_zh": "1）桌子上放着被学生落下的词典。2）忘了拿词典的学生回到了教室。",
-      "grammar_note": "① слова́рь（阳性受事者）-> 被动形动词 забы́тый；② студе́нт（阳性施事者）-> 主动形动词 забы́вший。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
       "id": "u10_dd_gr10_01",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 226,
       "title": "被动形动词全尾与短尾构成 10.1（-нн- -> -н）",
@@ -627,7 +1343,7 @@
     {
       "id": "u10_dd_gr10_02",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 226,
       "title": "被动形动词全尾与短尾构成 10.2（-енн-/-ённ- -> -ен/-ён）",
@@ -643,7 +1359,7 @@
     {
       "id": "u10_dd_gr10_03",
       "unit": 10,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 226,
       "title": "被动形动词全尾与短尾构成 10.3（-т-）",
@@ -653,98 +1369,6 @@
       "grammar_note": "注意短尾阴性重音后移：взята́, принята́, начата́, занята́；阳性、中性、复数重音保留在前缀或词干（при́нят, при́нято, при́няты；на́чат, на́чато, на́чаты；за́нят, за́нято, за́няты）。",
       "linked_word_ids": [
         "u10_prinyat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u10_dd_gr13_01",
-      "unit": 10,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 226,
-      "title": "被动形动词全尾与短尾填空 13.1（основа́ть）",
-      "prompt_text": "Зада́ние 13.1（填入 основа́ть 的全尾或短尾被动形动词）：\n1) Зи́на поступи́ла в университе́т, _____ М.В. Ломоно́совым.\n2) Моско́вский университе́т _____ М.В. Ломоно́совым.",
-      "answer_ru_stressed": "1) Зи́на поступи́ла в университе́т, осно́ванный М.В. Ломоно́совым. 2) Моско́вский университе́т осно́ван М.В. Ломоно́совым.",
-      "answer_zh": "1）济娜考入了由米·瓦·罗蒙诺索夫创办的大学。2）莫斯科大学是由米·瓦·罗蒙诺索夫创办的。",
-      "grammar_note": "① 在句中作定语（修饰 университе́т，第四格）用全尾 осно́ванный；② 在句中作谓语（陈述主语状态/来源）用短尾 осно́ван。",
-      "linked_word_ids": [
-        "u10_osnovat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u10_dd_gr13_02",
-      "unit": 10,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 226,
-      "title": "被动形动词全尾与短尾填空 13.2（приня́ть）",
-      "prompt_text": "Зада́ние 13.2（填入 приня́ть 的全尾或短尾被动形动词）：\n1) Ре́ктор бесе́довал со студе́нтами, _____ в Литерату́рный институ́т.\n2) Э́ти студе́нты _____ в Литерату́рный институ́т.",
-      "answer_ru_stressed": "1) Ре́ктор бесе́довал со студе́нтами, при́нятыми в Литерату́рный институ́т. 2) Э́ти студе́нты при́няты в Литерату́рный институ́т.",
-      "answer_zh": "1）校长与被文学院录取的大学生们交谈。2）这些学生已被文学院录取。",
-      "grammar_note": "① 作定语与 со студе́нтами（复数第五格）一致 -> 全尾 при́нятыми；② 作谓语 -> 复数短尾 при́няты。",
-      "linked_word_ids": [
-        "u10_prinyat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u10_dd_gr13_03",
-      "unit": 10,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 226,
-      "title": "被动形动词全尾与短尾填空 13.3（перевести́）",
-      "prompt_text": "Зада́ние 13.3（填入 перевести́ 的全尾或短尾被动形动词）：\n1) Мы чита́ли его́ стихи́, _____ на ру́сский язы́к.\n2) Его́ стихи́ _____ на ру́сский язы́к.",
-      "answer_ru_stressed": "1) Мы чита́ли его́ стихи́, переведённые на ру́сский язы́к. 2) Его́ стихи́ переведены́ на ру́сский язы́к.",
-      "answer_zh": "1）我们读过他被译成俄语的诗。2）他的诗已译成俄语。",
-      "grammar_note": "① 作定语修饰 стихи́ -> 全尾 переведённые；② 作谓语 -> 短尾复数 переведены́（ё 变 е，重音在词尾）。",
-      "linked_word_ids": [
-        "u10_perevesti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u10_dd_gr13_04",
-      "unit": 10,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 227,
-      "title": "被动形动词全尾与短尾填空 13.4（нача́ть）",
-      "prompt_text": "Зада́ние 13.4（填入 нача́ть 的全尾或短尾被动形动词）：\n1) Учёные продолжа́ют рабо́ту, _____ в про́шлом году́.\n2) Э́та рабо́та _____ в про́шлом году́.",
-      "answer_ru_stressed": "1) Учёные продолжа́ют рабо́ту, на́чатую в про́шлом году́. 2) Э́та рабо́та была́ начата́ в про́шлом году́.",
-      "answer_zh": "1）科学家们继续着去年开始的工作。2）这项工作是去年开始的。",
-      "grammar_note": "① 作定语修饰 рабо́ту（阴性第四格）-> 全尾 на́чатую；② 作谓语配合 в про́шлом году́ 用过去时系词 была́ + 阴性短尾 начата́（重音在词尾）。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u10_dd_gr13_05",
-      "unit": 10,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 227,
-      "title": "被动形动词全尾与短尾填空 13.5（созда́ть）",
-      "prompt_text": "Зада́ние 13.5（填入 созда́ть 的全尾或短尾被动形动词）：\n1) Я ви́дел па́мятник, _____ изве́стным ску́льптором.\n2) Па́мятник А.С. Пу́шкину в це́нтре Москвы́ _____ ску́льптором А.М. Опеку́шиным.",
-      "answer_ru_stressed": "1) Я ви́дел па́мятник, со́зданный изве́стным ску́льптором. 2) Па́мятник А.С. Пу́шкину в це́нтре Москвы́ со́здан ску́льптором А.М. Опеку́шиным.",
-      "answer_zh": "1）我见过那位著名雕塑家创作的纪念碑。2）莫斯科市中心的亚·谢·普希金纪念碑由雕塑家阿·米·奥佩库申创作。",
-      "grammar_note": "① 作定语 -> 全尾 со́зданный；② 作谓语 -> 阳性短尾 со́здан（或 был со́здан）。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u10_dd_gr13_06",
-      "unit": 10,
-      "drill_type": "word_deep_dive",
-      "section": "grammar",
-      "page_num": 227,
-      "title": "被动形动词全尾与短尾填空 13.6（написа́ть）",
-      "prompt_text": "Зада́ние 13.6（填入 написа́ть 的全尾或短尾被动形动词）：\n1) Пе́сни, _____ Талько́вым, помога́ли лю́дям в тру́дных ситуа́циях.\n2) Э́ти пе́сни _____ неда́вно.",
-      "answer_ru_stressed": "1) Пе́сни, напи́санные Талько́вым, помога́ли лю́дям в тру́дных ситуа́циях. 2) Э́ти пе́сни напи́саны неда́вно.",
-      "answer_zh": "1）塔利科夫创作的歌曲曾在困境中帮助过人们。2）这些歌曲是不久前写成的。",
-      "grammar_note": "① 作定语修饰 пе́сни -> 全尾 напи́санные；② 作谓语 -> 复数短尾 напи́саны（或 бы́ли напи́саны）。",
-      "linked_word_ids": [
-        "u10_napisat_verb"
       ],
       "audio_path": null
     },
@@ -1630,6 +2254,286 @@
       "grammar_note": "э́ту ю́бку -> э́та ю́бка（阴性）；купи́ли -> была́ ку́плена。",
       "linked_word_ids": [],
       "audio_path": null
+    },
+    {
+      "id": "u10_sb_txt_01",
+      "unit": 10,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 213,
+      "title": "正文连词成句 1（主课文）",
+      "prompt_text": "На, русский, праздничный, стол, всегда, стоить, множество, закуска, и, салат.",
+      "answer_ru_stressed": "На ру́сском пра́здничном столе́ всегда́ стои́т мно́жество заку́сок и сала́тов.",
+      "answer_zh": "在俄罗斯节日餐桌上总是摆满许多冷盘和沙拉。",
+      "grammar_note": "出自第 10 课主课文正文 · 重点考点：被动形动词及短尾形式用法。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_05.mp3"
+    },
+    {
+      "id": "u10_sb_txt_02",
+      "unit": 10,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 213,
+      "title": "正文连词成句 2（主课文）",
+      "prompt_text": "каждый, народ, мочь, гордиться, свой, национальный, кухня, и, кулинарный, привычка.",
+      "answer_ru_stressed": "Ка́ждый наро́д мо́жет горди́ться свое́й национа́льной ку́хней и кулина́рными привы́чками.",
+      "answer_zh": "每个民族都可以为自己的民族美食和烹饪习惯感到自豪。",
+      "grammar_note": "出自第 10 课主课文正文 · 重点考点：被动形动词及短尾形式用法。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_16.mp3"
+    },
+    {
+      "id": "u10_sb_txt_03",
+      "unit": 10,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 212,
+      "title": "正文连词成句 3（主课文）",
+      "prompt_text": "русский, кухня, один, из, самый, интересный, национальный, кухня, в, мир.",
+      "answer_ru_stressed": "Ру́сская ку́хня – одна́ из са́мых интере́сных национа́льных ку́хонь в ми́ре.",
+      "answer_zh": "俄罗斯美食是世界上最有趣的民族饮食之一。",
+      "grammar_note": "出自第 10 课主课文正文 · 重点考点：被动形动词及短尾形式用法。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_01.mp3"
+    },
+    {
+      "id": "u10_sb_txt_04",
+      "unit": 10,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 213,
+      "title": "正文连词成句 4（主课文）",
+      "prompt_text": "солёный, гриб, и, огурец, один, из, хороший, закуска, к, водка.",
+      "answer_ru_stressed": "Солёные грибы́ и огурцы́ – одна́ из лу́чших заку́сок к во́дке.",
+      "answer_zh": "腌蘑菇和腌黄瓜是搭配伏特加的最佳下酒菜之一。",
+      "grammar_note": "出自第 10 课主课文正文 · 重点考点：被动形动词及短尾形式用法。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_06.mp3"
+    },
+    {
+      "id": "u10_sb_txt_05",
+      "unit": 10,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 213,
+      "title": "正文连词成句 5（主课文）",
+      "prompt_text": "другой, особенность, русский, кухня, который, часто, удивлять, иностранец, большой, количество, суп.",
+      "answer_ru_stressed": "Друга́я осо́бенность ру́сской ку́хни, кото́рая ча́сто удивля́ет иностра́нцев, – большо́е коли́чество супо́в.",
+      "answer_zh": "俄餐中另一个常令外国人惊讶的特点是汤类繁多。",
+      "grammar_note": "出自第 10 课主课文正文 · 重点考点：被动形动词及短尾形式用法。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_08.mp3"
+    },
+    {
+      "id": "u10_sb_txt_06",
+      "unit": 10,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 213,
+      "title": "正文连词成句 6（主课文）",
+      "prompt_text": "Среди́, вкусный, русский, продукт, иностранец, нередко, называть, молоко, кефир, творог, рыба, и, хлеб.",
+      "answer_ru_stressed": "Среди́ вку́сных ру́сских проду́ктов иностра́нцы нере́дко называ́ют молоко́, кефи́р, творо́г, ры́бу и хлеб.",
+      "answer_zh": "在美味的俄罗斯食品中，外国人常常提到牛奶、酸牛奶、奶渣、鱼和面包。",
+      "grammar_note": "出自第 10 课主课文正文 · 重点考点：被动形动词及短尾形式用法。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_04.mp3"
+    },
+    {
+      "id": "u10_sb_txt_07",
+      "unit": 10,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 213,
+      "title": "正文连词成句 7（主课文）",
+      "prompt_text": "Но, некоторый, европеец, не, понимать, как, мо́жно, есть, застывший, холодное, желе, из, мясо.",
+      "answer_ru_stressed": "Но не́которые европе́йцы не понима́ют: как мо́жно есть засты́вшее холо́дное желе́ из мя́са?",
+      "answer_zh": "但一些欧洲人不明白：怎么能吃凝固的冰凉肉冻呢？",
+      "grammar_note": "出自第 10 课主课文正文 · 重点考点：被动形动词及短尾形式用法。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_07.mp3"
+    },
+    {
+      "id": "u10_sb_txt_08",
+      "unit": 10,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 213,
+      "title": "正文连词成句 8（主课文）",
+      "prompt_text": "Пра́вда, есть, в, русский, кухня, некоторый, блюдо, который, китаец, трудно, взять, в, рот.",
+      "answer_ru_stressed": "Пра́вда, есть в ру́сской ку́хне не́которые блю́да, кото́рые кита́йцу тру́дно взять в рот.",
+      "answer_zh": "不过俄餐里也有几道中国人难以下咽的菜。",
+      "grammar_note": "出自第 10 课主课文正文 · 重点考点：被动形动词及短尾形式用法。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_10.mp3"
+    },
+    {
+      "id": "u10_rz_01",
+      "unit": 10,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 213,
+      "title": "课文俄译汉 1（主课文高频考点句）",
+      "prompt_text": "Кита́йцы удивля́ются, что ру́сские едя́т сто́лько мя́са и ма́ло зе́лени – ча́ще всего́ петру́шку, кинзу́, зелёный лук и укро́п.",
+      "answer_ru_stressed": "Кита́йцы удивля́ются, что ру́сские едя́т сто́лько мя́са и ма́ло зе́лени – ча́ще всего́ петру́шку, кинзу́, зелёный лук и укро́п.",
+      "answer_zh": "中国人很惊讶俄罗斯人吃这么多肉而这么少吃青菜——最常见的只有欧芹、香菜、青葱和小茴香。",
+      "grammar_note": "第 10 课主课文重点句 · 关注：被动形动词及短尾形式用法，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_13.mp3"
+    },
+    {
+      "id": "u10_rz_02",
+      "unit": 10,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 213,
+      "title": "课文俄译汉 2（主课文高频考点句）",
+      "prompt_text": "Солёные грибы́ и огурцы́ – одна́ из лу́чших заку́сок к во́дке. Ещё одна́ люби́мая заку́ска – холоде́ц.",
+      "answer_ru_stressed": "Солёные грибы́ и огурцы́ – одна́ из лу́чших заку́сок к во́дке. Ещё одна́ люби́мая заку́ска – холоде́ц.",
+      "answer_zh": "腌蘑菇和腌黄瓜是搭配伏特加的最佳下酒菜之一。另一道受欢迎的冷盘是肉冻。",
+      "grammar_note": "第 10 课主课文重点句 · 关注：被动形动词及短尾形式用法，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_06.mp3"
+    },
+    {
+      "id": "u10_rz_03",
+      "unit": 10,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 212,
+      "title": "课文俄译汉 3（主课文高频考点句）",
+      "prompt_text": "Иско́нно ру́сскими счита́ются таки́е блю́да, как щи, ка́ши, пироги́, блины́, а из напи́тков – квас.",
+      "answer_ru_stressed": "Иско́нно ру́сскими счита́ются таки́е блю́да, как щи, ка́ши, пироги́, блины́, а из напи́тков – квас.",
+      "answer_zh": "自古以来被视为正宗俄式的菜肴有白菜汤、粥、馅饼、薄饼，而饮料中则是克瓦斯。",
+      "grammar_note": "第 10 课主课文重点句 · 关注：被动形动词及短尾形式用法，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_02.mp3"
+    },
+    {
+      "id": "u10_rz_04",
+      "unit": 10,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 212,
+      "title": "课文俄译汉 4（主课文高频考点句）",
+      "prompt_text": "Ру́сская ку́хня – одна́ из са́мых интере́сных национа́льных ку́хонь в ми́ре. Она́ привлека́ет мно́гих в пе́рвую о́чередь свои́м необыча́йным колори́том.",
+      "answer_ru_stressed": "Ру́сская ку́хня – одна́ из са́мых интере́сных национа́льных ку́хонь в ми́ре. Она́ привлека́ет мно́гих в пе́рвую о́чередь свои́м необыча́йным колори́том.",
+      "answer_zh": "俄罗斯美食是世界上最有趣的民族饮食之一。它首先以其不寻常的风味情调吸引着许多人。",
+      "grammar_note": "第 10 课主课文重点句 · 关注：被动形动词及短尾形式用法，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_01.mp3"
+    },
+    {
+      "id": "u10_rz_05",
+      "unit": 10,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 213,
+      "title": "课文俄译汉 5（主课文高频考点句）",
+      "prompt_text": "Но не́которые европе́йцы не понима́ют: как мо́жно есть засты́вшее холо́дное желе́ из мя́са? Хотя́ фрукто́вое желе́ не вызыва́ет у них тако́го отвраще́ния...",
+      "answer_ru_stressed": "Но не́которые европе́йцы не понима́ют: как мо́жно есть засты́вшее холо́дное желе́ из мя́са? Хотя́ фрукто́вое желе́ не вызыва́ет у них тако́го отвраще́ния...",
+      "answer_zh": "但一些欧洲人不明白：怎么能吃凝固的冰凉肉冻呢？虽然水果冻不会引起他们这样的反感……",
+      "grammar_note": "第 10 课主课文重点句 · 关注：被动形动词及短尾形式用法，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_07.mp3"
+    },
+    {
+      "id": "u10_rz_06",
+      "unit": 10,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 213,
+      "title": "课文俄译汉 6（主课文高频考点句）",
+      "prompt_text": "И е́сли петру́шку в Евро́пе лю́бят и едя́т, то к укро́пу отно́сятся с предубежде́нием и не понима́ют ру́сской любви́ к э́той сли́шком паху́чей и своеобра́зной траве́.",
+      "answer_ru_stressed": "И е́сли петру́шку в Евро́пе лю́бят и едя́т, то к укро́пу отно́сятся с предубежде́нием и не понима́ют ру́сской любви́ к э́той сли́шком паху́чей и своеобра́зной траве́.",
+      "answer_zh": "如果说在欧洲人们喜爱并食用欧芹，那么对小茴香则抱有偏见，不理解俄罗斯人对这种气味过于浓烈且独特的香草的喜爱。",
+      "grammar_note": "第 10 课主课文重点句 · 关注：被动形动词及短尾形式用法，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_14.mp3"
+    },
+    {
+      "id": "u10_rz_07",
+      "unit": 10,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 213,
+      "title": "课文俄译汉 7（主课文高频考点句）",
+      "prompt_text": "Друга́я осо́бенность ру́сской ку́хни, кото́рая ча́сто удивля́ет иностра́нцев, – большо́е коли́чество супо́в. Суп едя́т обы́чно в обе́д, а за у́жином обхо́дятся без него́.",
+      "answer_ru_stressed": "Друга́я осо́бенность ру́сской ку́хни, кото́рая ча́сто удивля́ет иностра́нцев, – большо́е коли́чество супо́в. Суп едя́т обы́чно в обе́д, а за у́жином обхо́дятся без него́.",
+      "answer_zh": "俄餐中另一个常令外国人惊讶的特点是汤类繁多。人们通常在午饭时喝汤，晚饭则不喝汤。",
+      "grammar_note": "第 10 课主课文重点句 · 关注：被动形动词及短尾形式用法，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_08.mp3"
+    },
+    {
+      "id": "u10_rz_08",
+      "unit": 10,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 213,
+      "title": "课文俄译汉 8（主课文高频考点句）",
+      "prompt_text": "А вот блины́ как одно́ из национа́льных ру́сских блюд не вызыва́ют у иностра́нцев удивле́ния: похо́жие лепёшки мо́жно встре́тить во мно́гих стра́нах, то́лько едя́т их по-ра́зному.",
+      "answer_ru_stressed": "А вот блины́ как одно́ из национа́льных ру́сских блюд не вызыва́ют у иностра́нцев удивле́ния: похо́жие лепёшки мо́жно встре́тить во мно́гих стра́нах, то́лько едя́т их по-ра́зному.",
+      "answer_zh": "不过薄饼作为俄罗斯民族菜肴之一，并不会引起外国人的惊奇：类似的饼在许多国家都能见到，只是吃法不同。",
+      "grammar_note": "第 10 课主课文重点句 · 关注：被动形动词及短尾形式用法，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_11.mp3"
+    },
+    {
+      "id": "u10_rz_09",
+      "unit": 10,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 213,
+      "title": "课文俄译汉 9（主课文高频考点句）",
+      "prompt_text": "Среди́ вку́сных ру́сских проду́ктов иностра́нцы нере́дко называ́ют молоко́, кефи́р, творо́г, ры́бу и хлеб. Да́же говоря́т, что ру́сский хлеб вкусне́е лу́чшего францу́зского бато́на.",
+      "answer_ru_stressed": "Среди́ вку́сных ру́сских проду́ктов иностра́нцы нере́дко называ́ют молоко́, кефи́р, творо́г, ры́бу и хлеб. Да́же говоря́т, что ру́сский хлеб вкусне́е лу́чшего францу́зского бато́на.",
+      "answer_zh": "在美味的俄罗斯食品中，外国人常常提到牛奶、酸牛奶、奶渣、鱼和面包。人们甚至说，俄罗斯面包比最好的法式长棍面包还好吃。",
+      "grammar_note": "第 10 课主课文重点句 · 关注：被动形动词及短尾形式用法，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_04.mp3"
+    },
+    {
+      "id": "u10_rz_10",
+      "unit": 10,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 212,
+      "title": "课文俄译汉 10（主课文高频考点句）",
+      "prompt_text": "К сожале́нию, большинство́ иностра́нцев ма́ло зна́ет о ру́сской ку́хне: в лу́чшем слу́чае они́ вспо́мнят про знамени́тые блины́ с икро́й. А ведь ру́сская ку́хня не то́лько сы́тная, но и разнообра́зная.",
+      "answer_ru_stressed": "К сожале́нию, большинство́ иностра́нцев ма́ло зна́ет о ру́сской ку́хне: в лу́чшем слу́чае они́ вспо́мнят про знамени́тые блины́ с икро́й. А ведь ру́сская ку́хня не то́лько сы́тная, но и разнообра́зная.",
+      "answer_zh": "遗憾的是，大多数外国人对俄餐知之甚少：顶多会想起著名的鱼子酱薄饼。然而俄餐不仅饱腹，而且丰富多样。",
+      "grammar_note": "第 10 课主课文重点句 · 关注：被动形动词及短尾形式用法，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_03.mp3"
+    },
+    {
+      "id": "u10_rz_11",
+      "unit": 10,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 213,
+      "title": "课文俄译汉 11（主课文高频考点句）",
+      "prompt_text": "На ру́сском пра́здничном столе́ всегда́ стои́т мно́жество заку́сок и сала́тов. Осо́бое ме́сто занима́ют грибны́е блю́да: грибы́ не то́лько жа́рят, ва́рят и́ли су́шат, как в други́х ку́хнях, но ещё и со́лят.",
+      "answer_ru_stressed": "На ру́сском пра́здничном столе́ всегда́ стои́т мно́жество заку́сок и сала́тов. Осо́бое ме́сто занима́ют грибны́е блю́да: грибы́ не то́лько жа́рят, ва́рят и́ли су́шат, как в други́х ку́хнях, но ещё и со́лят.",
+      "answer_zh": "在俄罗斯节日餐桌上总是摆满许多冷盘和沙拉。蘑菇菜肴占据特殊地位：蘑菇不仅像其他菜系那样煎、煮或晒干，还会腌制。",
+      "grammar_note": "第 10 课主课文重点句 · 关注：被动形动词及短尾形式用法，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_05.mp3"
+    },
+    {
+      "id": "u10_rz_12",
+      "unit": 10,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 213,
+      "title": "课文俄译汉 12（主课文高频考点句）",
+      "prompt_text": "Одна́ко сле́дует сказа́ть, что в после́дние го́ды вкусовы́е привы́чки в Росси́и меня́ются: на столе́ появля́ется бо́льше зе́лени, овоще́й, фру́ктов. Ру́сские привыка́ют к о́стрым блю́дам, принима́ют ку́хни ра́зных стран.",
+      "answer_ru_stressed": "Одна́ко сле́дует сказа́ть, что в после́дние го́ды вкусовы́е привы́чки в Росси́и меня́ются: на столе́ появля́ется бо́льше зе́лени, овоще́й, фру́ктов. Ру́сские привыка́ют к о́стрым блю́дам, принима́ют ку́хни ра́зных стран.",
+      "answer_zh": "然而应当说，近年来俄罗斯人的口味习惯正在变化：餐桌上出现了更多的绿叶菜、蔬菜和水果。俄罗斯人渐渐习惯辛辣菜肴，接纳各国美食。",
+      "grammar_note": "第 10 课主课文重点句 · 关注：被动形动词及短尾形式用法，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u10_t1_15.mp3"
     },
     {
       "id": "u10_tr_lex_01",

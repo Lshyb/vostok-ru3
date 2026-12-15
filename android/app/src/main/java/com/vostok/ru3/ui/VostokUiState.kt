@@ -1,6 +1,7 @@
 package com.vostok.ru3.ui
 
 import com.vostok.ru3.core.model.ExamDrill
+import com.vostok.ru3.core.model.Phrase
 import com.vostok.ru3.core.model.Word
 
 enum class StudyMode(val labelZh: String) {
@@ -65,11 +66,19 @@ data class StudyUiState(
         get() = cards.getOrNull(currentIndex)
 }
 
+data class ActivePhraseItem(
+    val phrase: Phrase,
+    val wordId: String,
+    val wordLemmaStressed: String,
+    val unit: Int
+)
+
 data class VocabUiState(
     val selectedUnit: Int = 1,
     val query: String = "",
     val selectedPos: String? = null,
     val words: List<Word> = emptyList(),
+    val activePhrases: List<ActivePhraseItem> = emptyList(),
     val bookmarkedIds: Set<String> = emptySet(),
     val loadedUnits: List<Int> = listOf(1)
 )
@@ -81,15 +90,23 @@ enum class GrammarCategory(val labelZh: String) {
     ADJ_DEGREE("形容词/副词级")
 }
 
-enum class ExamDrillType(val dbValue: String, val labelZh: String) {
-    WORD_DEEP_DIVE("word_deep_dive", "单词精讲"),
-    SENTENCE_BUILDER("sentence_builder", "连词成句"),
-    ZH_TO_RU("zh_to_ru", "汉译俄")
+enum class ExamDrillType(
+    val dbValue: String,
+    val labelZh: String,
+    val shortTabZh: String,
+    val specZh: String
+) {
+    PHRASE_TRANSLATION("phrase_translation", "积极短语翻译", "一、短语翻译", "汉→俄 · 10×2 共20分"),
+    FILL_BLANK("fill_blank", "括号/前置词填空", "二、填空", "括号适当形式/前置词 · 5×3 共15分"),
+    SENTENCE_MAKING("sentence_making", "词汇详解造句", "三、造句", "词汇详解 5–6词 · 3×5 共15分"),
+    SENTENCE_BUILDER("sentence_builder", "连词成句", "四、连词成句", "课本内容/正文部分 · 5×5 共25分"),
+    RU_TO_ZH("ru_to_zh", "课文俄译汉", "五、俄译汉", "课文精选 · 5×2.5 共12.5分"),
+    ZH_TO_RU("zh_to_ru", "题目汉译俄", "五、汉译俄", "课后题目 · 5×2.5 共12.5分")
 }
 
 data class ExamDrillsUiState(
     val selectedUnit: Int = 1,
-    val selectedType: ExamDrillType = ExamDrillType.WORD_DEEP_DIVE,
+    val selectedType: ExamDrillType = ExamDrillType.PHRASE_TRANSLATION,
     val drills: List<ExamDrill> = emptyList(),
     val loadedUnits: List<Int> = listOf(1)
 )

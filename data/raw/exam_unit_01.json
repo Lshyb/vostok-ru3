@@ -2,9 +2,725 @@
   "unit_number": 1,
   "drills": [
     {
+      "id": "u01_pt_001",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 1（对话 · 课件第26页）",
+      "prompt_text": "有人来找过你。",
+      "answer_ru_stressed": "К тебе́ заходи́ли \\ приходи́ли.",
+      "answer_zh": "有人来找过你。",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u01_vneshnost_noun"
+      ],
+      "audio_path": "audio/phrases/u01_ap_001.mp3"
+    },
+    {
+      "id": "u01_pt_002",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 2（对话 · 课件第26页）",
+      "prompt_text": "有可能会是谁呢？",
+      "answer_ru_stressed": "Кто бы э́то мог быть?",
+      "answer_zh": "有可能会是谁呢？",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u01_rost_noun"
+      ],
+      "audio_path": "audio/phrases/u01_ap_002.mp3"
+    },
+    {
+      "id": "u01_pt_003",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 3（对话 · 课件第26页）",
+      "prompt_text": "某人中等个子。",
+      "answer_ru_stressed": "Кто сре́днего ро́ста.",
+      "answer_zh": "某人中等个子。",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u01_rost_noun"
+      ],
+      "audio_path": "audio/phrases/u01_ap_003.mp3"
+    },
+    {
+      "id": "u01_pt_004",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 4（对话 · 课件第26页）",
+      "prompt_text": "匀称的身材",
+      "answer_ru_stressed": "стро́йная фигу́ра",
+      "answer_zh": "匀称的身材",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u01_stroinyi_adj"
+      ],
+      "audio_path": "audio/phrases/u01_ap_004.mp3"
+    },
+    {
+      "id": "u01_pt_005",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 5（对话 · 课件第26页）",
+      "prompt_text": "未婚",
+      "answer_ru_stressed": "не жена́т",
+      "answer_zh": "未婚",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u01_khudoi_adj"
+      ],
+      "audio_path": "audio/phrases/u01_ap_005.mp3"
+    },
+    {
+      "id": "u01_pt_006",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 6（对话 · 课件第26页）",
+      "prompt_text": "穿着牛仔裤的小伙子",
+      "answer_ru_stressed": "па́рень в джи́нсах",
+      "answer_zh": "穿着牛仔裤的小伙子",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u01_paren_noun"
+      ],
+      "audio_path": "audio/phrases/u01_ap_006.mp3"
+    },
+    {
+      "id": "u01_pt_007",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 7（对话 · 课件第26页）",
+      "prompt_text": "堂兄弟",
+      "answer_ru_stressed": "двою́родный брат",
+      "answer_zh": "堂兄弟",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u01_dvoyurodnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u01_ap_007.mp3"
+    },
+    {
+      "id": "u01_pt_008",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 8（课文 · 课件第55页）",
+      "prompt_text": "深邃的眼睛",
+      "answer_ru_stressed": "глубо́кие глаза́",
+      "answer_zh": "深邃的眼睛",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_polnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u01_ap_008.mp3"
+    },
+    {
+      "id": "u01_pt_009",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 9（课文 · 课件第55页）",
+      "prompt_text": "浓密的睫毛",
+      "answer_ru_stressed": "густы́е ресни́цы",
+      "answer_zh": "浓密的睫毛",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_resnitsy_noun"
+      ],
+      "audio_path": "audio/phrases/u01_ap_009.mp3"
+    },
+    {
+      "id": "u01_pt_010",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 10（课文 · 课件第55页）",
+      "prompt_text": "栗色头发",
+      "answer_ru_stressed": "во́лосы кашта́нового цве́та",
+      "answer_zh": "栗色头发",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_volosy_noun"
+      ],
+      "audio_path": "audio/phrases/u01_ap_010.mp3"
+    },
+    {
+      "id": "u01_pt_011",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 11（课文 · 课件第55页）",
+      "prompt_text": "看透",
+      "answer_ru_stressed": "ви́деть наскво́зь",
+      "answer_zh": "看透",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_naskvoz_adv"
+      ],
+      "audio_path": "audio/phrases/u01_ap_011.mp3"
+    },
+    {
+      "id": "u01_pt_012",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 12（课文 · 课件第55页）",
+      "prompt_text": "宽阔的肩膀",
+      "answer_ru_stressed": "широ́кие пле́чи",
+      "answer_zh": "宽阔的肩膀",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_plecho_noun"
+      ],
+      "audio_path": "audio/phrases/u01_ap_012.mp3"
+    },
+    {
+      "id": "u01_pt_013",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 13（课文 · 课件第55页）",
+      "prompt_text": "穿着有品位",
+      "answer_ru_stressed": "одева́ться со вку́сом",
+      "answer_zh": "穿着有品位",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_odevatsya_verb"
+      ],
+      "audio_path": "audio/phrases/u01_ap_013.mp3"
+    },
+    {
+      "id": "u01_pt_014",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 14（课文 · 课件第55页）",
+      "prompt_text": "高脂肪食物",
+      "answer_ru_stressed": "жи́рная пи́ща",
+      "answer_zh": "高脂肪食物",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_pishcha_noun"
+      ],
+      "audio_path": "audio/phrases/u01_ap_014.mp3"
+    },
+    {
+      "id": "u01_pt_015",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 15（课文 · 课件第55页）",
+      "prompt_text": "每逢节假日",
+      "answer_ru_stressed": "по выходны́м и пра́здникам",
+      "answer_zh": "每逢节假日",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_karii_adj"
+      ],
+      "audio_path": "audio/phrases/u01_ap_015.mp3"
+    },
+    {
+      "id": "u01_pt_016",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 16（课文 · 课件第55页）",
+      "prompt_text": "关注饮食",
+      "answer_ru_stressed": "следи́ть за пита́нием",
+      "answer_zh": "关注饮食",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_sledit_verb"
+      ],
+      "audio_path": "audio/phrases/u01_ap_016.mp3"
+    },
+    {
+      "id": "u01_pt_017",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 17（课文 · 课件第55页）",
+      "prompt_text": "耀眼的阳光",
+      "answer_ru_stressed": "я́ркий дневно́й све́т",
+      "answer_zh": "耀眼的阳光",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_pravilnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u01_ap_017.mp3"
+    },
+    {
+      "id": "u01_pt_018",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 18（课文 · 课件第55页）",
+      "prompt_text": "健康使人幸福。",
+      "answer_ru_stressed": "Здоро́вье мо́жет сде́лать челове́ка счастли́вым.",
+      "answer_zh": "健康使人幸福。",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_cherta_noun"
+      ],
+      "audio_path": "audio/phrases/u01_ap_018.mp3"
+    },
+    {
+      "id": "u01_pt_019",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 19（课文 · 课件第56页）",
+      "prompt_text": "像爸爸一样",
+      "answer_ru_stressed": "быть похо́жим на па́пу",
+      "answer_zh": "像爸爸一样",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_pokhozhii_adj"
+      ],
+      "audio_path": "audio/phrases/u01_ap_019.mp3"
+    },
+    {
+      "id": "u01_pt_020",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 20（课文 · 课件第56页）",
+      "prompt_text": "阴天（时）",
+      "answer_ru_stressed": "в па́смурную пого́ду",
+      "answer_zh": "阴天（时）",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_pasmurnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u01_ap_020.mp3"
+    },
+    {
+      "id": "u01_pt_021",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 21（课文 · 课件第56页）",
+      "prompt_text": "浓密的络腮胡",
+      "answer_ru_stressed": "великоле́пная борода́",
+      "answer_zh": "浓密的络腮胡",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_boroda_noun"
+      ],
+      "audio_path": "audio/phrases/u01_ap_021.mp3"
+    },
+    {
+      "id": "u01_pt_022",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 22（课文 · 课件第56页）",
+      "prompt_text": "爸爸（总是）一头短发。",
+      "answer_ru_stressed": "Па́па но́сит коро́ткую стри́жку.",
+      "answer_zh": "爸爸（总是）一头短发。",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_nosit_verb"
+      ],
+      "audio_path": "audio/phrases/u01_ap_022.mp3"
+    },
+    {
+      "id": "u01_pt_023",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 23（课文 · 课件第56页）",
+      "prompt_text": "小时候",
+      "answer_ru_stressed": "в де́тстве",
+      "answer_zh": "小时候",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_vo_vsyakom_sluchae_phrase"
+      ],
+      "audio_path": "audio/phrases/u01_ap_023.mp3"
+    },
+    {
+      "id": "u01_pt_024",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 24（课文 · 课件第56页）",
+      "prompt_text": "爸爸的耳朵",
+      "answer_ru_stressed": "па́пины у́ши",
+      "answer_zh": "爸爸的耳朵",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_tolstyi_adj"
+      ],
+      "audio_path": "audio/phrases/u01_ap_024.mp3"
+    },
+    {
+      "id": "u01_pt_025",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 25（课文 · 课件第56页）",
+      "prompt_text": "体格健壮",
+      "answer_ru_stressed": "спорти́вное телосложе́ние",
+      "answer_zh": "体格健壮",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_teloslozhenie_noun"
+      ],
+      "audio_path": "audio/phrases/u01_ap_025.mp3"
+    },
+    {
+      "id": "u01_pt_026",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 26（课文 · 课件第56页）",
+      "prompt_text": "热爱体育运动",
+      "answer_ru_stressed": "любо́вь к физкульту́ре",
+      "answer_zh": "热爱体育运动",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_fizkultura_noun"
+      ],
+      "audio_path": "audio/phrases/u01_ap_026.mp3"
+    },
+    {
+      "id": "u01_pt_027",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 27（课文 · 课件第56页）",
+      "prompt_text": "健康生活（方式）",
+      "answer_ru_stressed": "здоро́вый о́браз жи́зни",
+      "answer_zh": "健康生活（方式）",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_zdorovyi_adj"
+      ],
+      "audio_path": "audio/phrases/u01_ap_027.mp3"
+    },
+    {
+      "id": "u01_pt_028",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 28（课文 · 课件第56页）",
+      "prompt_text": "主要的兴趣爱好",
+      "answer_ru_stressed": "гла́вные увлече́ния",
+      "answer_zh": "主要的兴趣爱好",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_uvlechenie_noun"
+      ],
+      "audio_path": "audio/phrases/u01_ap_028.mp3"
+    },
+    {
+      "id": "u01_pt_029",
+      "unit": 1,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 29（课文 · 课件第56页）",
+      "prompt_text": "打羽毛球",
+      "answer_ru_stressed": "игра́ть в бадминто́н",
+      "answer_zh": "打羽毛球",
+      "grammar_note": "出自第 1 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u01_vo_vsyakom_sluchae_phrase"
+      ],
+      "audio_path": "audio/phrases/u01_ap_029.mp3"
+    },
+    {
+      "id": "u01_fb_01",
+      "unit": 1,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 18,
+      "title": "语法填空 7.1（人名变格）",
+      "prompt_text": "Зада́ние 7 (1)：Сего́дня мы слу́шали ле́кцию ___ (Со́фья Алекса́ндровна).",
+      "answer_ru_stressed": "Сего́дня мы слу́шали ле́кцию Со́фьи Алекса́ндровны.",
+      "answer_zh": "今天我们听了索菲亚·亚历山德罗夫娜的讲座。",
+      "grammar_note": "姓名第二格（表示所属“……的讲座”）：Со́фья → Со́фьи，Алекса́ндровна → Алекса́ндровны。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u01_fb_02",
+      "unit": 1,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 18,
+      "title": "语法填空 7.2（人名变格）",
+      "prompt_text": "Зада́ние 7 (2)：Переда́й приве́т ___ (Илья́, Мару́ся, Васи́лий, Гали́на).",
+      "answer_ru_stressed": "Переда́й приве́т Илье́, Мару́се, Васи́лию, Гали́не.",
+      "answer_zh": "代我向伊利亚、玛鲁西娅、瓦西里、加林娜问好。",
+      "grammar_note": "переда́ть приве́т кому́ 用第三格：Илья́ → Илье́，Мару́ся → Мару́се，Васи́лий → Васи́лию，Гали́на → Гали́не。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u01_fb_03",
+      "unit": 1,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 18,
+      "title": "语法填空 7.3（人名与姓氏变格）",
+      "prompt_text": "Зада́ние 7 (3)：Я ча́сто обща́юсь в интерне́те с ___ (Ви́ктор Никола́евич Серёгин).",
+      "answer_ru_stressed": "Я ча́сто обща́юсь в интерне́те с Ви́ктором Никола́евичем Серёгиным.",
+      "answer_zh": "我经常在网上和维克托·尼古拉耶维奇·谢廖金交流。",
+      "grammar_note": "обща́ться с кем 用第五格：男性 -ович/-евич → -евичем，男性姓氏 -ин → -иным。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u01_fb_04",
+      "unit": 1,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 18,
+      "title": "语法填空 7.4（人名与姓氏变格）",
+      "prompt_text": "Зада́ние 7 (4)：Ско́лько лет ___ (Михаи́л Серге́евич Волну́хин)?",
+      "answer_ru_stressed": "Ско́лько лет Михаи́лу Серге́евичу Волну́хину?",
+      "answer_zh": "米哈伊尔·谢尔盖耶维奇·沃尔努欣多大年纪了？",
+      "grammar_note": "询问年龄 кому́ ско́лько лет 用第三格：Михаи́лу Серге́евичу Волну́хину。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u01_fb_05",
+      "unit": 1,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 18,
+      "title": "语法填空 7.5（作家姓名第四格）",
+      "prompt_text": "Зада́ние 7 (5)：Я люблю́ чита́ть ___ (Лев Никола́евич Толсто́й, Никола́й Васи́льевич Го́голь, Анна Андре́евна Ахма́това).",
+      "answer_ru_stressed": "Я люблю́ чита́ть Льва Никола́евича Толсто́го, Никола́я Васи́льевича Го́голя, А́нну Андре́евну Ахма́тову.",
+      "answer_zh": "我喜欢读列夫·托尔斯泰、果戈理和阿赫玛托娃的作品。",
+      "grammar_note": "читать кого́（作动物第四格）：男名动第四格同第二格，女名 -а/-я 变 -у/-ю；Лев 出现游离元音 Льва。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u01_fb_06",
+      "unit": 1,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 18,
+      "title": "语法填空 7.6（人名与姓氏第六格）",
+      "prompt_text": "Зада́ние 7 (6)：Неда́вно мы чита́ли статью́ об изве́стной тенниси́стке ___ (А́нна Ку́рникова).",
+      "answer_ru_stressed": "Неда́вно мы чита́ли статью́ об изве́стной тенниси́стке А́нне Ку́рниковой.",
+      "answer_zh": "不久前我们读了一篇关于著名网球运动员安娜·库尔尼科娃的文章。",
+      "grammar_note": "статья́ о ком 用第六格：А́нне，-ова 姓氏按形容词阴性变格为 Ку́рниковой。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u01_fb_07",
+      "unit": 1,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 20,
+      "title": "语法填空 11.1（时间从句与动词体）",
+      "prompt_text": "Зада́ние 11 (1)：Когда́ я ___ (учи́ться) в университе́те, я ча́сто ходи́ла в теа́тры.",
+      "answer_ru_stressed": "Когда́ я учи́лась в университе́те, я ча́сто ходи́ла в теа́тры.",
+      "answer_zh": "我在大学读书时，经常去剧院。",
+      "grammar_note": "与主句 ча́сто ходи́ла 同时进行的过去持续/反复状态，用未完成体过去时（说话人为女性 ходи́ла → учи́лась）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u01_fb_08",
+      "unit": 1,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 20,
+      "title": "语法填空 11.2（时间从句与动词体）",
+      "prompt_text": "Зада́ние 11 (2)：Я ся́ду переводи́ть статью́, когда́ все ___ (лечь) спать.",
+      "answer_ru_stressed": "Я ся́ду переводи́ть статью́, когда́ все ля́гут спать.",
+      "answer_zh": "等大家都去睡觉了，我就坐下来翻译文章。",
+      "grammar_note": "先有大家睡下（完成体简单将来时 ля́гут），而后坐下翻译；все 作主语动词用复数第三人称。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u01_fb_09",
+      "unit": 1,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 20,
+      "title": "语法填空 11.3（时间从句与动词体）",
+      "prompt_text": "Зада́ние 11 (3)：Когда́ я ___ (откры́ть) окно́, я уви́дела краси́вое о́зеро.",
+      "answer_ru_stressed": "Когда́ я откры́ла окно́, я уви́дела краси́вое о́зеро.",
+      "answer_zh": "当我打开窗户时，我看见了美丽的湖泊。",
+      "grammar_note": "继起动作（先打开窗，再看见湖），两句均用完成体过去时（уви́дела 为阴性 → откры́ла）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u01_fb_10",
+      "unit": 1,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 20,
+      "title": "语法填空 11.4（时间从句与动词体）",
+      "prompt_text": "Зада́ние 11 (4)：Когда́ ___ (идти́) пе́рвый снег, прия́тно ви́деть всё вокру́г.",
+      "answer_ru_stressed": "Когда́ идёт пе́рвый снег, прия́тно ви́деть всё вокру́г.",
+      "answer_zh": "下初雪的时候，看周围的一切都很惬意。",
+      "grammar_note": "现在时一般规律性伴随场景：未完成体现在时 идёт。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u01_fb_11",
+      "unit": 1,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 20,
+      "title": "语法填空 11.5（时间从句与动词体）",
+      "prompt_text": "Зада́ние 11 (5)：Когда́ бале́т ___ (зако́нчиться), мы пошли́ домо́й.",
+      "answer_ru_stressed": "Когда́ бале́т зако́нчился, мы пошли́ домо́й.",
+      "answer_zh": "芭蕾舞演出结束后，我们回家了。",
+      "grammar_note": "先演出结束，后动身回家（继起动作），用完成体过去时 зако́нчился。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u01_fb_12",
+      "unit": 1,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 20,
+      "title": "语法填空 11.6（时间从句与动词体）",
+      "prompt_text": "Зада́ние 11 (6)：Вчера́, когда́ студе́нты ___ (войти́) в аудито́рию, их уже́ ждал преподава́тель.",
+      "answer_ru_stressed": "Вчера́, когда́ студе́нты вошли́ в аудито́рию, их уже́ ждал преподава́тель.",
+      "answer_zh": "昨天当学生们走进教室时，老师已经在等他们了。",
+      "grammar_note": "进入教室为瞬间完成动作（войти́ → вошли́），主句“已经在等”为持续背景（уже́ ждал）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u01_fb_13",
+      "unit": 1,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 20,
+      "title": "语法填空 13.1（选体填空）",
+      "prompt_text": "Зада́ние 13 (1)：Когда́ мы вы́шли из ле́са, мы ___ (ви́деть – уви́деть) ре́ку и дере́вню на друго́м берегу́.",
+      "answer_ru_stressed": "Когда́ мы вы́шли из ле́са, мы уви́дели ре́ку и дере́вню на друго́м берегу́.",
+      "answer_zh": "我们走出树林后，看见了对岸的河流和村庄。",
+      "grammar_note": "走出树林后紧接着看见，继起动作选用完成体 уви́дели。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u01_fb_14",
+      "unit": 1,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 20,
+      "title": "语法填空 13.2（选体填空）",
+      "prompt_text": "Зада́ние 13 (2)：Когда́ мы ___ (проща́ться – прости́ться), он кре́пко пожа́л мне ру́ку.",
+      "answer_ru_stressed": "Когда́ мы проща́лись, он кре́пко пожа́л мне ру́ку.",
+      "answer_zh": "在我们道别的时候，他紧紧握了握我的手。",
+      "grammar_note": "“握手”发生在“道别”的过程之中，从句选用未完成体 проща́лись（亦可视场景理解先后）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u01_fb_15",
+      "unit": 1,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 20,
+      "title": "语法填空 13.3（选体填空）",
+      "prompt_text": "Зада́ние 13 (3)：Когда́ я услы́шал об э́том спекта́кле, я ___ (реша́ть – реши́ть) посмотре́ть его́.",
+      "answer_ru_stressed": "Когда́ я услы́шал об э́том спекта́кле, я реши́л посмотре́ть его́.",
+      "answer_zh": "听说这部话剧后，我决定去看一看。",
+      "grammar_note": "先听说，随后做出决定，继起一次动作选用完成体 реши́л。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u01_fb_16",
+      "unit": 1,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 20,
+      "title": "语法填空 13.4（选体填空）",
+      "prompt_text": "Зада́ние 13 (4)：Когда́ со́лнце ___ (сади́ться – сесть), в гора́х ста́ло темно́.",
+      "answer_ru_stressed": "Когда́ со́лнце се́ло, в гора́х ста́ло темно́.",
+      "answer_zh": "太阳落山后，山里变黑了。",
+      "grammar_note": "先太阳落山，然后山里变黑（继起结果），选用完成体过去时中性 се́ло。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u01_fb_17",
+      "unit": 1,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 21,
+      "title": "语法填空 13.5（选体填空）",
+      "prompt_text": "Зада́ние 13 (5)：Когда́ преподава́тель ___ (объясня́ть – объясни́ть), мы слу́шали внима́тельно.",
+      "answer_ru_stressed": "Когда́ преподава́тель объясня́л, мы слу́шали внима́тельно.",
+      "answer_zh": "老师讲解的时候，我们都在认真听。",
+      "grammar_note": "“老师讲”与“我们听”同时持续进行，选用未完成体 объясня́л。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u01_fb_18",
+      "unit": 1,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 21,
+      "title": "语法填空 13.6（选体填空）",
+      "prompt_text": "Зада́ние 13 (6)：Когда́ ___ (приезжа́ть – прие́хать) мои́ друзья́, я покажу́ им наш го́род.",
+      "answer_ru_stressed": "Когда́ прие́дут мои́ друзья́, я покажу́ им наш го́род.",
+      "answer_zh": "等我朋友们到了，我带他们参观我们的城市。",
+      "grammar_note": "将来继起动作（先到达，再展示城市），用完成体将来时 прие́дут。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
       "id": "u01_dd_vyglyadet_00",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 6,
       "title": "词义精讲：вы́глядеть（看起来）核心搭配图示",
@@ -21,7 +737,7 @@
     {
       "id": "u01_dd_vyglyadet_01",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 6,
       "title": "词义精讲：вы́глядеть 例句 1",
@@ -37,7 +753,7 @@
     {
       "id": "u01_dd_vyglyadet_02",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 6,
       "title": "词义精讲：вы́глядеть 例句 2",
@@ -53,7 +769,7 @@
     {
       "id": "u01_dd_vyglyadet_03",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 6,
       "title": "词义精讲：вы́глядеть 例句 3",
@@ -69,7 +785,7 @@
     {
       "id": "u01_dd_vyglyadet_04",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 6,
       "title": "词义精讲：вы́глядеть 例句 4",
@@ -85,7 +801,7 @@
     {
       "id": "u01_dd_pokhozhii_00",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 9,
       "title": "词义精讲：похо́жий / похо́ж（相像的）句型搭配",
@@ -103,7 +819,7 @@
     {
       "id": "u01_dd_pokhozhii_01",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 9,
       "title": "词义精讲：похо́жий 例句 1",
@@ -120,7 +836,7 @@
     {
       "id": "u01_dd_pokhozhii_02",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 9,
       "title": "词义精讲：похо́жий 例句 2",
@@ -137,7 +853,7 @@
     {
       "id": "u01_dd_pokhozhii_03",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 9,
       "title": "词义精讲：похо́жий 例句 3",
@@ -153,7 +869,7 @@
     {
       "id": "u01_dd_pokhozhii_04",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 9,
       "title": "词义精讲：похо́жий 例句 4",
@@ -169,7 +885,7 @@
     {
       "id": "u01_dd_pokhozhii_05",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 9,
       "title": "词义精讲：похо́жий 例句 5",
@@ -186,7 +902,7 @@
     {
       "id": "u01_dd_pokhozhii_06",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 9,
       "title": "词义精讲：похо́жий 例句 6",
@@ -202,7 +918,7 @@
     {
       "id": "u01_dd_odezhda_00",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 10,
       "title": "近义动词辨析：носи́ть / ходи́ть / одева́ться / надева́ть",
@@ -222,7 +938,7 @@
     {
       "id": "u01_dd_odezhda_01",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 10,
       "title": "近义动词辨析：носи́ть 例句",
@@ -240,7 +956,7 @@
     {
       "id": "u01_dd_odezhda_02",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 10,
       "title": "近义动词辨析：одева́ться 例句",
@@ -256,7 +972,7 @@
     {
       "id": "u01_dd_odezhda_03",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 10,
       "title": "近义动词辨析：ходи́ть в чём 例句",
@@ -273,7 +989,7 @@
     {
       "id": "u01_dd_odezhda_04",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 10,
       "title": "近义动词辨析：надева́ть что 例句",
@@ -289,7 +1005,7 @@
     {
       "id": "u01_dd_sledit_s1_01",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 10,
       "title": "多义词精讲：следи́ть（义项1：留心/关注）例句 1",
@@ -305,7 +1021,7 @@
     {
       "id": "u01_dd_sledit_s1_02",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 10,
       "title": "多义词精讲：следи́ть（义项1：留心/关注）例句 2",
@@ -321,7 +1037,7 @@
     {
       "id": "u01_dd_sledit_s1_03",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 10,
       "title": "多义词精讲：следи́ть（义项1：留心/关注）例句 3",
@@ -337,7 +1053,7 @@
     {
       "id": "u01_dd_sledit_s1_04",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 10,
       "title": "多义词精讲：следи́ть（义项1：留心/关注）例句 4",
@@ -353,7 +1069,7 @@
     {
       "id": "u01_dd_sledit_s2_01",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 10,
       "title": "多义词精讲：следи́ть（义项2：看护/照顾）例句 1",
@@ -371,7 +1087,7 @@
     {
       "id": "u01_dd_sledit_s2_02",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 10,
       "title": "多义词精讲：следи́ть（义项2：看护/照顾）例句 2",
@@ -387,7 +1103,7 @@
     {
       "id": "u01_dd_sledit_s3_01",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 10,
       "title": "多义词精讲：следи́ть（义项3：跟踪/监视）例句 1",
@@ -403,7 +1119,7 @@
     {
       "id": "u01_dd_sledit_s3_02",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 10,
       "title": "多义词精讲：следи́ть（义项3：跟踪/监视）例句 2",
@@ -419,7 +1135,7 @@
     {
       "id": "u01_dd_ravnyatsya_s1_01",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 10,
       "title": "多义词精讲：равня́ться（义项1：看齐/以……为榜样）例句 1",
@@ -435,7 +1151,7 @@
     {
       "id": "u01_dd_ravnyatsya_s1_02",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 10,
       "title": "多义词精讲：равня́ться（义项1：看齐/以……为榜样）例句 2",
@@ -451,7 +1167,7 @@
     {
       "id": "u01_dd_ravnyatsya_s1_03",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 10,
       "title": "多义词精讲：равня́ться（义项1：看齐/以……为榜样）例句 3",
@@ -467,7 +1183,7 @@
     {
       "id": "u01_dd_ravnyatsya_s2_01",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 11,
       "title": "多义词精讲：равня́ться（义项2：相比较/相提并论）例句 1",
@@ -483,7 +1199,7 @@
     {
       "id": "u01_dd_ravnyatsya_s2_02",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 11,
       "title": "多义词精讲：равня́ться（义项2：相比较/相提并论）例句 2",
@@ -499,7 +1215,7 @@
     {
       "id": "u01_dd_ravnyatsya_s2_03",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 11,
       "title": "多义词精讲：равня́ться（义项2：相比较/相提并论）例句 3",
@@ -515,7 +1231,7 @@
     {
       "id": "u01_dd_ravnyatsya_s3_01",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 11,
       "title": "多义词精讲：равня́ться（义项3：等于/相当于）例句 1",
@@ -531,7 +1247,7 @@
     {
       "id": "u01_dd_ravnyatsya_s3_02",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 11,
       "title": "多义词精讲：равня́ться（义项3：等于/相当于）例句 2",
@@ -547,7 +1263,7 @@
     {
       "id": "u01_dd_ravnyatsya_s3_03",
       "unit": 1,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 11,
       "title": "多义词精讲：равня́ться（义项3：等于/相当于）例句 3",
@@ -643,6 +1359,286 @@
       "grammar_note": "① 从句与主句动作在将来先后继起，均用完成体将来时：войдёшь（进入后）→ уви́дишь（就会看到）；② войти́ куда́（第四格）：в ГУМ；③ 地点第六格：в це́нтре универма́га（центре + 第二格 универма́га）、на пе́рвом этаже́。",
       "linked_word_ids": [],
       "audio_path": null
+    },
+    {
+      "id": "u01_sb_txt_01",
+      "unit": 1,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 7,
+      "title": "正文连词成句 1（主课文）",
+      "prompt_text": "Но, э́то, не, только, потому, что, мне, нравиться, его, внешность.",
+      "answer_ru_stressed": "Но э́то не то́лько потому́, что мне нра́вится его́ вне́шность.",
+      "answer_zh": "但这不仅是因为我喜欢他的外貌。",
+      "grammar_note": "出自第 1 课主课文正文 · 重点考点：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_t1_19.mp3"
+    },
+    {
+      "id": "u01_sb_txt_02",
+      "unit": 1,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 6,
+      "title": "正文连词成句 2（主课文）",
+      "prompt_text": "У, папа, глубокий, голубой, глаз, с, длинный, и, густой, ресница.",
+      "answer_ru_stressed": "У па́пы глубо́кие голубы́е глаза́ с дли́нными и густы́ми ресни́цами.",
+      "answer_zh": "爸爸有一双深邃的蓝眼睛，长着又长又浓密的睫毛。",
+      "grammar_note": "出自第 1 课主课文正文 · 重点考点：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_t1_02.mp3"
+    },
+    {
+      "id": "u01_sb_txt_03",
+      "unit": 1,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 6,
+      "title": "正文连词成句 3（主课文）",
+      "prompt_text": "он, никогда, не, носить, длинный, волос, и, предпочитать, короткий, стрижка.",
+      "answer_ru_stressed": "Он никогда́ не но́сит дли́нных воло́с и предпочита́ет коро́ткую стри́жку.",
+      "answer_zh": "他从来不留长发，更喜欢短发。",
+      "grammar_note": "出自第 1 课主课文正文 · 重点考点：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_ex_22.mp3"
+    },
+    {
+      "id": "u01_sb_txt_04",
+      "unit": 1,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 7,
+      "title": "正文连词成句 4（主课文）",
+      "prompt_text": "В, повседневный, жизнь, он, ходить, в, джинсы, и, свитер.",
+      "answer_ru_stressed": "В повседне́вной жи́зни он хо́дит в джи́нсах и сви́тере.",
+      "answer_zh": "日常生活中他常穿牛仔裤和毛衣。",
+      "grammar_note": "出自第 1 课主课文正文 · 重点考点：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_t1_16.mp3"
+    },
+    {
+      "id": "u01_sb_txt_05",
+      "unit": 1,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 7,
+      "title": "正文连词成句 5（主课文）",
+      "prompt_text": "В, детство, мне, всегда, казаться, что, у, меня, слишком, больший, ухо.",
+      "answer_ru_stressed": "В де́тстве мне всегда́ каза́лось, что у меня́ сли́шком больши́е у́ши.",
+      "answer_zh": "小时候我总觉得自己的耳朵太大了。",
+      "grammar_note": "出自第 1 课主课文正文 · 重点考点：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_t1_08.mp3"
+    },
+    {
+      "id": "u01_sb_txt_06",
+      "unit": 1,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 7,
+      "title": "正文连词成句 6（主课文）",
+      "prompt_text": "У, папа, целый, коллекция, галстук, а, рубашка, у, него, есть, любой, оттенок.",
+      "answer_ru_stressed": "У па́пы це́лая колле́кция га́лстуков, а руба́шки у него́ есть любы́х отте́нков.",
+      "answer_zh": "爸爸收藏了一整套领带，而且他的衬衫各种色调都有。",
+      "grammar_note": "出自第 1 课主课文正文 · 重点考点：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_t1_18.mp3"
+    },
+    {
+      "id": "u01_sb_txt_07",
+      "unit": 1,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 6,
+      "title": "正文连词成句 7（主课文）",
+      "prompt_text": "Когда́, он, смотреть, на, меня, мне, казаться, что, он, видеть, меня, насквозь.",
+      "answer_ru_stressed": "Когда́ он смо́трит на меня́, мне ка́жется, что он ви́дит меня́ наскво́зь.",
+      "answer_zh": "当他看着我时，我觉得他仿佛能把我一眼看穿。",
+      "grammar_note": "出自第 1 课主课文正文 · 重点考点：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_t1_03.mp3"
+    },
+    {
+      "id": "u01_sb_txt_08",
+      "unit": 1,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 6,
+      "title": "正文连词成句 8（主课文）",
+      "prompt_text": "мне, казаться, что, с, борода, папа, выглядеть, гораздо, более, зрелый, и, мужественный.",
+      "answer_ru_stressed": "Мне ка́жется, что с бородо́й па́па вы́глядит гора́здо бо́лее зре́лым и му́жественным.",
+      "answer_zh": "我觉得留着胡子的爸爸看起来更加成熟、更有男子气概。",
+      "grammar_note": "出自第 1 课主课文正文 · 重点考点：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_t1_06.mp3"
+    },
+    {
+      "id": "u01_rz_01",
+      "unit": 1,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 6,
+      "title": "课文俄译汉 1（主课文高频考点句）",
+      "prompt_text": "У па́пы жёсткие во́лосы кашта́нового цве́та. Постри́жен он ко́ротко и таку́ю стри́жку но́сит, ско́лько я его́ по́мню.",
+      "answer_ru_stressed": "У па́пы жёсткие во́лосы кашта́нового цве́та. Постри́жен он ко́ротко и таку́ю стри́жку но́сит, ско́лько я его́ по́мню.",
+      "answer_zh": "爸爸的头发是浓密硬挺的栗色短发。从我记事起，他就一直留着这样的短发。",
+      "grammar_note": "第 1 课主课文重点句 · 关注：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_t1_07.mp3"
+    },
+    {
+      "id": "u01_rz_02",
+      "unit": 1,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 7,
+      "title": "课文俄译汉 2（主课文高频考点句）",
+      "prompt_text": "Когда́ хо́дит в спортза́л и́ли на спорти́вные соревнова́ния, па́па всегда́ надева́ет лёгкую футбо́лку и предпочита́ет кроссо́вки.",
+      "answer_ru_stressed": "Когда́ хо́дит в спортза́л и́ли на спорти́вные соревнова́ния, па́па всегда́ надева́ет лёгкую футбо́лку и предпочита́ет кроссо́вки.",
+      "answer_zh": "去健身房或参加体育比赛时，爸爸总是穿上轻便的T恤衫，并喜欢穿运动鞋。",
+      "grammar_note": "第 1 课主课文重点句 · 关注：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_t1_20.mp3"
+    },
+    {
+      "id": "u01_rz_03",
+      "unit": 1,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 6,
+      "title": "课文俄译汉 3（主课文高频考点句）",
+      "prompt_text": "Ве́чером и́ли в па́смурную пого́ду его́ глаза́ скоре́е се́рого цве́та, но у́тром и при я́рком дневно́м све́те они́ я́рко-голубы́е.",
+      "answer_ru_stressed": "Ве́чером и́ли в па́смурную пого́ду его́ глаза́ скоре́е се́рого цве́та, но у́тром и при я́рком дневно́м све́те они́ я́рко-голубы́е.",
+      "answer_zh": "傍晚或阴天时，他的眼睛更偏灰色，但在清晨和明亮的日光下则是亮蓝色的。",
+      "grammar_note": "第 1 课主课文重点句 · 关注：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_t1_04.mp3"
+    },
+    {
+      "id": "u01_rz_04",
+      "unit": 1,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 7,
+      "title": "课文俄译汉 4（主课文高频考点句）",
+      "prompt_text": "В де́тстве мне всегда́ каза́лось, что у меня́ сли́шком больши́е у́ши. Ока́зывается, в э́том я похо́ж на па́пу.",
+      "answer_ru_stressed": "В де́тстве мне всегда́ каза́лось, что у меня́ сли́шком больши́е у́ши. Ока́зывается, в э́том я похо́ж на па́пу.",
+      "answer_zh": "小时候我总觉得自己的耳朵太大了。原来在这点上我像爸爸。",
+      "grammar_note": "第 1 课主课文重点句 · 关注：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_t1_08.mp3"
+    },
+    {
+      "id": "u01_rz_05",
+      "unit": 1,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 6,
+      "title": "课文俄译汉 5（主课文高频考点句）",
+      "prompt_text": "Нос у па́пы доста́точно кру́пный, чуть курно́сый. Его́ гу́бы дово́льно отчётливой фо́рмы, но из-за бороды́ их не так си́льно заме́тно.",
+      "answer_ru_stressed": "Нос у па́пы доста́точно кру́пный, чуть курно́сый. Его́ гу́бы дово́льно отчётливой фо́рмы, но из-за бороды́ их не так си́льно заме́тно.",
+      "answer_zh": "爸爸的鼻子相当大，略微有点上翘。他的嘴唇轮廓相当分明，但因为留着胡子，不太容易注意到。",
+      "grammar_note": "第 1 课主课文重点句 · 关注：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_t1_05.mp3"
+    },
+    {
+      "id": "u01_rz_06",
+      "unit": 1,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 7,
+      "title": "课文俄译汉 6（主课文高频考点句）",
+      "prompt_text": "Действи́тельно, любо́вь к физкульту́ре и веде́ние здоро́вого о́браза жи́зни — основны́е увлече́ния па́пы.",
+      "answer_ru_stressed": "Действи́тельно, любо́вь к физкульту́ре и веде́ние здоро́вого о́браза жи́зни — основны́е увлече́ния па́пы.",
+      "answer_zh": "的确，热爱体育运动和保持健康的生活方式是爸爸的主要爱好。",
+      "grammar_note": "第 1 课主课文重点句 · 关注：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_t1_11.mp3"
+    },
+    {
+      "id": "u01_rz_07",
+      "unit": 1,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 7,
+      "title": "课文俄译汉 7（主课文高频考点句）",
+      "prompt_text": "Но э́то не то́лько потому́, что мне нра́вится его́ вне́шность. Я рад, что мне есть на кого́ равня́ться.",
+      "answer_ru_stressed": "Но э́то не то́лько потому́, что мне нра́вится его́ вне́шность. Я рад, что мне есть на кого́ равня́ться.",
+      "answer_zh": "但这不仅是因为我喜欢他的外貌。我很高兴自己有可以效仿看齐的榜样。",
+      "grammar_note": "第 1 课主课文重点句 · 关注：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_t1_19.mp3"
+    },
+    {
+      "id": "u01_rz_08",
+      "unit": 1,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 7,
+      "title": "课文俄译汉 8（主课文高频考点句）",
+      "prompt_text": "Кро́ме того́, па́па стара́ется следи́ть за свои́м пита́нием, он всегда́ отка́зывается от жи́рной пи́щи.",
+      "answer_ru_stressed": "Кро́ме того́, па́па стара́ется следи́ть за свои́м пита́нием, он всегда́ отка́зывается от жи́рной пи́щи.",
+      "answer_zh": "此外，爸爸努力注意自己的饮食，他总是拒绝油腻的食物。",
+      "grammar_note": "第 1 课主课文重点句 · 关注：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_t1_13.mp3"
+    },
+    {
+      "id": "u01_rz_09",
+      "unit": 1,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 7,
+      "title": "课文俄译汉 9（主课文高频考点句）",
+      "prompt_text": "Роди́тели одева́ются наря́дно, ма́ма хо́дит в краси́вом пла́тье и на каблука́х, а па́па — в костю́ме.",
+      "answer_ru_stressed": "Роди́тели одева́ются наря́дно, ма́ма хо́дит в краси́вом пла́тье и на каблука́х, а па́па — в костю́ме.",
+      "answer_zh": "父母穿得很漂亮，妈妈穿着漂亮的连衣裙、踩着高跟鞋，而爸爸则穿着西装。",
+      "grammar_note": "第 1 课主课文重点句 · 关注：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_t1_17.mp3"
+    },
+    {
+      "id": "u01_rz_10",
+      "unit": 1,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 7,
+      "title": "课文俄译汉 10（主课文高频考点句）",
+      "prompt_text": "Он уве́рен, то́лько здоро́вое и краси́вое те́ло мо́жет сде́лать челове́ка счастли́вым и успе́шным.",
+      "answer_ru_stressed": "Он уве́рен, то́лько здоро́вое и краси́вое те́ло мо́жет сде́лать челове́ка счастли́вым и успе́шным.",
+      "answer_zh": "他坚信，只有健康美好的体魄才能让人幸福且成功。",
+      "grammar_note": "第 1 课主课文重点句 · 关注：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_t1_12.mp3"
+    },
+    {
+      "id": "u01_rz_11",
+      "unit": 1,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 7,
+      "title": "课文俄译汉 11（主课文高频考点句）",
+      "prompt_text": "Не могу́ сказа́ть, что они́ у него́ огро́мные, но, во вся́ком слу́чае, е́сли сра́внивать с мои́ми знако́мыми, то па́пины у́ши бо́льше сре́днего.",
+      "answer_ru_stressed": "Не могу́ сказа́ть, что они́ у него́ огро́мные, но, во вся́ком слу́чае, е́сли сра́внивать с мои́ми знако́мыми, то па́пины у́ши бо́льше сре́днего.",
+      "answer_zh": "不能说他的耳朵特别大，但无论如何，跟我的熟人们比起来，爸爸的耳朵算偏大的。",
+      "grammar_note": "第 1 课主课文重点句 · 关注：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_t1_09.mp3"
+    },
+    {
+      "id": "u01_rz_12",
+      "unit": 1,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 7,
+      "title": "课文俄译汉 12（主课文高频考点句）",
+      "prompt_text": "Па́па хорошо́ нам пока́зывает, что спорти́вное ухо́женное те́ло — секре́т хоро́шего настрое́ния!",
+      "answer_ru_stressed": "Па́па хорошо́ нам пока́зывает, что спорти́вное ухо́женное те́ло — секре́т хоро́шего настрое́ния!",
+      "answer_zh": "爸爸很好地向我们证明了：运动且保养得当的身体是好心情的秘诀！",
+      "grammar_note": "第 1 课主课文重点句 · 关注：俄罗斯人姓名变格 / когда́ 时间从句与动词体对比，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u01_t1_14.mp3"
     },
     {
       "id": "u01_tr_lex_01",

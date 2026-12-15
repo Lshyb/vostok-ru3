@@ -66,18 +66,11 @@
       },
       "phrases": [
         {
-          "id": "u04_p001",
-          "ru_stressed": "аге́нт туристи́ческой фи́рмы",
-          "zh": "旅行社代理",
-          "audio_path": "audio/phrases/u04_p001.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u04_p002",
-          "ru_stressed": "торго́вый аге́нт",
-          "zh": "商务代表",
-          "audio_path": "audio/phrases/u04_p002.mp3",
-          "source": "wordlist"
+          "id": "u04_ap_017",
+          "ru_stressed": "кру́глый год",
+          "zh": "全年",
+          "audio_path": "audio/phrases/u04_ap_017.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -151,17 +144,10 @@
       },
       "phrases": [
         {
-          "id": "u04_p003",
-          "ru_stressed": "туристи́ческая фи́рма",
-          "zh": "旅行社",
-          "audio_path": "audio/phrases/u04_p003.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u04_p004",
-          "ru_stressed": "туристи́ческий маршру́т",
-          "zh": "旅游路线",
-          "audio_path": "audio/phrases/u04_p004.mp3",
+          "id": "u04_ap_018",
+          "ru_stressed": "бе́лые но́чи",
+          "zh": "白夜",
+          "audio_path": "audio/phrases/u04_ap_018.mp3",
           "source": "text"
         }
       ],
@@ -221,18 +207,11 @@
       },
       "phrases": [
         {
-          "id": "u04_p005",
-          "ru_stressed": "предложе́ния по ту́рам",
-          "zh": "旅游方案/线路建议",
-          "audio_path": "audio/phrases/u04_p005.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u04_p006",
-          "ru_stressed": "приня́ть предложе́ние",
-          "zh": "接受建议",
-          "audio_path": "audio/phrases/u04_p006.mp3",
-          "source": "wordlist"
+          "id": "u04_ap_019",
+          "ru_stressed": "пейза́ж под сне́гом",
+          "zh": "雪景",
+          "audio_path": "audio/phrases/u04_ap_019.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -282,18 +261,11 @@
       },
       "phrases": [
         {
-          "id": "u04_p007",
-          "ru_stressed": "тур в Кита́й",
-          "zh": "赴中国旅游团",
-          "audio_path": "audio/phrases/u04_p007.mp3",
+          "id": "u04_ap_002",
+          "ru_stressed": "тур на две неде́ли",
+          "zh": "为期两周的旅行",
+          "audio_path": "audio/phrases/u04_ap_002.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u04_p008",
-          "ru_stressed": "промы́шленный тур",
-          "zh": "工业旅游",
-          "audio_path": "audio/phrases/u04_p008.mp3",
-          "source": "text"
         }
       ],
       "examples": [
@@ -385,11 +357,11 @@
       },
       "phrases": [
         {
-          "id": "u04_p009",
-          "ru_stressed": "семидне́вный тур",
-          "zh": "七日游",
-          "audio_path": "audio/phrases/u04_p009.mp3",
-          "source": "dialogue"
+          "id": "u04_ap_020",
+          "ru_stressed": "па́мятники исто́рии и культу́ры",
+          "zh": "历史和文化遗迹",
+          "audio_path": "audio/phrases/u04_ap_020.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -463,11 +435,11 @@
       },
       "phrases": [
         {
-          "id": "u04_p010",
-          "ru_stressed": "десятидне́вный тур",
-          "zh": "十日游",
-          "audio_path": "audio/phrases/u04_p010.mp3",
-          "source": "dialogue"
+          "id": "u04_ap_028",
+          "ru_stressed": "разнообра́зные фестива́ли",
+          "zh": "各种各样的联欢节",
+          "audio_path": "audio/phrases/u04_ap_028.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -515,22 +487,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p011",
-          "ru_stressed": "посеще́ние Пеки́на и Шанха́я",
-          "zh": "游览北京和上海",
-          "audio_path": "audio/phrases/u04_p011.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u04_p012",
-          "ru_stressed": "посеще́ние музе́я",
-          "zh": "参观博物馆",
-          "audio_path": "audio/phrases/u04_p012.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_05",
@@ -576,15 +533,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p013",
-          "ru_stressed": "телеба́шня «Восто́чная жемчу́жина»",
-          "zh": "“东方明珠”电视塔",
-          "audio_path": "audio/phrases/u04_p013.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_05",
@@ -659,22 +608,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p014",
-          "ru_stressed": "«Восто́чная жемчу́жина»",
-          "zh": "“东方明珠”",
-          "audio_path": "audio/phrases/u04_p014.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u04_p015",
-          "ru_stressed": "восто́чная культу́ра",
-          "zh": "东方文化",
-          "audio_path": "audio/phrases/u04_p015.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_05",
@@ -720,22 +654,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p016",
-          "ru_stressed": "жемчу́жина архите́ктуры",
-          "zh": "建筑明珠",
-          "audio_path": "audio/phrases/u04_p016.mp3",
-          "source": "wordlist"
-        },
-        {
-          "id": "u04_p017",
-          "ru_stressed": "«Восто́чная жемчу́жина»",
-          "zh": "“东方明珠”",
-          "audio_path": "audio/phrases/u04_p017.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_05",
@@ -801,22 +720,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p018",
-          "ru_stressed": "э́то нас устра́ивает",
-          "zh": "这对我们很合适",
-          "audio_path": "audio/phrases/u04_p018.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u04_p019",
-          "ru_stressed": "устра́ивать встре́чу",
-          "zh": "组织会面",
-          "audio_path": "audio/phrases/u04_p019.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_06",
@@ -887,22 +791,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p020",
-          "ru_stressed": "устро́ить конфе́ренцию",
-          "zh": "举办会议",
-          "audio_path": "audio/phrases/u04_p020.mp3",
-          "source": "wordlist"
-        },
-        {
-          "id": "u04_p021",
-          "ru_stressed": "устро́ить госте́й в гости́нице",
-          "zh": "把客人安顿在宾馆",
-          "audio_path": "audio/phrases/u04_p021.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_06",
@@ -950,18 +839,11 @@
       },
       "phrases": [
         {
-          "id": "u04_p022",
-          "ru_stressed": "гости́ница — 5 звёзд",
-          "zh": "五星级宾馆",
-          "audio_path": "audio/phrases/u04_p022.mp3",
+          "id": "u04_ap_004",
+          "ru_stressed": "гости́ница – 5 звёзд",
+          "zh": "五星级酒店",
+          "audio_path": "audio/phrases/u04_ap_004.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u04_p023",
-          "ru_stressed": "я́ркая звезда́",
-          "zh": "明亮的星星",
-          "audio_path": "audio/phrases/u04_p023.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -1009,22 +891,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p024",
-          "ru_stressed": "сало́н красоты́",
-          "zh": "美容院",
-          "audio_path": "audio/phrases/u04_p024.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u04_p025",
-          "ru_stressed": "автомоби́льный сало́н",
-          "zh": "汽车展厅",
-          "audio_path": "audio/phrases/u04_p025.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_07",
@@ -1050,10 +917,10 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u04_p026",
-          "ru_stressed": "гости́ница с сало́ном красоты́",
-          "zh": "带美容院的宾馆",
-          "audio_path": "audio/phrases/u04_p026.mp3",
+          "id": "u04_ap_005",
+          "ru_stressed": "сало́н красоты́",
+          "zh": "美容院",
+          "audio_path": "audio/phrases/u04_ap_005.mp3",
           "source": "dialogue"
         }
       ],
@@ -1102,22 +969,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p027",
-          "ru_stressed": "гости́ница с са́уной",
-          "zh": "带桑拿的宾馆",
-          "audio_path": "audio/phrases/u04_p027.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u04_p028",
-          "ru_stressed": "ходи́ть в са́уну",
-          "zh": "去蒸桑拿",
-          "audio_path": "audio/phrases/u04_p028.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_07",
@@ -1187,22 +1039,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p029",
-          "ru_stressed": "междугоро́дный авто́бус",
-          "zh": "长途客车",
-          "audio_path": "audio/phrases/u04_p029.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u04_p030",
-          "ru_stressed": "междугоро́дный телефо́н",
-          "zh": "长途电话",
-          "audio_path": "audio/phrases/u04_p030.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_08",
@@ -1268,15 +1105,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p031",
-          "ru_stressed": "меня́ ука́чивает",
-          "zh": "我晕车（晕船、晕机）",
-          "audio_path": "audio/phrases/u04_p031.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_08",
@@ -1347,15 +1176,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p032",
-          "ru_stressed": "его́ укача́ло в авто́бусе",
-          "zh": "他在大巴上晕车了",
-          "audio_path": "audio/phrases/u04_p032.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_08",
@@ -1427,10 +1248,10 @@
       },
       "phrases": [
         {
-          "id": "u04_p033",
-          "ru_stressed": "высокоскоростно́й по́езд",
-          "zh": "高速列车，高铁",
-          "audio_path": "audio/phrases/u04_p033.mp3",
+          "id": "u04_ap_006",
+          "ru_stressed": "биле́т на высокоскоростно́й по́езд",
+          "zh": "高铁票",
+          "audio_path": "audio/phrases/u04_ap_006.mp3",
           "source": "dialogue"
         }
       ],
@@ -1508,22 +1329,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p034",
-          "ru_stressed": "подро́бная програ́мма",
-          "zh": "详细的行程计划",
-          "audio_path": "audio/phrases/u04_p034.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u04_p035",
-          "ru_stressed": "подро́бный расска́з",
-          "zh": "详细的讲述",
-          "audio_path": "audio/phrases/u04_p035.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_09",
@@ -1571,18 +1377,11 @@
       },
       "phrases": [
         {
-          "id": "u04_p036",
+          "id": "u04_ap_007",
           "ru_stressed": "подро́бная програ́мма",
-          "zh": "详细计划",
-          "audio_path": "audio/phrases/u04_p036.mp3",
+          "zh": "详细的计划",
+          "audio_path": "audio/phrases/u04_ap_007.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u04_p037",
-          "ru_stressed": "экскурсио́нная програ́мма",
-          "zh": "游览日程",
-          "audio_path": "audio/phrases/u04_p037.mp3",
-          "source": "exercise"
         }
       ],
       "examples": [
@@ -1655,22 +1454,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p038",
-          "ru_stressed": "посла́ть по по́чте",
-          "zh": "通过邮寄/邮件发送",
-          "audio_path": "audio/phrases/u04_p038.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u04_p039",
-          "ru_stressed": "посла́ть письмо́",
-          "zh": "寄信",
-          "audio_path": "audio/phrases/u04_p039.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_09",
@@ -1736,15 +1520,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p040",
-          "ru_stressed": "посыла́ть сообще́ния",
-          "zh": "发消息",
-          "audio_path": "audio/phrases/u04_p040.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_09",
@@ -1819,15 +1595,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p041",
-          "ru_stressed": "интернациона́льные города́",
-          "zh": "国际化城市",
-          "audio_path": "audio/phrases/u04_p041.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_04",
@@ -1893,22 +1661,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p042",
-          "ru_stressed": "хорошо́ переноси́ть самолёт",
-          "zh": "不太晕机，适应坐飞机",
-          "audio_path": "audio/phrases/u04_p042.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u04_p043",
-          "ru_stressed": "пло́хо переноси́ть авто́бус",
-          "zh": "坐汽车容易晕车",
-          "audio_path": "audio/phrases/u04_p043.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_01",
@@ -1979,15 +1732,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p044",
-          "ru_stressed": "перенести́ пое́здку на за́втра",
-          "zh": "把出行改期到明天",
-          "audio_path": "audio/phrases/u04_p044.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_01",
@@ -2055,10 +1800,10 @@
       },
       "phrases": [
         {
-          "id": "u04_p045",
+          "id": "u04_ap_008",
           "ru_stressed": "проплы́ть по Во́лге",
-          "zh": "乘船沿伏尔加河航行",
-          "audio_path": "audio/phrases/u04_p045.mp3",
+          "zh": "沿伏尔加河旅行",
+          "audio_path": "audio/phrases/u04_ap_008.mp3",
           "source": "dialogue"
         }
       ],
@@ -2127,15 +1872,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p046",
-          "ru_stressed": "теплохо́д проплыва́ет ми́мо го́рода",
-          "zh": "游轮驶过城市",
-          "audio_path": "audio/phrases/u04_p046.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d2_04",
@@ -2206,22 +1943,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p047",
-          "ru_stressed": "соверши́ть путеше́ствие",
-          "zh": "进行一次旅行",
-          "audio_path": "audio/phrases/u04_p047.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u04_p048",
-          "ru_stressed": "соверши́ть экску́рсию",
-          "zh": "进行参观游览",
-          "audio_path": "audio/phrases/u04_p048.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d2_04",
@@ -2287,15 +2009,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p049",
-          "ru_stressed": "соверша́ть путеше́ствия",
-          "zh": "经常去旅行",
-          "audio_path": "audio/phrases/u04_p049.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d2_04",
@@ -2341,22 +2055,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p050",
-          "ru_stressed": "на ме́сте боёв",
-          "zh": "在战斗遗址上",
-          "audio_path": "audio/phrases/u04_p050.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u04_p051",
-          "ru_stressed": "бой часо́в",
-          "zh": "钟声",
-          "audio_path": "audio/phrases/u04_p051.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d2_08",
@@ -2431,15 +2130,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p052",
-          "ru_stressed": "карти́нная галере́я",
-          "zh": "美术馆，画廊",
-          "audio_path": "audio/phrases/u04_p052.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d2_08",
@@ -2487,18 +2178,11 @@
       },
       "phrases": [
         {
-          "id": "u04_p053",
+          "id": "u04_ap_009",
           "ru_stressed": "карти́нная галере́я",
-          "zh": "美术馆，画廊",
-          "audio_path": "audio/phrases/u04_p053.mp3",
+          "zh": "画廊",
+          "audio_path": "audio/phrases/u04_ap_009.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u04_p054",
-          "ru_stressed": "Третьяко́вская галере́я",
-          "zh": "特列季亚科夫画廊",
-          "audio_path": "audio/phrases/u04_p054.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -2566,22 +2250,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p055",
-          "ru_stressed": "привлека́ть тури́стов",
-          "zh": "吸引游客",
-          "audio_path": "audio/phrases/u04_p055.mp3",
-          "source": "wordlist"
-        },
-        {
-          "id": "u04_p056",
-          "ru_stressed": "привлека́ть внима́ние",
-          "zh": "引起注意",
-          "audio_path": "audio/phrases/u04_p056.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d2_09",
@@ -2652,15 +2321,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p057",
-          "ru_stressed": "привле́чь внима́ние чита́телей",
-          "zh": "吸引读者的注意",
-          "audio_path": "audio/phrases/u04_p057.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d2_09",
@@ -2708,18 +2369,11 @@
       },
       "phrases": [
         {
-          "id": "u04_p058",
+          "id": "u04_ap_010",
           "ru_stressed": "истори́ческие достопримеча́тельности",
           "zh": "历史名胜古迹",
-          "audio_path": "audio/phrases/u04_p058.mp3",
+          "audio_path": "audio/phrases/u04_ap_010.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u04_p059",
-          "ru_stressed": "осмотре́ть достопримеча́тельности",
-          "zh": "游览名胜古迹",
-          "audio_path": "audio/phrases/u04_p059.mp3",
-          "source": "exercise"
         }
       ],
       "examples": [
@@ -2787,15 +2441,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p060",
-          "ru_stressed": "не разочарова́ться в пое́здке",
-          "zh": "对旅行不失望",
-          "audio_path": "audio/phrases/u04_p060.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d2_10",
@@ -2861,15 +2507,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p061",
-          "ru_stressed": "разочаро́вываться в вы́боре",
-          "zh": "对选择感到失望",
-          "audio_path": "audio/phrases/u04_p061.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d2_10",
@@ -2915,15 +2553,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p062",
-          "ru_stressed": "зелёные луга́",
-          "zh": "绿色的草地",
-          "audio_path": "audio/phrases/u04_p062.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d2_10",
@@ -2993,15 +2623,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p063",
-          "ru_stressed": "берёзовые ро́щи",
-          "zh": "白桦林",
-          "audio_path": "audio/phrases/u04_p063.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d2_10",
@@ -3047,15 +2669,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p064",
-          "ru_stressed": "берёзовая ро́ща",
-          "zh": "白桦林",
-          "audio_path": "audio/phrases/u04_p064.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d2_10",
@@ -3101,22 +2715,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p065",
-          "ru_stressed": "на берега́х Во́лги",
-          "zh": "在伏尔加河两岸",
-          "audio_path": "audio/phrases/u04_p065.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u04_p066",
-          "ru_stressed": "на берегу́ мо́ря",
-          "zh": "在海边",
-          "audio_path": "audio/phrases/u04_p066.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d2_10",
@@ -3162,15 +2761,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p067",
-          "ru_stressed": "па́мятники старины́",
-          "zh": "古代文物古迹",
-          "audio_path": "audio/phrases/u04_p067.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d2_06",
@@ -3245,15 +2836,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p068",
-          "ru_stressed": "легенда́рный го́род",
-          "zh": "传奇城市",
-          "audio_path": "audio/phrases/u04_p068.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d2_08",
@@ -3328,15 +2911,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p069",
-          "ru_stressed": "при́знанный ма́стер",
-          "zh": "公认的大师",
-          "audio_path": "audio/phrases/u04_p069.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d2_08",
@@ -3412,15 +2987,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p070",
-          "ru_stressed": "основа́ть го́род",
-          "zh": "建立城市",
-          "audio_path": "audio/phrases/u04_p070.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_01",
@@ -3491,15 +3058,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p071",
-          "ru_stressed": "осно́вывать вы́воды на фа́ктах",
-          "zh": "以事实为依据得出结论",
-          "audio_path": "audio/phrases/u04_p071.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_01",
@@ -3545,15 +3104,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p072",
-          "ru_stressed": "ру́сский царь Пётр I",
-          "zh": "俄国沙皇彼得一世",
-          "audio_path": "audio/phrases/u04_p072.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_01",
@@ -3601,17 +3152,17 @@
       },
       "phrases": [
         {
-          "id": "u04_p073",
-          "ru_stressed": "для тури́стов со всего́ ми́ра",
-          "zh": "对世界各地的游客而言",
-          "audio_path": "audio/phrases/u04_p073.mp3",
-          "source": "text"
+          "id": "u04_ap_001",
+          "ru_stressed": "туристи́ческая фи́рма",
+          "zh": "旅行社，旅游公司",
+          "audio_path": "audio/phrases/u04_ap_001.mp3",
+          "source": "dialogue"
         },
         {
-          "id": "u04_p074",
-          "ru_stressed": "ты́сячи тури́стов",
-          "zh": "成千上万的游客",
-          "audio_path": "audio/phrases/u04_p074.mp3",
+          "id": "u04_ap_014",
+          "ru_stressed": "тури́сты со всего́ ми́ра",
+          "zh": "来自世界各地的游客",
+          "audio_path": "audio/phrases/u04_ap_014.mp3",
           "source": "text"
         }
       ],
@@ -3709,17 +3260,10 @@
       },
       "phrases": [
         {
-          "id": "u04_p075",
-          "ru_stressed": "привлека́тельное ме́сто",
-          "zh": "引人入胜的地方",
-          "audio_path": "audio/phrases/u04_p075.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p076",
-          "ru_stressed": "наибо́лее привлека́тельные города́",
-          "zh": "最具吸引力的城市",
-          "audio_path": "audio/phrases/u04_p076.mp3",
+          "id": "u04_ap_015",
+          "ru_stressed": "интере́сное и привлека́тельное ме́сто",
+          "zh": "有趣迷人的地方",
+          "audio_path": "audio/phrases/u04_ap_015.mp3",
           "source": "text"
         }
       ],
@@ -3806,22 +3350,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p077",
-          "ru_stressed": "неповтори́мая атмосфе́ра",
-          "zh": "独一无二的氛围",
-          "audio_path": "audio/phrases/u04_p077.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p078",
-          "ru_stressed": "неповтори́мый о́блик",
-          "zh": "独特的风貌",
-          "audio_path": "audio/phrases/u04_p078.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_03",
@@ -3869,18 +3398,11 @@
       },
       "phrases": [
         {
-          "id": "u04_p079",
+          "id": "u04_ap_016",
           "ru_stressed": "неповтори́мая атмосфе́ра",
-          "zh": "独一无二的氛围",
-          "audio_path": "audio/phrases/u04_p079.mp3",
+          "zh": "独特的氛围",
+          "audio_path": "audio/phrases/u04_ap_016.mp3",
           "source": "text"
-        },
-        {
-          "id": "u04_p080",
-          "ru_stressed": "дру́жеская атмосфе́ра",
-          "zh": "友好的气氛",
-          "audio_path": "audio/phrases/u04_p080.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -3948,15 +3470,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p081",
-          "ru_stressed": "объединя́ть архитекту́ру и культу́ру",
-          "zh": "将建筑与文化融为一体",
-          "audio_path": "audio/phrases/u04_p081.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_03",
@@ -4027,15 +3541,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p082",
-          "ru_stressed": "объедини́ть уси́лия",
-          "zh": "齐心协力",
-          "audio_path": "audio/phrases/u04_p082.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_03",
@@ -4083,17 +3589,10 @@
       },
       "phrases": [
         {
-          "id": "u04_p083",
-          "ru_stressed": "архитекту́ра Петербу́рга",
-          "zh": "彼得堡的建筑",
-          "audio_path": "audio/phrases/u04_p083.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p084",
-          "ru_stressed": "сочета́ние архитекту́ры ра́зных эпо́х",
-          "zh": "不同时代建筑的结合",
-          "audio_path": "audio/phrases/u04_p084.mp3",
+          "id": "u04_ap_025",
+          "ru_stressed": "архитекту́ры ра́зных эпо́х и сти́лей",
+          "zh": "不同时代和风格的建筑",
+          "audio_path": "audio/phrases/u04_ap_025.mp3",
           "source": "text"
         }
       ],
@@ -4160,22 +3659,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p085",
-          "ru_stressed": "хара́ктер жи́телей",
-          "zh": "居民的性格",
-          "audio_path": "audio/phrases/u04_p085.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p086",
-          "ru_stressed": "ме́стные жи́тели",
-          "zh": "当地居民",
-          "audio_path": "audio/phrases/u04_p086.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_03",
@@ -4245,22 +3729,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p087",
-          "ru_stressed": "осо́бый кли́мат",
-          "zh": "独特的气候",
-          "audio_path": "audio/phrases/u04_p087.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p088",
-          "ru_stressed": "осо́бая популя́рность",
-          "zh": "极高的欢迎度",
-          "audio_path": "audio/phrases/u04_p088.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_03",
@@ -4335,15 +3804,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p089",
-          "ru_stressed": "позволя́ть приезжа́ть кру́глый год",
-          "zh": "让人一年四季都能来",
-          "audio_path": "audio/phrases/u04_p089.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_03",
@@ -4414,15 +3875,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p090",
-          "ru_stressed": "позво́лить себе́ отдохну́ть",
-          "zh": "让自己休息一下",
-          "audio_path": "audio/phrases/u04_p090.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_03",
@@ -4468,22 +3921,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p091",
-          "ru_stressed": "в ка́ждом сезо́не",
-          "zh": "在每个季节",
-          "audio_path": "audio/phrases/u04_p091.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p092",
-          "ru_stressed": "туристи́ческий сезо́н",
-          "zh": "旅游旺季",
-          "audio_path": "audio/phrases/u04_p092.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_03",
@@ -4529,15 +3967,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p093",
-          "ru_stressed": "находи́ть свою́ «изю́минку»",
-          "zh": "发现独有的魅力/风味",
-          "audio_path": "audio/phrases/u04_p093.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_03",
@@ -4583,15 +4013,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p094",
-          "ru_stressed": "цвете́ние тюльпа́нов",
-          "zh": "郁金香盛开",
-          "audio_path": "audio/phrases/u04_p094.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_04",
@@ -4637,15 +4059,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p095",
-          "ru_stressed": "цвете́ние тюльпа́нов",
-          "zh": "郁金香盛开",
-          "audio_path": "audio/phrases/u04_p095.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_04",
@@ -4691,15 +4105,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p096",
-          "ru_stressed": "бе́лые но́чи и фонта́ны",
-          "zh": "白夜和喷泉",
-          "audio_path": "audio/phrases/u04_p096.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_04",
@@ -4747,15 +4153,7 @@
           "plural": null
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p097",
-          "ru_stressed": "зо́лото при́городных па́рков",
-          "zh": "郊区公园的金秋景色",
-          "audio_path": "audio/phrases/u04_p097.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_04",
@@ -4825,22 +4223,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p098",
-          "ru_stressed": "при́городные па́рки",
-          "zh": "郊区公园",
-          "audio_path": "audio/phrases/u04_p098.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p099",
-          "ru_stressed": "при́городный по́езд",
-          "zh": "市郊列车",
-          "audio_path": "audio/phrases/u04_p099.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_04",
@@ -4915,22 +4298,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p100",
-          "ru_stressed": "ска́зочный городско́й пейза́ж",
-          "zh": "童话般的城市风景",
-          "audio_path": "audio/phrases/u04_p100.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p101",
-          "ru_stressed": "ска́зочный за́мок",
-          "zh": "童话城堡",
-          "audio_path": "audio/phrases/u04_p101.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_04",
@@ -4985,22 +4353,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p102",
-          "ru_stressed": "большо́е коли́чество па́мятников",
-          "zh": "大量的文物古迹",
-          "audio_path": "audio/phrases/u04_p102.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p103",
-          "ru_stressed": "коли́чество тури́стов",
-          "zh": "游客数量",
-          "audio_path": "audio/phrases/u04_p103.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_05",
@@ -5026,10 +4379,17 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u04_p104",
-          "ru_stressed": "в том числе́ культу́рные насле́дия",
-          "zh": "其中包括文化遗产",
-          "audio_path": "audio/phrases/u04_p104.mp3",
+          "id": "u04_ap_003",
+          "ru_stressed": "остана́вливаться/останови́ться в гости́нице",
+          "zh": "住宾馆",
+          "audio_path": "audio/phrases/u04_ap_003.mp3",
+          "source": "dialogue"
+        },
+        {
+          "id": "u04_ap_012",
+          "ru_stressed": "оди́н из са́мых краси́вых городо́в в Евро́пе",
+          "zh": "欧洲最美城市之一",
+          "audio_path": "audio/phrases/u04_ap_012.mp3",
           "source": "text"
         }
       ],
@@ -5107,22 +4467,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p105",
-          "ru_stressed": "культу́рные насле́дия",
-          "zh": "文化遗产",
-          "audio_path": "audio/phrases/u04_p105.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p106",
-          "ru_stressed": "культу́рная програ́мма",
-          "zh": "文化日程",
-          "audio_path": "audio/phrases/u04_p106.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_05",
@@ -5170,17 +4515,10 @@
       },
       "phrases": [
         {
-          "id": "u04_p107",
+          "id": "u04_ap_021",
           "ru_stressed": "культу́рное насле́дие",
           "zh": "文化遗产",
-          "audio_path": "audio/phrases/u04_p107.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p108",
-          "ru_stressed": "насле́дие федера́льного значе́ния",
-          "zh": "联邦级遗产",
-          "audio_path": "audio/phrases/u04_p108.mp3",
+          "audio_path": "audio/phrases/u04_ap_021.mp3",
           "source": "text"
         }
       ],
@@ -5253,15 +4591,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p109",
-          "ru_stressed": "федера́льное значе́ние",
-          "zh": "联邦级意义",
-          "audio_path": "audio/phrases/u04_p109.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_05",
@@ -5307,22 +4637,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p110",
-          "ru_stressed": "федера́льного значе́ния",
-          "zh": "联邦级意义的",
-          "audio_path": "audio/phrases/u04_p110.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p111",
-          "ru_stressed": "име́ть большо́е значе́ние",
-          "zh": "具有重要意义",
-          "audio_path": "audio/phrases/u04_p111.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_05",
@@ -5368,22 +4683,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p112",
-          "ru_stressed": "нелёгкий вы́бор",
-          "zh": "艰难的选择",
-          "audio_path": "audio/phrases/u04_p112.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p113",
-          "ru_stressed": "сде́лать вы́бор",
-          "zh": "做出选择",
-          "audio_path": "audio/phrases/u04_p113.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_05",
@@ -5431,17 +4731,10 @@
       },
       "phrases": [
         {
-          "id": "u04_p114",
+          "id": "u04_ap_022",
           "ru_stressed": "о́блик го́рода",
           "zh": "城市风貌",
-          "audio_path": "audio/phrases/u04_p114.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p115",
-          "ru_stressed": "романти́ческий о́блик",
-          "zh": "浪漫风貌",
-          "audio_path": "audio/phrases/u04_p115.mp3",
+          "audio_path": "audio/phrases/u04_ap_022.mp3",
           "source": "text"
         }
       ],
@@ -5477,15 +4770,7 @@
       "audio_path": "audio/words/u04_odnako_conj.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u04_p116",
-          "ru_stressed": "одна́ко у него́ есть и своё лицо́",
-          "zh": "不过它也有自己的特色",
-          "audio_path": "audio/phrases/u04_p116.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_06",
@@ -5560,22 +4845,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p117",
-          "ru_stressed": "настоя́щая поэ́ма",
-          "zh": "真正的诗篇",
-          "audio_path": "audio/phrases/u04_p117.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p118",
-          "ru_stressed": "настоя́щее иску́сство",
-          "zh": "真正的艺术",
-          "audio_path": "audio/phrases/u04_p118.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_06",
@@ -5621,15 +4891,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p119",
-          "ru_stressed": "настоя́щая поэ́ма",
-          "zh": "真正的诗篇",
-          "audio_path": "audio/phrases/u04_p119.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_06",
@@ -5675,15 +4937,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p120",
-          "ru_stressed": "«симфо́ния в ка́мне»",
-          "zh": "“石头交响曲”",
-          "audio_path": "audio/phrases/u04_p120.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_07",
@@ -5729,22 +4983,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p121",
-          "ru_stressed": "дворцы́ и собо́ры",
-          "zh": "宫殿和大教堂",
-          "audio_path": "audio/phrases/u04_p121.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p122",
-          "ru_stressed": "Зи́мний дворе́ц",
-          "zh": "冬宫",
-          "audio_path": "audio/phrases/u04_p122.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_07",
@@ -5790,22 +5029,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p123",
-          "ru_stressed": "на́бережные Санкт-Петербу́рга",
-          "zh": "圣彼得堡的堤岸街",
-          "audio_path": "audio/phrases/u04_p123.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p124",
-          "ru_stressed": "гуля́ть по на́бережной",
-          "zh": "在滨河路上散步",
-          "audio_path": "audio/phrases/u04_p124.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_07",
@@ -5851,22 +5075,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p125",
-          "ru_stressed": "знамени́тые собо́ры",
-          "zh": "著名的大教堂",
-          "audio_path": "audio/phrases/u04_p125.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p126",
-          "ru_stressed": "Исаа́киевский и Каза́нский собо́ры",
-          "zh": "伊萨基耶夫大教堂和喀山大教堂",
-          "audio_path": "audio/phrases/u04_p126.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_07",
@@ -5950,15 +5159,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p127",
-          "ru_stressed": "гармони́чное сочета́ние",
-          "zh": "和谐的组合",
-          "audio_path": "audio/phrases/u04_p127.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_07",
@@ -6006,18 +5207,11 @@
       },
       "phrases": [
         {
-          "id": "u04_p128",
+          "id": "u04_ap_024",
           "ru_stressed": "гармони́чное сочета́ние",
-          "zh": "和谐的组合",
-          "audio_path": "audio/phrases/u04_p128.mp3",
+          "zh": "和谐的结合",
+          "audio_path": "audio/phrases/u04_ap_024.mp3",
           "source": "text"
-        },
-        {
-          "id": "u04_p129",
-          "ru_stressed": "сочета́ние ста́рого и но́вого",
-          "zh": "古今结合",
-          "audio_path": "audio/phrases/u04_p129.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -6065,15 +5259,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p130",
-          "ru_stressed": "ра́зных эпо́х и сти́лей",
-          "zh": "不同时代和风格的",
-          "audio_path": "audio/phrases/u04_p130.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_07",
@@ -6119,22 +5305,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p131",
-          "ru_stressed": "архитекту́рный стиль",
-          "zh": "建筑风格",
-          "audio_path": "audio/phrases/u04_p131.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p132",
-          "ru_stressed": "ра́зных сти́лей",
-          "zh": "不同风格的",
-          "audio_path": "audio/phrases/u04_p132.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_07",
@@ -6180,15 +5351,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p133",
-          "ru_stressed": "на 105 острова́х",
-          "zh": "在105个岛屿上",
-          "audio_path": "audio/phrases/u04_p133.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_08",
@@ -6234,15 +5397,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p134",
-          "ru_stressed": "игра́ть ва́жную роль",
-          "zh": "发挥重要作用",
-          "audio_path": "audio/phrases/u04_p134.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_09",
@@ -6313,15 +5468,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p135",
-          "ru_stressed": "придава́ть романти́ческий о́блик",
-          "zh": "赋予浪漫的风貌",
-          "audio_path": "audio/phrases/u04_p135.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_09",
@@ -6392,15 +5539,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p136",
-          "ru_stressed": "прида́ть большо́е значе́ние",
-          "zh": "给予高度重视",
-          "audio_path": "audio/phrases/u04_p136.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_09",
@@ -6472,10 +5611,10 @@
       },
       "phrases": [
         {
-          "id": "u04_p137",
+          "id": "u04_ap_026",
           "ru_stressed": "романти́ческий о́блик",
-          "zh": "浪漫的风貌",
-          "audio_path": "audio/phrases/u04_p137.mp3",
+          "zh": "浪漫风貌",
+          "audio_path": "audio/phrases/u04_ap_026.mp3",
           "source": "text"
         }
       ],
@@ -6548,15 +5687,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p138",
-          "ru_stressed": "архитекту́рные па́мятники",
-          "zh": "建筑古迹",
-          "audio_path": "audio/phrases/u04_p138.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_10",
@@ -6591,15 +5722,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p139",
-          "ru_stressed": "ежего́дно быва́ют",
-          "zh": "每年都来游览",
-          "audio_path": "audio/phrases/u04_p139.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_10",
@@ -6623,15 +5746,7 @@
       "audio_path": "audio/words/u04_kak_pravilo_phrase.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u04_p140",
-          "ru_stressed": "маршру́т, как пра́вило, включа́ет",
-          "zh": "路线通常包括",
-          "audio_path": "audio/phrases/u04_p140.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_11",
@@ -6702,15 +5817,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p141",
-          "ru_stressed": "включа́ть знамени́тые собо́ры",
-          "zh": "包括著名大教堂",
-          "audio_path": "audio/phrases/u04_p141.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_11",
@@ -6786,15 +5893,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p142",
-          "ru_stressed": "включи́ть в програ́мму",
-          "zh": "列入日程",
-          "audio_path": "audio/phrases/u04_p142.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_11",
@@ -6840,15 +5939,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p143",
-          "ru_stressed": "ва́жная те́ма для экску́рсии",
-          "zh": "游览的重要主题",
-          "audio_path": "audio/phrases/u04_p143.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_12",
@@ -6923,15 +6014,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p144",
-          "ru_stressed": "Петербу́рг литерату́рный",
-          "zh": "文学彼得堡",
-          "audio_path": "audio/phrases/u04_p144.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_12",
@@ -7001,15 +6084,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p145",
-          "ru_stressed": "тво́рческие ли́чности",
-          "zh": "文艺界名人，创作人物",
-          "audio_path": "audio/phrases/u04_p145.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_12",
@@ -7055,15 +6130,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p146",
-          "ru_stressed": "изве́стные тво́рческие ли́чности",
-          "zh": "著名的文艺人物",
-          "audio_path": "audio/phrases/u04_p146.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_12",
@@ -7109,15 +6176,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p147",
-          "ru_stressed": "си́мвол Санкт-Петербу́рга",
-          "zh": "圣彼得堡的象征",
-          "audio_path": "audio/phrases/u04_p147.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_13",
@@ -7156,22 +6215,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p148",
-          "ru_stressed": "почти́ кру́глые су́тки",
-          "zh": "几乎一整昼夜",
-          "audio_path": "audio/phrases/u04_p148.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p149",
-          "ru_stressed": "дво́е су́ток",
-          "zh": "两天两夜",
-          "audio_path": "audio/phrases/u04_p149.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_13",
@@ -7257,10 +6301,10 @@
       },
       "phrases": [
         {
-          "id": "u04_p150",
+          "id": "u04_ap_029",
           "ru_stressed": "наро́дные гуля́нья",
-          "zh": "民间游艺/庆祝活动",
-          "audio_path": "audio/phrases/u04_p150.mp3",
+          "zh": "民间游园会",
+          "audio_path": "audio/phrases/u04_ap_029.mp3",
           "source": "text"
         }
       ],
@@ -7309,15 +6353,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p151",
-          "ru_stressed": "наро́дные гуля́нья",
-          "zh": "民间露天庆祝活动",
-          "audio_path": "audio/phrases/u04_p151.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_14",
@@ -7354,10 +6390,10 @@
       },
       "phrases": [
         {
-          "id": "u04_p152",
-          "ru_stressed": "широко́ испо́льзуется",
-          "zh": "被广泛使用",
-          "audio_path": "audio/phrases/u04_p152.mp3",
+          "id": "u04_ap_023",
+          "ru_stressed": "широ́кие у́лицы",
+          "zh": "宽阔的街道",
+          "audio_path": "audio/phrases/u04_ap_023.mp3",
           "source": "text"
         }
       ],
@@ -7428,10 +6464,10 @@
       },
       "phrases": [
         {
-          "id": "u04_p153",
-          "ru_stressed": "широко́ испо́льзуется в иску́сстве",
-          "zh": "在艺术中被广泛运用",
-          "audio_path": "audio/phrases/u04_p153.mp3",
+          "id": "u04_ap_030",
+          "ru_stressed": "широко́ испо́льзоваться",
+          "zh": "广泛应用",
+          "audio_path": "audio/phrases/u04_ap_030.mp3",
           "source": "text"
         }
       ],
@@ -7509,15 +6545,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p154",
-          "ru_stressed": "промы́шленные ту́ры",
-          "zh": "工业旅游",
-          "audio_path": "audio/phrases/u04_p154.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_15",
@@ -7588,15 +6616,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p155",
-          "ru_stressed": "не игнори́ровать направле́ние",
-          "zh": "不忽视这一趋势",
-          "audio_path": "audio/phrases/u04_p155.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_15",
@@ -7642,15 +6662,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p156",
-          "ru_stressed": "э́то направле́ние тури́зма",
-          "zh": "这一旅游方向/趋势",
-          "audio_path": "audio/phrases/u04_p156.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_15",
@@ -7720,15 +6732,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p157",
-          "ru_stressed": "произво́дственные цеха́",
-          "zh": "生产车间",
-          "audio_path": "audio/phrases/u04_p157.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_15",
@@ -7774,15 +6778,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p158",
-          "ru_stressed": "посети́ть произво́дственные цеха́",
-          "zh": "参观生产车间",
-          "audio_path": "audio/phrases/u04_p158.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_15",
@@ -7821,22 +6817,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p159",
-          "ru_stressed": "по да́нным ЮНЕ́СКО",
-          "zh": "据联合国教科文组织数据",
-          "audio_path": "audio/phrases/u04_p159.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p160",
-          "ru_stressed": "после́дние да́нные",
-          "zh": "最新数据",
-          "audio_path": "audio/phrases/u04_p160.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_16",
@@ -7882,15 +6863,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p161",
-          "ru_stressed": "войти́ в восьмёрку",
-          "zh": "跻身前八名",
-          "audio_path": "audio/phrases/u04_p161.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_16",
@@ -7936,22 +6909,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p162",
-          "ru_stressed": "соверши́ть путеше́ствие по Во́лге",
-          "zh": "沿伏尔加河旅行",
-          "audio_path": "audio/phrases/u04_p162.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u04_p163",
-          "ru_stressed": "лёгкое путеше́ствие",
-          "zh": "说走就走的轻旅行",
-          "audio_path": "audio/phrases/u04_p163.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d2_04",
@@ -8033,22 +6991,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p164",
-          "ru_stressed": "пе́рвая пое́здка",
-          "zh": "第一次出行",
-          "audio_path": "audio/phrases/u04_p164.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u04_p165",
-          "ru_stressed": "собира́ться в пое́здку",
-          "zh": "准备出发去旅行",
-          "audio_path": "audio/phrases/u04_p165.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_04",
@@ -8123,15 +7066,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p166",
-          "ru_stressed": "добира́ться из Пеки́на в Шанха́й",
-          "zh": "从北京去上海",
-          "audio_path": "audio/phrases/u04_p166.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_08",
@@ -8197,15 +7132,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p167",
-          "ru_stressed": "добра́ться до ме́ста на самолёте",
-          "zh": "乘飞机抵达目的地",
-          "audio_path": "audio/phrases/u04_p167.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_07",
@@ -8251,15 +7178,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p168",
-          "ru_stressed": "18 дней на теплохо́де",
-          "zh": "乘游轮18天",
-          "audio_path": "audio/phrases/u04_p168.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d2_04",
@@ -8334,15 +7253,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p169",
-          "ru_stressed": "кру́пные города́",
-          "zh": "大城市",
-          "audio_path": "audio/phrases/u04_p169.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_04",
@@ -8417,22 +7328,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p170",
-          "ru_stressed": "огро́мные города́",
-          "zh": "特大城市",
-          "audio_path": "audio/phrases/u04_p170.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u04_p171",
-          "ru_stressed": "приноси́ть огро́мную по́льзу",
-          "zh": "带来巨大益处",
-          "audio_path": "audio/phrases/u04_p171.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_04",
@@ -8478,15 +7374,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p172",
-          "ru_stressed": "междунаро́дные мегапо́лисы",
-          "zh": "国际大都市",
-          "audio_path": "audio/phrases/u04_p172.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_04",
@@ -8510,15 +7398,7 @@
       "audio_path": "audio/words/u04_po_dushe_phrase.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u04_p173",
-          "ru_stressed": "э́то нам по душе́",
-          "zh": "这正合我们的心意",
-          "audio_path": "audio/phrases/u04_p173.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_06",
@@ -8586,17 +7466,10 @@
       },
       "phrases": [
         {
-          "id": "u04_p174",
-          "ru_stressed": "предпочита́ть по́езд",
-          "zh": "更喜欢坐火车",
-          "audio_path": "audio/phrases/u04_p174.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u04_p175",
+          "id": "u04_ap_011",
           "ru_stressed": "предпочита́ть приро́ду",
           "zh": "更喜欢大自然",
-          "audio_path": "audio/phrases/u04_p175.mp3",
+          "audio_path": "audio/phrases/u04_ap_011.mp3",
           "source": "dialogue"
         }
       ],
@@ -8674,15 +7547,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p176",
-          "ru_stressed": "знамени́тые собо́ры",
-          "zh": "著名的大教堂",
-          "audio_path": "audio/phrases/u04_p176.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_11",
@@ -8757,15 +7622,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p177",
-          "ru_stressed": "стать популя́рным",
-          "zh": "变得受欢迎/流行",
-          "audio_path": "audio/phrases/u04_p177.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_15",
@@ -8831,22 +7688,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p178",
-          "ru_stressed": "посеща́ть библиоте́ку",
-          "zh": "去图书馆",
-          "audio_path": "audio/phrases/u04_p178.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u04_p179",
-          "ru_stressed": "посеща́ть музе́и и вы́ставки",
-          "zh": "参观博物馆和展览",
-          "audio_path": "audio/phrases/u04_p179.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_03",
@@ -8917,22 +7759,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p180",
-          "ru_stressed": "посети́ть петербу́ргских друзе́й",
-          "zh": "拜访彼得堡的朋友",
-          "audio_path": "audio/phrases/u04_p180.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u04_p181",
-          "ru_stressed": "посети́ть музе́и-кварти́ры",
-          "zh": "参观故居博物馆",
-          "audio_path": "audio/phrases/u04_p181.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_12",
@@ -9025,22 +7852,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p182",
-          "ru_stressed": "осма́тривать го́род",
-          "zh": "游览城市",
-          "audio_path": "audio/phrases/u04_p182.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u04_p183",
-          "ru_stressed": "осма́тривать больно́го",
-          "zh": "给病人做检查",
-          "audio_path": "audio/phrases/u04_p183.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_04",
@@ -9120,22 +7932,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p184",
-          "ru_stressed": "осмотре́ть го́род с головы́ до ног",
-          "zh": "从头到脚打量",
-          "audio_path": "audio/phrases/u04_p184.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u04_p185",
-          "ru_stressed": "осмотре́ть достопримеча́тельности",
-          "zh": "游览名胜古迹",
-          "audio_path": "audio/phrases/u04_p185.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_04",
@@ -9181,15 +7978,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p186",
-          "ru_stressed": "е́хать с переса́дкой",
-          "zh": "转车/换乘前往",
-          "audio_path": "audio/phrases/u04_p186.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_02",
@@ -9235,15 +8024,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p187",
-          "ru_stressed": "сдава́ть бага́ж",
-          "zh": "托运行李",
-          "audio_path": "audio/phrases/u04_p187.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_09",
@@ -9291,18 +8072,11 @@
       },
       "phrases": [
         {
-          "id": "u04_p188",
+          "id": "u04_ap_027",
           "ru_stressed": "туристи́ческий маршру́т",
           "zh": "旅游路线",
-          "audio_path": "audio/phrases/u04_p188.mp3",
+          "audio_path": "audio/phrases/u04_ap_027.mp3",
           "source": "text"
-        },
-        {
-          "id": "u04_p189",
-          "ru_stressed": "выбира́ть себе́ маршру́т",
-          "zh": "自己选择路线",
-          "audio_path": "audio/phrases/u04_p189.mp3",
-          "source": "exercise"
         }
       ],
       "examples": [
@@ -9397,15 +8171,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p190",
-          "ru_stressed": "са́мый безопа́сный вид тра́нспорта",
-          "zh": "最安全的交通工具",
-          "audio_path": "audio/phrases/u04_p190.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_08",
@@ -9451,22 +8217,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p191",
-          "ru_stressed": "авто́бусная экску́рсия",
-          "zh": "大巴游览",
-          "audio_path": "audio/phrases/u04_p191.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u04_p192",
-          "ru_stressed": "ва́жная те́ма для экску́рсии",
-          "zh": "游览的重要主题",
-          "audio_path": "audio/phrases/u04_p192.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_12",
@@ -9521,15 +8272,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p193",
-          "ru_stressed": "популя́рность у посети́телей",
-          "zh": "深受游客欢迎",
-          "audio_path": "audio/phrases/u04_p193.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_16",
@@ -9609,22 +8352,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p194",
-          "ru_stressed": "напомина́ть Вене́цию",
-          "zh": "令人联想到威尼斯",
-          "audio_path": "audio/phrases/u04_p194.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u04_p195",
-          "ru_stressed": "напомина́ть ска́зочный за́мок",
-          "zh": "宛如童话城堡",
-          "audio_path": "audio/phrases/u04_p195.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_t1_06",
@@ -9704,15 +8432,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p196",
-          "ru_stressed": "напо́мнить ребя́там о собра́нии",
-          "zh": "提醒同学们开会",
-          "audio_path": "audio/phrases/u04_p196.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_11",
@@ -9787,22 +8507,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p197",
-          "ru_stressed": "изве́стный всей стране́",
-          "zh": "全国闻名的",
-          "audio_path": "audio/phrases/u04_p197.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u04_p198",
-          "ru_stressed": "изве́стные мастера́",
-          "zh": "著名大师",
-          "audio_path": "audio/phrases/u04_p198.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d2_08",
@@ -9897,18 +8602,11 @@
       },
       "phrases": [
         {
-          "id": "u04_p199",
-          "ru_stressed": "по́льзоваться популя́рностью",
-          "zh": "享有盛名，受欢迎",
-          "audio_path": "audio/phrases/u04_p199.mp3",
+          "id": "u04_ap_031",
+          "ru_stressed": "по́льзоваться осо́бой популя́рностью у кого́",
+          "zh": "在…中广受欢迎",
+          "audio_path": "audio/phrases/u04_ap_031.mp3",
           "source": "text"
-        },
-        {
-          "id": "u04_p200",
-          "ru_stressed": "по́льзоваться па́лочками",
-          "zh": "用筷子",
-          "audio_path": "audio/phrases/u04_p200.mp3",
-          "source": "exercise"
         }
       ],
       "examples": [
@@ -9961,15 +8659,7 @@
       "audio_path": "audio/words/u04_kto_to_pron.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u04_p201",
-          "ru_stressed": "кто́-то приходи́л",
-          "zh": "不知谁来过",
-          "audio_path": "audio/phrases/u04_p201.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_16",
@@ -9993,15 +8683,7 @@
       "audio_path": "audio/words/u04_chto_to_pron.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u04_p202",
-          "ru_stressed": "что́-то помеша́ло",
-          "zh": "不知什么事妨碍了",
-          "audio_path": "audio/phrases/u04_p202.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_16",
@@ -10025,15 +8707,7 @@
       "audio_path": "audio/words/u04_kakoi_to_pron.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u04_p203",
-          "ru_stressed": "како́й-то го́род",
-          "zh": "某个城市",
-          "audio_path": "audio/phrases/u04_p203.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_10",
@@ -10057,15 +8731,7 @@
       "audio_path": "audio/words/u04_chei_to_pron.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u04_p204",
-          "ru_stressed": "чья́-то кни́га",
-          "zh": "不知谁的书",
-          "audio_path": "audio/phrases/u04_p204.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_17",
@@ -10109,15 +8775,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p205",
-          "ru_stressed": "где́-то недалеко́",
-          "zh": "在附近某处",
-          "audio_path": "audio/phrases/u04_p205.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_32",
@@ -10152,15 +8810,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p206",
-          "ru_stressed": "куда́-то ушёл",
-          "zh": "不知上哪儿去了",
-          "audio_path": "audio/phrases/u04_p206.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_18",
@@ -10195,15 +8845,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p207",
-          "ru_stressed": "отку́да-то появи́лся",
-          "zh": "不知从哪儿冒出来的",
-          "audio_path": "audio/phrases/u04_p207.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_30",
@@ -10238,15 +8880,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p208",
-          "ru_stressed": "он когда́-то жил здесь",
-          "zh": "他从前曾住在这里",
-          "audio_path": "audio/phrases/u04_p208.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_31",
@@ -10270,15 +8904,7 @@
       "audio_path": "audio/words/u04_kto_nibud_pron.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u04_p209",
-          "ru_stressed": "кому́-нибу́дь из това́рищей",
-          "zh": "给某位同学",
-          "audio_path": "audio/phrases/u04_p209.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_19",
@@ -10302,15 +8928,7 @@
       "audio_path": "audio/words/u04_chto_nibud_pron.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u04_p210",
-          "ru_stressed": "написа́ть что́-нибу́дь",
-          "zh": "写点儿什么",
-          "audio_path": "audio/phrases/u04_p210.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_21",
@@ -10334,15 +8952,7 @@
       "audio_path": "audio/words/u04_kakoi_nibud_pron.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u04_p211",
-          "ru_stressed": "каки́е-нибу́дь иде́и",
-          "zh": "什么主意",
-          "audio_path": "audio/phrases/u04_p211.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_21",
@@ -10366,15 +8976,7 @@
       "audio_path": "audio/words/u04_chei_nibud_pron.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u04_p212",
-          "ru_stressed": "че́й-нибу́дь слова́рь",
-          "zh": "谁的词典",
-          "audio_path": "audio/phrases/u04_p212.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_35",
@@ -10409,15 +9011,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p213",
-          "ru_stressed": "отдыха́ть где́-нибу́дь на мо́ре",
-          "zh": "去海边某处度假",
-          "audio_path": "audio/phrases/u04_p213.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_34",
@@ -10452,15 +9046,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p214",
-          "ru_stressed": "пое́дем куда́-нибу́дь",
-          "zh": "我们去哪儿玩吧",
-          "audio_path": "audio/phrases/u04_p214.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_33",
@@ -10495,15 +9081,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p215",
-          "ru_stressed": "отку́да-нибу́дь из путеводи́теля",
-          "zh": "从某本旅游指南里",
-          "audio_path": "audio/phrases/u04_p215.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_37",
@@ -10538,15 +9116,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p216",
-          "ru_stressed": "когда́-нибу́дь встреча́лись",
-          "zh": "曾见过面",
-          "audio_path": "audio/phrases/u04_p216.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_d1_03",
@@ -10579,15 +9149,7 @@
       "audio_path": "audio/words/u04_koe_kto_pron.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u04_p217",
-          "ru_stressed": "ко́е-кто из вас",
-          "zh": "你们中的某些人",
-          "audio_path": "audio/phrases/u04_p217.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_22",
@@ -10611,15 +9173,7 @@
       "audio_path": "audio/words/u04_koe_chto_pron.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u04_p218",
-          "ru_stressed": "ко́е-что рассказа́ть",
-          "zh": "讲点儿事情",
-          "audio_path": "audio/phrases/u04_p218.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_22",
@@ -10643,15 +9197,7 @@
       "audio_path": "audio/words/u04_koe_kakoi_pron.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u04_p219",
-          "ru_stressed": "ко́е-каки́е слова́",
-          "zh": "某些词",
-          "audio_path": "audio/phrases/u04_p219.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_24",
@@ -10686,15 +9232,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p220",
-          "ru_stressed": "ко́е-где ещё лежа́л снег",
-          "zh": "有些地方还积着雪",
-          "audio_path": "audio/phrases/u04_p220.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_25",
@@ -10729,15 +9267,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p221",
-          "ru_stressed": "мы ко́е-куда́ ходи́ли",
-          "zh": "我们去了个地方",
-          "audio_path": "audio/phrases/u04_p221.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_23",
@@ -10772,15 +9302,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p222",
-          "ru_stressed": "ко́е-когда́ встреча́емся",
-          "zh": "偶尔见见面",
-          "audio_path": "audio/phrases/u04_p222.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_38",
@@ -10804,15 +9326,7 @@
       "audio_path": "audio/words/u04_pryamaya_rech_phrase.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u04_p223",
-          "ru_stressed": "замени́ть пряму́ю речь ко́свенной",
-          "zh": "将直接引语改为间接引语",
-          "audio_path": "audio/phrases/u04_p223.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_27",
@@ -10845,15 +9359,7 @@
       "audio_path": "audio/words/u04_kosvennaya_rech_phrase.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u04_p224",
-          "ru_stressed": "переда́ть в фо́рме ко́свенной ре́чи",
-          "zh": "用间接引语转述",
-          "audio_path": "audio/phrases/u04_p224.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_27",
@@ -10899,15 +9405,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u04_p225",
-          "ru_stressed": "положи́ть в кавы́чки",
-          "zh": "放在引号中",
-          "audio_path": "audio/phrases/u04_p225.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u04_ex_26",
@@ -11098,15 +9596,7 @@
       "textbook_note": "总词表补录 (Словарь)",
       "audio_path": "audio/words/u04_isaakievsky_sobor_phrase.mp3",
       "morphology_verified": false,
-      "phrases": [
-        {
-          "id": "u04_p226",
-          "ru_stressed": "Исаа́киевский собо́р",
-          "zh": "伊萨基耶夫大教堂",
-          "audio_path": "audio/phrases/u04_p226.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [],
       "morphology": null
     },
@@ -11120,15 +9610,7 @@
       "textbook_note": "总词表补录 (Словарь)",
       "audio_path": "audio/words/u04_kazansky_sobor_phrase.mp3",
       "morphology_verified": false,
-      "phrases": [
-        {
-          "id": "u04_p227",
-          "ru_stressed": "Каза́нский собо́р",
-          "zh": "喀山大教堂",
-          "audio_path": "audio/phrases/u04_p227.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [],
       "morphology": null
     },
@@ -11171,7 +9653,15 @@
       "textbook_note": "总词表补录 (Словарь)",
       "audio_path": "audio/words/u04_neva_noun.mp3",
       "morphology_verified": false,
-      "phrases": [],
+      "phrases": [
+        {
+          "id": "u04_ap_013",
+          "ru_stressed": "находи́ться на реке́ Неве́",
+          "zh": "位于涅瓦河畔",
+          "audio_path": "audio/phrases/u04_ap_013.mp3",
+          "source": "text"
+        }
+      ],
       "examples": [
         {
           "id": "u04_d1_01",

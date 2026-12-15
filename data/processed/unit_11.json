@@ -91,17 +91,17 @@
       },
       "phrases": [
         {
-          "id": "u11_p001",
-          "ru_stressed": "беспла́тный вход",
-          "zh": "免费入场",
-          "audio_path": "audio/phrases/u11_p001.mp3",
+          "id": "u11_ap_001",
+          "ru_stressed": "Что э́то за число́?",
+          "zh": "这是一个什么日子？",
+          "audio_path": "audio/phrases/u11_ap_001.mp3",
           "source": "dialogue"
         },
         {
-          "id": "u11_p002",
-          "ru_stressed": "беспла́тная экску́рсия",
-          "zh": "免费导览",
-          "audio_path": "audio/phrases/u11_p002.mp3",
+          "id": "u11_ap_003",
+          "ru_stressed": "вход беспла́тный",
+          "zh": "免费进入",
+          "audio_path": "audio/phrases/u11_ap_003.mp3",
           "source": "dialogue"
         }
       ],
@@ -190,18 +190,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p003",
-          "ru_stressed": "са́мые посеща́емые музе́и",
-          "zh": "参观人数最多的博物馆",
-          "audio_path": "audio/phrases/u11_p003.mp3",
+          "id": "u11_ap_004",
+          "ru_stressed": "больша́я о́чередь",
+          "zh": "排长队",
+          "audio_path": "audio/phrases/u11_ap_004.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u11_p004",
-          "ru_stressed": "посеща́емая вы́ставка",
-          "zh": "热门展览",
-          "audio_path": "audio/phrases/u11_p004.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -251,18 +244,18 @@
       },
       "phrases": [
         {
-          "id": "u11_p005",
-          "ru_stressed": "дом-музе́й Маяко́вского",
-          "zh": "马雅可夫斯基故居博物馆",
-          "audio_path": "audio/phrases/u11_p005.mp3",
+          "id": "u11_ap_002",
+          "ru_stressed": "Междунаро́дный день музе́ев",
+          "zh": "国际博物馆日",
+          "audio_path": "audio/phrases/u11_ap_002.mp3",
           "source": "dialogue"
         },
         {
-          "id": "u11_p006",
-          "ru_stressed": "дом-музе́й Льва Толсто́го",
-          "zh": "列夫·托尔斯泰故居博物馆",
-          "audio_path": "audio/phrases/u11_p006.mp3",
-          "source": "exercise"
+          "id": "u11_ap_005",
+          "ru_stressed": "дом-музе́й",
+          "zh": "故居博物馆",
+          "audio_path": "audio/phrases/u11_ap_005.mp3",
+          "source": "dialogue"
         }
       ],
       "examples": [
@@ -312,18 +305,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p007",
-          "ru_stressed": "краса́вица-жена́",
-          "zh": "美丽的妻子",
-          "audio_path": "audio/phrases/u11_p007.mp3",
+          "id": "u11_ap_008",
+          "ru_stressed": "день откры́тых двере́й",
+          "zh": "开放日",
+          "audio_path": "audio/phrases/u11_ap_008.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u11_p008",
-          "ru_stressed": "настоя́щая краса́вица",
-          "zh": "真正的美人",
-          "audio_path": "audio/phrases/u11_p008.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -373,18 +359,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p009",
-          "ru_stressed": "по́сле венча́ния",
-          "zh": "教堂婚礼之后",
-          "audio_path": "audio/phrases/u11_p009.mp3",
+          "id": "u11_ap_010",
+          "ru_stressed": "ката́ться на велосипе́де",
+          "zh": "骑自行车",
+          "audio_path": "audio/phrases/u11_ap_010.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u11_p010",
-          "ru_stressed": "обря́д венча́ния",
-          "zh": "教堂结婚仪式",
-          "audio_path": "audio/phrases/u11_p010.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -434,18 +413,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p011",
-          "ru_stressed": "скульпту́ра молодожёнов",
-          "zh": "新婚夫妇雕塑",
-          "audio_path": "audio/phrases/u11_p011.mp3",
+          "id": "u11_ap_014",
+          "ru_stressed": "занима́ть большу́ю пло́щадь",
+          "zh": "占据大片面积",
+          "audio_path": "audio/phrases/u11_ap_014.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u11_p012",
-          "ru_stressed": "вы́ставка скульпту́ры",
-          "zh": "雕塑展",
-          "audio_path": "audio/phrases/u11_p012.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -495,18 +467,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p013",
-          "ru_stressed": "скульпту́ра молодожёнов",
-          "zh": "新婚夫妇雕塑",
-          "audio_path": "audio/phrases/u11_p013.mp3",
+          "id": "u11_ap_018",
+          "ru_stressed": "провести́ выходно́й день",
+          "zh": "度过休息日/过周末",
+          "audio_path": "audio/phrases/u11_ap_018.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u11_p014",
-          "ru_stressed": "ко́мната для молодожёнов",
-          "zh": "为新婚夫妇布置的房间",
-          "audio_path": "audio/phrases/u11_p014.mp3",
-          "source": "exercise"
         }
       ],
       "examples": [
@@ -556,18 +521,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p015",
-          "ru_stressed": "пе́ред сва́дьбой",
-          "zh": "婚礼前",
-          "audio_path": "audio/phrases/u11_p015.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p016",
-          "ru_stressed": "пригласи́ть на сва́дьбу",
-          "zh": "邀请参加婚礼",
-          "audio_path": "audio/phrases/u11_p016.mp3",
-          "source": "wordlist"
+          "id": "u11_ap_026",
+          "ru_stressed": "кла́ссный руководи́тель",
+          "zh": "班主任",
+          "audio_path": "audio/phrases/u11_ap_026.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -595,18 +553,11 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u11_p017",
-          "ru_stressed": "с нетерпе́нием ждать чего́",
-          "zh": "迫不及待地等待……",
-          "audio_path": "audio/phrases/u11_p017.mp3",
+          "id": "u11_ap_006",
+          "ru_stressed": "с нетерпе́нием ждать",
+          "zh": "迫不及待地等待/急切地期待",
+          "audio_path": "audio/phrases/u11_ap_006.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u11_p018",
-          "ru_stressed": "ждать пра́здника с нетерпе́нием",
-          "zh": "急切地盼望节日",
-          "audio_path": "audio/phrases/u11_p018.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -685,18 +636,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p019",
-          "ru_stressed": "изобрази́тельное иску́сство",
-          "zh": "造型艺术，美术",
-          "audio_path": "audio/phrases/u11_p019.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p020",
-          "ru_stressed": "Музе́й изобрази́тельных иску́сств им. Пу́шкина",
-          "zh": "普希金造型艺术博物馆",
-          "audio_path": "audio/phrases/u11_p020.mp3",
-          "source": "dialogue"
+          "id": "u11_ap_034",
+          "ru_stressed": "к како́му вре́мени относи́ться",
+          "zh": "属于哪一时代",
+          "audio_path": "audio/phrases/u11_ap_034.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -775,18 +719,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p021",
+          "id": "u11_ap_007",
           "ru_stressed": "профессиона́льный пра́здник",
-          "zh": "职业节日",
-          "audio_path": "audio/phrases/u11_p021.mp3",
+          "zh": "职业节日/行业节日",
+          "audio_path": "audio/phrases/u11_ap_007.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u11_p022",
-          "ru_stressed": "профессиона́льный худо́жник",
-          "zh": "职业画家",
-          "audio_path": "audio/phrases/u11_p022.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -836,17 +773,10 @@
       },
       "phrases": [
         {
-          "id": "u11_p023",
-          "ru_stressed": "интере́сные мероприя́тия",
-          "zh": "有趣的活动",
-          "audio_path": "audio/phrases/u11_p023.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p024",
-          "ru_stressed": "предстоя́щее ску́чное мероприя́тие",
-          "zh": "即将到来的无聊活动",
-          "audio_path": "audio/phrases/u11_p024.mp3",
+          "id": "u11_ap_044",
+          "ru_stressed": "Го́род бога́т свое́й истори́ческой культу́рой.",
+          "zh": "这座城市拥有丰富的历史文化。",
+          "audio_path": "audio/phrases/u11_ap_044.mp3",
           "source": "text"
         }
       ],
@@ -906,18 +836,18 @@
       },
       "phrases": [
         {
-          "id": "u11_p025",
-          "ru_stressed": "госуда́рственный музе́й-запове́дник",
-          "zh": "国家文物保护区博物馆",
-          "audio_path": "audio/phrases/u11_p025.mp3",
+          "id": "u11_ap_009",
+          "ru_stressed": "музе́й-запове́дник",
+          "zh": "文物保护区/自然保护区博物馆",
+          "audio_path": "audio/phrases/u11_ap_009.mp3",
           "source": "dialogue"
         },
         {
-          "id": "u11_p026",
-          "ru_stressed": "пое́хать в музе́й-запове́дник",
-          "zh": "去文物保护区博物馆",
-          "audio_path": "audio/phrases/u11_p026.mp3",
-          "source": "wordlist"
+          "id": "u11_ap_031",
+          "ru_stressed": "у вхо́да в музе́й",
+          "zh": "博物馆入口处",
+          "audio_path": "audio/phrases/u11_ap_031.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -967,17 +897,10 @@
       },
       "phrases": [
         {
-          "id": "u11_p027",
+          "id": "u11_ap_013",
           "ru_stressed": "импера́торская уса́дьба",
           "zh": "皇家庄园",
-          "audio_path": "audio/phrases/u11_p027.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p028",
-          "ru_stressed": "уса́дьба в черте́ Москвы́",
-          "zh": "莫斯科市内的庄园",
-          "audio_path": "audio/phrases/u11_p028.mp3",
+          "audio_path": "audio/phrases/u11_ap_013.mp3",
           "source": "dialogue"
         }
       ],
@@ -1035,22 +958,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p029",
-          "ru_stressed": "приобрести́ террито́рию",
-          "zh": "购得这片区域",
-          "audio_path": "audio/phrases/u11_p029.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p030",
-          "ru_stressed": "промы́шленность отде́льной террито́рии",
-          "zh": "某地区的工业",
-          "audio_path": "audio/phrases/u11_p030.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d2_03",
@@ -1105,22 +1013,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p031",
-          "ru_stressed": "цари́ца Екатери́на Вели́кая",
-          "zh": "叶卡捷琳娜大帝（女皇）",
-          "audio_path": "audio/phrases/u11_p031.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p032",
-          "ru_stressed": "дворе́ц цари́цы",
-          "zh": "女皇的宫殿",
-          "audio_path": "audio/phrases/u11_p032.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d2_03",
@@ -1190,22 +1083,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p033",
-          "ru_stressed": "импера́торская уса́дьба",
-          "zh": "皇家庄园",
-          "audio_path": "audio/phrases/u11_p033.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p034",
-          "ru_stressed": "импера́торский дворе́ц",
-          "zh": "皇宫",
-          "audio_path": "audio/phrases/u11_p034.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d2_04",
@@ -1253,18 +1131,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p035",
-          "ru_stressed": "дворцо́во-па́рковый анса́мбль",
-          "zh": "宫廷园林建筑群",
-          "audio_path": "audio/phrases/u11_p035.mp3",
+          "id": "u11_ap_016",
+          "ru_stressed": "па́рковый анса́мбль.",
+          "zh": "和公园建筑群。",
+          "audio_path": "audio/phrases/u11_ap_016.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u11_p036",
-          "ru_stressed": "анса́мбль пе́сни и пля́ски",
-          "zh": "歌舞团",
-          "audio_path": "audio/phrases/u11_p036.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -1312,22 +1183,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p037",
-          "ru_stressed": "зайти́ в оранжере́и",
-          "zh": "走进温室暖房",
-          "audio_path": "audio/phrases/u11_p037.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p038",
-          "ru_stressed": "цветы́ в оранжере́е",
-          "zh": "温室里的花卉",
-          "audio_path": "audio/phrases/u11_p038.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d2_06",
@@ -1375,18 +1231,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p039",
+          "id": "u11_ap_020",
           "ru_stressed": "в па́мяти пото́мков",
-          "zh": "在后人的记忆中",
-          "audio_path": "audio/phrases/u11_p039.mp3",
+          "zh": "在后代的记忆中",
+          "audio_path": "audio/phrases/u11_ap_020.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u11_p040",
-          "ru_stressed": "сохрани́ть для пото́мков",
-          "zh": "为后代保存",
-          "audio_path": "audio/phrases/u11_p040.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -1436,17 +1285,10 @@
       },
       "phrases": [
         {
-          "id": "u11_p041",
-          "ru_stressed": "со дня рожде́ния императри́цы",
-          "zh": "自女皇诞辰起",
-          "audio_path": "audio/phrases/u11_p041.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p042",
-          "ru_stressed": "в честь 280-ле́тия императри́цы",
-          "zh": "为纪念女皇诞辰280周年",
-          "audio_path": "audio/phrases/u11_p042.mp3",
+          "id": "u11_ap_021",
+          "ru_stressed": "280-ле́тие со дня рожде́ния императри́цы",
+          "zh": "女皇诞辰280周年",
+          "audio_path": "audio/phrases/u11_ap_021.mp3",
           "source": "dialogue"
         }
       ],
@@ -1484,18 +1326,11 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u11_p043",
-          "ru_stressed": "проводи́ться в честь кого́-чего́",
-          "zh": "为庆祝/纪念……而举办",
-          "audio_path": "audio/phrases/u11_p043.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p044",
-          "ru_stressed": "устро́ить приём в честь госте́й",
-          "zh": "为欢迎客人举办招待会",
-          "audio_path": "audio/phrases/u11_p044.mp3",
-          "source": "wordlist"
+          "id": "u11_ap_041",
+          "ru_stressed": "е́здить в путеше́ствия",
+          "zh": "去旅行",
+          "audio_path": "audio/phrases/u11_ap_041.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -1572,22 +1407,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p045",
-          "ru_stressed": "изуми́тельное ме́сто",
-          "zh": "令人惊叹的地方",
-          "audio_path": "audio/phrases/u11_p045.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p046",
-          "ru_stressed": "изуми́тельный пейза́ж",
-          "zh": "绝美的风景",
-          "audio_path": "audio/phrases/u11_p046.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d2_08",
@@ -1662,22 +1482,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p047",
-          "ru_stressed": "замеча́тельное ме́сто",
-          "zh": "绝妙的地方",
-          "audio_path": "audio/phrases/u11_p047.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p048",
-          "ru_stressed": "замеча́тельный худо́жник",
-          "zh": "杰出的画家",
-          "audio_path": "audio/phrases/u11_p048.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d2_08",
@@ -1723,22 +1528,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p049",
-          "ru_stressed": "исто́рия челове́чества",
-          "zh": "人类历史",
-          "audio_path": "audio/phrases/u11_p049.mp3",
-          "source": "wordlist"
-        },
-        {
-          "id": "u11_p050",
-          "ru_stressed": "потре́бность челове́чества",
-          "zh": "人类的需求",
-          "audio_path": "audio/phrases/u11_p050.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_01",
@@ -1784,22 +1574,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p051",
-          "ru_stressed": "исто́рия разви́тия о́бщества",
-          "zh": "社会发展史",
-          "audio_path": "audio/phrases/u11_p051.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u11_p052",
-          "ru_stressed": "совреме́нное о́бщество",
-          "zh": "现代社会",
-          "audio_path": "audio/phrases/u11_p052.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_01",
@@ -1872,18 +1647,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p053",
+          "id": "u11_ap_022",
           "ru_stressed": "огляну́ться наза́д",
-          "zh": "回顾过去，回头看",
-          "audio_path": "audio/phrases/u11_p053.mp3",
+          "zh": "回望/回头看",
+          "audio_path": "audio/phrases/u11_ap_022.mp3",
           "source": "text"
-        },
-        {
-          "id": "u11_p054",
-          "ru_stressed": "огляну́ться круго́м",
-          "zh": "环顾四周",
-          "audio_path": "audio/phrases/u11_p054.mp3",
-          "source": "exercise"
         }
       ],
       "examples": [
@@ -1965,22 +1733,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p055",
-          "ru_stressed": "огля́дываться на кого́-что",
-          "zh": "回头看……",
-          "audio_path": "audio/phrases/u11_p055.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u11_p056",
-          "ru_stressed": "огля́дываться по сторона́м",
-          "zh": "向四周张望",
-          "audio_path": "audio/phrases/u11_p056.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_ex_05",
@@ -2026,22 +1779,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p057",
-          "ru_stressed": "потре́бность в самопозна́нии",
-          "zh": "自我认知的需求",
-          "audio_path": "audio/phrases/u11_p057.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p058",
-          "ru_stressed": "путь к самопозна́нию",
-          "zh": "通往自我认知的道路",
-          "audio_path": "audio/phrases/u11_p058.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_01",
@@ -2116,22 +1854,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p059",
-          "ru_stressed": "надёжный храни́тель",
-          "zh": "可靠的守护者",
-          "audio_path": "audio/phrases/u11_p059.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p060",
-          "ru_stressed": "надёжный друг",
-          "zh": "可靠的朋友",
-          "audio_path": "audio/phrases/u11_p060.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_02",
@@ -2177,22 +1900,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p061",
-          "ru_stressed": "храни́тели истори́ческой па́мяти",
-          "zh": "历史记忆的守护者",
-          "audio_path": "audio/phrases/u11_p061.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p062",
-          "ru_stressed": "гла́вный храни́тель музе́я",
-          "zh": "博物馆总保管员",
-          "audio_path": "audio/phrases/u11_p062.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_02",
@@ -2262,22 +1970,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p063",
-          "ru_stressed": "насле́дие проше́дших эпо́х",
-          "zh": "过往时代的遗产",
-          "audio_path": "audio/phrases/u11_p063.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p064",
-          "ru_stressed": "проше́дший год",
-          "zh": "过去的一年",
-          "audio_path": "audio/phrases/u11_p064.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_02",
@@ -2345,18 +2038,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p065",
+          "id": "u11_ap_024",
           "ru_stressed": "приобща́ться к культу́ре",
-          "zh": "从小接触并融入文化",
-          "audio_path": "audio/phrases/u11_p065.mp3",
+          "zh": "接触文化/融入文化",
+          "audio_path": "audio/phrases/u11_ap_024.mp3",
           "source": "text"
-        },
-        {
-          "id": "u11_p066",
-          "ru_stressed": "приобща́ться к иску́сству",
-          "zh": "接触艺术",
-          "audio_path": "audio/phrases/u11_p066.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -2424,22 +2110,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p067",
-          "ru_stressed": "приобщи́ться к мирово́й культу́ре",
-          "zh": "接触世界文化",
-          "audio_path": "audio/phrases/u11_p067.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u11_p068",
-          "ru_stressed": "приобщи́ться к нау́ке",
-          "zh": "投身科学",
-          "audio_path": "audio/phrases/u11_p068.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_03",
@@ -2485,22 +2156,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p069",
-          "ru_stressed": "посеще́ние таки́х заведе́ний",
-          "zh": "参观这类场所/机构",
-          "audio_path": "audio/phrases/u11_p069.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p070",
-          "ru_stressed": "уче́бное заведе́ние",
-          "zh": "学校，教育机构",
-          "audio_path": "audio/phrases/u11_p070.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_04",
@@ -2577,18 +2233,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p071",
-          "ru_stressed": "образова́тельно-воспита́тельная програ́мма",
-          "zh": "教育培养计划",
-          "audio_path": "audio/phrases/u11_p071.mp3",
+          "id": "u11_ap_025",
+          "ru_stressed": "входи́ть в образова́тельно-воспита́тельную програ́мму",
+          "zh": "列入教育大纲",
+          "audio_path": "audio/phrases/u11_ap_025.mp3",
           "source": "text"
-        },
-        {
-          "id": "u11_p072",
-          "ru_stressed": "воспита́тельная рабо́та",
-          "zh": "教育培养工作",
-          "audio_path": "audio/phrases/u11_p072.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -2656,22 +2305,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p073",
-          "ru_stressed": "знако́мство с музе́ем состоя́лось",
-          "zh": "与博物馆的初次接触实现了",
-          "audio_path": "audio/phrases/u11_p073.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p074",
-          "ru_stressed": "вы́ставка состоя́лась в Москве́",
-          "zh": "展览在莫斯科举行",
-          "audio_path": "audio/phrases/u11_p074.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_05",
@@ -2717,22 +2351,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p075",
-          "ru_stressed": "объявле́ние кла́ссного руководи́теля",
-          "zh": "班主任的通知",
-          "audio_path": "audio/phrases/u11_p075.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p076",
-          "ru_stressed": "объявле́ние о вака́нсии",
-          "zh": "招聘启事",
-          "audio_path": "audio/phrases/u11_p076.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_06",
@@ -2780,18 +2399,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p077",
-          "ru_stressed": "не вы́звать восто́рга",
-          "zh": "未引起兴奋/热情",
-          "audio_path": "audio/phrases/u11_p077.mp3",
+          "id": "u11_ap_027",
+          "ru_stressed": "вы́звать у кого́ восто́рг",
+          "zh": "令（某人）感到高兴",
+          "audio_path": "audio/phrases/u11_ap_027.mp3",
           "source": "text"
-        },
-        {
-          "id": "u11_p078",
-          "ru_stressed": "прийти́ в восто́рг",
-          "zh": "大为欣喜，欢欣鼓舞",
-          "audio_path": "audio/phrases/u11_p078.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -2839,22 +2451,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p079",
-          "ru_stressed": "пойти́ в цирк",
-          "zh": "去马戏团",
-          "audio_path": "audio/phrases/u11_p079.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p080",
-          "ru_stressed": "биле́т в цирк",
-          "zh": "马戏团门票",
-          "audio_path": "audio/phrases/u11_p080.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_07",
@@ -2900,22 +2497,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p081",
-          "ru_stressed": "пойти́ в аквапа́рк",
-          "zh": "去水上乐园",
-          "audio_path": "audio/phrases/u11_p081.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p082",
-          "ru_stressed": "бо́льшой аквапа́рк",
-          "zh": "大型水上乐园",
-          "audio_path": "audio/phrases/u11_p082.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_07",
@@ -2990,22 +2572,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p083",
-          "ru_stressed": "ску́чный музе́й",
-          "zh": "无聊的博物馆",
-          "audio_path": "audio/phrases/u11_p083.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p084",
-          "ru_stressed": "ску́чное мероприя́тие",
-          "zh": "乏味的活动",
-          "audio_path": "audio/phrases/u11_p084.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_07",
@@ -3060,22 +2627,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p085",
-          "ru_stressed": "жить в ладу́ с кем",
-          "zh": "与某人和睦相处",
-          "audio_path": "audio/phrases/u11_p085.mp3",
-          "source": "wordlist"
-        },
-        {
-          "id": "u11_p086",
-          "ru_stressed": "быть не в лада́х с исто́рией",
-          "zh": "跟历史学不来/不合拍",
-          "audio_path": "audio/phrases/u11_p086.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_08",
@@ -3101,17 +2653,10 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u11_p087",
-          "ru_stressed": "быть не в лада́х с кем-чем",
-          "zh": "与……不和睦/不投缘",
-          "audio_path": "audio/phrases/u11_p087.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p088",
-          "ru_stressed": "не в лада́х с исто́рией",
-          "zh": "对历史一窍不通/学不来",
-          "audio_path": "audio/phrases/u11_p088.mp3",
+          "id": "u11_ap_028",
+          "ru_stressed": "с исто́рией не в лада́х",
+          "zh": "历史学得不怎么样",
+          "audio_path": "audio/phrases/u11_ap_028.mp3",
           "source": "text"
         }
       ],
@@ -3160,22 +2705,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p089",
-          "ru_stressed": "истори́ческие да́ты",
-          "zh": "历史年代",
-          "audio_path": "audio/phrases/u11_p089.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p090",
-          "ru_stressed": "ва́жная да́та",
-          "zh": "重要日期",
-          "audio_path": "audio/phrases/u11_p090.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_08",
@@ -3243,18 +2773,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p091",
+          "id": "u11_ap_029",
           "ru_stressed": "пло́хо укла́дываться в голове́",
-          "zh": "在脑子里记不住",
-          "audio_path": "audio/phrases/u11_p091.mp3",
+          "zh": "难以记住/难以理解",
+          "audio_path": "audio/phrases/u11_ap_029.mp3",
           "source": "text"
-        },
-        {
-          "id": "u11_p092",
-          "ru_stressed": "укла́дываться в чемода́н",
-          "zh": "装进箱子",
-          "audio_path": "audio/phrases/u11_p092.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -3322,22 +2845,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p093",
-          "ru_stressed": "уложи́ться в срок",
-          "zh": "按期完成",
-          "audio_path": "audio/phrases/u11_p093.mp3",
-          "source": "wordlist"
-        },
-        {
-          "id": "u11_p094",
-          "ru_stressed": "уложи́ться в голове́",
-          "zh": "装进脑海里，记住",
-          "audio_path": "audio/phrases/u11_p094.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_08",
@@ -3408,22 +2916,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p095",
-          "ru_stressed": "зубри́ть уче́бник",
-          "zh": "死背教科书",
-          "audio_path": "audio/phrases/u11_p095.mp3",
-          "source": "wordlist"
-        },
-        {
-          "id": "u11_p096",
-          "ru_stressed": "зубри́ть да́ты",
-          "zh": "死记硬背年代",
-          "audio_path": "audio/phrases/u11_p096.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_08",
@@ -3471,18 +2964,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p097",
+          "id": "u11_ap_030",
           "ru_stressed": "с приближе́нием четверга́",
           "zh": "随着周四的临近",
-          "audio_path": "audio/phrases/u11_p097.mp3",
+          "audio_path": "audio/phrases/u11_ap_030.mp3",
           "source": "text"
-        },
-        {
-          "id": "u11_p098",
-          "ru_stressed": "приближе́ние зимы́",
-          "zh": "冬天的临近",
-          "audio_path": "audio/phrases/u11_p098.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -3550,22 +3036,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p099",
-          "ru_stressed": "недово́льство возросло́",
-          "zh": "不满情绪加剧了",
-          "audio_path": "audio/phrases/u11_p099.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p100",
-          "ru_stressed": "интере́с возро́с",
-          "zh": "兴趣提高了",
-          "audio_path": "audio/phrases/u11_p100.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_09",
@@ -3631,22 +3102,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p101",
-          "ru_stressed": "спрос возраста́ет",
-          "zh": "需求不断增长",
-          "audio_path": "audio/phrases/u11_p101.mp3",
-          "source": "wordlist"
-        },
-        {
-          "id": "u11_p102",
-          "ru_stressed": "ро́ль музе́ев возраста́ет",
-          "zh": "博物馆的作用日益增强",
-          "audio_path": "audio/phrases/u11_p102.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_09",
@@ -3712,22 +3168,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p103",
-          "ru_stressed": "посе́товать на ску́чное мероприя́тие",
-          "zh": "抱怨无聊的活动",
-          "audio_path": "audio/phrases/u11_p103.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p104",
-          "ru_stressed": "посе́товать на судьбу́",
-          "zh": "怨天尤人",
-          "audio_path": "audio/phrases/u11_p104.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_09",
@@ -3793,22 +3234,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p105",
-          "ru_stressed": "се́товать на тру́дности",
-          "zh": "抱怨困难",
-          "audio_path": "audio/phrases/u11_p105.mp3",
-          "source": "wordlist"
-        },
-        {
-          "id": "u11_p106",
-          "ru_stressed": "се́товать на пого́ду",
-          "zh": "抱怨天气",
-          "audio_path": "audio/phrases/u11_p106.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_09",
@@ -3878,22 +3304,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p107",
-          "ru_stressed": "предстоя́щее мероприя́тие",
-          "zh": "即将到来的活动",
-          "audio_path": "audio/phrases/u11_p107.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p108",
-          "ru_stressed": "предстоя́щая экску́рсия",
-          "zh": "即将进行的参观",
-          "audio_path": "audio/phrases/u11_p108.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_09",
@@ -3964,22 +3375,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p109",
-          "ru_stressed": "томи́ться у вхо́да в музе́й",
-          "zh": "在博物馆入口处焦急烦闷地等着",
-          "audio_path": "audio/phrases/u11_p109.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p110",
-          "ru_stressed": "томи́ться от ску́ки",
-          "zh": "百无聊赖，闷得慌",
-          "audio_path": "audio/phrases/u11_p110.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_10",
@@ -4014,22 +3410,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p111",
-          "ru_stressed": "войти́ внутрь",
-          "zh": "走进里面",
-          "audio_path": "audio/phrases/u11_p111.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p112",
-          "ru_stressed": "внутрь зда́ния",
-          "zh": "进入建筑物内部",
-          "audio_path": "audio/phrases/u11_p112.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_10",
@@ -4077,18 +3458,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p113",
+          "id": "u11_ap_032",
           "ru_stressed": "стра́нное ощуще́ние",
-          "zh": "奇妙的感觉",
-          "audio_path": "audio/phrases/u11_p113.mp3",
+          "zh": "奇怪的感觉",
+          "audio_path": "audio/phrases/u11_ap_032.mp3",
           "source": "text"
-        },
-        {
-          "id": "u11_p114",
-          "ru_stressed": "ощуще́ние сча́стья",
-          "zh": "幸福感",
-          "audio_path": "audio/phrases/u11_p114.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -4161,22 +3535,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p115",
-          "ru_stressed": "отбро́сить на тысячеле́тия наза́д",
-          "zh": "把人带回到几千年前",
-          "audio_path": "audio/phrases/u11_p115.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p116",
-          "ru_stressed": "отбро́сить сомне́ния",
-          "zh": "抛开疑虑",
-          "audio_path": "audio/phrases/u11_p116.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_11",
@@ -4242,22 +3601,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p117",
-          "ru_stressed": "отбра́сывать ли́шнее",
-          "zh": "抛开多余的东西",
-          "audio_path": "audio/phrases/u11_p117.mp3",
-          "source": "wordlist"
-        },
-        {
-          "id": "u11_p118",
-          "ru_stressed": "отбра́сывать тень",
-          "zh": "投下影子",
-          "audio_path": "audio/phrases/u11_p118.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_11",
@@ -4303,22 +3647,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p119",
-          "ru_stressed": "на тысячеле́тия наза́д",
-          "zh": "回到几千年前",
-          "audio_path": "audio/phrases/u11_p119.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p120",
-          "ru_stressed": "прошло́ тысячеле́тие",
-          "zh": "过了一千年",
-          "audio_path": "audio/phrases/u11_p120.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_11",
@@ -4366,18 +3695,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p121",
+          "id": "u11_ap_033",
           "ru_stressed": "фигу́ры дре́вних люде́й в по́лный рост",
-          "zh": "与真人等高的古人塑像",
-          "audio_path": "audio/phrases/u11_p121.mp3",
+          "zh": "真人大小的古代人物塑像",
+          "audio_path": "audio/phrases/u11_ap_033.mp3",
           "source": "text"
-        },
-        {
-          "id": "u11_p122",
-          "ru_stressed": "центра́льная фигу́ра",
-          "zh": "中心人物",
-          "audio_path": "audio/phrases/u11_p122.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -4425,22 +3747,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p123",
-          "ru_stressed": "рабо́тать экскурсово́дом",
-          "zh": "担任讲解员/导游",
-          "audio_path": "audio/phrases/u11_p123.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p124",
-          "ru_stressed": "расска́з экскурсово́да",
-          "zh": "讲解员的解说",
-          "audio_path": "audio/phrases/u11_p124.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_12",
@@ -4495,22 +3802,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p125",
-          "ru_stressed": "рассма́тривать экспона́ты",
-          "zh": "端详展品",
-          "audio_path": "audio/phrases/u11_p125.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p126",
-          "ru_stressed": "це́нный экспона́т",
-          "zh": "珍贵展品",
-          "audio_path": "audio/phrases/u11_p126.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_12",
@@ -4585,22 +3877,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p127",
-          "ru_stressed": "для чего́ предназнача́ться",
-          "zh": "作何用途",
-          "audio_path": "audio/phrases/u11_p127.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p128",
-          "ru_stressed": "предназнача́ться для посети́телей",
-          "zh": "供参观者使用",
-          "audio_path": "audio/phrases/u11_p128.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_12",
@@ -4670,22 +3947,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p129",
-          "ru_stressed": "археологи́ческие раско́пки",
-          "zh": "考古发掘",
-          "audio_path": "audio/phrases/u11_p129.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p130",
-          "ru_stressed": "археологи́ческий музе́й",
-          "zh": "考古博物馆",
-          "audio_path": "audio/phrases/u11_p130.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_13",
@@ -4731,22 +3993,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p131",
-          "ru_stressed": "при археологи́ческих раско́пках",
-          "zh": "在考古发掘中",
-          "audio_path": "audio/phrases/u11_p131.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p132",
-          "ru_stressed": "вести́ раско́пки",
-          "zh": "进行发掘工作",
-          "audio_path": "audio/phrases/u11_p132.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_13",
@@ -4794,18 +4041,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p133",
+          "id": "u11_ap_036",
           "ru_stressed": "получи́ть разреше́ние",
-          "zh": "获得许可",
-          "audio_path": "audio/phrases/u11_p133.mp3",
+          "zh": "得到许可/允许",
+          "audio_path": "audio/phrases/u11_ap_036.mp3",
           "source": "text"
-        },
-        {
-          "id": "u11_p134",
-          "ru_stressed": "разреше́ние вопро́са",
-          "zh": "问题的解决",
-          "audio_path": "audio/phrases/u11_p134.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -4855,18 +4095,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p135",
-          "ru_stressed": "прича́стность к про́шлому",
-          "zh": "与过去的关联",
-          "audio_path": "audio/phrases/u11_p135.mp3",
+          "id": "u11_ap_037",
+          "ru_stressed": "почу́вствовать свою́ ли́чную прича́стность к про́шлому",
+          "zh": "感受到自己与过去的联系",
+          "audio_path": "audio/phrases/u11_ap_037.mp3",
           "source": "text"
-        },
-        {
-          "id": "u11_p136",
-          "ru_stressed": "ощуща́ть прича́стность к де́лу",
-          "zh": "感到与事业休戚相关",
-          "audio_path": "audio/phrases/u11_p136.mp3",
-          "source": "exercise"
         }
       ],
       "examples": [
@@ -4945,18 +4178,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p137",
+          "id": "u11_ap_038",
           "ru_stressed": "в запреде́льной да́ли",
           "zh": "在遥不可及的远方",
-          "audio_path": "audio/phrases/u11_p137.mp3",
+          "audio_path": "audio/phrases/u11_ap_038.mp3",
           "source": "text"
-        },
-        {
-          "id": "u11_p138",
-          "ru_stressed": "запреде́льная мечта́",
-          "zh": "遥远的梦想",
-          "audio_path": "audio/phrases/u11_p138.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -5004,22 +4230,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p139",
-          "ru_stressed": "в запреде́льной да́ли",
-          "zh": "在遥不可及的远方",
-          "audio_path": "audio/phrases/u11_p139.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p140",
-          "ru_stressed": "смотре́ть в даль",
-          "zh": "望向远方",
-          "audio_path": "audio/phrases/u11_p140.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_15",
@@ -5092,18 +4303,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p141",
-          "ru_stressed": "протяни́ то́лько ру́ку",
-          "zh": "只需伸出手来",
-          "audio_path": "audio/phrases/u11_p141.mp3",
+          "id": "u11_ap_039",
+          "ru_stressed": "протяну́ть ру́ку",
+          "zh": "伸出手",
+          "audio_path": "audio/phrases/u11_ap_039.mp3",
           "source": "text"
-        },
-        {
-          "id": "u11_p142",
-          "ru_stressed": "протяну́ть ру́ку по́мощи",
-          "zh": "伸出援助之手",
-          "audio_path": "audio/phrases/u11_p142.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -5171,22 +4375,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p143",
-          "ru_stressed": "протя́гивать ру́ку",
-          "zh": "伸出手",
-          "audio_path": "audio/phrases/u11_p143.mp3",
-          "source": "wordlist"
-        },
-        {
-          "id": "u11_p144",
-          "ru_stressed": "протя́гивать биле́т",
-          "zh": "递过门票",
-          "audio_path": "audio/phrases/u11_p144.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_15",
@@ -5259,18 +4448,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p145",
-          "ru_stressed": "заже́чь интере́с к исто́рии",
-          "zh": "点燃对历史的兴趣",
-          "audio_path": "audio/phrases/u11_p145.mp3",
+          "id": "u11_ap_040",
+          "ru_stressed": "заже́чь во мне интере́с к исто́рии",
+          "zh": "点燃了我对历史的兴趣",
+          "audio_path": "audio/phrases/u11_ap_040.mp3",
           "source": "text"
-        },
-        {
-          "id": "u11_p146",
-          "ru_stressed": "заже́чь свет",
-          "zh": "开灯，点亮灯光",
-          "audio_path": "audio/phrases/u11_p146.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -5338,22 +4520,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p147",
-          "ru_stressed": "зажига́ть сердца́",
-          "zh": "激动人心",
-          "audio_path": "audio/phrases/u11_p147.mp3",
-          "source": "wordlist"
-        },
-        {
-          "id": "u11_p148",
-          "ru_stressed": "зажига́ть све́чи",
-          "zh": "点蜡烛",
-          "audio_path": "audio/phrases/u11_p148.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_16",
@@ -5419,22 +4586,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p149",
-          "ru_stressed": "мне захоте́лось стать архео́логом",
-          "zh": "我突然想成为一名考古学家",
-          "audio_path": "audio/phrases/u11_p149.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p150",
-          "ru_stressed": "захоте́лось уви́деть э́то ме́сто",
-          "zh": "想看看这个地方",
-          "audio_path": "audio/phrases/u11_p150.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_16",
@@ -5482,18 +4634,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p151",
-          "ru_stressed": "стать исто́риком и́ли архео́логом",
-          "zh": "成为历史学家或考古学家",
-          "audio_path": "audio/phrases/u11_p151.mp3",
+          "id": "u11_ap_035",
+          "ru_stressed": "при археологи́ческих раско́пках",
+          "zh": "在考古挖掘的时候",
+          "audio_path": "audio/phrases/u11_ap_035.mp3",
           "source": "text"
-        },
-        {
-          "id": "u11_p152",
-          "ru_stressed": "изве́стный архео́лог",
-          "zh": "著名考古学家",
-          "audio_path": "audio/phrases/u11_p152.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -5572,18 +4717,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p153",
-          "ru_stressed": "незабыва́емые впечатле́ния",
-          "zh": "难忘的印象",
-          "audio_path": "audio/phrases/u11_p153.mp3",
+          "id": "u11_ap_042",
+          "ru_stressed": "произвести́ незабыва́емые впечатле́ния",
+          "zh": "产生难忘的印象",
+          "audio_path": "audio/phrases/u11_ap_042.mp3",
           "source": "text"
-        },
-        {
-          "id": "u11_p154",
-          "ru_stressed": "незабыва́емая экску́рсия",
-          "zh": "难忘的参观游览",
-          "audio_path": "audio/phrases/u11_p154.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -5631,22 +4769,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p155",
-          "ru_stressed": "высо́кое ка́чество",
-          "zh": "高质量",
-          "audio_path": "audio/phrases/u11_p155.mp3",
-          "source": "wordlist"
-        },
-        {
-          "id": "u11_p156",
-          "ru_stressed": "в ка́честве волонтёра",
-          "zh": "作为志愿者",
-          "audio_path": "audio/phrases/u11_p156.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_18",
@@ -5672,18 +4795,11 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u11_p157",
-          "ru_stressed": "рабо́тать в ка́честве волонтёра",
-          "zh": "作为志愿者工作",
-          "audio_path": "audio/phrases/u11_p157.mp3",
+          "id": "u11_ap_043",
+          "ru_stressed": "в свобо́дное от заня́тий вре́мя",
+          "zh": "课余时间",
+          "audio_path": "audio/phrases/u11_ap_043.mp3",
           "source": "text"
-        },
-        {
-          "id": "u11_p158",
-          "ru_stressed": "выступа́ть в ка́честве ги́да",
-          "zh": "作为导游发言/讲解",
-          "audio_path": "audio/phrases/u11_p158.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -5731,22 +4847,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p159",
-          "ru_stressed": "рабо́тать в ка́честве волонтёра",
-          "zh": "作为志愿者工作",
-          "audio_path": "audio/phrases/u11_p159.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p160",
-          "ru_stressed": "волонтёры музе́я",
-          "zh": "博物馆志愿者",
-          "audio_path": "audio/phrases/u11_p160.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_18",
@@ -5792,22 +4893,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p161",
-          "ru_stressed": "мемориа́лы геро́ям",
-          "zh": "英雄纪念碑",
-          "audio_path": "audio/phrases/u11_p161.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p162",
-          "ru_stressed": "мемориа́л па́мяти",
-          "zh": "纪念馆/纪念碑",
-          "audio_path": "audio/phrases/u11_p162.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_19",
@@ -5853,22 +4939,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p163",
-          "ru_stressed": "изве́стные де́ятели Росси́и",
-          "zh": "俄罗斯著名活动家",
-          "audio_path": "audio/phrases/u11_p163.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p164",
-          "ru_stressed": "де́ятель культу́ры и иску́сства",
-          "zh": "文化艺术界人士",
-          "audio_path": "audio/phrases/u11_p164.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_19",
@@ -5914,22 +4985,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p165",
-          "ru_stressed": "из жи́зни на́ших пре́дков",
-          "zh": "关于我们祖先的生活",
-          "audio_path": "audio/phrases/u11_p165.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p166",
-          "ru_stressed": "па́мять о пре́дках",
-          "zh": "对祖先的记忆",
-          "audio_path": "audio/phrases/u11_p166.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_20",
@@ -6004,22 +5060,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p167",
-          "ru_stressed": "в визуа́льном отноше́нии",
-          "zh": "在视觉方面",
-          "audio_path": "audio/phrases/u11_p167.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p168",
-          "ru_stressed": "визуа́льное иску́сство",
-          "zh": "视觉艺术",
-          "audio_path": "audio/phrases/u11_p168.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_20",
@@ -6094,22 +5135,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p169",
-          "ru_stressed": "в нра́вственном и духо́вном отноше́нии",
-          "zh": "在道德与精神层面",
-          "audio_path": "audio/phrases/u11_p169.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p170",
-          "ru_stressed": "нра́вственное воспита́ние",
-          "zh": "道德教育",
-          "audio_path": "audio/phrases/u11_p170.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_20",
@@ -6155,22 +5181,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p171",
-          "ru_stressed": "исто́чник зна́ний",
-          "zh": "知识的源泉",
-          "audio_path": "audio/phrases/u11_p171.mp3",
-          "source": "wordlist"
-        },
-        {
-          "id": "u11_p172",
-          "ru_stressed": "истори́ческий исто́чник",
-          "zh": "历史文献",
-          "audio_path": "audio/phrases/u11_p172.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_01",
@@ -6216,22 +5227,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p173",
-          "ru_stressed": "исто́чник зна́ний",
-          "zh": "知识的源泉",
-          "audio_path": "audio/phrases/u11_p173.mp3",
-          "source": "wordlist"
-        },
-        {
-          "id": "u11_p174",
-          "ru_stressed": "глубо́кие зна́ния",
-          "zh": "渊博的知识",
-          "audio_path": "audio/phrases/u11_p174.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_01",
@@ -6277,22 +5273,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p175",
-          "ru_stressed": "посети́ть вы́ставку",
-          "zh": "参观展览",
-          "audio_path": "audio/phrases/u11_p175.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p176",
-          "ru_stressed": "худо́жественная вы́ставка",
-          "zh": "艺术展览",
-          "audio_path": "audio/phrases/u11_p176.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d2_06",
@@ -6356,22 +5337,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p177",
-          "ru_stressed": "откры́ты для посети́телей",
-          "zh": "向参观者开放",
-          "audio_path": "audio/phrases/u11_p177.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p178",
-          "ru_stressed": "доста́вить посети́телям удово́льствие",
-          "zh": "给参观者带来愉悦",
-          "audio_path": "audio/phrases/u11_p178.mp3",
-          "source": "text"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d1_03",
@@ -6459,22 +5425,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p179",
-          "ru_stressed": "экскурсио́нный день",
-          "zh": "参观日",
-          "audio_path": "audio/phrases/u11_p179.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p180",
-          "ru_stressed": "экскурсио́нная програ́мма",
-          "zh": "游览参观项目",
-          "audio_path": "audio/phrases/u11_p180.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d1_01",
@@ -6513,22 +5464,7 @@
           "plural": null
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p181",
-          "ru_stressed": "пойти́ в Третьяко́вку",
-          "zh": "去特列季亚科夫画廊",
-          "audio_path": "audio/phrases/u11_p181.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p182",
-          "ru_stressed": "о́чередь в Третьяко́вку",
-          "zh": "去特列季亚科夫画廊的队伍",
-          "audio_path": "audio/phrases/u11_p182.mp3",
-          "source": "dialogue"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d1_01",
@@ -6585,22 +5521,7 @@
           "plural": null
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p183",
-          "ru_stressed": "пойти́ в Эрмита́ж",
-          "zh": "去冬宫博物馆",
-          "audio_path": "audio/phrases/u11_p183.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p184",
-          "ru_stressed": "посети́ть музе́й Эрмита́ж",
-          "zh": "参观艾尔米塔什博物馆",
-          "audio_path": "audio/phrases/u11_p184.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d1_01",
@@ -6666,22 +5587,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p185",
-          "ru_stressed": "Хорошо́, договори́лись!",
-          "zh": "好，就这么说定了！",
-          "audio_path": "audio/phrases/u11_p185.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p186",
-          "ru_stressed": "договори́ться о встре́че",
-          "zh": "约定见面",
-          "audio_path": "audio/phrases/u11_p186.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d1_09",
@@ -6747,22 +5653,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p187",
-          "ru_stressed": "догова́риваться о пое́здке",
-          "zh": "商量出行事宜",
-          "audio_path": "audio/phrases/u11_p187.mp3",
-          "source": "wordlist"
-        },
-        {
-          "id": "u11_p188",
-          "ru_stressed": "догова́риваться с друзья́ми",
-          "zh": "和朋友们约定",
-          "audio_path": "audio/phrases/u11_p188.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d1_09",
@@ -6810,18 +5701,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p189",
+          "id": "u11_ap_011",
           "ru_stressed": "в черте́ Москвы́",
-          "zh": "在莫斯科市区范围内",
-          "audio_path": "audio/phrases/u11_p189.mp3",
+          "zh": "在莫斯科市区",
+          "audio_path": "audio/phrases/u11_ap_011.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u11_p190",
-          "ru_stressed": "за черто́й го́рода",
-          "zh": "在城外",
-          "audio_path": "audio/phrases/u11_p190.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -6896,18 +5780,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p191",
-          "ru_stressed": "приобрести́ террито́рию",
-          "zh": "购得这片领地",
-          "audio_path": "audio/phrases/u11_p191.mp3",
+          "id": "u11_ap_012",
+          "ru_stressed": "приобрести́ э́ту террито́рию",
+          "zh": "拥有这片领地",
+          "audio_path": "audio/phrases/u11_ap_012.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u11_p192",
-          "ru_stressed": "приобрести́ зна́ния",
-          "zh": "获取知识",
-          "audio_path": "audio/phrases/u11_p192.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -6975,22 +5852,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p193",
-          "ru_stressed": "приобрета́ть о́пыт",
-          "zh": "积累经验",
-          "audio_path": "audio/phrases/u11_p193.mp3",
-          "source": "wordlist"
-        },
-        {
-          "id": "u11_p194",
-          "ru_stressed": "приобрета́ть экспона́ты",
-          "zh": "征集/购置展品",
-          "audio_path": "audio/phrases/u11_p194.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d2_03",
@@ -7062,18 +5924,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p195",
-          "ru_stressed": "дворцо́во-па́рковый анса́мбль",
-          "zh": "宫廷园林建筑群",
-          "audio_path": "audio/phrases/u11_p195.mp3",
+          "id": "u11_ap_015",
+          "ru_stressed": "В запове́дник вхо́дит це́лый дворцо́во-",
+          "zh": "保护区包括整个宫殿",
+          "audio_path": "audio/phrases/u11_ap_015.mp3",
           "source": "dialogue"
-        },
-        {
-          "id": "u11_p196",
-          "ru_stressed": "дворцо́во-па́рковый ко́мплекс",
-          "zh": "宫廷园林综合体",
-          "audio_path": "audio/phrases/u11_p196.mp3",
-          "source": "wordlist"
         }
       ],
       "examples": [
@@ -7101,18 +5956,18 @@
       "morphology": null,
       "phrases": [
         {
-          "id": "u11_p197",
-          "ru_stressed": "само́ собо́й разуме́ется",
-          "zh": "不言而喻",
-          "audio_path": "audio/phrases/u11_p197.mp3",
-          "source": "wordlist"
+          "id": "u11_ap_017",
+          "ru_stressed": "само́ собо́й",
+          "zh": "当然可以",
+          "audio_path": "audio/phrases/u11_ap_017.mp3",
+          "source": "dialogue"
         },
         {
-          "id": "u11_p198",
-          "ru_stressed": "– И гуля́ть там мо́жно? – Само́ собо́й.",
-          "zh": "——那里也能散步吗？——当然。",
-          "audio_path": "audio/phrases/u11_p198.mp3",
-          "source": "dialogue"
+          "id": "u11_ap_046",
+          "ru_stressed": "предста́вить себе́ бу́дущее",
+          "zh": "想象未来",
+          "audio_path": "audio/phrases/u11_ap_046.mp3",
+          "source": "text"
         }
       ],
       "examples": [
@@ -7149,22 +6004,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p199",
-          "ru_stressed": "увлека́тельно расска́зывать",
-          "zh": "讲得引人入胜",
-          "audio_path": "audio/phrases/u11_p199.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p200",
-          "ru_stressed": "увлека́тельно провести́ вре́мя",
-          "zh": "有趣地度过时光",
-          "audio_path": "audio/phrases/u11_p200.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d2_08",
@@ -7239,22 +6079,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p201",
-          "ru_stressed": "удиви́тельное ме́сто",
-          "zh": "令人惊叹的地方",
-          "audio_path": "audio/phrases/u11_p201.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p202",
-          "ru_stressed": "удиви́тельная исто́рия",
-          "zh": "奇妙的故事",
-          "audio_path": "audio/phrases/u11_p202.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d2_08",
@@ -7329,22 +6154,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p203",
-          "ru_stressed": "великоле́пный музе́й",
-          "zh": "宏伟的博物馆",
-          "audio_path": "audio/phrases/u11_p203.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p204",
-          "ru_stressed": "великоле́пная карти́на",
-          "zh": "极佳的画作",
-          "audio_path": "audio/phrases/u11_p204.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d1_05",
@@ -7419,22 +6229,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p205",
-          "ru_stressed": "оригина́льное ме́сто",
-          "zh": "别致的地方",
-          "audio_path": "audio/phrases/u11_p205.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p206",
-          "ru_stressed": "оригина́льная иде́я",
-          "zh": "独到的想法",
-          "audio_path": "audio/phrases/u11_p206.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d2_08",
@@ -7509,22 +6304,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p207",
-          "ru_stressed": "чуде́сное ме́сто",
-          "zh": "美妙的地方",
-          "audio_path": "audio/phrases/u11_p207.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p208",
-          "ru_stressed": "чуде́сный пра́здник",
-          "zh": "愉快的节日",
-          "audio_path": "audio/phrases/u11_p208.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d2_08",
@@ -7595,22 +6375,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p209",
-          "ru_stressed": "вы́ставка посвящена́ чему́",
-          "zh": "展览献给/主题是……",
-          "audio_path": "audio/phrases/u11_p209.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p210",
-          "ru_stressed": "посвяти́ть жизнь иску́сству",
-          "zh": "把一生献给艺术",
-          "audio_path": "audio/phrases/u11_p210.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d2_09",
@@ -7676,22 +6441,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p211",
-          "ru_stressed": "посвяща́ть свобо́дное вре́мя музе́ям",
-          "zh": "把空闲时间投入到博物馆中",
-          "audio_path": "audio/phrases/u11_p211.mp3",
-          "source": "wordlist"
-        },
-        {
-          "id": "u11_p212",
-          "ru_stressed": "посвяща́ть стихи́",
-          "zh": "写诗献给……",
-          "audio_path": "audio/phrases/u11_p212.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d2_09",
@@ -7715,22 +6465,7 @@
       "audio_path": "audio/words/u11_v_kanun_phrase.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u11_p213",
-          "ru_stressed": "откры́лась в кану́н 280-ле́тия",
-          "zh": "在280周年纪念日前夕开幕",
-          "audio_path": "audio/phrases/u11_p213.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p214",
-          "ru_stressed": "в кану́н Но́вого го́да",
-          "zh": "在新年除夕",
-          "audio_path": "audio/phrases/u11_p214.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d2_09",
@@ -7776,36 +6511,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p215",
-          "ru_stressed": "ни в ко́ем слу́чае",
-          "zh": "无论如何不，绝不",
-          "audio_path": "audio/phrases/u11_p215.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u11_p216",
-          "ru_stressed": "на вся́кий слу́чай",
-          "zh": "以防万一",
-          "audio_path": "audio/phrases/u11_p216.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u11_p217",
-          "ru_stressed": "во вся́ком слу́чае",
-          "zh": "无论如何，不管怎样",
-          "audio_path": "audio/phrases/u11_p217.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u11_p218",
-          "ru_stressed": "в лу́чшем слу́чае",
-          "zh": "至多，充其量",
-          "audio_path": "audio/phrases/u11_p218.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_ex_01",
@@ -7886,22 +6592,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p219",
-          "ru_stressed": "устро́ить официа́льные перегово́ры",
-          "zh": "安排正式谈判",
-          "audio_path": "audio/phrases/u11_p219.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u11_p220",
-          "ru_stressed": "меня́ э́то вполне́ устро́ит",
-          "zh": "这对我完全合适",
-          "audio_path": "audio/phrases/u11_p220.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_ex_02",
@@ -7983,17 +6674,10 @@
       },
       "phrases": [
         {
-          "id": "u11_p221",
-          "ru_stressed": "устра́ивать дни откры́тых двере́й",
-          "zh": "举办开放日",
-          "audio_path": "audio/phrases/u11_p221.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p222",
+          "id": "u11_ap_019",
           "ru_stressed": "устра́ивать вы́ставки",
-          "zh": "举办展览",
-          "audio_path": "audio/phrases/u11_p222.mp3",
+          "zh": "举办展览会",
+          "audio_path": "audio/phrases/u11_ap_019.mp3",
           "source": "dialogue"
         }
       ],
@@ -8020,22 +6704,7 @@
       "audio_path": "audio/words/u11_dolzhno_byt_phrase.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u11_p223",
-          "ru_stressed": "она́, должно́ быть, занима́ет большу́ю пло́щадь",
-          "zh": "它想必占地很大",
-          "audio_path": "audio/phrases/u11_p223.mp3",
-          "source": "dialogue"
-        },
-        {
-          "id": "u11_p224",
-          "ru_stressed": "он, должно́ быть, уже́ ушёл",
-          "zh": "他大概已经走了",
-          "audio_path": "audio/phrases/u11_p224.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_d2_04",
@@ -8115,22 +6784,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p225",
-          "ru_stressed": "доставля́ть зака́зы на́ дом",
-          "zh": "送货上门",
-          "audio_path": "audio/phrases/u11_p225.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u11_p226",
-          "ru_stressed": "доставля́ть удово́льствие",
-          "zh": "带来愉悦",
-          "audio_path": "audio/phrases/u11_p226.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_20",
@@ -8217,18 +6871,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p227",
-          "ru_stressed": "доста́вить посети́телям большо́е удово́льствие",
-          "zh": "给参观者带来极大愉悦",
-          "audio_path": "audio/phrases/u11_p227.mp3",
+          "id": "u11_ap_045",
+          "ru_stressed": "доста́вить ко́му большо́е удово́льствие",
+          "zh": "给（某人）带来很大的快乐",
+          "audio_path": "audio/phrases/u11_ap_045.mp3",
           "source": "text"
-        },
-        {
-          "id": "u11_p228",
-          "ru_stressed": "доста́вить ра́дость де́тям",
-          "zh": "给孩子们带来快乐",
-          "audio_path": "audio/phrases/u11_p228.mp3",
-          "source": "exercise"
         }
       ],
       "examples": [
@@ -8285,22 +6932,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p229",
-          "ru_stressed": "насле́дие проше́дших эпо́х",
-          "zh": "过往时代的遗产",
-          "audio_path": "audio/phrases/u11_p229.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p230",
-          "ru_stressed": "насле́дие Шёлкового пути́",
-          "zh": "丝绸之路遗产",
-          "audio_path": "audio/phrases/u11_p230.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_02",
@@ -8348,18 +6980,11 @@
       },
       "phrases": [
         {
-          "id": "u11_p231",
+          "id": "u11_ap_023",
           "ru_stressed": "потре́бность в самопозна́нии",
-          "zh": "自我认知的需求",
-          "audio_path": "audio/phrases/u11_p231.mp3",
+          "zh": "自我认知的需要",
+          "audio_path": "audio/phrases/u11_ap_023.mp3",
           "source": "text"
-        },
-        {
-          "id": "u11_p232",
-          "ru_stressed": "потре́бность в позна́нии ми́ра",
-          "zh": "认识世界的需求",
-          "audio_path": "audio/phrases/u11_p232.mp3",
-          "source": "exercise"
         }
       ],
       "examples": [
@@ -8407,22 +7032,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p233",
-          "ru_stressed": "недово́льство возросло́",
-          "zh": "不满情绪加剧了",
-          "audio_path": "audio/phrases/u11_p233.mp3",
-          "source": "text"
-        },
-        {
-          "id": "u11_p234",
-          "ru_stressed": "вы́разить недово́льство",
-          "zh": "表达不满",
-          "audio_path": "audio/phrases/u11_p234.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_t1_09",
@@ -8492,22 +7102,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p235",
-          "ru_stressed": "краеве́дческий музе́й",
-          "zh": "地方志博物馆",
-          "audio_path": "audio/phrases/u11_p235.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u11_p236",
-          "ru_stressed": "городско́й краеве́дческий музе́й",
-          "zh": "市地方志博物馆",
-          "audio_path": "audio/phrases/u11_p236.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_ex_07",
@@ -8577,22 +7172,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p237",
-          "ru_stressed": "мемориа́льный музе́й",
-          "zh": "纪念博物馆/纪念馆",
-          "audio_path": "audio/phrases/u11_p237.mp3",
-          "source": "exercise"
-        },
-        {
-          "id": "u11_p238",
-          "ru_stressed": "мемориа́льная доска́",
-          "zh": "纪念牌匾",
-          "audio_path": "audio/phrases/u11_p238.mp3",
-          "source": "wordlist"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_ex_08",
@@ -8638,22 +7218,7 @@
           }
         }
       },
-      "phrases": [
-        {
-          "id": "u11_p239",
-          "ru_stressed": "дееприча́стие несоверше́нного ви́да",
-          "zh": "未完成体副动词",
-          "audio_path": "audio/phrases/u11_p239.mp3",
-          "source": "grammar"
-        },
-        {
-          "id": "u11_p240",
-          "ru_stressed": "дееприча́стный оборо́т",
-          "zh": "副动词短语",
-          "audio_path": "audio/phrases/u11_p240.mp3",
-          "source": "grammar"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_ex_11",
@@ -8677,22 +7242,7 @@
       "audio_path": "audio/words/u11_oba_num.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u11_p241",
-          "ru_stressed": "о́ба молоды́х челове́ка",
-          "zh": "两个年轻人都",
-          "audio_path": "audio/phrases/u11_p241.mp3",
-          "source": "grammar"
-        },
-        {
-          "id": "u11_p242",
-          "ru_stressed": "у обо́их бра́тьев",
-          "zh": "兄弟俩都有",
-          "audio_path": "audio/phrases/u11_p242.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_ex_09",
@@ -8716,22 +7266,7 @@
       "audio_path": "audio/words/u11_obe_num.mp3",
       "morphology_verified": false,
       "morphology": null,
-      "phrases": [
-        {
-          "id": "u11_p243",
-          "ru_stressed": "о́бе краси́вые де́вушки",
-          "zh": "两位美丽的姑娘都",
-          "audio_path": "audio/phrases/u11_p243.mp3",
-          "source": "grammar"
-        },
-        {
-          "id": "u11_p244",
-          "ru_stressed": "с ни́ми обе́ими",
-          "zh": "和她们两个一起",
-          "audio_path": "audio/phrases/u11_p244.mp3",
-          "source": "exercise"
-        }
-      ],
+      "phrases": [],
       "examples": [
         {
           "id": "u11_ex_10",

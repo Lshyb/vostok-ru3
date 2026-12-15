@@ -418,10 +418,85 @@ class ExamDrillsAndLinkingTests(unittest.TestCase):
                     "grammar_note": "第四格直接宾语",
                     "linked_word_ids": ["u01_chitat_verb"],
                     "audio_path": None,
-                }
+                },
+                {
+                    "id": "u01_pt_001",
+                    "unit": 1,
+                    "drill_type": "phrase_translation",
+                    "section": "lexics",
+                    "page_num": None,
+                    "title": "积极短语翻译 1",
+                    "prompt_text": "读书",
+                    "answer_ru_stressed": "чита\u0301ть кни\u0301гу",
+                    "answer_zh": "读书",
+                    "grammar_note": "积极短语",
+                    "linked_word_ids": ["u01_chitat_verb"],
+                    "audio_path": "audio/phrases/u01_read_book.mp3",
+                },
+                {
+                    "id": "u01_fb_001",
+                    "unit": 1,
+                    "drill_type": "fill_blank",
+                    "section": "grammar",
+                    "page_num": 18,
+                    "title": "填空 1",
+                    "prompt_text": "Мы ___ (чита\u0301ть) кни\u0301гу.",
+                    "answer_ru_stressed": "Мы чита\u0301ем кни\u0301гу.",
+                    "answer_zh": "我们在读书。",
+                    "grammar_note": "现在时变位",
+                    "linked_word_ids": ["u01_chitat_verb"],
+                    "audio_path": None,
+                },
+                {
+                    "id": "u01_sm_001",
+                    "unit": 1,
+                    "drill_type": "sentence_making",
+                    "section": "lexics",
+                    "page_num": 10,
+                    "title": "词汇详解造句：чита\u0301ть",
+                    "prompt_text": "请用 чита\u0301ть（阅读）造句",
+                    "answer_ru_stressed": "Я чита\u0301ю интере\u0301сную кни\u0301гу.",
+                    "answer_zh": "我在读一本有趣的书。",
+                    "grammar_note": "чита\u0301ть что",
+                    "linked_word_ids": ["u01_chitat_verb"],
+                    "audio_path": None,
+                },
+                {
+                    "id": "u01_rz_001",
+                    "unit": 1,
+                    "drill_type": "ru_to_zh",
+                    "section": "text",
+                    "page_num": 6,
+                    "title": "课文俄译汉 1",
+                    "prompt_text": "Он чита\u0301ет кни\u0301гу.",
+                    "answer_ru_stressed": "Он чита\u0301ет кни\u0301гу.",
+                    "answer_zh": "他在读书。",
+                    "grammar_note": "课文例句",
+                    "linked_word_ids": ["u01_chitat_verb"],
+                    "audio_path": "audio/examples/u01_line_2.mp3",
+                },
+                {
+                    "id": "u01_tr_001",
+                    "unit": 1,
+                    "drill_type": "zh_to_ru",
+                    "section": "grammar",
+                    "page_num": 22,
+                    "title": "汉译俄 1",
+                    "prompt_text": "我们在读书。",
+                    "answer_ru_stressed": "Мы чита\u0301ем кни\u0301гу.",
+                    "answer_zh": "我们在读书。",
+                    "grammar_note": "直译",
+                    "linked_word_ids": ["u01_chitat_verb"],
+                    "audio_path": None,
+                },
             ],
         }
         drills_mod.validate_drills_batch([batch])
+        drill_jobs = audio.audio_jobs([u1], [batch])
+        self.assertIn("audio/drills/u01_sb_01.mp3", drill_jobs)
+        self.assertIn("audio/drills/u01_fb_001.mp3", drill_jobs)
+        self.assertNotIn("audio/drills/u01_pt_001.mp3", drill_jobs)
+        self.assertNotIn("audio/drills/u01_rz_001.mp3", drill_jobs)
         u2["words"].append({
             "id": "u02_listat_verb", "unit": 2, "lemma": "листать", "lemma_stressed": "листа\u0301ть",
             "pos": "verb", "meaning_zh": "翻阅", "textbook_note": None,
@@ -477,7 +552,7 @@ class ExamDrillsAndLinkingTests(unittest.TestCase):
             db_path = Path(tmp) / "vostok_ru3.db"
             database.build_database([u1, u2], db_path, drill_batches=[batch], links=links, grammar_batches=[grammar_batch])
             with closing(sqlite3.connect(db_path)) as db:
-                self.assertEqual(db.execute("SELECT COUNT(*) FROM exam_drills").fetchone()[0], 1)
+                self.assertEqual(db.execute("SELECT COUNT(*) FROM exam_drills").fetchone()[0], 6)
                 self.assertEqual(db.execute("SELECT COUNT(*) FROM grammar_guides").fetchone()[0], 1)
                 self.assertGreaterEqual(db.execute("SELECT COUNT(*) FROM word_relations").fetchone()[0], 2)
 

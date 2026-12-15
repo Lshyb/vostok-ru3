@@ -2,9 +2,836 @@
   "unit_number": 2,
   "drills": [
     {
+      "id": "u02_pt_001",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 1（对话 · 课件第29页）",
+      "prompt_text": "活泼和爱交际的性格",
+      "answer_ru_stressed": "живо́й и общи́тельный хара́ктер",
+      "answer_zh": "活泼和爱交际的性格",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u02_kharakter_noun"
+      ],
+      "audio_path": "audio/phrases/u02_ap_001.mp3"
+    },
+    {
+      "id": "u02_pt_002",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 2（对话 · 课件第29页）",
+      "prompt_text": "为此感到苦恼",
+      "answer_ru_stressed": "от э́того страда́ть",
+      "answer_zh": "为此感到苦恼",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u02_stradat_verb"
+      ],
+      "audio_path": "audio/phrases/u02_ap_002.mp3"
+    },
+    {
+      "id": "u02_pt_003",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 3（对话 · 课件第29页）",
+      "prompt_text": "性格不同",
+      "answer_ru_stressed": "ра́зные по хара́ктеру",
+      "answer_zh": "性格不同",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u02_kharakter_noun"
+      ],
+      "audio_path": "audio/phrases/u02_ap_003.mp3"
+    },
+    {
+      "id": "u02_pt_004",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 4（对话 · 课件第29页）",
+      "prompt_text": "和谁在一起有意思",
+      "answer_ru_stressed": "(кому́) интере́сно с кем",
+      "answer_zh": "和谁在一起有意思",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u02_legkomyslennyi_adj"
+      ],
+      "audio_path": "audio/phrases/u02_ap_004.mp3"
+    },
+    {
+      "id": "u02_pt_005",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 5（对话 · 课件第29页）",
+      "prompt_text": "对生活不满",
+      "answer_ru_stressed": "(кто) недово́лен жи́знью",
+      "answer_zh": "对生活不满",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u02_nedovolnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u02_ap_005.mp3"
+    },
+    {
+      "id": "u02_pt_006",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 6（对话 · 课件第29页）",
+      "prompt_text": "没什么惊讶的",
+      "answer_ru_stressed": "ничего́ удиви́тельного",
+      "answer_zh": "没什么惊讶的",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u02_udivitelnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u02_ap_006.mp3"
+    },
+    {
+      "id": "u02_pt_007",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 7（对话 · 课件第29页）",
+      "prompt_text": "和谁都不交往",
+      "answer_ru_stressed": "ни с кем не обща́ться",
+      "answer_zh": "和谁都不交往",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u02_obshchatsya_verb"
+      ],
+      "audio_path": "audio/phrases/u02_ap_007.mp3"
+    },
+    {
+      "id": "u02_pt_008",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 8（对话 · 课件第29页）",
+      "prompt_text": "没钱去餐馆",
+      "answer_ru_stressed": "на рестора́н де́нег не хвата́ет",
+      "answer_zh": "没钱去餐馆",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u02_na_pervyi_vzglyad_phrase"
+      ],
+      "audio_path": "audio/phrases/u02_ap_008.mp3"
+    },
+    {
+      "id": "u02_pt_009",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 9（对话 · 课件第29页）",
+      "prompt_text": "生活哲学",
+      "answer_ru_stressed": "филосо́фия жи́зни",
+      "answer_zh": "生活哲学",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u02_filosofiya_noun"
+      ],
+      "audio_path": "audio/phrases/u02_ap_009.mp3"
+    },
+    {
+      "id": "u02_pt_010",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 10（课文 · 课件第63页）",
+      "prompt_text": "从侧面观察自己",
+      "answer_ru_stressed": "смотре́ть на себя́ со стороны́",
+      "answer_zh": "从侧面观察自己",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_na_pervyi_vzglyad_phrase"
+      ],
+      "audio_path": "audio/phrases/u02_ap_010.mp3"
+    },
+    {
+      "id": "u02_pt_011",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 11（课文 · 课件第63页）",
+      "prompt_text": "暗自思忖",
+      "answer_ru_stressed": "ду́мать про себя́",
+      "answer_zh": "暗自思忖",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_razgovorchivyi_adj"
+      ],
+      "audio_path": "audio/phrases/u02_ap_011.mp3"
+    },
+    {
+      "id": "u02_pt_012",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 12（课文 · 课件第63页）",
+      "prompt_text": "想象",
+      "answer_ru_stressed": "представля́ть себе́",
+      "answer_zh": "想象",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_predstavlyat_verb"
+      ],
+      "audio_path": "audio/phrases/u02_ap_012.mp3"
+    },
+    {
+      "id": "u02_pt_013",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 13（课文 · 课件第63页）",
+      "prompt_text": "给某人留下……印象",
+      "answer_ru_stressed": "производи́ть на кого́ (како́е) впечатле́ние",
+      "answer_zh": "给某人留下……印象",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_proizvodit_verb"
+      ],
+      "audio_path": "audio/phrases/u02_ap_013.mp3"
+    },
+    {
+      "id": "u02_pt_014",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 14（课文 · 课件第63页）",
+      "prompt_text": "写毕业论文",
+      "answer_ru_stressed": "писа́ть диссерта́ции",
+      "answer_zh": "写毕业论文",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_dissertatsiya_noun"
+      ],
+      "audio_path": "audio/phrases/u02_ap_014.mp3"
+    },
+    {
+      "id": "u02_pt_015",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 15（课文 · 课件第63页）",
+      "prompt_text": "稀有书籍",
+      "answer_ru_stressed": "ре́дкие кни́ги",
+      "answer_zh": "稀有书籍",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_redkii_adj"
+      ],
+      "audio_path": "audio/phrases/u02_ap_015.mp3"
+    },
+    {
+      "id": "u02_pt_016",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 16（课文 · 课件第63页）",
+      "prompt_text": "仿佛",
+      "answer_ru_stressed": "как бу́дто",
+      "answer_zh": "仿佛",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_skromnost_noun"
+      ],
+      "audio_path": "audio/phrases/u02_ap_016.mp3"
+    },
+    {
+      "id": "u02_pt_017",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 17（课文 · 课件第63页）",
+      "prompt_text": "生活了数十年",
+      "answer_ru_stressed": "прожи́ть десятиле́тия",
+      "answer_zh": "生活了数十年",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_desyatiletie_noun"
+      ],
+      "audio_path": "audio/phrases/u02_ap_017.mp3"
+    },
+    {
+      "id": "u02_pt_018",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 18（课文 · 课件第63页）",
+      "prompt_text": "找到需要的书",
+      "answer_ru_stressed": "найти́ ну́жную кни́гу",
+      "answer_zh": "找到需要的书",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_ukrashat_verb"
+      ],
+      "audio_path": "audio/phrases/u02_ap_018.mp3"
+    },
+    {
+      "id": "u02_pt_019",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 19（课文 · 课件第63页）",
+      "prompt_text": "国家图书馆",
+      "answer_ru_stressed": "Госуда́рственная библиоте́ка",
+      "answer_zh": "国家图书馆",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_ukrasit_verb"
+      ],
+      "audio_path": "audio/phrases/u02_ap_019.mp3"
+    },
+    {
+      "id": "u02_pt_020",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 20（课文 · 课件第63页）",
+      "prompt_text": "未必",
+      "answer_ru_stressed": "вряд ли",
+      "answer_zh": "未必",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_vryad_adv"
+      ],
+      "audio_path": "audio/phrases/u02_ap_020.mp3"
+    },
+    {
+      "id": "u02_pt_021",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 21（课文 · 课件第63页）",
+      "prompt_text": "习惯小声说话",
+      "answer_ru_stressed": "при́нято говори́ть шёпотом",
+      "answer_zh": "习惯小声说话",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_shopotom_adv"
+      ],
+      "audio_path": "audio/phrases/u02_ap_021.mp3"
+    },
+    {
+      "id": "u02_pt_022",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 22（课文 · 课件第64页）",
+      "prompt_text": "某人发生不幸",
+      "answer_ru_stressed": "с кем случи́лось несча́стье",
+      "answer_zh": "某人发生不幸",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_zastenchivost_noun"
+      ],
+      "audio_path": "audio/phrases/u02_ap_022.mp3"
+    },
+    {
+      "id": "u02_pt_023",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 23（课文 · 课件第64页）",
+      "prompt_text": "定制墓碑",
+      "answer_ru_stressed": "заказа́ть па́мятник",
+      "answer_zh": "定制墓碑",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_zakazat_verb"
+      ],
+      "audio_path": "audio/phrases/u02_ap_023.mp3"
+    },
+    {
+      "id": "u02_pt_024",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 24（课文 · 课件第64页）",
+      "prompt_text": "乍一看",
+      "answer_ru_stressed": "на пе́рвый взгляд",
+      "answer_zh": "乍一看",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_na_pervyi_vzglyad_phrase"
+      ],
+      "audio_path": "audio/phrases/u02_ap_024.mp3"
+    },
+    {
+      "id": "u02_pt_025",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 25（课文 · 课件第64页）",
+      "prompt_text": "作出决定",
+      "answer_ru_stressed": "прийти́ к реше́нию",
+      "answer_zh": "作出决定",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_priiti_verb"
+      ],
+      "audio_path": "audio/phrases/u02_ap_025.mp3"
+    },
+    {
+      "id": "u02_pt_026",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 26（课文 · 课件第64页）",
+      "prompt_text": "某人没有意愿做（什么）",
+      "answer_ru_stressed": "у кого́ нет жела́ния сде́лать (что)",
+      "answer_zh": "某人没有意愿做（什么）",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_zhelanie_noun"
+      ],
+      "audio_path": "audio/phrases/u02_ap_026.mp3"
+    },
+    {
+      "id": "u02_pt_027",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 27（课文 · 课件第64页）",
+      "prompt_text": "图书索引部",
+      "answer_ru_stressed": "библиографи́ческий отде́л",
+      "answer_zh": "图书索引部",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_bibliograficheskii_adj"
+      ],
+      "audio_path": "audio/phrases/u02_ap_027.mp3"
+    },
+    {
+      "id": "u02_pt_028",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 28（课文 · 课件第64页）",
+      "prompt_text": "书占据了书架一米半的地方。",
+      "answer_ru_stressed": "Кни́ги занима́ют на по́лке ме́тра полтора́.",
+      "answer_zh": "书占据了书架一米半的地方。",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_poltora_num"
+      ],
+      "audio_path": "audio/phrases/u02_ap_028.mp3"
+    },
+    {
+      "id": "u02_pt_029",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 29（课文 · 课件第64页）",
+      "prompt_text": "近日",
+      "answer_ru_stressed": "на днях",
+      "answer_zh": "近日",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_na_pervyi_vzglyad_phrase"
+      ],
+      "audio_path": "audio/phrases/u02_ap_029.mp3"
+    },
+    {
+      "id": "u02_pt_030",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 30（课文 · 课件第64页）",
+      "prompt_text": "及时告知某人某事",
+      "answer_ru_stressed": "своевре́менно сообщи́ть кому́ о чём",
+      "answer_zh": "及时告知某人某事",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_soobshchit_verb"
+      ],
+      "audio_path": "audio/phrases/u02_ap_030.mp3"
+    },
+    {
+      "id": "u02_pt_031",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 31（课文 · 课件第64页）",
+      "prompt_text": "成百上千名学者都得益于",
+      "answer_ru_stressed": "Со́тни учёных Москвы́ по́льзовались",
+      "answer_zh": "成百上千名学者都得益于",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_sotnya_noun"
+      ],
+      "audio_path": "audio/phrases/u02_ap_031.mp3"
+    },
+    {
+      "id": "u02_pt_032",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 32（课文 · 课件第64页）",
+      "prompt_text": "他的才华、知识和勤劳。",
+      "answer_ru_stressed": "его́ тала́нтом, зна́ниями, трудолю́бием.",
+      "answer_zh": "他的才华、知识和勤劳。",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_talant_noun"
+      ],
+      "audio_path": "audio/phrases/u02_ap_032.mp3"
+    },
+    {
+      "id": "u02_pt_033",
+      "unit": 2,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 33（课文 · 课件第64页）",
+      "prompt_text": "在世时，生前",
+      "answer_ru_stressed": "при жи́зни",
+      "answer_zh": "在世时，生前",
+      "grammar_note": "出自第 2 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u02_molchalivyi_adj"
+      ],
+      "audio_path": "audio/phrases/u02_ap_033.mp3"
+    },
+    {
+      "id": "u02_sb_gr11_01",
+      "unit": 2,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 43,
+      "title": "Зада́ние 11-1：运动动词加前缀",
+      "prompt_text": "На́ша маши́на ___ (е́хать) по пло́щади ми́мо зда́ния Большо́го теа́тра.",
+      "answer_ru_stressed": "На́ша маши́на прое́хала по пло́щади ми́мо зда́ния Большо́го теа́тра.",
+      "answer_zh": "我们的汽车沿着广场从大剧院大楼旁驶过。",
+      "grammar_note": "与 ми́мо 搭配表“经过……旁边”用前缀 про-（也可用未完成体 проезжа́ла）。",
+      "linked_word_ids": [
+        "u02_proekhat_verb",
+        "u02_proezzhat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u02_sb_gr11_02",
+      "unit": 2,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 43,
+      "title": "Зада́ние 11-2：运动动词加前缀",
+      "prompt_text": "К сожале́нию, вы опозда́ли. Ваш самолёт то́лько что ___ (лете́ть).",
+      "answer_ru_stressed": "К сожале́нию, вы опозда́ли. Ваш самолёт то́лько что вы́летел.",
+      "answer_zh": "很遗憾，您迟到了。您的飞机刚刚起飞。",
+      "grammar_note": "飞机起飞/飞走用 вы́летел（或 улете́л）。",
+      "linked_word_ids": [
+        "u02_vyletet_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u02_sb_gr11_03",
+      "unit": 2,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 43,
+      "title": "Зада́ние 11-3：运动动词加前缀",
+      "prompt_text": "Я пойду́ домо́й и по доро́ге ___ (идти́) в суперма́ркет.",
+      "answer_ru_stressed": "Я пойду́ домо́й и по доро́ге зайду́ в суперма́ркет.",
+      "answer_zh": "我回家去，顺便去一趟超市。",
+      "grammar_note": "по доро́ге（顺路）提示使用前缀 за- → зайду́。",
+      "linked_word_ids": [
+        "u02_poiti_verb",
+        "u02_zaiti_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u02_sb_gr11_04",
+      "unit": 2,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 43,
+      "title": "Зада́ние 11-4：运动动词加前缀",
+      "prompt_text": "Петро́вых нет в го́роде. Они́ ___ (е́хать) на да́чу.",
+      "answer_ru_stressed": "Петро́вых нет в го́роде. Они́ уе́хали на да́чу.",
+      "answer_zh": "彼得罗夫一家不在城里。他们去别墅了。",
+      "grammar_note": "表示离开某地去了别处用 уе́хали（或 пое́хали）。",
+      "linked_word_ids": [
+        "u02_uekhat_verb",
+        "u02_poekhat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u02_sb_gr11_05",
+      "unit": 2,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 43,
+      "title": "Зада́ние 11-5：运动动词加前缀",
+      "prompt_text": "Скажи́те, пожа́луйста, как ___ (е́хать) до аэропо́рта?",
+      "answer_ru_stressed": "Скажи́те, пожа́луйста, как дое́хать до аэропо́рта?",
+      "answer_zh": "请问，去机场怎么坐车走？",
+      "grammar_note": "与 до 搭配表“到达某地”用前缀 до- → дое́хать。",
+      "linked_word_ids": [
+        "u02_doiti_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u02_sb_gr11_06",
+      "unit": 2,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 43,
+      "title": "Зада́ние 11-6：运动动词加前缀",
+      "prompt_text": "Зри́тели вста́ли и ___ (идти́) к вы́ходу.",
+      "answer_ru_stressed": "Зри́тели вста́ли и пошли́ к вы́ходу.",
+      "answer_zh": "观众们起身朝出口走去。",
+      "grammar_note": "после последовательных действий用 по- 表开始运动 → пошли́。",
+      "linked_word_ids": [
+        "u02_poiti_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u02_sb_gr12_01",
+      "unit": 2,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 43,
+      "title": "Зада́ние 12-1：运动动词与前置词搭配",
+      "prompt_text": "Пожа́луйста, отойди́те ___ (окно́)! Вы мо́жете простуди́ться.",
+      "answer_ru_stressed": "Пожа́луйста, отойди́те от окна́! Вы мо́жете простуди́ться.",
+      "answer_zh": "请离开窗户远点儿！您可能会着凉的。",
+      "grammar_note": "отойти́ от чего́（第二格）。",
+      "linked_word_ids": [
+        "u02_otoiti_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u02_sb_gr12_02",
+      "unit": 2,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 43,
+      "title": "Зада́ние 12-2：运动动词与前置词搭配",
+      "prompt_text": "Анто́на нет до́ма. Он ушёл ___ (рабо́та).",
+      "answer_ru_stressed": "Анто́на нет до́ма. Он ушёл на рабо́ту.",
+      "answer_zh": "安东不在家。他上班去了。",
+      "grammar_note": "уйти́ на рабо́ту（第四格，表示去向）。",
+      "linked_word_ids": [
+        "u02_uiti_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u02_sb_gr12_03",
+      "unit": 2,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 43,
+      "title": "Зада́ние 12-3：运动动词与前置词搭配",
+      "prompt_text": "Де́вочка подбежа́ла ___ (мать).",
+      "answer_ru_stressed": "Де́вочка подбежа́ла к ма́тери.",
+      "answer_zh": "小女孩跑到妈妈跟前。",
+      "grammar_note": "под- 搭配前置词 к + 第三格 ма́тери。",
+      "linked_word_ids": [
+        "u02_podoiti_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u02_sb_gr12_04",
+      "unit": 2,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 43,
+      "title": "Зада́ние 12-4：运动动词与前置词搭配",
+      "prompt_text": "Я услы́шал голоса́, когда́ проходи́л ___ (его́ дверь).",
+      "answer_ru_stressed": "Я услы́шал голоса́, когда́ проходи́л ми́мо его́ две́ри.",
+      "answer_zh": "我经过他家门口时听到了说话声。",
+      "grammar_note": "проходи́ть ми́мо чего́（第二格）。",
+      "linked_word_ids": [
+        "u02_prokhodit_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u02_sb_gr12_05",
+      "unit": 2,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 43,
+      "title": "Зада́ние 12-5：运动动词与前置词搭配",
+      "prompt_text": "Де́вочка перешла́ ___ (у́лица) и вошла́ в магази́н.",
+      "answer_ru_stressed": "Де́вочка перешла́ че́рез у́лицу и вошла́ в магази́н.",
+      "answer_zh": "女孩穿过马路走进了商店。",
+      "grammar_note": "перейти́ че́рез у́лицу（也可以直接第四格 у́лицу）。",
+      "linked_word_ids": [
+        "u02_pereiti_verb",
+        "u02_voiti_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u02_sb_gr12_06",
+      "unit": 2,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 43,
+      "title": "Зада́ние 12-6：运动动词与前置词搭配",
+      "prompt_text": "Самолёт вы́летел ___ (Москва́) в 17:00.",
+      "answer_ru_stressed": "Самолёт вы́летел из Москвы́ в 17:00.",
+      "answer_zh": "飞机于 17 点从莫斯科起飞。",
+      "grammar_note": "вы́лететь из + 第二格 Москвы́。",
+      "linked_word_ids": [
+        "u02_vyletet_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u02_sb_gr15_01",
+      "unit": 2,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 44,
+      "title": "Зада́ние 15-1：选择运动动词的体",
+      "prompt_text": "Когда́ мы ___ (вылета́ть – вы́лететь) из Шанха́я, пого́да была́ хоро́шая.",
+      "answer_ru_stressed": "Когда́ мы вылета́ли из Шанха́я, пого́да была́ хоро́шая.",
+      "answer_zh": "当我们正从上海起飞时，天气很好。",
+      "grammar_note": "表示处于运动过程之中（作时间背景），用未完成体 вылета́ли。",
+      "linked_word_ids": [
+        "u02_vyletat_verb",
+        "u02_vyletet_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u02_sb_gr15_02",
+      "unit": 2,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 44,
+      "title": "Зада́ние 15-2：选择运动动词的体",
+      "prompt_text": "Когда́ ___ (уходи́ть – уйти́) из до́му, не забу́дьте вы́ключить компью́тер.",
+      "answer_ru_stressed": "Когда́ бу́дете уходи́ть из до́му, не забу́дьте вы́ключить компью́тер.",
+      "answer_zh": "你们要离开家的时候，别忘了关电脑。",
+      "grammar_note": "表示将要离开的过程（带前缀 при- 除外），用未完成体将来时 бу́дете уходи́ть。",
+      "linked_word_ids": [
+        "u02_ukhodit_verb",
+        "u02_uiti_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u02_sb_gr15_03",
+      "unit": 2,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 44,
+      "title": "Зада́ние 15-3：选择运动动词的体",
+      "prompt_text": "Вчера́ из-за плохо́й пого́ды самолёт опозда́л и ___ (прилета́ть – прилете́ть) на два часа́ по́зже.",
+      "answer_ru_stressed": "Вчера́ из-за плохо́й пого́ды самолёт опозда́л и прилете́л на два часа́ по́зже.",
+      "answer_zh": "昨天由于天气恶劣，飞机晚点了，晚到了两个小时。",
+      "grammar_note": "具体一次结果性动作（且与 опозда́л 并列），用完成体 прилете́л。",
+      "linked_word_ids": [
+        "u02_priletet_verb",
+        "u02_priletat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u02_sb_gr15_04",
+      "unit": 2,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 44,
+      "title": "Зада́ние 15-4：选择运动动词的体",
+      "prompt_text": "У́тром Анто́на не́ бы́ло до́ма, он ___ (уезжа́ть – уе́хать) на заня́тия.",
+      "answer_ru_stressed": "У́тром Анто́на не́ бы́ло до́ма, он уе́хал на заня́тия.",
+      "answer_zh": "早上安东不在家，他乘车去上课了。",
+      "grammar_note": "说话时（或所指时间）人不在现场、仍在目的地，用完成体 уе́хал。",
+      "linked_word_ids": [
+        "u02_uekhat_verb",
+        "u02_uezzhat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u02_sb_gr15_05",
+      "unit": 2,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 44,
+      "title": "Зада́ние 15-5：选择运动动词的体",
+      "prompt_text": "– Меня́ спра́шивал кто́-нибудь, пока́ меня́ не́ бы́ло? – Да, ___ (заходи́ть – зайти́) Са́ша, когда́ ты выходи́л.",
+      "answer_ru_stressed": "Да, заходи́л Са́ша, когда́ ты выходи́л.",
+      "answer_zh": "——“我不在的时候有人找过我吗？”——“有的，你出去的时候萨沙顺便来过。”",
+      "grammar_note": "表示一次往返行为（来过又走了，动作结果已不存在），用未完成体过去时 заходи́л。",
+      "linked_word_ids": [
+        "u02_zakhodit_verb",
+        "u02_zaiti_verb",
+        "u02_vykhodit_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u02_sb_gr15_06",
+      "unit": 2,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 44,
+      "title": "Зада́ние 15-6：选择运动动词的体",
+      "prompt_text": "В переры́в мы ___ (выходи́ть – вы́йти) на во́здух и де́лаем заря́дку по ра́дио.",
+      "answer_ru_stressed": "В переры́в мы выхо́дим на во́здух и де́лаем заря́дку по ра́дио.",
+      "answer_zh": "课间休息时我们到户外呼吸新鲜空气，跟着广播做体操。",
+      "grammar_note": "表示经常性行为（与 де́лаем 并列），用未完成体现在时 выхо́дим。",
+      "linked_word_ids": [
+        "u02_vykhodit_verb",
+        "u02_vyiti_verb"
+      ],
+      "audio_path": null
+    },
+    {
       "id": "u02_dd_chto_by_ni_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 26,
       "title": "Коммента́рий ②：что бы ни 句式（1）",
@@ -20,7 +847,7 @@
     {
       "id": "u02_dd_chto_by_ni_02",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 26,
       "title": "Коммента́рий ②：что бы ни 句式（2）",
@@ -36,7 +863,7 @@
     {
       "id": "u02_dd_kak_chto_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 26,
       "title": "Коммента́рий ③：(что) как (что) 句式",
@@ -52,7 +879,7 @@
     {
       "id": "u02_dd_eshchyo_by_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 26,
       "title": "Коммента́рий ④：Ещё бы! 口语用法",
@@ -68,7 +895,7 @@
     {
       "id": "u02_dd_otnositsya_1_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 31,
       "title": "относи́ться – отнести́сь 义项1：对待（例1）",
@@ -85,7 +912,7 @@
     {
       "id": "u02_dd_otnositsya_1_02",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 31,
       "title": "относи́ться – отнести́сь 义项1：对待（例2）",
@@ -102,7 +929,7 @@
     {
       "id": "u02_dd_otnositsya_1_03",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 31,
       "title": "относи́ться – отнести́сь 义项1：对待（例3）",
@@ -119,7 +946,7 @@
     {
       "id": "u02_dd_otnositsya_2_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 31,
       "title": "относи́ться 义项2：属于……之列（例1）",
@@ -135,7 +962,7 @@
     {
       "id": "u02_dd_otnositsya_2_02",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 31,
       "title": "относи́ться 义项2：属于……之列（例2）",
@@ -151,7 +978,7 @@
     {
       "id": "u02_dd_predstavlyat_1_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "представля́ть – предста́вить 义项1：介绍（例1）",
@@ -168,7 +995,7 @@
     {
       "id": "u02_dd_predstavlyat_1_02",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "представля́ть – предста́вить 义项1：介绍（例2）",
@@ -184,7 +1011,7 @@
     {
       "id": "u02_dd_predstavlyat_1_03",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "представля́ть – предста́вить 义项1：介绍（例3）",
@@ -200,7 +1027,7 @@
     {
       "id": "u02_dd_predstavlyat_2_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "представля́ть – предста́вить 义项2：想象（例1）",
@@ -217,7 +1044,7 @@
     {
       "id": "u02_dd_predstavlyat_2_02",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "представля́ть – предста́вить 义项2：想象/描绘（例2）",
@@ -234,7 +1061,7 @@
     {
       "id": "u02_dd_predstavlyat_2_03",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "представля́ть – предста́вить 义项2：想象（例3）",
@@ -250,7 +1077,7 @@
     {
       "id": "u02_dd_predstavlyat_3_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "представля́ть – предста́вить 义项3：引起/造成（例1）",
@@ -266,7 +1093,7 @@
     {
       "id": "u02_dd_predstavlyat_3_02",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "представля́ть – предста́вить 义项3：具有价值（例2）",
@@ -282,7 +1109,7 @@
     {
       "id": "u02_dd_predstavlyat_3_03",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "представля́ть – предста́вить 义项3：造成困难（例3）",
@@ -298,7 +1125,7 @@
     {
       "id": "u02_dd_predstavlyat_4_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "представля́ть собо́й 义项4：是，乃是（例1）",
@@ -314,7 +1141,7 @@
     {
       "id": "u02_dd_predstavlyat_4_02",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "представля́ть собо́й 义项4：是，乃是（例2）",
@@ -330,7 +1157,7 @@
     {
       "id": "u02_dd_predstavlyat_5_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "предста́вь(те) себе́ 义项5：插入语（例1）",
@@ -346,7 +1173,7 @@
     {
       "id": "u02_dd_predstavlyat_5_02",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "мо́жешь себе́ предста́вить 义项5：插入语（例2）",
@@ -362,7 +1189,7 @@
     {
       "id": "u02_dd_kharakter_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "хара́ктер 搭配精讲 1",
@@ -380,7 +1207,7 @@
     {
       "id": "u02_dd_kharakter_02",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "хара́ктер 搭配精讲 2",
@@ -396,7 +1223,7 @@
     {
       "id": "u02_dd_kharakter_03",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "хара́ктер 搭配精讲 3",
@@ -413,7 +1240,7 @@
     {
       "id": "u02_dd_kharakter_04",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "хара́ктер 搭配精讲 4",
@@ -430,7 +1257,7 @@
     {
       "id": "u02_dd_kharakter_05",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "хара́ктер 搭配精讲 5",
@@ -446,7 +1273,7 @@
     {
       "id": "u02_dd_kharakter_06",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "хара́ктер 搭配精讲 6",
@@ -463,7 +1290,7 @@
     {
       "id": "u02_dd_kharakter_07",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 32,
       "title": "хара́ктер 搭配精讲 7",
@@ -479,7 +1306,7 @@
     {
       "id": "u02_dd_motion_pri_u_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 36,
       "title": "前缀 при- 与 у- 的对比",
@@ -496,7 +1323,7 @@
     {
       "id": "u02_dd_motion_zaiti_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 36,
       "title": "зайти́ 与 прийти́ 辨析（[注]）",
@@ -514,7 +1341,7 @@
     {
       "id": "u02_dd_motion_v_vy_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 37,
       "title": "前缀 в- 与 вы- 辨析（[注](1)）",
@@ -531,7 +1358,7 @@
     {
       "id": "u02_dd_motion_vyiti_uiti_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 37,
       "title": "вы́йти 与 уйти́ 过去时辨析（[注](2)）",
@@ -548,7 +1375,7 @@
     {
       "id": "u02_dd_motion_voiti_priiti_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 37,
       "title": "войти́ 与 прийти́ 辨析（[注](3)）",
@@ -565,7 +1392,7 @@
     {
       "id": "u02_dd_motion_priiti_doiti_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 38,
       "title": "прийти́ 与 дойти́ 辨析（[注]）",
@@ -582,7 +1409,7 @@
     {
       "id": "u02_dd_motion_ot_vyletat_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 38,
       "title": "车船与飞机离站用词对比",
@@ -599,7 +1426,7 @@
     {
       "id": "u02_dd_motion_aspect_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 40,
       "title": "带前缀运动动词体的用法：现在时表即将发生",
@@ -616,7 +1443,7 @@
     {
       "id": "u02_dd_motion_pere_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 38,
       "title": "前缀 пере- 的主要意义与接格关系",
@@ -634,7 +1461,7 @@
     {
       "id": "u02_dd_motion_pro_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 38,
       "title": "前缀 про- 的四大语义与接格（1-2）",
@@ -651,7 +1478,7 @@
     {
       "id": "u02_dd_motion_pro_02",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 39,
       "title": "前缀 про- 的四大语义与接格（3-4）",
@@ -668,7 +1495,7 @@
     {
       "id": "u02_dd_motion_po_01",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 39,
       "title": "前缀 по- 单体运动动词用法（пойти́ / пое́хать）",
@@ -685,7 +1512,7 @@
     {
       "id": "u02_dd_motion_aspect_02",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 39,
       "title": "带前缀运动动词体的用法：完成体 vs 未完成体往返",
@@ -703,7 +1530,7 @@
     {
       "id": "u02_dd_motion_aspect_03",
       "unit": 2,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 40,
       "title": "带前缀运动动词体的用法：过程与否定",
@@ -1187,202 +2014,6 @@
       "audio_path": null
     },
     {
-      "id": "u02_sb_gr11_01",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 43,
-      "title": "Зада́ние 11-1：运动动词加前缀",
-      "prompt_text": "На́ша маши́на ___ (е́хать) по пло́щади ми́мо зда́ния Большо́го теа́тра.",
-      "answer_ru_stressed": "На́ша маши́на прое́хала по пло́щади ми́мо зда́ния Большо́го теа́тра.",
-      "answer_zh": "我们的汽车沿着广场从大剧院大楼旁驶过。",
-      "grammar_note": "与 ми́мо 搭配表“经过……旁边”用前缀 про-（也可用未完成体 проезжа́ла）。",
-      "linked_word_ids": [
-        "u02_proekhat_verb",
-        "u02_proezzhat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr11_02",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 43,
-      "title": "Зада́ние 11-2：运动动词加前缀",
-      "prompt_text": "К сожале́нию, вы опозда́ли. Ваш самолёт то́лько что ___ (лете́ть).",
-      "answer_ru_stressed": "К сожале́нию, вы опозда́ли. Ваш самолёт то́лько что вы́летел.",
-      "answer_zh": "很遗憾，您迟到了。您的飞机刚刚起飞。",
-      "grammar_note": "飞机起飞/飞走用 вы́летел（或 улете́л）。",
-      "linked_word_ids": [
-        "u02_vyletet_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr11_03",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 43,
-      "title": "Зада́ние 11-3：运动动词加前缀",
-      "prompt_text": "Я пойду́ домо́й и по доро́ге ___ (идти́) в суперма́ркет.",
-      "answer_ru_stressed": "Я пойду́ домо́й и по доро́ге зайду́ в суперма́ркет.",
-      "answer_zh": "我回家去，顺便去一趟超市。",
-      "grammar_note": "по доро́ге（顺路）提示使用前缀 за- → зайду́。",
-      "linked_word_ids": [
-        "u02_poiti_verb",
-        "u02_zaiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr11_04",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 43,
-      "title": "Зада́ние 11-4：运动动词加前缀",
-      "prompt_text": "Петро́вых нет в го́роде. Они́ ___ (е́хать) на да́чу.",
-      "answer_ru_stressed": "Петро́вых нет в го́роде. Они́ уе́хали на да́чу.",
-      "answer_zh": "彼得罗夫一家不在城里。他们去别墅了。",
-      "grammar_note": "表示离开某地去了别处用 уе́хали（或 пое́хали）。",
-      "linked_word_ids": [
-        "u02_uekhat_verb",
-        "u02_poekhat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr11_05",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 43,
-      "title": "Зада́ние 11-5：运动动词加前缀",
-      "prompt_text": "Скажи́те, пожа́луйста, как ___ (е́хать) до аэропо́рта?",
-      "answer_ru_stressed": "Скажи́те, пожа́луйста, как дое́хать до аэропо́рта?",
-      "answer_zh": "请问，去机场怎么坐车走？",
-      "grammar_note": "与 до 搭配表“到达某地”用前缀 до- → дое́хать。",
-      "linked_word_ids": [
-        "u02_doiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr11_06",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 43,
-      "title": "Зада́ние 11-6：运动动词加前缀",
-      "prompt_text": "Зри́тели вста́ли и ___ (идти́) к вы́ходу.",
-      "answer_ru_stressed": "Зри́тели вста́ли и пошли́ к вы́ходу.",
-      "answer_zh": "观众们起身朝出口走去。",
-      "grammar_note": "после последовательных действий用 по- 表开始运动 → пошли́。",
-      "linked_word_ids": [
-        "u02_poiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr12_01",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 43,
-      "title": "Зада́ние 12-1：运动动词与前置词搭配",
-      "prompt_text": "Пожа́луйста, отойди́те ___ (окно́)! Вы мо́жете простуди́ться.",
-      "answer_ru_stressed": "Пожа́луйста, отойди́те от окна́! Вы мо́жете простуди́ться.",
-      "answer_zh": "请离开窗户远点儿！您可能会着凉的。",
-      "grammar_note": "отойти́ от чего́（第二格）。",
-      "linked_word_ids": [
-        "u02_otoiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr12_02",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 43,
-      "title": "Зада́ние 12-2：运动动词与前置词搭配",
-      "prompt_text": "Анто́на нет до́ма. Он ушёл ___ (рабо́та).",
-      "answer_ru_stressed": "Анто́на нет до́ма. Он ушёл на рабо́ту.",
-      "answer_zh": "安东不在家。他上班去了。",
-      "grammar_note": "уйти́ на рабо́ту（第四格，表示去向）。",
-      "linked_word_ids": [
-        "u02_uiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr12_03",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 43,
-      "title": "Зада́ние 12-3：运动动词与前置词搭配",
-      "prompt_text": "Де́вочка подбежа́ла ___ (мать).",
-      "answer_ru_stressed": "Де́вочка подбежа́ла к ма́тери.",
-      "answer_zh": "小女孩跑到妈妈跟前。",
-      "grammar_note": "под- 搭配前置词 к + 第三格 ма́тери。",
-      "linked_word_ids": [
-        "u02_podoiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr12_04",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 43,
-      "title": "Зада́ние 12-4：运动动词与前置词搭配",
-      "prompt_text": "Я услы́шал голоса́, когда́ проходи́л ___ (его́ дверь).",
-      "answer_ru_stressed": "Я услы́шал голоса́, когда́ проходи́л ми́мо его́ две́ри.",
-      "answer_zh": "我经过他家门口时听到了说话声。",
-      "grammar_note": "проходи́ть ми́мо чего́（第二格）。",
-      "linked_word_ids": [
-        "u02_prokhodit_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr12_05",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 43,
-      "title": "Зада́ние 12-5：运动动词与前置词搭配",
-      "prompt_text": "Де́вочка перешла́ ___ (у́лица) и вошла́ в магази́н.",
-      "answer_ru_stressed": "Де́вочка перешла́ че́рез у́лицу и вошла́ в магази́н.",
-      "answer_zh": "女孩穿过马路走进了商店。",
-      "grammar_note": "перейти́ че́рез у́лицу（也可以直接第四格 у́лицу）。",
-      "linked_word_ids": [
-        "u02_pereiti_verb",
-        "u02_voiti_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u02_sb_gr12_06",
-      "unit": 2,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 43,
-      "title": "Зада́ние 12-6：运动动词与前置词搭配",
-      "prompt_text": "Самолёт вы́летел ___ (Москва́) в 17:00.",
-      "answer_ru_stressed": "Самолёт вы́летел из Москвы́ в 17:00.",
-      "answer_zh": "飞机于 17 点从莫斯科起飞。",
-      "grammar_note": "вы́лететь из + 第二格 Москвы́。",
-      "linked_word_ids": [
-        "u02_vyletet_verb"
-      ],
-      "audio_path": null
-    },
-    {
       "id": "u02_sb_gr13_01",
       "unit": 2,
       "drill_type": "sentence_builder",
@@ -1484,107 +2115,284 @@
       "audio_path": null
     },
     {
-      "id": "u02_sb_gr15_01",
+      "id": "u02_sb_txt_01",
       "unit": 2,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 44,
-      "title": "Зада́ние 15-1：选择运动动词的体",
-      "prompt_text": "Когда́ мы ___ (вылета́ть – вы́лететь) из Шанха́я, пого́да была́ хоро́шая.",
-      "answer_ru_stressed": "Когда́ мы вылета́ли из Шанха́я, пого́да была́ хоро́шая.",
-      "answer_zh": "当我们正从上海起飞时，天气很好。",
-      "grammar_note": "表示处于运动过程之中（作时间背景），用未完成体 вылета́ли。",
-      "linked_word_ids": [
-        "u02_vyletat_verb",
-        "u02_vyletet_verb"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 28,
+      "title": "正文连词成句 1（主课文）",
+      "prompt_text": "сюда, заходить, кандидат, и, доктор, наука.",
+      "answer_ru_stressed": "Сюда́ заходи́ли кандида́ты и доктора́ нау́к. Они́ писа́ли диссерта́ции и кни́ги.",
+      "answer_zh": "副博士和科学博士们常来这里。他们正在撰写学位论文和专著。",
+      "grammar_note": "出自第 2 课主课文正文 · 重点考点：带前缀运动动词搭配与语义辨析。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_04.mp3"
     },
     {
-      "id": "u02_sb_gr15_02",
+      "id": "u02_sb_txt_02",
       "unit": 2,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 44,
-      "title": "Зада́ние 15-2：选择运动动词的体",
-      "prompt_text": "Когда́ ___ (уходи́ть – уйти́) из до́му, не забу́дьте вы́ключить компью́тер.",
-      "answer_ru_stressed": "Когда́ бу́дете уходи́ть из до́му, не забу́дьте вы́ключить компью́тер.",
-      "answer_zh": "你们要离开家的时候，别忘了关电脑。",
-      "grammar_note": "表示将要离开的过程（带前缀 при- 除外），用未完成体将来时 бу́дете уходи́ть。",
-      "linked_word_ids": [
-        "u02_ukhodit_verb",
-        "u02_uiti_verb"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 28,
+      "title": "正文连词成句 2（主课文）",
+      "prompt_text": "он, им, быть, коне́чно, нужный, искать, забытый, журнальный, статья, редкий, книга.",
+      "answer_ru_stressed": "Он им был, коне́чно, ну́жен: иска́л забы́тые журна́льные статьи́, ре́дкие кни́ги...",
+      "answer_zh": "他们当然需要他：他帮他们查找被遗忘的期刊论文、珍本图书……",
+      "grammar_note": "出自第 2 课主课文正文 · 重点考点：带前缀运动动词搭配与语义辨析。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_05.mp3"
     },
     {
-      "id": "u02_sb_gr15_03",
+      "id": "u02_sb_txt_03",
       "unit": 2,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 44,
-      "title": "Зада́ние 15-3：选择运动动词的体",
-      "prompt_text": "Вчера́ из-за плохо́й пого́ды самолёт опозда́л и ___ (прилета́ть – прилете́ть) на два часа́ по́зже.",
-      "answer_ru_stressed": "Вчера́ из-за плохо́й пого́ды самолёт опозда́л и прилете́л на два часа́ по́зже.",
-      "answer_zh": "昨天由于天气恶劣，飞机晚点了，晚到了两个小时。",
-      "grammar_note": "具体一次结果性动作（且与 опозда́л 并列），用完成体 прилете́л。",
-      "linked_word_ids": [
-        "u02_priletet_verb",
-        "u02_priletat_verb"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 28,
+      "title": "正文连词成句 3（主课文）",
+      "prompt_text": "он, не, называть, свой, фамилия, вряд, ли, кто-нибудь, помнить, её.",
+      "answer_ru_stressed": "Он не называ́л свое́й фами́лии – вряд ли кто́-нибу́дь по́мнил её.",
+      "answer_zh": "他从不报自己的姓氏——未必有谁记得它。",
+      "grammar_note": "出自第 2 课主课文正文 · 重点考点：带前缀运动动词搭配与语义辨析。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_10.mp3"
     },
     {
-      "id": "u02_sb_gr15_04",
+      "id": "u02_sb_txt_04",
       "unit": 2,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 44,
-      "title": "Зада́ние 15-4：选择运动动词的体",
-      "prompt_text": "У́тром Анто́на не́ бы́ло до́ма, он ___ (уезжа́ть – уе́хать) на заня́тия.",
-      "answer_ru_stressed": "У́тром Анто́на не́ бы́ло до́ма, он уе́хал на заня́тия.",
-      "answer_zh": "早上安东不在家，他乘车去上课了。",
-      "grammar_note": "说话时（或所指时间）人不在现场、仍在目的地，用完成体 уе́хал。",
-      "linked_word_ids": [
-        "u02_uekhat_verb",
-        "u02_uezzhat_verb"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 28,
+      "title": "正文连词成句 4（主课文）",
+      "prompt_text": "вскоре, с, ним, случиться, несчастие, умереть, жена.",
+      "answer_ru_stressed": "Вско́ре с ним случи́лось несча́стье – умерла́ жена́.",
+      "answer_zh": "不久，不幸降临在他身上——妻子去世了。",
+      "grammar_note": "出自第 2 课主课文正文 · 重点考点：带前缀运动动词搭配与语义辨析。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_12.mp3"
     },
     {
-      "id": "u02_sb_gr15_05",
+      "id": "u02_sb_txt_05",
       "unit": 2,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 44,
-      "title": "Зада́ние 15-5：选择运动动词的体",
-      "prompt_text": "– Меня́ спра́шивал кто́-нибудь, пока́ меня́ не́ бы́ло? – Да, ___ (заходи́ть – зайти́) Са́ша, когда́ ты выходи́л.",
-      "answer_ru_stressed": "Да, заходи́л Са́ша, когда́ ты выходи́л.",
-      "answer_zh": "——“我不在的时候有人找过我吗？”——“有的，你出去的时候萨沙顺便来过。”",
-      "grammar_note": "表示一次往返行为（来过又走了，动作结果已不存在），用未完成体过去时 заходи́л。",
-      "linked_word_ids": [
-        "u02_zakhodit_verb",
-        "u02_zaiti_verb",
-        "u02_vykhodit_verb"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 29,
+      "title": "正文连词成句 5（主课文）",
+      "prompt_text": "сотня, учёный, Москва, пользоваться, его, талант, знание, трудолюбие.",
+      "answer_ru_stressed": "«Со́тни учёных Москвы́ по́льзовались его́ тала́нтом, зна́ниями, трудолю́бием.",
+      "answer_zh": "“莫斯科数以百计的学者都曾受益于他的才华、学识和勤勉。",
+      "grammar_note": "出自第 2 课主课文正文 · 重点考点：带前缀运动动词搭配与语义辨析。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_20.mp3"
     },
     {
-      "id": "u02_sb_gr15_06",
+      "id": "u02_sb_txt_06",
       "unit": 2,
       "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 44,
-      "title": "Зада́ние 15-6：选择运动动词的体",
-      "prompt_text": "В переры́в мы ___ (выходи́ть – вы́йти) на во́здух и де́лаем заря́дку по ра́дио.",
-      "answer_ru_stressed": "В переры́в мы выхо́дим на во́здух и де́лаем заря́дку по ра́дио.",
-      "answer_zh": "课间休息时我们到户外呼吸新鲜空气，跟着广播做体操。",
-      "grammar_note": "表示经常性行为（与 де́лаем 并列），用未完成体现在时 выхо́дим。",
-      "linked_word_ids": [
-        "u02_vykhodit_verb",
-        "u02_vyiti_verb"
-      ],
-      "audio_path": null
+      "section": "text",
+      "page_num": 28,
+      "title": "正文连词成句 6（主课文）",
+      "prompt_text": "он, представлять, себе, какой, впечатление, производить, на, посетитель, библиографический, кабинет, где, он, работать.",
+      "answer_ru_stressed": "Он представля́л себе́, како́е впечатле́ние производи́л на посети́телей библиографи́ческого кабине́та, где он рабо́тал.",
+      "answer_zh": "他想象着自己给所工作的目录检索室的来访者留下了怎样的印象。",
+      "grammar_note": "出自第 2 课主课文正文 · 重点考点：带前缀运动动词搭配与语义辨析。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_03.mp3"
+    },
+    {
+      "id": "u02_sb_txt_07",
+      "unit": 2,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 29,
+      "title": "正文连词成句 7（主课文）",
+      "prompt_text": "В, библиографический, отдел, прийти, странный, письмо.",
+      "answer_ru_stressed": "В библиографи́ческий отде́л пришло́ стра́нное письмо́. Его́ написа́л изве́стный учёный, профе́ссор, до́ктор нау́к.",
+      "answer_zh": "目录部收到了一封奇怪的信。写信的是一位著名的学者、教授、科学博士。",
+      "grammar_note": "出自第 2 课主课文正文 · 重点考点：带前缀运动动词搭配与语义辨析。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_16.mp3"
+    },
+    {
+      "id": "u02_sb_txt_08",
+      "unit": 2,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 29,
+      "title": "正文连词成句 8（主课文）",
+      "prompt_text": "А, в, э́то, время, Матвей, михаилович, снять, трубка, и, произнести, профессор, Сёмин.",
+      "answer_ru_stressed": "А в э́то вре́мя Матве́й Миха́йлович снял тру́бку и произнёс: – Профе́ссор Сёмин?",
+      "answer_zh": "而此时，马特维·米哈伊洛维奇拿起电话听筒说道：“——是谢明教授吗？",
+      "grammar_note": "出自第 2 课主课文正文 · 重点考点：带前缀运动动词搭配与语义辨析。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_21.mp3"
+    },
+    {
+      "id": "u02_rz_01",
+      "unit": 2,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 28,
+      "title": "课文俄译汉 1（主课文高频考点句）",
+      "prompt_text": "Матве́й Миха́йлович давно́ по́нял, как незначи́тельны его́ заня́тия. Он всегда́ ду́мал, как к нему́ отно́сятся други́е.",
+      "answer_ru_stressed": "Матве́й Миха́йлович давно́ по́нял, как незначи́тельны его́ заня́тия. Он всегда́ ду́мал, как к нему́ отно́сятся други́е.",
+      "answer_zh": "马特维·米哈伊洛维奇早就明白，自己的工作是多么微不足道。他总是琢磨别人是怎么看待自己的。",
+      "grammar_note": "第 2 课主课文重点句 · 关注：带前缀运动动词搭配与语义辨析，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_01.mp3"
+    },
+    {
+      "id": "u02_rz_02",
+      "unit": 2,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 28,
+      "title": "课文俄译汉 2（主课文高频考点句）",
+      "prompt_text": "Он представля́л себе́, како́е впечатле́ние производи́л на посети́телей библиографи́ческого кабине́та, где он рабо́тал.",
+      "answer_ru_stressed": "Он представля́л себе́, како́е впечатле́ние производи́л на посети́телей библиографи́ческого кабине́та, где он рабо́тал.",
+      "answer_zh": "他想象着自己给所工作的目录检索室的来访者留下了怎样的印象。",
+      "grammar_note": "第 2 课主课文重点句 · 关注：带前缀运动动词搭配与语义辨析，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_03.mp3"
+    },
+    {
+      "id": "u02_rz_03",
+      "unit": 2,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 28,
+      "title": "课文俄译汉 3（主课文高频考点句）",
+      "prompt_text": "Он заказа́л жене́ па́мятник. По́сле того́, как похорони́л жену́, он пришёл к стра́нному, на пе́рвый взгляд, реше́нию.",
+      "answer_ru_stressed": "Он заказа́л жене́ па́мятник. По́сле того́, как похорони́л жену́, он пришёл к стра́нному, на пе́рвый взгляд, реше́нию.",
+      "answer_zh": "他给妻子订做了一块墓碑。安葬了妻子之后，他做出了一个乍看起来很奇怪的决定。",
+      "grammar_note": "第 2 课主课文重点句 · 关注：带前缀运动动词搭配与语义辨析，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_13.mp3"
+    },
+    {
+      "id": "u02_rz_04",
+      "unit": 2,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 28,
+      "title": "课文俄译汉 4（主课文高频考点句）",
+      "prompt_text": "Матве́й Миха́йлович слу́шал посети́теля, смотре́л ро́бко, как бу́дто посети́телем был он. Отвеча́л всегда́ ко́ротко.",
+      "answer_ru_stressed": "Матве́й Миха́йлович слу́шал посети́теля, смотре́л ро́бко, как бу́дто посети́телем был он. Отвеча́л всегда́ ко́ротко.",
+      "answer_zh": "马特维·米哈伊洛维奇倾听着来访者，胆怯地望着对方，仿佛自己才是来访者一样。他回答总是简短。",
+      "grammar_note": "第 2 课主课文重点句 · 关注：带前缀运动动词搭配与语义辨析，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_06.mp3"
+    },
+    {
+      "id": "u02_rz_05",
+      "unit": 2,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 29,
+      "title": "课文俄译汉 5（主课文高频考点句）",
+      "prompt_text": "«Удиви́тельно скро́мный, трудолюби́вый, обая́тельный, он сде́лал для меня́ ли́чно, для мои́х колле́г о́чень мно́го.»",
+      "answer_ru_stressed": "«Удиви́тельно скро́мный, трудолюби́вый, обая́тельный, он сде́лал для меня́ ли́чно, для мои́х колле́г о́чень мно́го.»",
+      "answer_zh": "“他极其谦逊、勤奋、充满魅力，为我个人、为我的同事们做了非常多的事。”",
+      "grammar_note": "第 2 课主课文重点句 · 关注：带前缀运动动词搭配与语义辨析，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_19.mp3"
+    },
+    {
+      "id": "u02_rz_06",
+      "unit": 2,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 29,
+      "title": "课文俄译汉 6（主课文高频考点句）",
+      "prompt_text": "В библиографи́ческий отде́л пришло́ стра́нное письмо́. Его́ написа́л изве́стный учёный, профе́ссор, до́ктор нау́к.",
+      "answer_ru_stressed": "В библиографи́ческий отде́л пришло́ стра́нное письмо́. Его́ написа́л изве́стный учёный, профе́ссор, до́ктор нау́к.",
+      "answer_zh": "目录部收到了一封奇怪的信。写信的是一位著名的学者、教授、科学博士。",
+      "grammar_note": "第 2 课主课文重点句 · 关注：带前缀运动动词搭配与语义辨析，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_16.mp3"
+    },
+    {
+      "id": "u02_rz_07",
+      "unit": 2,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 29,
+      "title": "课文俄译汉 7（主课文高频考点句）",
+      "prompt_text": "Его́ хорошо́ зна́ли: учёный мно́го лет труди́лся в библиоте́ке, а его́ кни́ги занима́ли на по́лке ме́тра полтора́.",
+      "answer_ru_stressed": "Его́ хорошо́ зна́ли: учёный мно́го лет труди́лся в библиоте́ке, а его́ кни́ги занима́ли на по́лке ме́тра полтора́.",
+      "answer_zh": "大家都熟知他：这位学者多年来在图书馆潜心研究，他的著作在书架上占了一米半左右。",
+      "grammar_note": "第 2 课主课文重点句 · 关注：带前缀运动动词搭配与语义辨析，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_17.mp3"
+    },
+    {
+      "id": "u02_rz_08",
+      "unit": 2,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 28,
+      "title": "课文俄译汉 8（主课文高频考点句）",
+      "prompt_text": "То́лько он, кото́рый про́жил десятиле́тия среди́ книг крупне́йшей в ми́ре библиоте́ки, мог найти́ ну́жную кни́гу.",
+      "answer_ru_stressed": "То́лько он, кото́рый про́жил десятиле́тия среди́ книг крупне́йшей в ми́ре библиоте́ки, мог найти́ ну́жную кни́гу.",
+      "answer_zh": "只有在这座世界最大图书馆的书海中度过数十年光阴的他，才能找到所需的书籍。",
+      "grammar_note": "第 2 课主课文重点句 · 关注：带前缀运动动词搭配与语义辨析，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_08.mp3"
+    },
+    {
+      "id": "u02_rz_09",
+      "unit": 2,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 29,
+      "title": "课文俄译汉 9（主课文高频考点句）",
+      "prompt_text": "Тем, кто бу́дет его́ хорони́ть, ну́жно написа́ть на гото́вом па́мятнике то́лько три сло́ва «у́мер в ... году́».",
+      "answer_ru_stressed": "Тем, кто бу́дет его́ хорони́ть, ну́жно написа́ть на гото́вом па́мятнике то́лько три сло́ва «у́мер в ... году́».",
+      "answer_zh": "将来安葬他的人，只需在现成的墓碑上写下“逝于……年”几个字就行了。",
+      "grammar_note": "第 2 课主课文重点句 · 关注：带前缀运动动词搭配与语义辨析，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_15.mp3"
+    },
+    {
+      "id": "u02_rz_10",
+      "unit": 2,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 28,
+      "title": "课文俄译汉 10（主课文高频考点句）",
+      "prompt_text": "Иногда́ он смотре́л на себя́ со стороны́ и тогда́ ду́мал про себя́, как, должно́ быть, смешно́ он вы́глядит.",
+      "answer_ru_stressed": "Иногда́ он смотре́л на себя́ со стороны́ и тогда́ ду́мал про себя́, как, должно́ быть, смешно́ он вы́глядит.",
+      "answer_zh": "有时他会从旁观者的角度审视自己，那时他心里想，自己看起来一定很可笑。",
+      "grammar_note": "第 2 课主课文重点句 · 关注：带前缀运动动词搭配与语义辨析，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_02.mp3"
+    },
+    {
+      "id": "u02_rz_11",
+      "unit": 2,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 28,
+      "title": "课文俄译汉 11（主课文高频考点句）",
+      "prompt_text": "Обыкнове́нную библиографи́ческую спра́вку мо́жно получи́ть в институ́тах и университе́тах. К нему́ приходи́ли с тру́дными про́сьбами.",
+      "answer_ru_stressed": "Обыкнове́нную библиографи́ческую спра́вку мо́жно получи́ть в институ́тах и университе́тах. К нему́ приходи́ли с тру́дными про́сьбами.",
+      "answer_zh": "普通的书目查询在学院和大学里就能办到。人们都是带着棘手的请求来找他的。",
+      "grammar_note": "第 2 课主课文重点句 · 关注：带前缀运动动词搭配与语义辨析，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_07.mp3"
+    },
+    {
+      "id": "u02_rz_12",
+      "unit": 2,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 29,
+      "title": "课文俄译汉 12（主课文高频考点句）",
+      "prompt_text": "«Со́тни учёных Москвы́ по́льзовались его́ тала́нтом, зна́ниями, трудолю́бием. К сожале́нию, мне не удало́сь сказа́ть э́то ему́ самому́...»",
+      "answer_ru_stressed": "«Со́тни учёных Москвы́ по́льзовались его́ тала́нтом, зна́ниями, трудолю́бием. К сожале́нию, мне не удало́сь сказа́ть э́то ему́ самому́...»",
+      "answer_zh": "“莫斯科数以百计的学者都曾受益于他的才华、学识和勤勉。遗憾的是，我没能亲口对他说出这些话……”",
+      "grammar_note": "第 2 课主课文重点句 · 关注：带前缀运动动词搭配与语义辨析，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u02_t1_20.mp3"
     },
     {
       "id": "u02_tr_lex15_01",

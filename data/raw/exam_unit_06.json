@@ -2,9 +2,1440 @@
   "unit_number": 6,
   "drills": [
     {
+      "id": "u06_pt_001",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 1（对话 · 课件第38页）",
+      "prompt_text": "问题在于……",
+      "answer_ru_stressed": "де́ло в том, что...",
+      "answer_zh": "问题在于……",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u06_tem_bolee_phrase"
+      ],
+      "audio_path": "audio/phrases/u06_ap_001.mp3"
+    },
+    {
+      "id": "u06_pt_002",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 2（对话 · 课件第38页）",
+      "prompt_text": "博士在读",
+      "answer_ru_stressed": "(учи́ться) в аспиранту́ре",
+      "answer_zh": "博士在读",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u06_aspirantura_noun"
+      ],
+      "audio_path": "audio/phrases/u06_ap_002.mp3"
+    },
+    {
+      "id": "u06_pt_003",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 3（对话 · 课件第38页）",
+      "prompt_text": "我需要安静。",
+      "answer_ru_stressed": "Мне нужна́ тишина́.",
+      "answer_zh": "我需要安静。",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u06_tishina_noun"
+      ],
+      "audio_path": "audio/phrases/u06_ap_003.mp3"
+    },
+    {
+      "id": "u06_pt_004",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 4（对话 · 课件第38页）",
+      "prompt_text": "距离……不远",
+      "answer_ru_stressed": "совсе́м недалеко́ от кого́-чего́",
+      "answer_zh": "距离……不远",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u06_chemodan_noun"
+      ],
+      "audio_path": "audio/phrases/u06_ap_004.mp3"
+    },
+    {
+      "id": "u06_pt_005",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 5（对话 · 课件第38页）",
+      "prompt_text": "尤其，况且， 何况",
+      "answer_ru_stressed": "тем бо́лее",
+      "answer_zh": "尤其，况且， 何况",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u06_tem_bolee_phrase"
+      ],
+      "audio_path": "audio/phrases/u06_ap_005.mp3"
+    },
+    {
+      "id": "u06_pt_006",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 6（对话 · 课件第38页）",
+      "prompt_text": "祝贺乔迁之喜!",
+      "answer_ru_stressed": "С новосе́льем!",
+      "answer_zh": "祝贺乔迁之喜!",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u06_novosele_noun"
+      ],
+      "audio_path": "audio/phrases/u06_ap_006.mp3"
+    },
+    {
+      "id": "u06_pt_007",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 7（对话 · 课件第38页）",
+      "prompt_text": "预订标准间",
+      "answer_ru_stressed": "заброни́ровать станда́ртный но́мер",
+      "answer_zh": "预订标准间",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u06_zabronirovat_verb"
+      ],
+      "audio_path": "audio/phrases/u06_ap_007.mp3"
+    },
+    {
+      "id": "u06_pt_008",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 8（对话 · 课件第38页）",
+      "prompt_text": "现金支付或刷卡支付",
+      "answer_ru_stressed": "плати́ть нали́чными и́ли ка́ртой",
+      "answer_zh": "现金支付或刷卡支付",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u06_nalichnye_noun"
+      ],
+      "audio_path": "audio/phrases/u06_ap_008.mp3"
+    },
+    {
+      "id": "u06_pt_009",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 9（对话 · 课件第38页）",
+      "prompt_text": "包含在……之中",
+      "answer_ru_stressed": "входи́ть во что",
+      "answer_zh": "包含在……之中",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（对话核心短语）。",
+      "linked_word_ids": [
+        "u06_vkhodit_verb"
+      ],
+      "audio_path": "audio/phrases/u06_ap_009.mp3"
+    },
+    {
+      "id": "u06_pt_010",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 10（课文 · 课件第76页）",
+      "prompt_text": "硕士在读",
+      "answer_ru_stressed": "учи́ться в магистрату́ре",
+      "answer_zh": "硕士在读",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_magistratura_noun"
+      ],
+      "audio_path": "audio/phrases/u06_ap_010.mp3"
+    },
+    {
+      "id": "u06_pt_011",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 11（课文 · 课件第76页）",
+      "prompt_text": "任何时候也(不)，永远(不)",
+      "answer_ru_stressed": "никогда́ не",
+      "answer_zh": "任何时候也(不)，永远(不)",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_syomnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u06_ap_011.mp3"
+    },
+    {
+      "id": "u06_pt_012",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 12（课文 · 课件第76页）",
+      "prompt_text": "不管喜不喜欢，不管愿不愿意",
+      "answer_ru_stressed": "хо́чешь не хо́чешь",
+      "answer_zh": "不管喜不喜欢，不管愿不愿意",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_odnushka_noun"
+      ],
+      "audio_path": "audio/phrases/u06_ap_012.mp3"
+    },
+    {
+      "id": "u06_pt_013",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 13（课文 · 课件第76页）",
+      "prompt_text": "与……进行对比，比较",
+      "answer_ru_stressed": "по сравне́нию с кем-чем",
+      "answer_zh": "与……进行对比，比较",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_sravnenie_noun"
+      ],
+      "audio_path": "audio/phrases/u06_ap_013.mp3"
+    },
+    {
+      "id": "u06_pt_014",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 14（课文 · 课件第76页）",
+      "prompt_text": "考入大学",
+      "answer_ru_stressed": "поступле́ние в университе́т",
+      "answer_zh": "考入大学",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_postuplenie_noun"
+      ],
+      "audio_path": "audio/phrases/u06_ap_014.mp3"
+    },
+    {
+      "id": "u06_pt_015",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 15（课文 · 课件第76页）",
+      "prompt_text": "提交关于……的申请",
+      "answer_ru_stressed": "пода́ча заявле́ния",
+      "answer_zh": "提交关于……的申请",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_podacha_noun"
+      ],
+      "audio_path": "audio/phrases/u06_ap_015.mp3"
+    },
+    {
+      "id": "u06_pt_016",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 16（课文 · 课件第76页）",
+      "prompt_text": "官网",
+      "answer_ru_stressed": "официа́льный са́йт",
+      "answer_zh": "官网",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_sait_noun"
+      ],
+      "audio_path": "audio/phrases/u06_ap_016.mp3"
+    },
+    {
+      "id": "u06_pt_017",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 17（课文 · 课件第76页）",
+      "prompt_text": "对……的初步印象",
+      "answer_ru_stressed": "пе́рвое представле́ние о ком-чём",
+      "answer_zh": "对……的初步印象",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_pokidat_verb"
+      ],
+      "audio_path": "audio/phrases/u06_ap_017.mp3"
+    },
+    {
+      "id": "u06_pt_018",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 18（课文 · 课件第76页）",
+      "prompt_text": "熟悉，得知，了解",
+      "answer_ru_stressed": "ознако́миться с чем",
+      "answer_zh": "熟悉，得知，了解",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_oznakomitsya_verb"
+      ],
+      "audio_path": "audio/phrases/u06_ap_018.mp3"
+    },
+    {
+      "id": "u06_pt_019",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 19（课文 · 课件第77页）",
+      "prompt_text": "招收来自各国的学生",
+      "answer_ru_stressed": "принима́ть студе́нтов из ра́зных стран",
+      "answer_zh": "招收来自各国的学生",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_pokinut_verb"
+      ],
+      "audio_path": "audio/phrases/u06_ap_019.mp3"
+    },
+    {
+      "id": "u06_pt_020",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 20（课文 · 课件第77页）",
+      "prompt_text": "既……又……",
+      "answer_ru_stressed": "как..., так и...",
+      "answer_zh": "既……又……",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_doiti_verb"
+      ],
+      "audio_path": "audio/phrases/u06_ap_020.mp3"
+    },
+    {
+      "id": "u06_pt_021",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 21（课文 · 课件第77页）",
+      "prompt_text": "文化交流",
+      "answer_ru_stressed": "культу́рный обме́н",
+      "answer_zh": "文化交流",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_obmen_noun"
+      ],
+      "audio_path": "audio/phrases/u06_ap_021.mp3"
+    },
+    {
+      "id": "u06_pt_022",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 22（课文 · 课件第77页）",
+      "prompt_text": "电炉",
+      "answer_ru_stressed": "электри́ческие пли́тки",
+      "answer_zh": "电炉",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_elektricheskii_adj"
+      ],
+      "audio_path": "audio/phrases/u06_ap_022.mp3"
+    },
+    {
+      "id": "u06_pt_023",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 23（课文 · 课件第77页）",
+      "prompt_text": "微波炉",
+      "answer_ru_stressed": "микрово́лновая пе́чь",
+      "answer_zh": "微波炉",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_mikrovolnovaya_pech_phrase"
+      ],
+      "audio_path": "audio/phrases/u06_ap_023.mp3"
+    },
+    {
+      "id": "u06_pt_024",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 24（课文 · 课件第77页）",
+      "prompt_text": "烹饪民族菜肴",
+      "answer_ru_stressed": "приготовле́ние национа́льных блю́д",
+      "answer_zh": "烹饪民族菜肴",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_prigotovlenie_noun"
+      ],
+      "audio_path": "audio/phrases/u06_ap_024.mp3"
+    },
+    {
+      "id": "u06_pt_025",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 25（课文 · 课件第77页）",
+      "prompt_text": "大学校园，大学城",
+      "answer_ru_stressed": "студе́нческие ка́мпусы",
+      "answer_zh": "大学校园，大学城",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_kampus_noun"
+      ],
+      "audio_path": "audio/phrases/u06_ap_025.mp3"
+    },
+    {
+      "id": "u06_pt_026",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 26（课文 · 课件第77页）",
+      "prompt_text": "距离……步行可达",
+      "answer_ru_stressed": "в шагово́й досту́пности от",
+      "answer_zh": "距离……步行可达",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_shagovyi_adj"
+      ],
+      "audio_path": "audio/phrases/u06_ap_026.mp3"
+    },
+    {
+      "id": "u06_pt_027",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 27（课文 · 课件第77页）",
+      "prompt_text": "在……旁边",
+      "answer_ru_stressed": "ря́дом с кем-чем",
+      "answer_zh": "在……旁边",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_dokhodit_verb"
+      ],
+      "audio_path": "audio/phrases/u06_ap_027.mp3"
+    },
+    {
+      "id": "u06_pt_028",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 28（课文 · 课件第78页）",
+      "prompt_text": "是",
+      "answer_ru_stressed": "представля́ть собо́й",
+      "answer_zh": "是",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_udobstvo_noun"
+      ],
+      "audio_path": "audio/phrases/u06_ap_028.mp3"
+    },
+    {
+      "id": "u06_pt_029",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 29（课文 · 课件第78页）",
+      "prompt_text": "特别关注，注重",
+      "answer_ru_stressed": "большо́е внима́ние уделя́ется чему́",
+      "answer_zh": "特别关注，注重",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_udelyatsya_verb"
+      ],
+      "audio_path": "audio/phrases/u06_ap_029.mp3"
+    },
+    {
+      "id": "u06_pt_030",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 30（课文 · 课件第78页）",
+      "prompt_text": "视频监控系统",
+      "answer_ru_stressed": "систе́ма видеонаблюде́ния",
+      "answer_zh": "视频监控系统",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_videonablyudenie_noun"
+      ],
+      "audio_path": "audio/phrases/u06_ap_030.mp3"
+    },
+    {
+      "id": "u06_pt_031",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 31（课文 · 课件第78页）",
+      "prompt_text": "凭通行证/",
+      "answer_ru_stressed": "входи́ть в зда́ние по пропуска́м/",
+      "answer_zh": "凭通行证/",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_propusk_noun"
+      ],
+      "audio_path": "audio/phrases/u06_ap_031.mp3"
+    },
+    {
+      "id": "u06_pt_032",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 32（课文 · 课件第78页）",
+      "prompt_text": "指纹进入大楼",
+      "answer_ru_stressed": "отпеча́ткам па́льцев",
+      "answer_zh": "指纹进入大楼",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_otpechatki_paltsev_phrase"
+      ],
+      "audio_path": "audio/phrases/u06_ap_032.mp3"
+    },
+    {
+      "id": "u06_pt_033",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 33（课文 · 课件第78页）",
+      "prompt_text": "消防系统",
+      "answer_ru_stressed": "систе́ма противопожа́рной безопа́сности",
+      "answer_zh": "消防系统",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_protivopozharnyi_adj"
+      ],
+      "audio_path": "audio/phrases/u06_ap_033.mp3"
+    },
+    {
+      "id": "u06_pt_034",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 34（课文 · 课件第78页）",
+      "prompt_text": "总之",
+      "answer_ru_stressed": "одни́м сло́вом",
+      "answer_zh": "总之",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_agentstvo_noun"
+      ],
+      "audio_path": "audio/phrases/u06_ap_034.mp3"
+    },
+    {
+      "id": "u06_pt_035",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 35（课文 · 课件第78页）",
+      "prompt_text": "尽一切可能",
+      "answer_ru_stressed": "стара́ться сде́лать всё, что́бы",
+      "answer_zh": "尽一切可能",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_dvushka_noun"
+      ],
+      "audio_path": "audio/phrases/u06_ap_035.mp3"
+    },
+    {
+      "id": "u06_pt_036",
+      "unit": 6,
+      "drill_type": "phrase_translation",
+      "section": "lexics",
+      "page_num": null,
+      "title": "积极短语翻译 36（课文 · 课件第78页）",
+      "prompt_text": "被视为，被看作",
+      "answer_ru_stressed": "рассма́триваться как",
+      "answer_zh": "被视为，被看作",
+      "grammar_note": "出自第 6 课精读课件 Акти́вные слова́ и выраже́ния（课文核心短语）。",
+      "linked_word_ids": [
+        "u06_rassmatrivatsya_verb"
+      ],
+      "audio_path": "audio/phrases/u06_ap_036.mp3"
+    },
+    {
+      "id": "u06_sb_lex9_01",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 123,
+      "title": "句型填空（住宿生活短文）9.1",
+      "prompt_text": "Ли́чно я счита́ю ___ (прожива́ние в студе́нческом общежи́тии) ___ (одна́ из са́мых ва́жных часте́й) мое́й студе́нческой жи́зни.",
+      "answer_ru_stressed": "Ли́чно я счита́ю прожива́ние в студе́нческом общежи́тии одно́й из са́мых ва́жных часте́й мое́й студе́нческой жи́зни.",
+      "answer_zh": "就我个人而言，我认为住在大学生宿舍是我大学生活中最重要的部分之一。",
+      "grammar_note": "счита́ть что（第四格：прожива́ние）кем-чем（第五格：одно́й из са́мых ва́жных часте́й）。",
+      "linked_word_ids": [
+        "u06_prozhivanie_noun",
+        "u06_obshchezhitie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_lex9_02",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 123,
+      "title": "句型填空（住宿生活短文）9.2",
+      "prompt_text": "Во-пе́рвых, жизнь в общежи́тии вы́вела меня́ ___ (зо́на комфо́рта): ___ (я) пришло́сь научи́ться дели́ть простра́нство ___ (други́е).",
+      "answer_ru_stressed": "Во-пе́рвых, жизнь в общежи́тии вы́вела меня́ из зо́ны комфо́рта: мне пришло́сь научи́ться дели́ть простра́нство с други́ми.",
+      "answer_zh": "首先，宿舍生活把我带出了舒适区：我不得不学会与他人共享空间。",
+      "grammar_note": "вы́вести кого́ из чего́（第二格：из зо́ны комфо́рта）；прийти́сь кому́（第三格：мне）；дели́ть что с кем（第五格：с други́ми）。",
+      "linked_word_ids": [
+        "u06_priitis_verb",
+        "u06_obshchezhitie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_lex9_03",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 123,
+      "title": "句型填空（住宿生活短文）9.3",
+      "prompt_text": "При э́том лю́ди не всегда́ бы́ли идеа́льными, и э́то позво́лило ___ (я) поня́ть, что я и сам во мно́гом не идеа́лен и ну́жно учи́ться находи́ть компроми́ссы.",
+      "answer_ru_stressed": "При э́том лю́ди не всегда́ бы́ли идеа́льными, и э́то позво́лило мне поня́ть, что я и сам во мно́гом не идеа́лен и ну́жно учи́ться находи́ть компроми́ссы.",
+      "answer_zh": "而且大家并不总是完美的，这让我明白我自己也并非十全十美，需要学会寻找妥协折中。",
+      "grammar_note": "позво́лить кому́（第三格：мне）сде́лать что。",
+      "linked_word_ids": [
+        "u06_kompromiss_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_lex9_04",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 123,
+      "title": "句型填空（住宿生活短文）9.4",
+      "prompt_text": "Во-вторы́х, я познако́мился с людьми́, ___ (кото́рые) обща́юсь и до сих пор.",
+      "answer_ru_stressed": "Во-вторы́х, я познако́мился с людьми́, с кото́рыми обща́юсь и до сих пор.",
+      "answer_zh": "其次，我结识了一批至今仍在交往的朋友。",
+      "grammar_note": "обща́ться с кем（第五格），故关系代词前须加前置词 с：с кото́рыми。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_lex9_05",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 123,
+      "title": "句型填空（住宿生活短文）9.5",
+      "prompt_text": "Ва́жно отме́тить, что э́ти лю́ди куда́ интере́снее, чем я ду́мал ___ (они́).",
+      "answer_ru_stressed": "Ва́жно отме́тить, что э́ти лю́ди куда́ интере́снее, чем я ду́мал о них.",
+      "answer_zh": "值得一提的是，这些人比我以前以为的要有趣得多。",
+      "grammar_note": "ду́мать о ком-чём（第六格，人称代词 они́ 在前置词后加 н-：о них）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_lex9_06",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 123,
+      "title": "句型填空（住宿生活短文）9.6",
+      "prompt_text": "В общежи́тии жи́ли лю́ди из ра́зных семе́й, и они́ прие́хали из ра́зных городо́в – э́то ча́сто приводи́ло ___ (непонима́ние).",
+      "answer_ru_stressed": "В общежи́тии жи́ли лю́ди из ра́зных семе́й, и они́ прие́хали из ра́зных городо́в – э́то ча́сто приводи́ло к непонима́нию.",
+      "answer_zh": "宿舍里住着来自不同家庭、不同城市的人——这经常导致彼此不理解。",
+      "grammar_note": "приводи́ть к чему́（第三格：к непонима́нию，导致/引起某种结果）。",
+      "linked_word_ids": [
+        "u06_obshchezhitie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_lex9_07",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 123,
+      "title": "句型填空（住宿生活短文）9.7",
+      "prompt_text": "Мы, наприме́р, ча́сто устра́ивали ___ (вечера́). Э́ти незабыва́емые весёлые моме́нты бу́дут всегда́ напомина́ть мне ___ (мо́лодость).",
+      "answer_ru_stressed": "Мы, наприме́р, ча́сто устра́ивали вечера́. Э́ти незабыва́емые весёлые моме́нты бу́дут всегда́ напомина́ть мне о мо́лодости.",
+      "answer_zh": "比如，我们经常举办联欢晚会。这些难忘的欢乐时刻将永远让我想起青春岁月。",
+      "grammar_note": "устра́ивать что（第四格：вечера́）；напомина́ть кому́ о чём（第六格：о мо́лодости）。",
+      "linked_word_ids": [
+        "u06_ustraivat_verb"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_lex9_08",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "lexics",
+      "page_num": 123,
+      "title": "句型填空（住宿生活短文）9.8",
+      "prompt_text": "В-четвёртых, благодаря́ общежи́тию, я сэконо́мил ___ (де́ньги роди́телей), у кото́рых я не сиде́л все 4 го́да ___ (ше́я) в пла́не опла́ты жилья́.",
+      "answer_ru_stressed": "В-четвёртых, благодаря́ общежи́тию, я сэконо́мил де́ньги роди́телей, у кото́рых я не сиде́л все 4 го́да на ше́е в пла́не опла́ты жилья́.",
+      "answer_zh": "第四，多亏了住校，我省下了父母的钱，在住房开销方面这四年我没有啃老。",
+      "grammar_note": "сэконо́мить что（第四格：де́ньги роди́телей）；熟语 сиде́ть у кого́ на ше́е（第六格，依赖某人生活/啃老）。",
+      "linked_word_ids": [
+        "u06_zhilyo_noun",
+        "u06_obshchezhitie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr01_01",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 127,
+      "title": "动词将来时体填空 1.1",
+      "prompt_text": "Е́сли ты ___ (звони́ть – позвони́ть) ей, скажи́, что я не могу́ к ней зайти́.",
+      "answer_ru_stressed": "Е́сли ты позвони́шь ей, скажи́, что я не могу́ к ней зайти́.",
+      "answer_zh": "如果你给她打电话的话，告诉她我不能去她那儿了。",
+      "grammar_note": "表示将来一次性具体行为（“要是你打电话给她的那次”），用完成体将来时 позвони́шь。",
+      "linked_word_ids": [
+        "u06_esli_conj"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr01_02",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 127,
+      "title": "动词将来时体填空 1.2",
+      "prompt_text": "На тако́й вопро́с ка́ждый ребёнок тебе́ ___ (отвеча́ть – отве́тить).",
+      "answer_ru_stressed": "На тако́й вопро́с ка́ждый ребёнок тебе́ отве́тит.",
+      "answer_zh": "这样的问题每个孩子都能回答你。",
+      "grammar_note": "完成体将来时 отве́тит 在此含有“能够做到、必然实现”的意义。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr01_03",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 127,
+      "title": "动词将来时体填空 1.3",
+      "prompt_text": "Вы ___ (де́лать – сде́лать) Ната́ше пода́рок на день рожде́ния?",
+      "answer_ru_stressed": "Вы бу́дете де́лать Ната́ше пода́рок на день рожде́ния?",
+      "answer_zh": "你们打算给娜塔莎准备生日礼物吗？",
+      "grammar_note": "询问将来的意愿、打算（“打算/准备做吗？”），用未完成体将来时 бу́дете де́лать。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr01_04",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 127,
+      "title": "动词将来时体填空 1.4",
+      "prompt_text": "Я ___ (говори́ть – сказа́ть) ему́ о на́шем реше́нии по́зже.",
+      "answer_ru_stressed": "Я скажу́ ему́ о на́шем реше́нии по́зже.",
+      "answer_zh": "我们的决定我过会儿再告诉他。",
+      "grammar_note": "表示将来一次具体的告知结果，用完成体将来时 скажу́。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr01_05",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 127,
+      "title": "动词将来时体填空 1.5",
+      "prompt_text": "Е́сли у тебя́ нет уче́бника, я тебе́ ___ (дава́ть – дать) свой.",
+      "answer_ru_stressed": "Е́сли у тебя́ нет уче́бника, я тебе́ дам свой.",
+      "answer_zh": "如果你没有课本，我就把我的借给你。",
+      "grammar_note": "表示将来具体给出某物的结果，用完成体将来时 дам。",
+      "linked_word_ids": [
+        "u06_esli_conj"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr01_06",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 128,
+      "title": "动词将来时体填空 1.6",
+      "prompt_text": "Я уве́рен, что он не ___ (возвраща́ться – верну́ться) до ве́чера.",
+      "answer_ru_stressed": "Я уве́рен, что он не вернётся до ве́чера.",
+      "answer_zh": "我敢肯定他傍晚之前回不来。",
+      "grammar_note": "完成体将来时与 не 连用，表示不可能或不实现某种结果（не вернётся 不会回来/回不来）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr02_01",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 128,
+      "title": "动词将来时体辨析填空 2.1",
+      "prompt_text": "По́сле заня́тий я ___ ко́мнату. Когда́ я ___ ко́мнату, я пойду́ в магази́н за проду́ктами. (убира́ть – убра́ть)",
+      "answer_ru_stressed": "По́сле заня́тий я бу́ду убира́ть ко́мнату. Когда́ я уберу́ ко́мнату, я пойду́ в магази́н за проду́ктами.",
+      "answer_zh": "下课后我要打扫房间。等我打扫完房间，我就去商店买食品。",
+      "grammar_note": "第一句表将来打算进行的动作过程（бу́ду убира́ть，未完成体）；第二句表前一个动作完成取得结果后再进行下一个动作（уберу́，完成体）。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr02_02",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 128,
+      "title": "动词将来时体辨析填空 2.2(1)",
+      "prompt_text": "Сего́дня мы не ___ текст, потому́ что бу́дем гото́виться к контро́льной рабо́те. (переводи́ть – перевести́)",
+      "answer_ru_stressed": "Сего́дня мы не бу́дем переводи́ть текст, потому́ что бу́дем гото́виться к контро́льной рабо́те.",
+      "answer_zh": "今天我们不翻译课文了，因为要准备测验。",
+      "grammar_note": "не + 未完成体将来时（не бу́дем переводи́ть）表示“不打算/决定不做某行为”。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr02_03",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 128,
+      "title": "动词将来时体辨析填空 2.2(2)",
+      "prompt_text": "Я не ___ э́ту статью́ за день, в ней сли́шком мно́го но́вых слов. (переводи́ть – перевести́)",
+      "answer_ru_stressed": "Я не переведу́ э́ту статью́ за день, в ней сли́шком мно́го но́вых слов.",
+      "answer_zh": "我一天之内翻译不完这篇文章，里面生词太多了。",
+      "grammar_note": "не + 完成体将来时（не переведу́）表示“做不了、无法在期限内完成”。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr02_04",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 128,
+      "title": "动词将来时体辨析填空 2.3(1)",
+      "prompt_text": "Она́ не ___ на хими́ческий факульте́т, потому́ что пло́хо зна́ет хи́мию. (поступа́ть – поступи́ть)",
+      "answer_ru_stressed": "Она́ не посту́пит на хими́ческий факульте́т, потому́ что пло́хо зна́ет хи́мию.",
+      "answer_zh": "她考不上化学系，因为她化学学得不好。",
+      "grammar_note": "не + 完成体将来时（не посту́пит）表示“无法考上/实现不了入学结果”。",
+      "linked_word_ids": [
+        "u06_postuplenie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr02_05",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 128,
+      "title": "动词将来时体辨析填空 2.3(2)",
+      "prompt_text": "Она́ не ___ на хими́ческий факульте́т, потому́ что не лю́бит э́тот предме́т. (поступа́ть – поступи́ть)",
+      "answer_ru_stressed": "Она́ не бу́дет поступа́ть на хими́ческий факульте́т, потому́ что не лю́бит э́тот предме́т.",
+      "answer_zh": "她不打算报考化学系，因为她不喜欢这门学科。",
+      "grammar_note": "не + 未完成体将来时（не бу́дет поступа́ть）表示主观意愿上“不打算报考”。",
+      "linked_word_ids": [
+        "u06_postuplenie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr02_06",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 128,
+      "title": "动词将来时体辨析填空 2.4(1)",
+      "prompt_text": "В пя́тницу я ___ госте́й и не смогу́ с ва́ми встре́титься. (принима́ть – приня́ть)",
+      "answer_ru_stressed": "В пя́тницу я бу́ду принима́ть госте́й и не смогу́ с ва́ми встре́титься.",
+      "answer_zh": "星期五我要接待客人，所以没法跟你们见面。",
+      "grammar_note": "表示将来某一时间段内的安排或持续活动，用未完成体将来时 бу́ду принима́ть。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr02_07",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 128,
+      "title": "动词将来时体辨析填空 2.4(2)",
+      "prompt_text": "Наде́юсь, они́ ___ на́ши усло́вия. (принима́ть – приня́ть)",
+      "answer_ru_stressed": "Наде́юсь, они́ при́мут на́ши усло́вия.",
+      "answer_zh": "我希望他们会接受我们的条件。",
+      "grammar_note": "期望达到的具体结果（接受条件），用完成体将来时 при́мут。",
+      "linked_word_ids": [
+        "u06_uslovie_noun"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr02_08",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 128,
+      "title": "动词将来时体辨析填空 2.5(1)",
+      "prompt_text": "– Переда́й ей приве́т. – Обяза́тельно ___. (передава́ть – переда́ть)",
+      "answer_ru_stressed": "– Переда́й ей приве́т. – Обяза́тельно переда́м.",
+      "answer_zh": "——替我向她问好。 ——一定转达。",
+      "grammar_note": "表示一定完成一次性转达行为，用完成体将来时 переда́м。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr02_09",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 128,
+      "title": "动词将来时体辨析填空 2.5(2)",
+      "prompt_text": "В э́то вре́мя по телеви́зору ___ но́вости. (передава́ть – переда́ть)",
+      "answer_ru_stressed": "В э́то вре́мя по телеви́зору бу́дут передава́ть но́вости.",
+      "answer_zh": "这个时候电视里正在播报新闻。",
+      "grammar_note": "表示将来某个时间点正在进行的持续行为，用未完成体将来时 бу́дут передава́ть。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr02_10",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 128,
+      "title": "动词将来时体辨析填空 2.6(1)",
+      "prompt_text": "Не волну́йся, я ___ ему́ из аэропо́рта. (звони́ть – позвони́ть)",
+      "answer_ru_stressed": "Не волну́йся, я позвоню́ ему́ из аэропо́рта.",
+      "answer_zh": "别担心，我从机场给他打个电话。",
+      "grammar_note": "将要发生的一次性动作，用完成体将来时 позвоню́。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr02_11",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 128,
+      "title": "动词将来时体辨析填空 2.6(2)",
+      "prompt_text": "Не волну́йся, я ___ ему́ че́рез ка́ждые де́сять мину́т. (звони́ть – позвони́ть)",
+      "answer_ru_stressed": "Не волну́йся, я бу́ду звони́ть ему́ че́рез ка́ждые де́сять мину́т.",
+      "answer_zh": "别担心，我每隔十分钟就给他打一次电话。",
+      "grammar_note": "有 че́рез ка́ждые де́сять мину́т（每隔十分钟）表将来反复进行的动作，须用未完成体将来时 бу́ду звони́ть。",
+      "linked_word_ids": [],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr06_01",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 130,
+      "title": "假定式应答造句 6.1",
+      "prompt_text": "– Хо́чешь поигра́ть в компью́терные и́гры? – ___ (用假定式委婉婉拒)",
+      "answer_ru_stressed": "– Хо́чешь поигра́ть в компью́терные и́гры? – Я бы с удово́льствием поигра́л, но мне ну́жно гото́виться к экза́мену.",
+      "answer_zh": "——想玩电脑游戏吗？ ——我很想玩，但我要准备考试。",
+      "grammar_note": "用 Я бы (с удово́льствием) + 过去时..., но ... 表达礼貌而委婉的拒绝。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr06_02",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 130,
+      "title": "假定式应答造句 6.2",
+      "prompt_text": "– Пойдём в столо́вую. Уже́ вре́мя обе́дать. – ___ (用假定式应答)",
+      "answer_ru_stressed": "– Пойдём в столо́вую. Уже́ вре́мя обе́дать. – Я бы пошёл с тобо́й, но у меня́ ещё есть дела́.",
+      "answer_zh": "——去食堂吧，到吃午饭的时间了。 ——我本想跟你去的，但我还有事没办完。",
+      "grammar_note": "假定式 Я бы пошёл, но ... 表示客观原因导致无法实现意愿。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr06_03",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 130,
+      "title": "假定式应答造句 6.3",
+      "prompt_text": "– Ещё ра́но. Посиди́ немно́жко. – ___ (用假定式应答)",
+      "answer_ru_stressed": "– Ещё ра́но. Посиди́ немно́жко. – Я бы ещё посиде́л, но мне уже́ пора́ идти́.",
+      "answer_zh": "——还早呢，再坐一会儿吧。 ——我还想再坐会儿呢，不过我该走了。",
+      "grammar_note": "动词 посиде́л 须与 бы 连用，体现假定式的礼貌留恋语气。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr06_04",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 130,
+      "title": "假定式应答造句 6.4",
+      "prompt_text": "– Отдохни́ немно́го, ты ведь уста́л. – ___ (用假定式应答)",
+      "answer_ru_stressed": "– Отдохни́ немно́го, ты ведь уста́л. – Я бы отдохну́л, но мне на́до доде́лать рабо́ту.",
+      "answer_zh": "——休息一会儿吧，你毕竟累了。 ——我也想歇会儿，但得把工作做完。",
+      "grammar_note": "注意 отдохну́ть 的阳性过去时形式为 отдохну́л。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr06_05",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 130,
+      "title": "假定式应答造句 6.5",
+      "prompt_text": "– Вы не хоти́те пое́хать с на́ми в Харби́н? – ___ (用假定式应答)",
+      "answer_ru_stressed": "– Вы не хоти́те пое́хать с на́ми в Харби́н? – Я бы с ра́достью пое́хал, но у меня́ нет свобо́дного вре́мени.",
+      "answer_zh": "——您不想和我们一起去哈尔滨吗？ ——我非常乐意去，但我没有空闲时间。",
+      "grammar_note": "Я бы с ра́достью пое́хал, но ... 是高频交际婉拒句型。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr06_06",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 130,
+      "title": "假定式应答造句 6.6",
+      "prompt_text": "– Мы сейча́с е́дем за го́род. Дава́й и ты с на́ми. – ___ (用假定式应答)",
+      "answer_ru_stressed": "– Мы сейча́с е́дем за го́род. Дава́й и ты с на́ми. – Я бы пое́хал с ва́ми, но за́втра контро́льная рабо́та.",
+      "answer_zh": "——我们现在要去郊外。你也跟我们一起去吧。 ——我想跟你们去，但明天有测验。",
+      "grammar_note": "за го́род（去郊外，习惯重音常落于前置词 за́ 上）。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr07_01",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 130,
+      "title": "假定式反应造句 7.1",
+      "prompt_text": "– У нас в до́ме есть лифт, но я не по́льзуюсь им. – ___ (用假定式表示如果换作自己会怎样)",
+      "answer_ru_stressed": "– У нас в до́ме есть лифт, но я не по́льзуюсь им. – А я бы по́льзовался обяза́тельно.",
+      "answer_zh": "——我们楼里有电梯，但我不用它。 ——要是我肯定会用的。",
+      "grammar_note": "对比反应用 А я бы + 动词过去时 + обяза́тельно。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr07_02",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 130,
+      "title": "假定式反应造句 7.2",
+      "prompt_text": "– В воскресе́нье у нас был интере́сный фильм, но я не пошёл смотре́ть. – ___ (用假定式反应)",
+      "answer_ru_stressed": "– В воскресе́нье у нас был интере́сный фильм, но я не пошёл смотре́ть. – Я бы обяза́тельно пошёл смотре́ть.",
+      "answer_zh": "——周日我们放了一部有趣的电影，但我没去看。 ——要是我肯定去看了。",
+      "grammar_note": "假定式表达针对过去事实的不同选择设想。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr07_03",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 130,
+      "title": "假定式反应造句 7.3",
+      "prompt_text": "– Ря́дом с на́шим университе́том большо́й магази́н, но я ре́дко хожу́ туда́. – ___ (用假定式反应)",
+      "answer_ru_stressed": "– Ря́дом с на́шим университе́том большо́й магази́н, но я ре́дко хожу́ туда́. – А я бы ходи́л туда́ ча́сто.",
+      "answer_zh": "——我们大学旁边有家大商店，但我很少去那儿。 ——要是我会常去那儿的。",
+      "grammar_note": "表经常性设想行为用未完成体过去时 ходи́л + бы。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr07_04",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 130,
+      "title": "假定式反应造句 7.4",
+      "prompt_text": "– Я живу́ в Пеки́не уже́ полго́да, но ещё не́ был на Вели́кой Кита́йской стене́. – ___ (用假定式反应)",
+      "answer_ru_stressed": "– Я живу́ в Пеки́не уже́ полго́да, но ещё не́ был на Вели́кой Кита́йской стене́. – А я бы давно́ туда́ съе́здил.",
+      "answer_zh": "——我在北京已经住了半年了，但还没去过长城。 ——换作我早去那儿一趟了。",
+      "grammar_note": "注意 не́ был 中否定词重音移至 не。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr07_05",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 131,
+      "title": "假定式反应造句 7.5",
+      "prompt_text": "– В суббо́ту у нас была́ экску́рсия, но я не пое́хал. – ___ (用假定式反应)",
+      "answer_ru_stressed": "– В суббо́ту у нас была́ экску́рсия, но я не пое́хал. – А я бы обяза́тельно пое́хал.",
+      "answer_zh": "——星期六我们有游览活动，但我没去。 ——要是我肯定去了。",
+      "grammar_note": "я бы обяза́тельно пое́хал（换作我肯定去了）。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr07_06",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 131,
+      "title": "假定式反应造句 7.6",
+      "prompt_text": "– Вчера́ мы ви́дели э́тот слова́рь в магази́не, но не купи́ли. – ___ (用假定式反应)",
+      "answer_ru_stressed": "– Вчера́ мы ви́дели э́тот слова́рь в магази́не, но не купи́ли. – А я бы обяза́тельно купи́л его́.",
+      "answer_zh": "——昨天我们在商店看到了这本词典，但没买。 ——换作我肯定买下它了。",
+      "grammar_note": "主语若为女性可用 купи́ла，泛指或男性用 купи́л。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr09_01",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 131,
+      "title": "假定式表达愿望应答 9.1",
+      "prompt_text": "– За́втра у И́ры день рожде́ния. (поздра́вить) – Да, я зна́ю. ___",
+      "answer_ru_stressed": "– За́втра у И́ры день рожде́ния. – Да, я зна́ю. Я то́же хоте́л бы поздра́вить её.",
+      "answer_zh": "——明天是伊拉的生日。 ——是的，我知道。我也想去祝贺她。",
+      "grammar_note": "хоте́л бы + 不定式（поздра́вить кого́）礼貌表达内心愿望。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr09_02",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 131,
+      "title": "假定式表达愿望应答 9.2",
+      "prompt_text": "– Анто́н обеща́л принести́ мне не́сколько ру́сских ма́рок. (посмотре́ть) – Да, я зна́ю. ___",
+      "answer_ru_stressed": "– Анто́н обеща́л принести́ мне не́сколько ру́сских ма́рок. – Да, я зна́ю. Я то́же хоте́л бы посмотре́ть э́ти ма́рки.",
+      "answer_zh": "——安东答应给我带来几张俄罗斯邮票。 ——是的，我知道。我也想看看这些邮票。",
+      "grammar_note": "ма́рка 复数第二格为 ма́рок。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr09_03",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 131,
+      "title": "假定式表达愿望应答 9.3",
+      "prompt_text": "– Я слы́шал, что ско́ро к нам прие́дут арти́сты из Аме́рики. (послу́шать) – Да, я зна́ю. ___",
+      "answer_ru_stressed": "– Я слы́шал, что ско́ро к нам прие́дут арти́сты из Аме́рики. – Да, я зна́ю. Я то́же хоте́л бы послу́шать их выступле́ние.",
+      "answer_zh": "——我听说很快有美国艺术家来我们这儿。 ——是的，我知道。我也想听听他们的演出。",
+      "grammar_note": "хоте́л бы послу́шать кого́/что（第四格）。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr09_04",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 131,
+      "title": "假定式表达愿望应答 9.4",
+      "prompt_text": "– Мне говори́ли, что старшеку́рсники ле́том пое́дут рабо́тать в Росси́ю. (пое́хать) – Да, я зна́ю. ___",
+      "answer_ru_stressed": "– Мне говори́ли, что старшеку́рсники ле́том пое́дут рабо́тать в Росси́ю. – Да, я зна́ю. Я то́же хоте́л бы пое́хать с ни́ми в Росси́ю.",
+      "answer_zh": "——别人跟我说，高年级学生夏天要去俄罗斯工作。 ——是的，我知道。我也想和他们一起去俄罗斯。",
+      "grammar_note": "с + они́ 须写作 с ни́ми。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr09_05",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 131,
+      "title": "假定式表达愿望应答 9.5",
+      "prompt_text": "– За́втра на факульте́те бу́дут обсужда́ть вопро́с о нау́чной рабо́те студе́нтов. (уча́ствовать) – Да, я зна́ю. ___",
+      "answer_ru_stressed": "– За́втра на факульте́те бу́дут обсужда́ть вопро́с о нау́чной рабо́те студе́нтов. – Да, я зна́ю. Я то́же хоте́л бы уча́ствовать в э́том обсужде́нии.",
+      "answer_zh": "——明天系里要讨论学生科研工作的问题。 ——是的，我知道。我也想参加这次讨论。",
+      "grammar_note": "уча́ствовать в чём（第六格：в э́том обсужде́нии）。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr09_06",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 131,
+      "title": "假定式表达愿望应答 9.6",
+      "prompt_text": "– Говоря́т, в тре́тьем но́мере журна́ла «Ру́сский язы́к» есть статья́ А́нны. (опубликова́ть) – Да, я зна́ю. ___",
+      "answer_ru_stressed": "– Говоря́т, в тре́тьем но́мере журна́ла «Ру́сский язы́к» есть статья́ А́нны. – Да, я зна́ю. Я то́же хоте́л бы опубликова́ть свою́ статью́ в э́том журна́ле.",
+      "answer_zh": "——听说《俄语》杂志第三期里有安娜的文章。 ——是的，我知道。我也想在这本杂志上发表自己的文章。",
+      "grammar_note": "опубликова́ть статью́ в журна́ле（第六格）。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr10_01",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 131,
+      "title": "假定式回答选择问句 10.1",
+      "prompt_text": "– Что вам дать, сок и́ли молоко́? (вы́пить) – ___",
+      "answer_ru_stressed": "– Что вам дать, сок и́ли молоко́? – Я бы вы́пил стака́н со́ка.",
+      "answer_zh": "——给您拿什么，果汁还是牛奶？ ——我想喝一杯果汁。",
+      "grammar_note": "Я бы вы́пил + 数量/容器 + 第二格（стака́н со́ка / молока́）。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr10_02",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 131,
+      "title": "假定式回答选择问句 10.2",
+      "prompt_text": "– Что вы бу́дете есть, ры́бу и́ли мя́со? (съесть) – ___",
+      "answer_ru_stressed": "– Что вы бу́дете есть, ры́бу и́ли мя́со? – Я бы съел кусо́к ры́бы.",
+      "answer_zh": "——您吃什么，鱼还是肉？ ——我想吃一块鱼。",
+      "grammar_note": "съесть 的阳性过去时为 съел（注意硬音符号 ъ）。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr10_03",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 131,
+      "title": "假定式回答选择问句 10.3",
+      "prompt_text": "– Что вы бу́дете де́лать в воскресе́нье, сиде́ть до́ма и́ли гуля́ть в па́рке? (гуля́ть) – ___",
+      "answer_ru_stressed": "– Что вы бу́дете де́лать в воскресе́нье, сиде́ть до́ма и́ли гуля́ть в па́рке? – Я бы погуля́л в па́рке.",
+      "answer_zh": "——您周日打算做什么，待在家里还是去公园散步？ ——我想去公园散散步。",
+      "grammar_note": "假定式表意愿时也可用 Я бы погуля́л / Я бы гуля́л。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr10_04",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 131,
+      "title": "假定式回答选择问句 10.4",
+      "prompt_text": "– Куда́ вы хоти́те пойти́, в кино́ и́ли в теа́тр? (посмотре́ть) – ___",
+      "answer_ru_stressed": "– Куда́ вы хоти́те пойти́, в кино́ и́ли в теа́тр? – Я бы посмотре́л но́вый фильм в кино́.",
+      "answer_zh": "——您想去哪儿，电影院还是剧院？ ——我想去电影院看一部新电影。",
+      "grammar_note": "посмотре́л бы / бы посмотре́л 均可。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr10_05",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 131,
+      "title": "假定式回答选择问句 10.5",
+      "prompt_text": "– Каки́е цветы́ вы хоти́те купи́ть, бе́лые и́ли кра́сные? (взять) – ___",
+      "answer_ru_stressed": "– Каки́е цветы́ вы хоти́те купи́ть, бе́лые и́ли кра́сные? – Я бы взял буке́т кра́сных цвето́в.",
+      "answer_zh": "——您想买什么颜色的花，白的还是红的？ ——我想拿一束红花。",
+      "grammar_note": "буке́т + 复数第二格（кра́сных цвето́в）。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr10_06",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 131,
+      "title": "假定式回答选择问句 10.6",
+      "prompt_text": "– Как лу́чше поздра́вить Ви́ктора, посла́ть ему́ откры́тку и́ли позвони́ть? (позвони́ть) – ___",
+      "answer_ru_stressed": "– Как лу́чше поздра́вить Ви́ктора, посла́ть ему́ откры́тку и́ли позвони́ть? – Я бы лу́чше позвони́л ему́.",
+      "answer_zh": "——怎么祝贺维克托更好，给他寄张明信片还是打电话？ ——我宁愿给他打个电话。",
+      "grammar_note": "Я бы лу́чше + 过去时（我宁愿/还是……更好）。",
+      "linked_word_ids": [
+        "u06_by_other"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr14_01",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 133,
+      "title": "条件从句续完句子 14.1",
+      "prompt_text": "续完句子：Е́сли ве́чером бу́дет дождь, ___",
+      "answer_ru_stressed": "Е́сли ве́чером бу́дет дождь, мы оста́немся до́ма.",
+      "answer_zh": "如果晚上下雨，我们就待在家里。",
+      "grammar_note": "现实条件从句（将来时），主句用陈述式将来时。",
+      "linked_word_ids": [
+        "u06_esli_conj"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr14_02",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 133,
+      "title": "条件从句续完句子 14.2",
+      "prompt_text": "续完句子：Е́сли уви́жу Сла́ву, ___",
+      "answer_ru_stressed": "Е́сли уви́жу Сла́ву, я переда́м ему́ твою́ про́сьбу.",
+      "answer_zh": "如果我见到斯拉瓦，我就把你的请求转告给他。",
+      "grammar_note": "主句可用完成体将来时表达确定将要完成的动作。",
+      "linked_word_ids": [
+        "u06_esli_conj"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr14_03",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 133,
+      "title": "条件从句续完句子 14.3",
+      "prompt_text": "续完句子：Е́сли я доста́ну биле́ты, ___",
+      "answer_ru_stressed": "Е́сли я доста́ну биле́ты, мы вме́сте пойдём на конце́рт.",
+      "answer_zh": "如果我弄到了票，我们就一起去看音乐会。",
+      "grammar_note": "доста́ть биле́ты（弄到/买到票）。",
+      "linked_word_ids": [
+        "u06_esli_conj"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr14_04",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 133,
+      "title": "条件从句续完句子 14.4",
+      "prompt_text": "续完句子：Позвоню́ тебе́, е́сли ___",
+      "answer_ru_stressed": "Позвоню́ тебе́, е́сли освобожу́сь ра́но.",
+      "answer_zh": "如果我早早忙完有空了，就给你打电话。",
+      "grammar_note": "освободи́ться（抽出空来，解放出来），第一人称将来时为 освобожу́сь。",
+      "linked_word_ids": [
+        "u06_esli_conj"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr14_05",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 133,
+      "title": "条件从句续完句子 14.5",
+      "prompt_text": "续完句子：Ты не опозда́ешь, е́сли ___",
+      "answer_ru_stressed": "Ты не опозда́ешь, е́сли вы́йдешь из до́ма зара́нее.",
+      "answer_zh": "如果你提前出门，就不会迟到。",
+      "grammar_note": "вы́йти зара́нее（提前出发）。",
+      "linked_word_ids": [
+        "u06_esli_conj"
+      ],
+      "audio_path": null
+    },
+    {
+      "id": "u06_sb_gr14_06",
+      "unit": 6,
+      "drill_type": "fill_blank",
+      "section": "grammar",
+      "page_num": 133,
+      "title": "条件从句续完句子 14.6",
+      "prompt_text": "续完句子：Я не бу́ду возража́ть, е́сли ___",
+      "answer_ru_stressed": "Я не бу́ду возража́ть, е́сли вы откро́ете окно́.",
+      "answer_zh": "如果你们打开窗户，我不会反对。",
+      "grammar_note": "возража́ть（反对），现实条件从句。",
+      "linked_word_ids": [
+        "u06_esli_conj"
+      ],
+      "audio_path": null
+    },
+    {
       "id": "u06_dd_sdavat_01",
       "unit": 6,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 117,
       "title": "单词精讲：сдава́ть – сдать",
@@ -22,7 +1453,7 @@
     {
       "id": "u06_dd_snimat_01",
       "unit": 6,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 117,
       "title": "单词精讲：снима́ть – снять",
@@ -40,7 +1471,7 @@
     {
       "id": "u06_dd_comp_adj_01",
       "unit": 6,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 117,
       "title": "单词精讲：数词与名词构成的复合形容词",
@@ -59,7 +1490,7 @@
     {
       "id": "u06_dd_vkhodit_01",
       "unit": 6,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 118,
       "title": "单词精讲：входи́ть во что（包含在……之中）例句 1-3",
@@ -76,7 +1507,7 @@
     {
       "id": "u06_dd_vkhodit_02",
       "unit": 6,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 118,
       "title": "单词精讲：входи́ть во что（包含在……之中）例句 4-6",
@@ -93,7 +1524,7 @@
     {
       "id": "u06_dd_phrases_08",
       "unit": 6,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 122,
       "title": "词组精讲：课文高频介词短语搭配",
@@ -114,7 +1545,7 @@
     {
       "id": "u06_dd_podavat_01",
       "unit": 6,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 123,
       "title": "单词精讲：подава́ть – пода́ть（递给；上菜）",
@@ -131,7 +1562,7 @@
     {
       "id": "u06_dd_podavat_02",
       "unit": 6,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 124,
       "title": "单词精讲：подава́ть – пода́ть（传球；递交、提出）",
@@ -149,7 +1580,7 @@
     {
       "id": "u06_dd_prikhoditsya_01",
       "unit": 6,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 124,
       "title": "单词精讲：приходи́ться – прийти́сь（恰好是；适合）",
@@ -166,7 +1597,7 @@
     {
       "id": "u06_dd_prikhoditsya_02",
       "unit": 6,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "lexics",
       "page_num": 124,
       "title": "单词精讲：приходи́ться – прийти́сь（无人称：不得不；有机会）",
@@ -184,7 +1615,7 @@
     {
       "id": "u06_dd_gr_future_01",
       "unit": 6,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 127,
       "title": "语法精讲：未完成体 vs 完成体动词将来时的核心区别",
@@ -198,7 +1629,7 @@
     {
       "id": "u06_dd_gr_subjunctive",
       "unit": 6,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 129,
       "title": "语法精讲：动词假定式（усло́вное наклоне́ние）的构成与用法",
@@ -216,7 +1647,7 @@
     {
       "id": "u06_dd_gr05_01",
       "unit": 6,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 130,
       "title": "语法精讲：Зада́ние 5（1-3）假定式意义辨析",
@@ -233,7 +1664,7 @@
     {
       "id": "u06_dd_gr05_02",
       "unit": 6,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 130,
       "title": "语法精讲：Зада́ние 5（4-6）假定式意义辨析",
@@ -250,7 +1681,7 @@
     {
       "id": "u06_dd_gr_cond_01",
       "unit": 6,
-      "drill_type": "word_deep_dive",
+      "drill_type": "sentence_making",
       "section": "grammar",
       "page_num": 132,
       "title": "语法精讲：条件从句（1）现实条件与非现实条件",
@@ -260,573 +1691,6 @@
       "grammar_note": "非现实条件从句也可省略连词 е́сли，此时将动词过去时放在从句句首（如 Был бы э́тот челове́к твои́м дру́гом, он бы так не сде́лал）。",
       "linked_word_ids": [
         "u06_esli_conj",
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_lex9_01",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 123,
-      "title": "句型填空（住宿生活短文）9.1",
-      "prompt_text": "Ли́чно я счита́ю ___ (прожива́ние в студе́нческом общежи́тии) ___ (одна́ из са́мых ва́жных часте́й) мое́й студе́нческой жи́зни.",
-      "answer_ru_stressed": "Ли́чно я счита́ю прожива́ние в студе́нческом общежи́тии одно́й из са́мых ва́жных часте́й мое́й студе́нческой жи́зни.",
-      "answer_zh": "就我个人而言，我认为住在大学生宿舍是我大学生活中最重要的部分之一。",
-      "grammar_note": "счита́ть что（第四格：прожива́ние）кем-чем（第五格：одно́й из са́мых ва́жных часте́й）。",
-      "linked_word_ids": [
-        "u06_prozhivanie_noun",
-        "u06_obshchezhitie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_lex9_02",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 123,
-      "title": "句型填空（住宿生活短文）9.2",
-      "prompt_text": "Во-пе́рвых, жизнь в общежи́тии вы́вела меня́ ___ (зо́на комфо́рта): ___ (я) пришло́сь научи́ться дели́ть простра́нство ___ (други́е).",
-      "answer_ru_stressed": "Во-пе́рвых, жизнь в общежи́тии вы́вела меня́ из зо́ны комфо́рта: мне пришло́сь научи́ться дели́ть простра́нство с други́ми.",
-      "answer_zh": "首先，宿舍生活把我带出了舒适区：我不得不学会与他人共享空间。",
-      "grammar_note": "вы́вести кого́ из чего́（第二格：из зо́ны комфо́рта）；прийти́сь кому́（第三格：мне）；дели́ть что с кем（第五格：с други́ми）。",
-      "linked_word_ids": [
-        "u06_priitis_verb",
-        "u06_obshchezhitie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_lex9_03",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 123,
-      "title": "句型填空（住宿生活短文）9.3",
-      "prompt_text": "При э́том лю́ди не всегда́ бы́ли идеа́льными, и э́то позво́лило ___ (я) поня́ть, что я и сам во мно́гом не идеа́лен и ну́жно учи́ться находи́ть компроми́ссы.",
-      "answer_ru_stressed": "При э́том лю́ди не всегда́ бы́ли идеа́льными, и э́то позво́лило мне поня́ть, что я и сам во мно́гом не идеа́лен и ну́жно учи́ться находи́ть компроми́ссы.",
-      "answer_zh": "而且大家并不总是完美的，这让我明白我自己也并非十全十美，需要学会寻找妥协折中。",
-      "grammar_note": "позво́лить кому́（第三格：мне）сде́лать что。",
-      "linked_word_ids": [
-        "u06_kompromiss_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_lex9_04",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 123,
-      "title": "句型填空（住宿生活短文）9.4",
-      "prompt_text": "Во-вторы́х, я познако́мился с людьми́, ___ (кото́рые) обща́юсь и до сих пор.",
-      "answer_ru_stressed": "Во-вторы́х, я познако́мился с людьми́, с кото́рыми обща́юсь и до сих пор.",
-      "answer_zh": "其次，我结识了一批至今仍在交往的朋友。",
-      "grammar_note": "обща́ться с кем（第五格），故关系代词前须加前置词 с：с кото́рыми。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_lex9_05",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 123,
-      "title": "句型填空（住宿生活短文）9.5",
-      "prompt_text": "Ва́жно отме́тить, что э́ти лю́ди куда́ интере́снее, чем я ду́мал ___ (они́).",
-      "answer_ru_stressed": "Ва́жно отме́тить, что э́ти лю́ди куда́ интере́снее, чем я ду́мал о них.",
-      "answer_zh": "值得一提的是，这些人比我以前以为的要有趣得多。",
-      "grammar_note": "ду́мать о ком-чём（第六格，人称代词 они́ 在前置词后加 н-：о них）。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_lex9_06",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 123,
-      "title": "句型填空（住宿生活短文）9.6",
-      "prompt_text": "В общежи́тии жи́ли лю́ди из ра́зных семе́й, и они́ прие́хали из ра́зных городо́в – э́то ча́сто приводи́ло ___ (непонима́ние).",
-      "answer_ru_stressed": "В общежи́тии жи́ли лю́ди из ра́зных семе́й, и они́ прие́хали из ра́зных городо́в – э́то ча́сто приводи́ло к непонима́нию.",
-      "answer_zh": "宿舍里住着来自不同家庭、不同城市的人——这经常导致彼此不理解。",
-      "grammar_note": "приводи́ть к чему́（第三格：к непонима́нию，导致/引起某种结果）。",
-      "linked_word_ids": [
-        "u06_obshchezhitie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_lex9_07",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 123,
-      "title": "句型填空（住宿生活短文）9.7",
-      "prompt_text": "Мы, наприме́р, ча́сто устра́ивали ___ (вечера́). Э́ти незабыва́емые весёлые моме́нты бу́дут всегда́ напомина́ть мне ___ (мо́лодость).",
-      "answer_ru_stressed": "Мы, наприме́р, ча́сто устра́ивали вечера́. Э́ти незабыва́емые весёлые моме́нты бу́дут всегда́ напомина́ть мне о мо́лодости.",
-      "answer_zh": "比如，我们经常举办联欢晚会。这些难忘的欢乐时刻将永远让我想起青春岁月。",
-      "grammar_note": "устра́ивать что（第四格：вечера́）；напомина́ть кому́ о чём（第六格：о мо́лодости）。",
-      "linked_word_ids": [
-        "u06_ustraivat_verb"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_lex9_08",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "lexics",
-      "page_num": 123,
-      "title": "句型填空（住宿生活短文）9.8",
-      "prompt_text": "В-четвёртых, благодаря́ общежи́тию, я сэконо́мил ___ (де́ньги роди́телей), у кото́рых я не сиде́л все 4 го́да ___ (ше́я) в пла́не опла́ты жилья́.",
-      "answer_ru_stressed": "В-четвёртых, благодаря́ общежи́тию, я сэконо́мил де́ньги роди́телей, у кото́рых я не сиде́л все 4 го́да на ше́е в пла́не опла́ты жилья́.",
-      "answer_zh": "第四，多亏了住校，我省下了父母的钱，在住房开销方面这四年我没有啃老。",
-      "grammar_note": "сэконо́мить что（第四格：де́ньги роди́телей）；熟语 сиде́ть у кого́ на ше́е（第六格，依赖某人生活/啃老）。",
-      "linked_word_ids": [
-        "u06_zhilyo_noun",
-        "u06_obshchezhitie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr01_01",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 127,
-      "title": "动词将来时体填空 1.1",
-      "prompt_text": "Е́сли ты ___ (звони́ть – позвони́ть) ей, скажи́, что я не могу́ к ней зайти́.",
-      "answer_ru_stressed": "Е́сли ты позвони́шь ей, скажи́, что я не могу́ к ней зайти́.",
-      "answer_zh": "如果你给她打电话的话，告诉她我不能去她那儿了。",
-      "grammar_note": "表示将来一次性具体行为（“要是你打电话给她的那次”），用完成体将来时 позвони́шь。",
-      "linked_word_ids": [
-        "u06_esli_conj"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr01_02",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 127,
-      "title": "动词将来时体填空 1.2",
-      "prompt_text": "На тако́й вопро́с ка́ждый ребёнок тебе́ ___ (отвеча́ть – отве́тить).",
-      "answer_ru_stressed": "На тако́й вопро́с ка́ждый ребёнок тебе́ отве́тит.",
-      "answer_zh": "这样的问题每个孩子都能回答你。",
-      "grammar_note": "完成体将来时 отве́тит 在此含有“能够做到、必然实现”的意义。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr01_03",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 127,
-      "title": "动词将来时体填空 1.3",
-      "prompt_text": "Вы ___ (де́лать – сде́лать) Ната́ше пода́рок на день рожде́ния?",
-      "answer_ru_stressed": "Вы бу́дете де́лать Ната́ше пода́рок на день рожде́ния?",
-      "answer_zh": "你们打算给娜塔莎准备生日礼物吗？",
-      "grammar_note": "询问将来的意愿、打算（“打算/准备做吗？”），用未完成体将来时 бу́дете де́лать。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr01_04",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 127,
-      "title": "动词将来时体填空 1.4",
-      "prompt_text": "Я ___ (говори́ть – сказа́ть) ему́ о на́шем реше́нии по́зже.",
-      "answer_ru_stressed": "Я скажу́ ему́ о на́шем реше́нии по́зже.",
-      "answer_zh": "我们的决定我过会儿再告诉他。",
-      "grammar_note": "表示将来一次具体的告知结果，用完成体将来时 скажу́。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr01_05",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 127,
-      "title": "动词将来时体填空 1.5",
-      "prompt_text": "Е́сли у тебя́ нет уче́бника, я тебе́ ___ (дава́ть – дать) свой.",
-      "answer_ru_stressed": "Е́сли у тебя́ нет уче́бника, я тебе́ дам свой.",
-      "answer_zh": "如果你没有课本，我就把我的借给你。",
-      "grammar_note": "表示将来具体给出某物的结果，用完成体将来时 дам。",
-      "linked_word_ids": [
-        "u06_esli_conj"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr01_06",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 128,
-      "title": "动词将来时体填空 1.6",
-      "prompt_text": "Я уве́рен, что он не ___ (возвраща́ться – верну́ться) до ве́чера.",
-      "answer_ru_stressed": "Я уве́рен, что он не вернётся до ве́чера.",
-      "answer_zh": "我敢肯定他傍晚之前回不来。",
-      "grammar_note": "完成体将来时与 не 连用，表示不可能或不实现某种结果（не вернётся 不会回来/回不来）。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr02_01",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 128,
-      "title": "动词将来时体辨析填空 2.1",
-      "prompt_text": "По́сле заня́тий я ___ ко́мнату. Когда́ я ___ ко́мнату, я пойду́ в магази́н за проду́ктами. (убира́ть – убра́ть)",
-      "answer_ru_stressed": "По́сле заня́тий я бу́ду убира́ть ко́мнату. Когда́ я уберу́ ко́мнату, я пойду́ в магази́н за проду́ктами.",
-      "answer_zh": "下课后我要打扫房间。等我打扫完房间，我就去商店买食品。",
-      "grammar_note": "第一句表将来打算进行的动作过程（бу́ду убира́ть，未完成体）；第二句表前一个动作完成取得结果后再进行下一个动作（уберу́，完成体）。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr02_02",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 128,
-      "title": "动词将来时体辨析填空 2.2(1)",
-      "prompt_text": "Сего́дня мы не ___ текст, потому́ что бу́дем гото́виться к контро́льной рабо́те. (переводи́ть – перевести́)",
-      "answer_ru_stressed": "Сего́дня мы не бу́дем переводи́ть текст, потому́ что бу́дем гото́виться к контро́льной рабо́те.",
-      "answer_zh": "今天我们不翻译课文了，因为要准备测验。",
-      "grammar_note": "не + 未完成体将来时（не бу́дем переводи́ть）表示“不打算/决定不做某行为”。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr02_03",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 128,
-      "title": "动词将来时体辨析填空 2.2(2)",
-      "prompt_text": "Я не ___ э́ту статью́ за день, в ней сли́шком мно́го но́вых слов. (переводи́ть – перевести́)",
-      "answer_ru_stressed": "Я не переведу́ э́ту статью́ за день, в ней сли́шком мно́го но́вых слов.",
-      "answer_zh": "我一天之内翻译不完这篇文章，里面生词太多了。",
-      "grammar_note": "не + 完成体将来时（не переведу́）表示“做不了、无法在期限内完成”。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr02_04",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 128,
-      "title": "动词将来时体辨析填空 2.3(1)",
-      "prompt_text": "Она́ не ___ на хими́ческий факульте́т, потому́ что пло́хо зна́ет хи́мию. (поступа́ть – поступи́ть)",
-      "answer_ru_stressed": "Она́ не посту́пит на хими́ческий факульте́т, потому́ что пло́хо зна́ет хи́мию.",
-      "answer_zh": "她考不上化学系，因为她化学学得不好。",
-      "grammar_note": "не + 完成体将来时（не посту́пит）表示“无法考上/实现不了入学结果”。",
-      "linked_word_ids": [
-        "u06_postuplenie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr02_05",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 128,
-      "title": "动词将来时体辨析填空 2.3(2)",
-      "prompt_text": "Она́ не ___ на хими́ческий факульте́т, потому́ что не лю́бит э́тот предме́т. (поступа́ть – поступи́ть)",
-      "answer_ru_stressed": "Она́ не бу́дет поступа́ть на хими́ческий факульте́т, потому́ что не лю́бит э́тот предме́т.",
-      "answer_zh": "她不打算报考化学系，因为她不喜欢这门学科。",
-      "grammar_note": "не + 未完成体将来时（не бу́дет поступа́ть）表示主观意愿上“不打算报考”。",
-      "linked_word_ids": [
-        "u06_postuplenie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr02_06",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 128,
-      "title": "动词将来时体辨析填空 2.4(1)",
-      "prompt_text": "В пя́тницу я ___ госте́й и не смогу́ с ва́ми встре́титься. (принима́ть – приня́ть)",
-      "answer_ru_stressed": "В пя́тницу я бу́ду принима́ть госте́й и не смогу́ с ва́ми встре́титься.",
-      "answer_zh": "星期五我要接待客人，所以没法跟你们见面。",
-      "grammar_note": "表示将来某一时间段内的安排或持续活动，用未完成体将来时 бу́ду принима́ть。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr02_07",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 128,
-      "title": "动词将来时体辨析填空 2.4(2)",
-      "prompt_text": "Наде́юсь, они́ ___ на́ши усло́вия. (принима́ть – приня́ть)",
-      "answer_ru_stressed": "Наде́юсь, они́ при́мут на́ши усло́вия.",
-      "answer_zh": "我希望他们会接受我们的条件。",
-      "grammar_note": "期望达到的具体结果（接受条件），用完成体将来时 при́мут。",
-      "linked_word_ids": [
-        "u06_uslovie_noun"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr02_08",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 128,
-      "title": "动词将来时体辨析填空 2.5(1)",
-      "prompt_text": "– Переда́й ей приве́т. – Обяза́тельно ___. (передава́ть – переда́ть)",
-      "answer_ru_stressed": "– Переда́й ей приве́т. – Обяза́тельно переда́м.",
-      "answer_zh": "——替我向她问好。 ——一定转达。",
-      "grammar_note": "表示一定完成一次性转达行为，用完成体将来时 переда́м。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr02_09",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 128,
-      "title": "动词将来时体辨析填空 2.5(2)",
-      "prompt_text": "В э́то вре́мя по телеви́зору ___ но́вости. (передава́ть – переда́ть)",
-      "answer_ru_stressed": "В э́то вре́мя по телеви́зору бу́дут передава́ть но́вости.",
-      "answer_zh": "这个时候电视里正在播报新闻。",
-      "grammar_note": "表示将来某个时间点正在进行的持续行为，用未完成体将来时 бу́дут передава́ть。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr02_10",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 128,
-      "title": "动词将来时体辨析填空 2.6(1)",
-      "prompt_text": "Не волну́йся, я ___ ему́ из аэропо́рта. (звони́ть – позвони́ть)",
-      "answer_ru_stressed": "Не волну́йся, я позвоню́ ему́ из аэропо́рта.",
-      "answer_zh": "别担心，我从机场给他打个电话。",
-      "grammar_note": "将要发生的一次性动作，用完成体将来时 позвоню́。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr02_11",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 128,
-      "title": "动词将来时体辨析填空 2.6(2)",
-      "prompt_text": "Не волну́йся, я ___ ему́ че́рез ка́ждые де́сять мину́т. (звони́ть – позвони́ть)",
-      "answer_ru_stressed": "Не волну́йся, я бу́ду звони́ть ему́ че́рез ка́ждые де́сять мину́т.",
-      "answer_zh": "别担心，我每隔十分钟就给他打一次电话。",
-      "grammar_note": "有 че́рез ка́ждые де́сять мину́т（每隔十分钟）表将来反复进行的动作，须用未完成体将来时 бу́ду звони́ть。",
-      "linked_word_ids": [],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr06_01",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 130,
-      "title": "假定式应答造句 6.1",
-      "prompt_text": "– Хо́чешь поигра́ть в компью́терные и́гры? – ___ (用假定式委婉婉拒)",
-      "answer_ru_stressed": "– Хо́чешь поигра́ть в компью́терные и́гры? – Я бы с удово́льствием поигра́л, но мне ну́жно гото́виться к экза́мену.",
-      "answer_zh": "——想玩电脑游戏吗？ ——我很想玩，但我要准备考试。",
-      "grammar_note": "用 Я бы (с удово́льствием) + 过去时..., но ... 表达礼貌而委婉的拒绝。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr06_02",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 130,
-      "title": "假定式应答造句 6.2",
-      "prompt_text": "– Пойдём в столо́вую. Уже́ вре́мя обе́дать. – ___ (用假定式应答)",
-      "answer_ru_stressed": "– Пойдём в столо́вую. Уже́ вре́мя обе́дать. – Я бы пошёл с тобо́й, но у меня́ ещё есть дела́.",
-      "answer_zh": "——去食堂吧，到吃午饭的时间了。 ——我本想跟你去的，但我还有事没办完。",
-      "grammar_note": "假定式 Я бы пошёл, но ... 表示客观原因导致无法实现意愿。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr06_03",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 130,
-      "title": "假定式应答造句 6.3",
-      "prompt_text": "– Ещё ра́но. Посиди́ немно́жко. – ___ (用假定式应答)",
-      "answer_ru_stressed": "– Ещё ра́но. Посиди́ немно́жко. – Я бы ещё посиде́л, но мне уже́ пора́ идти́.",
-      "answer_zh": "——还早呢，再坐一会儿吧。 ——我还想再坐会儿呢，不过我该走了。",
-      "grammar_note": "动词 посиде́л 须与 бы 连用，体现假定式的礼貌留恋语气。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr06_04",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 130,
-      "title": "假定式应答造句 6.4",
-      "prompt_text": "– Отдохни́ немно́го, ты ведь уста́л. – ___ (用假定式应答)",
-      "answer_ru_stressed": "– Отдохни́ немно́го, ты ведь уста́л. – Я бы отдохну́л, но мне на́до доде́лать рабо́ту.",
-      "answer_zh": "——休息一会儿吧，你毕竟累了。 ——我也想歇会儿，但得把工作做完。",
-      "grammar_note": "注意 отдохну́ть 的阳性过去时形式为 отдохну́л。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr06_05",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 130,
-      "title": "假定式应答造句 6.5",
-      "prompt_text": "– Вы не хоти́те пое́хать с на́ми в Харби́н? – ___ (用假定式应答)",
-      "answer_ru_stressed": "– Вы не хоти́те пое́хать с на́ми в Харби́н? – Я бы с ра́достью пое́хал, но у меня́ нет свобо́дного вре́мени.",
-      "answer_zh": "——您不想和我们一起去哈尔滨吗？ ——我非常乐意去，但我没有空闲时间。",
-      "grammar_note": "Я бы с ра́достью пое́хал, но ... 是高频交际婉拒句型。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr06_06",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 130,
-      "title": "假定式应答造句 6.6",
-      "prompt_text": "– Мы сейча́с е́дем за го́род. Дава́й и ты с на́ми. – ___ (用假定式应答)",
-      "answer_ru_stressed": "– Мы сейча́с е́дем за го́род. Дава́й и ты с на́ми. – Я бы пое́хал с ва́ми, но за́втра контро́льная рабо́та.",
-      "answer_zh": "——我们现在要去郊外。你也跟我们一起去吧。 ——我想跟你们去，但明天有测验。",
-      "grammar_note": "за го́род（去郊外，习惯重音常落于前置词 за́ 上）。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr07_01",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 130,
-      "title": "假定式反应造句 7.1",
-      "prompt_text": "– У нас в до́ме есть лифт, но я не по́льзуюсь им. – ___ (用假定式表示如果换作自己会怎样)",
-      "answer_ru_stressed": "– У нас в до́ме есть лифт, но я не по́льзуюсь им. – А я бы по́льзовался обяза́тельно.",
-      "answer_zh": "——我们楼里有电梯，但我不用它。 ——要是我肯定会用的。",
-      "grammar_note": "对比反应用 А я бы + 动词过去时 + обяза́тельно。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr07_02",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 130,
-      "title": "假定式反应造句 7.2",
-      "prompt_text": "– В воскресе́нье у нас был интере́сный фильм, но я не пошёл смотре́ть. – ___ (用假定式反应)",
-      "answer_ru_stressed": "– В воскресе́нье у нас был интере́сный фильм, но я не пошёл смотре́ть. – Я бы обяза́тельно пошёл смотре́ть.",
-      "answer_zh": "——周日我们放了一部有趣的电影，但我没去看。 ——要是我肯定去看了。",
-      "grammar_note": "假定式表达针对过去事实的不同选择设想。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr07_03",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 130,
-      "title": "假定式反应造句 7.3",
-      "prompt_text": "– Ря́дом с на́шим университе́том большо́й магази́н, но я ре́дко хожу́ туда́. – ___ (用假定式反应)",
-      "answer_ru_stressed": "– Ря́дом с на́шим университе́том большо́й магази́н, но я ре́дко хожу́ туда́. – А я бы ходи́л туда́ ча́сто.",
-      "answer_zh": "——我们大学旁边有家大商店，但我很少去那儿。 ——要是我会常去那儿的。",
-      "grammar_note": "表经常性设想行为用未完成体过去时 ходи́л + бы。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr07_04",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 130,
-      "title": "假定式反应造句 7.4",
-      "prompt_text": "– Я живу́ в Пеки́не уже́ полго́да, но ещё не́ был на Вели́кой Кита́йской стене́. – ___ (用假定式反应)",
-      "answer_ru_stressed": "– Я живу́ в Пеки́не уже́ полго́да, но ещё не́ был на Вели́кой Кита́йской стене́. – А я бы давно́ туда́ съе́здил.",
-      "answer_zh": "——我在北京已经住了半年了，但还没去过长城。 ——换作我早去那儿一趟了。",
-      "grammar_note": "注意 не́ был 中否定词重音移至 не。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr07_05",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 131,
-      "title": "假定式反应造句 7.5",
-      "prompt_text": "– В суббо́ту у нас была́ экску́рсия, но я не пое́хал. – ___ (用假定式反应)",
-      "answer_ru_stressed": "– В суббо́ту у нас была́ экску́рсия, но я не пое́хал. – А я бы обяза́тельно пое́хал.",
-      "answer_zh": "——星期六我们有游览活动，但我没去。 ——要是我肯定去了。",
-      "grammar_note": "я бы обяза́тельно пое́хал（换作我肯定去了）。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr07_06",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 131,
-      "title": "假定式反应造句 7.6",
-      "prompt_text": "– Вчера́ мы ви́дели э́тот слова́рь в магази́не, но не купи́ли. – ___ (用假定式反应)",
-      "answer_ru_stressed": "– Вчера́ мы ви́дели э́тот слова́рь в магази́не, но не купи́ли. – А я бы обяза́тельно купи́л его́.",
-      "answer_zh": "——昨天我们在商店看到了这本词典，但没买。 ——换作我肯定买下它了。",
-      "grammar_note": "主语若为女性可用 купи́ла，泛指或男性用 купи́л。",
-      "linked_word_ids": [
         "u06_by_other"
       ],
       "audio_path": null
@@ -922,198 +1786,6 @@
       "answer_ru_stressed": "– Брось кури́ть. – Ты бы бро́сил кури́ть.",
       "answer_zh": "——戒烟吧。 ——你真该把烟戒了。",
       "grammar_note": "бро́сить 的命令式为 брось / бро́сьте。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr09_01",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 131,
-      "title": "假定式表达愿望应答 9.1",
-      "prompt_text": "– За́втра у И́ры день рожде́ния. (поздра́вить) – Да, я зна́ю. ___",
-      "answer_ru_stressed": "– За́втра у И́ры день рожде́ния. – Да, я зна́ю. Я то́же хоте́л бы поздра́вить её.",
-      "answer_zh": "——明天是伊拉的生日。 ——是的，我知道。我也想去祝贺她。",
-      "grammar_note": "хоте́л бы + 不定式（поздра́вить кого́）礼貌表达内心愿望。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr09_02",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 131,
-      "title": "假定式表达愿望应答 9.2",
-      "prompt_text": "– Анто́н обеща́л принести́ мне не́сколько ру́сских ма́рок. (посмотре́ть) – Да, я зна́ю. ___",
-      "answer_ru_stressed": "– Анто́н обеща́л принести́ мне не́сколько ру́сских ма́рок. – Да, я зна́ю. Я то́же хоте́л бы посмотре́ть э́ти ма́рки.",
-      "answer_zh": "——安东答应给我带来几张俄罗斯邮票。 ——是的，我知道。我也想看看这些邮票。",
-      "grammar_note": "ма́рка 复数第二格为 ма́рок。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr09_03",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 131,
-      "title": "假定式表达愿望应答 9.3",
-      "prompt_text": "– Я слы́шал, что ско́ро к нам прие́дут арти́сты из Аме́рики. (послу́шать) – Да, я зна́ю. ___",
-      "answer_ru_stressed": "– Я слы́шал, что ско́ро к нам прие́дут арти́сты из Аме́рики. – Да, я зна́ю. Я то́же хоте́л бы послу́шать их выступле́ние.",
-      "answer_zh": "——我听说很快有美国艺术家来我们这儿。 ——是的，我知道。我也想听听他们的演出。",
-      "grammar_note": "хоте́л бы послу́шать кого́/что（第四格）。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr09_04",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 131,
-      "title": "假定式表达愿望应答 9.4",
-      "prompt_text": "– Мне говори́ли, что старшеку́рсники ле́том пое́дут рабо́тать в Росси́ю. (пое́хать) – Да, я зна́ю. ___",
-      "answer_ru_stressed": "– Мне говори́ли, что старшеку́рсники ле́том пое́дут рабо́тать в Росси́ю. – Да, я зна́ю. Я то́же хоте́л бы пое́хать с ни́ми в Росси́ю.",
-      "answer_zh": "——别人跟我说，高年级学生夏天要去俄罗斯工作。 ——是的，我知道。我也想和他们一起去俄罗斯。",
-      "grammar_note": "с + они́ 须写作 с ни́ми。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr09_05",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 131,
-      "title": "假定式表达愿望应答 9.5",
-      "prompt_text": "– За́втра на факульте́те бу́дут обсужда́ть вопро́с о нау́чной рабо́те студе́нтов. (уча́ствовать) – Да, я зна́ю. ___",
-      "answer_ru_stressed": "– За́втра на факульте́те бу́дут обсужда́ть вопро́с о нау́чной рабо́те студе́нтов. – Да, я зна́ю. Я то́же хоте́л бы уча́ствовать в э́том обсужде́нии.",
-      "answer_zh": "——明天系里要讨论学生科研工作的问题。 ——是的，我知道。我也想参加这次讨论。",
-      "grammar_note": "уча́ствовать в чём（第六格：в э́том обсужде́нии）。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr09_06",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 131,
-      "title": "假定式表达愿望应答 9.6",
-      "prompt_text": "– Говоря́т, в тре́тьем но́мере журна́ла «Ру́сский язы́к» есть статья́ А́нны. (опубликова́ть) – Да, я зна́ю. ___",
-      "answer_ru_stressed": "– Говоря́т, в тре́тьем но́мере журна́ла «Ру́сский язы́к» есть статья́ А́нны. – Да, я зна́ю. Я то́же хоте́л бы опубликова́ть свою́ статью́ в э́том журна́ле.",
-      "answer_zh": "——听说《俄语》杂志第三期里有安娜的文章。 ——是的，我知道。我也想在这本杂志上发表自己的文章。",
-      "grammar_note": "опубликова́ть статью́ в журна́ле（第六格）。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr10_01",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 131,
-      "title": "假定式回答选择问句 10.1",
-      "prompt_text": "– Что вам дать, сок и́ли молоко́? (вы́пить) – ___",
-      "answer_ru_stressed": "– Что вам дать, сок и́ли молоко́? – Я бы вы́пил стака́н со́ка.",
-      "answer_zh": "——给您拿什么，果汁还是牛奶？ ——我想喝一杯果汁。",
-      "grammar_note": "Я бы вы́пил + 数量/容器 + 第二格（стака́н со́ка / молока́）。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr10_02",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 131,
-      "title": "假定式回答选择问句 10.2",
-      "prompt_text": "– Что вы бу́дете есть, ры́бу и́ли мя́со? (съесть) – ___",
-      "answer_ru_stressed": "– Что вы бу́дете есть, ры́бу и́ли мя́со? – Я бы съел кусо́к ры́бы.",
-      "answer_zh": "——您吃什么，鱼还是肉？ ——我想吃一块鱼。",
-      "grammar_note": "съесть 的阳性过去时为 съел（注意硬音符号 ъ）。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr10_03",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 131,
-      "title": "假定式回答选择问句 10.3",
-      "prompt_text": "– Что вы бу́дете де́лать в воскресе́нье, сиде́ть до́ма и́ли гуля́ть в па́рке? (гуля́ть) – ___",
-      "answer_ru_stressed": "– Что вы бу́дете де́лать в воскресе́нье, сиде́ть до́ма и́ли гуля́ть в па́рке? – Я бы погуля́л в па́рке.",
-      "answer_zh": "——您周日打算做什么，待在家里还是去公园散步？ ——我想去公园散散步。",
-      "grammar_note": "假定式表意愿时也可用 Я бы погуля́л / Я бы гуля́л。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr10_04",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 131,
-      "title": "假定式回答选择问句 10.4",
-      "prompt_text": "– Куда́ вы хоти́те пойти́, в кино́ и́ли в теа́тр? (посмотре́ть) – ___",
-      "answer_ru_stressed": "– Куда́ вы хоти́те пойти́, в кино́ и́ли в теа́тр? – Я бы посмотре́л но́вый фильм в кино́.",
-      "answer_zh": "——您想去哪儿，电影院还是剧院？ ——我想去电影院看一部新电影。",
-      "grammar_note": "посмотре́л бы / бы посмотре́л 均可。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr10_05",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 131,
-      "title": "假定式回答选择问句 10.5",
-      "prompt_text": "– Каки́е цветы́ вы хоти́те купи́ть, бе́лые и́ли кра́сные? (взять) – ___",
-      "answer_ru_stressed": "– Каки́е цветы́ вы хоти́те купи́ть, бе́лые и́ли кра́сные? – Я бы взял буке́т кра́сных цвето́в.",
-      "answer_zh": "——您想买什么颜色的花，白的还是红的？ ——我想拿一束红花。",
-      "grammar_note": "буке́т + 复数第二格（кра́сных цвето́в）。",
-      "linked_word_ids": [
-        "u06_by_other"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr10_06",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 131,
-      "title": "假定式回答选择问句 10.6",
-      "prompt_text": "– Как лу́чше поздра́вить Ви́ктора, посла́ть ему́ откры́тку и́ли позвони́ть? (позвони́ть) – ___",
-      "answer_ru_stressed": "– Как лу́чше поздра́вить Ви́ктора, посла́ть ему́ откры́тку и́ли позвони́ть? – Я бы лу́чше позвони́л ему́.",
-      "answer_zh": "——怎么祝贺维克托更好，给他寄张明信片还是打电话？ ——我宁愿给他打个电话。",
-      "grammar_note": "Я бы лу́чше + 过去时（我宁愿/还是……更好）。",
       "linked_word_ids": [
         "u06_by_other"
       ],
@@ -1307,102 +1979,6 @@
       "answer_ru_stressed": "Мы не пойдём в бассе́йн, е́сли за́втра бу́дет хо́лодно.",
       "answer_zh": "如果明天天气冷，我们就不去游泳池了。",
       "grammar_note": "条件是“明天冷”，故 е́сли 放在 за́втра бу́дет хо́лодно 之前。",
-      "linked_word_ids": [
-        "u06_esli_conj"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr14_01",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 133,
-      "title": "条件从句续完句子 14.1",
-      "prompt_text": "续完句子：Е́сли ве́чером бу́дет дождь, ___",
-      "answer_ru_stressed": "Е́сли ве́чером бу́дет дождь, мы оста́немся до́ма.",
-      "answer_zh": "如果晚上下雨，我们就待在家里。",
-      "grammar_note": "现实条件从句（将来时），主句用陈述式将来时。",
-      "linked_word_ids": [
-        "u06_esli_conj"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr14_02",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 133,
-      "title": "条件从句续完句子 14.2",
-      "prompt_text": "续完句子：Е́сли уви́жу Сла́ву, ___",
-      "answer_ru_stressed": "Е́сли уви́жу Сла́ву, я переда́м ему́ твою́ про́сьбу.",
-      "answer_zh": "如果我见到斯拉瓦，我就把你的请求转告给他。",
-      "grammar_note": "主句可用完成体将来时表达确定将要完成的动作。",
-      "linked_word_ids": [
-        "u06_esli_conj"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr14_03",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 133,
-      "title": "条件从句续完句子 14.3",
-      "prompt_text": "续完句子：Е́сли я доста́ну биле́ты, ___",
-      "answer_ru_stressed": "Е́сли я доста́ну биле́ты, мы вме́сте пойдём на конце́рт.",
-      "answer_zh": "如果我弄到了票，我们就一起去看音乐会。",
-      "grammar_note": "доста́ть биле́ты（弄到/买到票）。",
-      "linked_word_ids": [
-        "u06_esli_conj"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr14_04",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 133,
-      "title": "条件从句续完句子 14.4",
-      "prompt_text": "续完句子：Позвоню́ тебе́, е́сли ___",
-      "answer_ru_stressed": "Позвоню́ тебе́, е́сли освобожу́сь ра́но.",
-      "answer_zh": "如果我早早忙完有空了，就给你打电话。",
-      "grammar_note": "освободи́ться（抽出空来，解放出来），第一人称将来时为 освобожу́сь。",
-      "linked_word_ids": [
-        "u06_esli_conj"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr14_05",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 133,
-      "title": "条件从句续完句子 14.5",
-      "prompt_text": "续完句子：Ты не опозда́ешь, е́сли ___",
-      "answer_ru_stressed": "Ты не опозда́ешь, е́сли вы́йдешь из до́ма зара́нее.",
-      "answer_zh": "如果你提前出门，就不会迟到。",
-      "grammar_note": "вы́йти зара́нее（提前出发）。",
-      "linked_word_ids": [
-        "u06_esli_conj"
-      ],
-      "audio_path": null
-    },
-    {
-      "id": "u06_sb_gr14_06",
-      "unit": 6,
-      "drill_type": "sentence_builder",
-      "section": "grammar",
-      "page_num": 133,
-      "title": "条件从句续完句子 14.6",
-      "prompt_text": "续完句子：Я не бу́ду возража́ть, е́сли ___",
-      "answer_ru_stressed": "Я не бу́ду возража́ть, е́сли вы откро́ете окно́.",
-      "answer_zh": "如果你们打开窗户，我不会反对。",
-      "grammar_note": "возража́ть（反对），现实条件从句。",
       "linked_word_ids": [
         "u06_esli_conj"
       ],
@@ -1702,6 +2278,286 @@
         "u06_by_other"
       ],
       "audio_path": null
+    },
+    {
+      "id": "u06_sb_txt_01",
+      "unit": 6,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 119,
+      "title": "正文连词成句 1（主课文）",
+      "prompt_text": "сейчас, я, учиться, в, магистратура, в, один, из, московский, университет.",
+      "answer_ru_stressed": "Сейча́с я учу́сь в магистрату́ре в одно́м из моско́вских университе́тов.",
+      "answer_zh": "现在我在莫斯科的一所大学攻读硕士学位。",
+      "grammar_note": "出自第 6 课主课文正文 · 重点考点：动词将来时体、бы 假定式与 если 条件从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_02.mp3"
+    },
+    {
+      "id": "u06_sb_txt_02",
+      "unit": 6,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 119,
+      "title": "正文连词成句 2（主课文）",
+      "prompt_text": "общежитие, российский, вуз, иметь, свой, особенность, по, сравнение, с, китайский.",
+      "answer_ru_stressed": "Общежи́тия росси́йских ву́зов име́ют свои́ осо́бенности по сравне́нию с кита́йскими.",
+      "answer_zh": "与中国高校相比，俄罗斯高校的宿舍有自己的特点。",
+      "grammar_note": "出自第 6 课主课文正文 · 重点考点：动词将来时体、бы 假定式与 если 条件从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_05.mp3"
+    },
+    {
+      "id": "u06_sb_txt_03",
+      "unit": 6,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 120,
+      "title": "正文连词成句 3（主课文）",
+      "prompt_text": "обычно, в, каждый, комната, проживать, от, один, до, четырёх, человек.",
+      "answer_ru_stressed": "Обы́чно в ка́ждой ко́мнате прожива́ют от одного́ до четырёх челове́к.",
+      "answer_zh": "通常每间房住一到四个人。",
+      "grammar_note": "出自第 6 课主课文正文 · 重点考点：动词将来时体、бы 假定式与 если 条件从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_12.mp3"
+    },
+    {
+      "id": "u06_sb_txt_04",
+      "unit": 6,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 120,
+      "title": "正文连词成句 4（主课文）",
+      "prompt_text": "один, из, популярный, вариант, культурный, обмен, приготовление, национальный, блюдо.",
+      "answer_ru_stressed": "Оди́н из популя́рных вариа́нтов «культу́рного обме́на» – приготовле́ние национа́льных блюд.",
+      "answer_zh": "“文化交流”最受欢迎的方式之一就是制作民族菜肴。",
+      "grammar_note": "出自第 6 课主课文正文 · 重点考点：动词将来时体、бы 假定式与 если 条件从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_16.mp3"
+    },
+    {
+      "id": "u06_sb_txt_05",
+      "unit": 6,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 120,
+      "title": "正文连词成句 5（主课文）",
+      "prompt_text": "Одна́ко, студент, некоторый, университет, приходиться, ездить, на, лекция, на, транспорт.",
+      "answer_ru_stressed": "Одна́ко студе́нтам не́которых университе́тов прихо́дится е́здить на ле́кции на тра́нспорте.",
+      "answer_zh": "不过，有些大学的学生不得不乘交通工具去上课。",
+      "grammar_note": "出自第 6 课主课文正文 · 重点考点：动词将来时体、бы 假定式与 если 条件从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_22.mp3"
+    },
+    {
+      "id": "u06_sb_txt_06",
+      "unit": 6,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 119,
+      "title": "正文连词成句 6（主课文）",
+      "prompt_text": "общежитие, в, российский, вуз, бывать, нескольких, тип, коридорный, блочный, и, квартирный.",
+      "answer_ru_stressed": "Общежи́тия в росси́йских ву́зах быва́ют не́скольких ти́пов: коридо́рного, бло́чного и кварти́рного.",
+      "answer_zh": "俄罗斯高校的宿舍有几种类型：走廊式、单元式和公寓式。",
+      "grammar_note": "出自第 6 课主课文正文 · 重点考点：动词将来时体、бы 假定式与 если 条件从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_08.mp3"
+    },
+    {
+      "id": "u06_sb_txt_07",
+      "unit": 6,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 120,
+      "title": "正文连词成句 7（主课文）",
+      "prompt_text": "В, общежитие, квартирный, тип, ванная, и, кухня, находиться, прямо, в, квартира.",
+      "answer_ru_stressed": "В общежи́тиях кварти́рного ти́па ва́нная и ку́хня нахо́дятся пря́мо в кварти́ре.",
+      "answer_zh": "在公寓式宿舍里，浴室和厨房直接设在套房里面。",
+      "grammar_note": "出自第 6 课主课文正文 · 重点考点：动词将来时体、бы 假定式与 если 条件从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_10.mp3"
+    },
+    {
+      "id": "u06_sb_txt_08",
+      "unit": 6,
+      "drill_type": "sentence_builder",
+      "section": "text",
+      "page_num": 120,
+      "title": "正文连词成句 8（主课文）",
+      "prompt_text": "ребята, готовить, привычный, для, них, еда, и, угощать, сосед.",
+      "answer_ru_stressed": "Ребя́та гото́вят привы́чную для них еду́ и угоща́ют сосе́дей.",
+      "answer_zh": "同学们做自己习惯吃的饭菜并请室友品尝。",
+      "grammar_note": "出自第 6 课主课文正文 · 重点考点：动词将来时体、бы 假定式与 если 条件从句。请按原形词组还原完整句子的格、体与语序。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_17.mp3"
+    },
+    {
+      "id": "u06_rz_01",
+      "unit": 6,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 120,
+      "title": "课文俄译汉 1（主课文高频考点句）",
+      "prompt_text": "Для э́того во мно́гих общежи́тиях функциони́руют систе́мы видеонаблюде́ния, круглосу́точно рабо́тают сотру́дники охра́ны.",
+      "answer_ru_stressed": "Для э́того во мно́гих общежи́тиях функциони́руют систе́мы видеонаблюде́ния, круглосу́точно рабо́тают сотру́дники охра́ны.",
+      "answer_zh": "为此，许多宿舍都运行着视频监控系统，保安人员24小时值班。",
+      "grammar_note": "第 6 课主课文重点句 · 关注：动词将来时体、бы 假定式与 если 条件从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_24.mp3"
+    },
+    {
+      "id": "u06_rz_02",
+      "unit": 6,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 120,
+      "title": "课文俄译汉 2（主课文高频考点句）",
+      "prompt_text": "Одни́м сло́вом, администра́ция общежи́тий стара́ется сде́лать всё, что́бы иностра́нные уча́щиеся жи́ли комфо́ртно и споко́йно.",
+      "answer_ru_stressed": "Одни́м сло́вом, администра́ция общежи́тий стара́ется сде́лать всё, что́бы иностра́нные уча́щиеся жи́ли комфо́ртно и споко́йно.",
+      "answer_zh": "总之，宿舍管理处尽一切努力让外国学生住得舒适、安心。",
+      "grammar_note": "第 6 课主课文重点句 · 关注：动词将来时体、бы 假定式与 если 条件从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_27.mp3"
+    },
+    {
+      "id": "u06_rz_03",
+      "unit": 6,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 119,
+      "title": "课文俄译汉 3（主课文高频考点句）",
+      "prompt_text": "В коридо́рных душевы́е, туале́тные ко́мнаты и о́бщие ку́хни нахо́дятся на этаже́, в бло́чных – в ка́ждой се́кции.",
+      "answer_ru_stressed": "В коридо́рных душевы́е, туале́тные ко́мнаты и о́бщие ку́хни нахо́дятся на этаже́, в бло́чных – в ка́ждой се́кции.",
+      "answer_zh": "在走廊式宿舍里，淋浴室、洗手间和公共厨房在楼层里；在单元式宿舍里，则在每个单元套间内。",
+      "grammar_note": "第 6 课主课文重点句 · 关注：动词将来时体、бы 假定式与 если 条件从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_09.mp3"
+    },
+    {
+      "id": "u06_rz_04",
+      "unit": 6,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 120,
+      "title": "课文俄译汉 4（主课文高频考点句）",
+      "prompt_text": "На ку́хне, в большинстве́ общежи́тий есть электри́ческие пли́тки, микроволно́вые пе́чи, иногда́ есть и посу́да.",
+      "answer_ru_stressed": "На ку́хне, в большинстве́ общежи́тий есть электри́ческие пли́тки, микроволно́вые пе́чи, иногда́ есть и посу́да.",
+      "answer_zh": "在大多数宿舍的厨房里，有电炉灶、微波炉，有时还有餐具。",
+      "grammar_note": "第 6 课主课文重点句 · 关注：动词将来时体、бы 假定式与 если 条件从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_18.mp3"
+    },
+    {
+      "id": "u06_rz_05",
+      "unit": 6,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 120,
+      "title": "课文俄译汉 5（主课文高频考点句）",
+      "prompt_text": "Большинство́ общежи́тий росси́йских ву́зов нахо́дится в ша́говой досту́пности от основны́х уче́бных корпусо́в.",
+      "answer_ru_stressed": "Большинство́ общежи́тий росси́йских ву́зов нахо́дится в ша́говой досту́пности от основны́х уче́бных корпусо́в.",
+      "answer_zh": "大多数俄罗斯高校的宿舍都位于距主要教学楼步行可达的范围内。",
+      "grammar_note": "第 6 课主课文重点句 · 关注：动词将来时体、бы 假定式与 если 条件从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_21.mp3"
+    },
+    {
+      "id": "u06_rz_06",
+      "unit": 6,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 120,
+      "title": "课文俄译汉 6（主课文高频考点句）",
+      "prompt_text": "У мно́гих ву́зов есть общежи́тия всех трёх ти́пов, и иностра́нных студе́нтов мо́гут посели́ть в любо́е из них.",
+      "answer_ru_stressed": "У мно́гих ву́зов есть общежи́тия всех трёх ти́пов, и иностра́нных студе́нтов мо́гут посели́ть в любо́е из них.",
+      "answer_zh": "许多高校同时拥有这三种类型的宿舍，外国学生可以被安排住进其中任何一种。",
+      "grammar_note": "第 6 课主课文重点句 · 关注：动词将来时体、бы 假定式与 если 条件从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_11.mp3"
+    },
+    {
+      "id": "u06_rz_07",
+      "unit": 6,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 119,
+      "title": "课文俄译汉 7（主课文高频考点句）",
+      "prompt_text": "Жизнь в общежи́тии никогда́ не ка́жется ску́чной: хо́чешь не хо́чешь, всё вре́мя обща́ешься, знако́мишься, встреча́ешься, тусу́ешься...",
+      "answer_ru_stressed": "Жизнь в общежи́тии никогда́ не ка́жется ску́чной: хо́чешь не хо́чешь, всё вре́мя обща́ешься, знако́мишься, встреча́ешься, тусу́ешься...",
+      "answer_zh": "宿舍生活从来不会显得枯燥：不管愿不愿意，你总是在交流、结交朋友、见面、聚会……",
+      "grammar_note": "第 6 课主课文重点句 · 关注：动词将来时体、бы 假定式与 если 条件从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_04.mp3"
+    },
+    {
+      "id": "u06_rz_08",
+      "unit": 6,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 120,
+      "title": "课文俄译汉 8（主课文高频考点句）",
+      "prompt_text": "Обы́чно студе́нты вхо́дят в зда́ние по пропуска́м, а в не́которых общежи́тиях – да́же по отпеча́ткам па́льцев и́ли по распознава́нию лица́.",
+      "answer_ru_stressed": "Обы́чно студе́нты вхо́дят в зда́ние по пропуска́м, а в не́которых общежи́тиях – да́же по отпеча́ткам па́льцев и́ли по распознава́нию лица́.",
+      "answer_zh": "通常学生凭通行证进入大楼，而在某些宿舍甚至刷指纹或人脸识别进入。",
+      "grammar_note": "第 6 课主课文重点句 · 关注：动词将来时体、бы 假定式与 если 条件从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_25.mp3"
+    },
+    {
+      "id": "u06_rz_09",
+      "unit": 6,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 119,
+      "title": "课文俄译汉 9（主课文高频考点句）",
+      "prompt_text": "Общежи́тия в росси́йских ву́зах быва́ют не́скольких ти́пов: коридо́рного, бло́чного и кварти́рного.",
+      "answer_ru_stressed": "Общежи́тия в росси́йских ву́зах быва́ют не́скольких ти́пов: коридо́рного, бло́чного и кварти́рного.",
+      "answer_zh": "俄罗斯高校的宿舍有几种类型：走廊式、单元式和公寓式。",
+      "grammar_note": "第 6 课主课文重点句 · 关注：动词将来时体、бы 假定式与 если 条件从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_08.mp3"
+    },
+    {
+      "id": "u06_rz_10",
+      "unit": 6,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 120,
+      "title": "课文俄译汉 10（主课文高频考点句）",
+      "prompt_text": "Иностра́нных студе́нтов се́лят как вме́сте с росси́йскими уча́щимися, так и в ко́рпусах, кото́рые специа́льно выделя́ют для гра́ждан други́х стран.",
+      "answer_ru_stressed": "Иностра́нных студе́нтов се́лят как вме́сте с росси́йскими уча́щимися, так и в ко́рпусах, кото́рые специа́льно выделя́ют для гра́ждан други́х стран.",
+      "answer_zh": "外国学生既可能和俄罗斯学生住在一起，也可能住在专门为其他国家公民划出的宿舍楼里。",
+      "grammar_note": "第 6 课主课文重点句 · 关注：动词将来时体、бы 假定式与 если 条件从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_14.mp3"
+    },
+    {
+      "id": "u06_rz_11",
+      "unit": 6,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 120,
+      "title": "课文俄译汉 11（主课文高频考点句）",
+      "prompt_text": "Оди́н из популя́рных вариа́нтов «культу́рного обме́на» – приготовле́ние национа́льных блюд.",
+      "answer_ru_stressed": "Оди́н из популя́рных вариа́нтов «культу́рного обме́на» – приготовле́ние национа́льных блюд.",
+      "answer_zh": "“文化交流”最受欢迎的方式之一就是制作民族菜肴。",
+      "grammar_note": "第 6 课主课文重点句 · 关注：动词将来时体、бы 假定式与 если 条件从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_16.mp3"
+    },
+    {
+      "id": "u06_rz_12",
+      "unit": 6,
+      "drill_type": "ru_to_zh",
+      "section": "text",
+      "page_num": 120,
+      "title": "课文俄译汉 12（主课文高频考点句）",
+      "prompt_text": "Одна́ко студе́нтам не́которых университе́тов прихо́дится е́здить на ле́кции на тра́нспорте.",
+      "answer_ru_stressed": "Одна́ко студе́нтам не́которых университе́тов прихо́дится е́здить на ле́кции на тра́нспорте.",
+      "answer_zh": "不过，有些大学的学生不得不乘交通工具去上课。",
+      "grammar_note": "第 6 课主课文重点句 · 关注：动词将来时体、бы 假定式与 если 条件从句，结合积极短语准确翻译。",
+      "linked_word_ids": [],
+      "audio_path": "audio/examples/u06_t_22.mp3"
     },
     {
       "id": "u06_tr_lex3_01",

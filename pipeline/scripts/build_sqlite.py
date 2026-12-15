@@ -89,8 +89,8 @@ CREATE VIRTUAL TABLE IF NOT EXISTS fts_words USING fts5(
 CREATE TABLE IF NOT EXISTS exam_drills (
     id                   TEXT PRIMARY KEY,
     unit                 INTEGER NOT NULL REFERENCES units(unit_number),
-    drill_type           TEXT NOT NULL, -- 'word_deep_dive' | 'sentence_builder' | 'zh_to_ru'
-    section              TEXT NOT NULL, -- 'lexics' | 'grammar'
+    drill_type           TEXT NOT NULL, -- 'phrase_translation' | 'fill_blank' | 'sentence_making' | 'sentence_builder' | 'ru_to_zh' | 'zh_to_ru'
+    section              TEXT NOT NULL, -- 'lexics' | 'grammar' | 'text'
     page_num             INTEGER,
     title                TEXT NOT NULL,
     prompt_text          TEXT NOT NULL,
